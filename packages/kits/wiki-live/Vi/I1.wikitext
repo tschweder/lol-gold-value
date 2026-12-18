@@ -1,0 +1,22 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Blast Shield|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Vi
+|skill        = I
+|icon         = Blast Shield.png
+|blurb        = {{sbc|Innate:}} Periodically, {{cis|Vi}} next ability hit will generate a {{tip|shield}} by a portion of {{as|her '''maximum''' health}} for a short time.
+|blurb2      = The cooldown is {{sti|cdr|reduced}} each time ''{{ai|Denting Blows|Vi}}'' is triggered.
+|description  = {{sbc|Innate:}} Periodically, '''Vi's''' next {{tip|ability}} hit grants her a {{tip|shield}} equal to {{as|10% of her '''maximum''' health}} for 3 seconds.
+|description2 = ''Blast Shield's'' {{sti|cooldown}} is reduced by 4 seconds each time ''{{ai|Denting Blows|Vi}}'' is consumed.
+|static       = {{pp|16 to 12 for 9|formula=16.5 - 0.5 * level, capped at level 9}}
+|targeting    = Passive
+|affects      = Self
+|damagetype   = 
+|spellshield  = False
+|spelleffects = 
+|projectile   = 
+|grounded     = 
+|knockdown    = 
+|notes        = 
+* ''{{ai|Vault Breaker|Vi}}'' will trigger ''Blast Shield'' even if it's blocked by a {{tip|spell shield}}.{{bug}}
+** ''{{ai|Cease and Desist|Vi}}'' will not.
+* ''{{ai|Denting Blows|Vi}}'' will not activate ''Blast Shield''.
+}}

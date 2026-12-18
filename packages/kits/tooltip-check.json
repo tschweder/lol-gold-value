@@ -1,0 +1,1810 @@
+{
+ "meta": {
+  "generatedAt": "2026-12-05T03:53:23.194Z",
+  "patch": "16.23.1",
+  "kitsGeneratedAt": "2026-12-05T03:53:03.804Z",
+  "source": "https://wiki.leagueoflegends.com/en-us/Template:Data_<Champion>/<Ability>, fetched 2026-12-05 into packages/kits/wiki-live (identical to wiki-cache of 2026-12-04 for these 20 champions)",
+  "champions": [
+   "Annie",
+   "Karthus",
+   "Zed",
+   "Jinx",
+   "Garen",
+   "Darius",
+   "Ahri",
+   "Akali",
+   "Brand",
+   "Gragas",
+   "Lux",
+   "Ezreal",
+   "Veigar",
+   "Riven",
+   "Vi",
+   "Xerath",
+   "Malphite",
+   "Nami",
+   "Syndra",
+   "Kayle"
+  ],
+  "parts": 97,
+  "counts": {
+   "match": 88,
+   "matchTotal": 0,
+   "modelled": 4,
+   "adjudicated": 5,
+   "mismatch": 0
+  }
+ },
+ "rows": [
+  {
+   "key": "Annie.Q[0]",
+   "ability": "Disintegrate",
+   "label": "Damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "80 + 80% ap | 260 + 80% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 80,
+    "maxRank": 260,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Magic Damage: 80 + 80% ap | 260 + 80% ap"
+  },
+  {
+   "key": "Annie.W[0]",
+   "ability": "Incinerate",
+   "label": "Damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "70 + 80% ap | 230 + 80% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 70,
+    "maxRank": 230,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Magic Damage: 70 + 80% ap | 230 + 80% ap"
+  },
+  {
+   "key": "Annie.E[0]",
+   "ability": "Molten Shield",
+   "label": "Shield (ally)",
+   "kind": "shield",
+   "damageType": null,
+   "ours": "60 + 40% ap | 200 + 40% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 60,
+    "maxRank": 200,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Shield Strength: 60 + 40% ap | 200 + 40% ap"
+  },
+  {
+   "key": "Annie.E[1]",
+   "ability": "Molten Shield",
+   "label": "Damage reflected per attacker",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "25 + 40% ap | 65 + 40% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 25,
+    "maxRank": 65,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Magic Damage: 25 + 40% ap | 65 + 40% ap"
+  },
+  {
+   "key": "Annie.R[0]",
+   "ability": "Summon: Tibbers",
+   "label": "Initial damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "150 + 75% ap | 400 + 75% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 150,
+    "maxRank": 400,
+    "maxRankLevel": 16
+   },
+   "verdict": "match",
+   "wiki": "Initial Magic Damage: 150 + 75% ap | 400 + 75% ap"
+  },
+  {
+   "key": "Annie.R[1]",
+   "ability": "Summon: Tibbers",
+   "label": "Aura damage per second",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "10 + 4% ap | 20 + 4% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 10,
+    "maxRank": 20,
+    "maxRankLevel": 16
+   },
+   "verdict": "match-bin",
+   "wiki": null,
+   "adjudication": {
+    "verdict": "match-bin",
+    "why": "Tibbers' aura is not in the wiki ability template (it is on Tibbers' own page); bin TibbersAuraDamage = auradamage 10/15/20 (+4% AP), tooltip string: 'Tibbers burns nearby enemies for {tibbersauradamage} magic damage per second' (Data Dragon leveltip 'Aura Damage')"
+   }
+  },
+  {
+   "key": "Annie.R[2]",
+   "ability": "Summon: Tibbers",
+   "label": "Tibbers' attack damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "30 + 10% ap | 70 + 10% ap",
+   "hits": 3.5,
+   "variantOf": null,
+   "blend": "five Tibbers attacks spread over the 1.5 enemies of an area ability: 3.5 per enemy",
+   "calculator": {
+    "rank1Level1": 30,
+    "maxRank": 70,
+    "maxRankLevel": 16
+   },
+   "verdict": "modelled",
+   "wiki": null
+  },
+  {
+   "key": "Karthus.Q[0]",
+   "ability": "Lay Waste",
+   "label": "Damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "40 + 35% ap | 116 + 35% ap",
+   "hits": null,
+   "variantOf": "isolated",
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 40,
+    "maxRank": 116,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Magic Damage: 40 + 35% ap | 116 + 35% ap"
+  },
+  {
+   "key": "Karthus.Q[1]",
+   "ability": "Lay Waste",
+   "label": "Isolated damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "80 + 70% ap | 232 + 70% ap",
+   "hits": null,
+   "variantOf": "isolated",
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 80,
+    "maxRank": 232,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Isolated Enhanced Damage: 80 + 70% ap | 232 + 70% ap"
+  },
+  {
+   "key": "Karthus.E[0]",
+   "ability": "Defile",
+   "label": "Damage per second",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "30 + 20% ap | 110 + 20% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 30,
+    "maxRank": 110,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Damage Per Second: 30 + 20% ap | 110 + 20% ap"
+  },
+  {
+   "key": "Karthus.R[0]",
+   "ability": "Requiem",
+   "label": "Damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "200 + 70% ap | 500 + 70% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 200,
+    "maxRank": 500,
+    "maxRankLevel": 16
+   },
+   "verdict": "match",
+   "wiki": "Magic Damage: 200 + 70% ap | 500 + 70% ap"
+  },
+  {
+   "key": "Zed.Q[0]",
+   "ability": "Razor Shuriken",
+   "label": "Damage",
+   "kind": "damage",
+   "damageType": "physical",
+   "ours": "80 + 100% bonusAd | 240 + 100% bonusAd",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 80,
+    "maxRank": 240,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Physical Damage: 80 + 100% bonusAd | 240 + 100% bonusAd"
+  },
+  {
+   "key": "Zed.Q[1]",
+   "ability": "Razor Shuriken",
+   "label": "Shadow shuriken damage (reduced)",
+   "kind": "damage",
+   "damageType": "physical",
+   "ours": "48 + 60% bonusAd | 144 + 60% bonusAd",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 48,
+    "maxRank": 144,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Reduced Damage: 48 + 60% bonusAd | 144 + 60% bonusAd"
+  },
+  {
+   "key": "Zed.E[0]",
+   "ability": "Shadow Slash",
+   "label": "Damage",
+   "kind": "damage",
+   "damageType": "physical",
+   "ours": "70 + 70% bonusAd | 160 + 70% bonusAd",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 70,
+    "maxRank": 160,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Physical Damage: 70 + 70% bonusAd | 160 + 70% bonusAd"
+  },
+  {
+   "key": "Zed.R[0]",
+   "ability": "Death Mark",
+   "label": "Mark damage",
+   "kind": "damage",
+   "damageType": "physical",
+   "ours": "0 + 100% ad | 0 + 100% ad",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 76.43,
+    "maxRank": 112.22,
+    "maxRankLevel": 16
+   },
+   "verdict": "match-split",
+   "wiki": null,
+   "adjudication": {
+    "verdict": "match-split",
+    "why": "wiki Physical Damage = 100% AD (+ 25/40/55% of damage stored): this part is the 100% AD; the stored-damage share is the next part (flagged as modelled, it depends on the combo)"
+   }
+  },
+  {
+   "key": "Zed.R[1]",
+   "ability": "Death Mark",
+   "label": "Mark detonation damage",
+   "kind": "damage",
+   "damageType": "physical",
+   "ours": "130 + 55% bonusAd + 75% ad | 286 + 121% bonusAd + 165% ad",
+   "hits": null,
+   "variantOf": null,
+   "blend": "25/40/55% of an assumed combo (520 + 220% bonus AD + 300% AD)",
+   "calculator": {
+    "rank1Level1": 187.32,
+    "maxRank": 471.15,
+    "maxRankLevel": 16
+   },
+   "verdict": "modelled",
+   "wiki": null
+  },
+  {
+   "key": "Jinx.Q[0]",
+   "ability": "Switcheroo!",
+   "label": "Minigun extra damage per second",
+   "kind": "damage",
+   "damageType": "physical",
+   "ours": "0 + 18.75% ad | 0 + 81.25% ad",
+   "hits": null,
+   "variantOf": null,
+   "blend": "minigun at full stacks: extra attacks per second (bonus attack speed x 0.625 x AD); rockets are the alternative",
+   "calculator": {
+    "rank1Level1": 11.06,
+    "maxRank": 64.37,
+    "maxRankLevel": 9
+   },
+   "verdict": "modelled",
+   "wiki": null
+  },
+  {
+   "key": "Jinx.W[0]",
+   "ability": "Zap!",
+   "label": "Damage",
+   "kind": "damage",
+   "damageType": "physical",
+   "ours": "10 + 140% ad | 210 + 140% ad",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 92.6,
+    "maxRank": 320.91,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Physical Damage: 10 + 140% ad | 210 + 140% ad"
+  },
+  {
+   "key": "Jinx.E[0]",
+   "ability": "Flame Chompers!",
+   "label": "Damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "90 + 100% ap | 290 + 100% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 90,
+    "maxRank": 290,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Magic Damage: 90 + 100% ap | 290 + 100% ap"
+  },
+  {
+   "key": "Jinx.R[0]",
+   "ability": "Super Mega Death Rocket!",
+   "label": "Damage (point blank)",
+   "kind": "damage",
+   "damageType": "physical",
+   "ours": "20 + 12% bonusAd | 50 + 12% bonusAd",
+   "hits": null,
+   "variantOf": "distance",
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 20,
+    "maxRank": 50,
+    "maxRankLevel": 16
+   },
+   "verdict": "match-split",
+   "wiki": null,
+   "adjudication": {
+    "verdict": "match-split",
+    "why": "wiki Minimum Physical Damage = (200 to 500) x 0.1 (+ 12% bonus AD) (+ 25 to 35% of missing health): flat part here, the missing-health part is Jinx.R[2]"
+   }
+  },
+  {
+   "key": "Jinx.R[1]",
+   "ability": "Super Mega Death Rocket!",
+   "label": "Damage (full distance)",
+   "kind": "damage",
+   "damageType": "physical",
+   "ours": "200 + 120% bonusAd | 500 + 120% bonusAd",
+   "hits": null,
+   "variantOf": "distance",
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 200,
+    "maxRank": 500,
+    "maxRankLevel": 16
+   },
+   "verdict": "match-split",
+   "wiki": null,
+   "adjudication": {
+    "verdict": "match-split",
+    "why": "wiki Maximum Physical Damage = 200 to 500 (+ 120% bonus AD) (+ 25 to 35% of missing health): flat part here, the missing-health part is Jinx.R[2]"
+   }
+  },
+  {
+   "key": "Jinx.R[2]",
+   "ability": "Super Mega Death Rocket!",
+   "label": "Missing-health damage",
+   "kind": "damage",
+   "damageType": "physical",
+   "ours": "0 + 25% targetMissingHealth | 0 + 35% targetMissingHealth",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 0,
+    "maxRank": 0,
+    "maxRankLevel": 16
+   },
+   "verdict": "match-split",
+   "wiki": null,
+   "adjudication": {
+    "verdict": "match-split",
+    "why": "wiki: + 25 to 35% of the target's missing health on both the minimum and the maximum line (applies at every distance)"
+   }
+  },
+  {
+   "key": "Garen.Q[0]",
+   "ability": "Decisive Strike",
+   "label": "Bonus damage",
+   "kind": "damage",
+   "damageType": "physical",
+   "ours": "30 + 50% ad | 150 + 50% ad",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 64.5,
+    "maxRank": 199.67,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Bonus Physical Damage: 30 + 50% ad | 150 + 50% ad"
+  },
+  {
+   "key": "Garen.W[0]",
+   "ability": "Courage",
+   "label": "Shield",
+   "kind": "shield",
+   "damageType": null,
+   "ours": "65 + 18% bonusHealth | 145 + 18% bonusHealth",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 65,
+    "maxRank": 145,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Shield Strength: 65 + 18% bonusHealth | 145 + 18% bonusHealth"
+  },
+  {
+   "key": "Garen.E[0]",
+   "ability": "Judgment",
+   "label": "Damage per spin (nearest enemy)",
+   "kind": "damage",
+   "damageType": "physical",
+   "ours": "5 + 50% ad | 20 + 65% ad",
+   "hits": 7,
+   "variantOf": null,
+   "blend": "7 spins assumed (more with bonus attack speed); +25% damage to the nearest enemy included",
+   "calculator": {
+    "rank1Level1": 39.5,
+    "maxRank": 84.56,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Increased Damage Per Spin: 5 + 50% ad | 20 + 65% ad"
+  },
+  {
+   "key": "Garen.R[0]",
+   "ability": "Demacian Justice",
+   "label": "Damage",
+   "kind": "damage",
+   "damageType": "true",
+   "ours": "125 + 25% targetMissingHealth | 275 + 35% targetMissingHealth",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 125,
+    "maxRank": 275,
+    "maxRankLevel": 16
+   },
+   "verdict": "match",
+   "wiki": "True Damage: 125 + 25% targetMissingHealth | 275 + 35% targetMissingHealth"
+  },
+  {
+   "key": "Darius.Q[0]",
+   "ability": "Decimate",
+   "label": "Blade damage",
+   "kind": "damage",
+   "damageType": "physical",
+   "ours": "50 + 100% ad | 170 + 140% ad",
+   "hits": null,
+   "variantOf": "zone",
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 114,
+    "maxRank": 306.78,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Physical Damage (Blade): 50 + 100% ad | 170 + 140% ad"
+  },
+  {
+   "key": "Darius.Q[1]",
+   "ability": "Decimate",
+   "label": "Handle damage",
+   "kind": "damage",
+   "damageType": "physical",
+   "ours": "17.5 + 35% ad | 59.5 + 49% ad",
+   "hits": null,
+   "variantOf": "zone",
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 39.9,
+    "maxRank": 107.37,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Reduced Damage (Handle): 17.5 + 35% ad | 59.5 + 49% ad"
+  },
+  {
+   "key": "Darius.W[0]",
+   "ability": "Crippling Strike",
+   "label": "Bonus damage",
+   "kind": "damage",
+   "damageType": "physical",
+   "ours": "0 + 40% ad | 0 + 60% ad",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 25.6,
+    "maxRank": 58.62,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Bonus Physical Damage: 0 + 40% ad | 0 + 60% ad"
+  },
+  {
+   "key": "Darius.R[0]",
+   "ability": "Noxian Guillotine",
+   "label": "Damage (no stacks)",
+   "kind": "damage",
+   "damageType": "true",
+   "ours": "125 + 75% bonusAd | 375 + 75% bonusAd",
+   "hits": null,
+   "variantOf": "stacks",
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 125,
+    "maxRank": 375,
+    "maxRankLevel": 16
+   },
+   "verdict": "match",
+   "wiki": "True Damage: 125 + 75% bonusAd | 375 + 75% bonusAd"
+  },
+  {
+   "key": "Darius.R[1]",
+   "ability": "Noxian Guillotine",
+   "label": "Damage (5 stacks)",
+   "kind": "damage",
+   "damageType": "true",
+   "ours": "250 + 150% bonusAd | 750 + 150% bonusAd",
+   "hits": null,
+   "variantOf": "stacks",
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 250,
+    "maxRank": 750,
+    "maxRankLevel": 16
+   },
+   "verdict": "match",
+   "wiki": "Maximum True Damage: 250 + 150% bonusAd | 750 + 150% bonusAd"
+  },
+  {
+   "key": "Ahri.Q[0]",
+   "ability": "Orb of Deception",
+   "label": "Damage (outward pass)",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "35 + 50% ap | 135 + 50% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 35,
+    "maxRank": 135,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Damage Per Pass: 35 + 50% ap | 135 + 50% ap"
+  },
+  {
+   "key": "Ahri.Q[1]",
+   "ability": "Orb of Deception",
+   "label": "Damage (return pass)",
+   "kind": "damage",
+   "damageType": "true",
+   "ours": "35 + 50% ap | 135 + 50% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 35,
+    "maxRank": 135,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Damage Per Pass: 35 + 50% ap | 135 + 50% ap"
+  },
+  {
+   "key": "Ahri.W[0]",
+   "ability": "Fox-Fire",
+   "label": "First flame",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "40 + 40% ap | 120 + 40% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 40,
+    "maxRank": 120,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Primary Magic Damage: 40 + 40% ap | 120 + 40% ap"
+  },
+  {
+   "key": "Ahri.W[1]",
+   "ability": "Fox-Fire",
+   "label": "Further flames",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "16 + 16% ap | 48 + 16% ap",
+   "hits": 2,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 16,
+    "maxRank": 48,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Subsequent Magic Damage: 16 + 16% ap | 48 + 16% ap"
+  },
+  {
+   "key": "Ahri.E[0]",
+   "ability": "Charm",
+   "label": "Damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "80 + 85% ap | 240 + 85% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 80,
+    "maxRank": 240,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Magic Damage: 80 + 85% ap | 240 + 85% ap"
+  },
+  {
+   "key": "Ahri.R[0]",
+   "ability": "Spirit Rush",
+   "label": "Damage per dash",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "75 + 35% ap | 175 + 35% ap",
+   "hits": 3,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 75,
+    "maxRank": 175,
+    "maxRankLevel": 16
+   },
+   "verdict": "match",
+   "wiki": "Magic Damage: 75 + 35% ap | 175 + 35% ap"
+  },
+  {
+   "key": "Akali.Q[0]",
+   "ability": "Five Point Strike",
+   "label": "Damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "45 + 65% ad + 60% ap | 145 + 65% ad + 60% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 85.3,
+    "maxRank": 199.76,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Magic Damage: 45 + 65% ad + 60% ap | 145 + 65% ad + 60% ap"
+  },
+  {
+   "key": "Akali.E[0]",
+   "ability": "Shuriken Flip",
+   "label": "Shuriken Flip damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "21 + 30% ad + 33% ap | 105 + 30% ad + 33% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 39.6,
+    "maxRank": 130.27,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Magic Damage: 21 + 30% ad + 33% ap | 105 + 30% ad + 33% ap"
+  },
+  {
+   "key": "Akali.E[1]",
+   "ability": "Shuriken Flip",
+   "label": "Shadow Dash damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "49 + 70% ad + 77% ap | 245 + 70% ad + 77% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 92.4,
+    "maxRank": 303.97,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Magic Damage: 49 + 70% ad + 77% ap | 245 + 70% ad + 77% ap"
+  },
+  {
+   "key": "Akali.R[0]",
+   "ability": "Perfect Execution",
+   "label": "First cast damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "110 + 50% bonusAd + 30% ap | 330 + 50% bonusAd + 30% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 110,
+    "maxRank": 330,
+    "maxRankLevel": 16
+   },
+   "verdict": "match",
+   "wiki": "Magic Damage: 110 + 50% bonusAd + 30% ap | 330 + 50% bonusAd + 30% ap"
+  },
+  {
+   "key": "Akali.R[1]",
+   "ability": "Perfect Execution",
+   "label": "Recast damage (minimum)",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "70 + 30% ap | 210 + 30% ap",
+   "hits": null,
+   "variantOf": "recast",
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 70,
+    "maxRank": 210,
+    "maxRankLevel": 16
+   },
+   "verdict": "match",
+   "wiki": "Minimum Magic Damage: 70 + 30% ap | 210 + 30% ap"
+  },
+  {
+   "key": "Akali.R[2]",
+   "ability": "Perfect Execution",
+   "label": "Recast damage (maximum)",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "210 + 90% ap | 630 + 90% ap",
+   "hits": null,
+   "variantOf": "recast",
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 210,
+    "maxRank": 630,
+    "maxRankLevel": 16
+   },
+   "verdict": "match",
+   "wiki": "Maximum Magic Damage: 210 + 90% ap | 630 + 90% ap"
+  },
+  {
+   "key": "Brand.Q[0]",
+   "ability": "Sear",
+   "label": "Damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "70 + 65% ap | 190 + 65% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 70,
+    "maxRank": 190,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Magic Damage: 70 + 65% ap | 190 + 65% ap"
+  },
+  {
+   "key": "Brand.W[0]",
+   "ability": "Pillar of Flame",
+   "label": "Damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "75 + 70% ap | 255 + 70% ap",
+   "hits": null,
+   "variantOf": "ablaze",
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 75,
+    "maxRank": 255,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Magic Damage: 75 + 70% ap | 255 + 70% ap"
+  },
+  {
+   "key": "Brand.W[1]",
+   "ability": "Pillar of Flame",
+   "label": "Damage vs Ablaze",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "93.75 + 87.5% ap | 318.75 + 87.5% ap",
+   "hits": null,
+   "variantOf": "ablaze",
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 93.75,
+    "maxRank": 318.75,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Increased Damage: 93.75 + 87.5% ap | 318.75 + 87.5% ap"
+  },
+  {
+   "key": "Brand.E[0]",
+   "ability": "Conflagration",
+   "label": "Damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "55 + 60% ap | 155 + 60% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 55,
+    "maxRank": 155,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Magic Damage: 55 + 60% ap | 155 + 60% ap"
+  },
+  {
+   "key": "Brand.R[0]",
+   "ability": "Pyroclasm",
+   "label": "Damage per bounce",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "100 + 30% ap | 250 + 30% ap",
+   "hits": 2,
+   "variantOf": null,
+   "blend": "2 of the 5 bounces assumed on each enemy champion",
+   "calculator": {
+    "rank1Level1": 100,
+    "maxRank": 250,
+    "maxRankLevel": 16
+   },
+   "verdict": "match",
+   "wiki": "Magic Damage: 100 + 30% ap | 250 + 30% ap"
+  },
+  {
+   "key": "Gragas.Q[0]",
+   "ability": "Barrel Roll",
+   "label": "Damage (instant)",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "80 + 80% ap | 240 + 80% ap",
+   "hits": null,
+   "variantOf": "ferment",
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 80,
+    "maxRank": 240,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Minimum Magic Damage: 80 + 80% ap | 240 + 80% ap"
+  },
+  {
+   "key": "Gragas.Q[1]",
+   "ability": "Barrel Roll",
+   "label": "Damage (fully fermented)",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "120 + 120% ap | 360 + 120% ap",
+   "hits": null,
+   "variantOf": "ferment",
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 120,
+    "maxRank": 360,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Maximum Magic Damage: 120 + 120% ap | 360 + 120% ap"
+  },
+  {
+   "key": "Gragas.W[0]",
+   "ability": "Drunken Rage",
+   "label": "Bonus damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "20 + 70% ap + 7% targetMaxHealth | 140 + 70% ap + 7% targetMaxHealth",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 20,
+    "maxRank": 140,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Bonus Magic Damage: 20 + 7% targetMaxHealth + 70% ap | 140 + 7% targetMaxHealth + 70% ap"
+  },
+  {
+   "key": "Gragas.E[0]",
+   "ability": "Body Slam",
+   "label": "Damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "80 + 60% ap | 260 + 60% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 80,
+    "maxRank": 260,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Magic Damage: 80 + 60% ap | 260 + 60% ap"
+  },
+  {
+   "key": "Gragas.R[0]",
+   "ability": "Explosive Cask",
+   "label": "Damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "200 + 80% ap | 400 + 80% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 200,
+    "maxRank": 400,
+    "maxRankLevel": 16
+   },
+   "verdict": "match",
+   "wiki": "Magic Damage: 200 + 80% ap | 400 + 80% ap"
+  },
+  {
+   "key": "Lux.Q[0]",
+   "ability": "Light Binding",
+   "label": "Damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "80 + 75% ap | 240 + 75% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 80,
+    "maxRank": 240,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Magic Damage: 80 + 75% ap | 240 + 75% ap"
+  },
+  {
+   "key": "Lux.W[0]",
+   "ability": "Prismatic Barrier",
+   "label": "Shield per pass (ally)",
+   "kind": "shield",
+   "damageType": null,
+   "ours": "40 + 40% ap | 100 + 40% ap",
+   "hits": 1.5,
+   "variantOf": null,
+   "blend": "both passes of the wand on half of the casts",
+   "calculator": {
+    "rank1Level1": 40,
+    "maxRank": 100,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Shield Strength: 40 + 40% ap | 100 + 40% ap"
+  },
+  {
+   "key": "Lux.E[0]",
+   "ability": "Lucent Singularity",
+   "label": "Damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "65 + 80% ap | 265 + 80% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 65,
+    "maxRank": 265,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Magic Damage: 65 + 80% ap | 265 + 80% ap"
+  },
+  {
+   "key": "Lux.R[0]",
+   "ability": "Final Spark",
+   "label": "Damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "300 + 120% ap | 500 + 120% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 300,
+    "maxRank": 500,
+    "maxRankLevel": 16
+   },
+   "verdict": "match",
+   "wiki": "Magic Damage: 300 + 120% ap | 500 + 120% ap"
+  },
+  {
+   "key": "Ezreal.Q[0]",
+   "ability": "Mystic Shot",
+   "label": "Damage",
+   "kind": "damage",
+   "damageType": "physical",
+   "ours": "20 + 130% ad + 40% ap | 120 + 130% ad + 40% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 98,
+    "maxRank": 230.86,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Physical Damage: 20 + 130% ad + 40% ap | 120 + 130% ad + 40% ap"
+  },
+  {
+   "key": "Ezreal.W[0]",
+   "ability": "Essence Flux",
+   "label": "Detonation damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "80 + 115% bonusAd + 100% ap | 300 + 115% bonusAd + 100% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 80,
+    "maxRank": 300,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Bonus Magic Damage: 80 + 115% bonusAd + 100% ap | 300 + 115% bonusAd + 100% ap"
+  },
+  {
+   "key": "Ezreal.E[0]",
+   "ability": "Arcane Shift",
+   "label": "Damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "80 + 60% bonusAd + 75% ap | 280 + 60% bonusAd + 75% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 80,
+    "maxRank": 280,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Magic Damage: 80 + 60% bonusAd + 75% ap | 280 + 60% bonusAd + 75% ap"
+  },
+  {
+   "key": "Ezreal.R[0]",
+   "ability": "Trueshot Barrage",
+   "label": "Damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "350 + 110% bonusAd + 120% ap | 850 + 110% bonusAd + 120% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 350,
+    "maxRank": 850,
+    "maxRankLevel": 16
+   },
+   "verdict": "match",
+   "wiki": "Magic Damage: 350 + 110% bonusAd + 120% ap | 850 + 110% bonusAd + 120% ap"
+  },
+  {
+   "key": "Veigar.Q[0]",
+   "ability": "Baleful Strike",
+   "label": "Damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "80 + 50% ap | 240 + 70% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 80,
+    "maxRank": 240,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Magic Damage: 80 + 50% ap | 240 + 70% ap"
+  },
+  {
+   "key": "Veigar.W[0]",
+   "ability": "Dark Matter",
+   "label": "Damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "85 + 70% ap | 305 + 110% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 85,
+    "maxRank": 305,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Magic Damage: 85 + 70% ap | 305 + 110% ap"
+  },
+  {
+   "key": "Veigar.R[0]",
+   "ability": "Primordial Burst",
+   "label": "Damage (minimum)",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "175 + 65% ap | 325 + 75% ap",
+   "hits": null,
+   "variantOf": "missing-health",
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 175,
+    "maxRank": 325,
+    "maxRankLevel": 16
+   },
+   "verdict": "match",
+   "wiki": "Minimum Magic Damage: 175 + 65% ap | 325 + 75% ap"
+  },
+  {
+   "key": "Veigar.R[1]",
+   "ability": "Primordial Burst",
+   "label": "Damage (maximum)",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "350 + 130% ap | 650 + 150% ap",
+   "hits": null,
+   "variantOf": "missing-health",
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 350,
+    "maxRank": 650,
+    "maxRankLevel": 16
+   },
+   "verdict": "match",
+   "wiki": "Maximum Magic Damage: 350 + 130% ap | 650 + 150% ap"
+  },
+  {
+   "key": "Riven.Q[0]",
+   "ability": "Broken Wings",
+   "label": "Damage per cast",
+   "kind": "damage",
+   "damageType": "physical",
+   "ours": "45 + 60% bonusAd | 165 + 80% bonusAd",
+   "hits": 3,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 45,
+    "maxRank": 165,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Physical Damage: 45 + 60% bonusAd | 165 + 80% bonusAd"
+  },
+  {
+   "key": "Riven.W[0]",
+   "ability": "Ki Burst",
+   "label": "Damage",
+   "kind": "damage",
+   "damageType": "physical",
+   "ours": "65 + 100% bonusAd | 185 + 100% bonusAd",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 65,
+    "maxRank": 185,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Physical Damage: 65 + 100% bonusAd | 185 + 100% bonusAd"
+  },
+  {
+   "key": "Riven.E[0]",
+   "ability": "Valor",
+   "label": "Shield",
+   "kind": "shield",
+   "damageType": null,
+   "ours": "70 + 110% bonusAd | 170 + 110% bonusAd",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 70,
+    "maxRank": 170,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Shield Strength: 70 + 110% bonusAd | 170 + 110% bonusAd"
+  },
+  {
+   "key": "Riven.R[0]",
+   "ability": "Blade of the Exile",
+   "label": "Wind Slash damage (minimum)",
+   "kind": "damage",
+   "damageType": "physical",
+   "ours": "100 + 55% bonusAd | 200 + 55% bonusAd",
+   "hits": null,
+   "variantOf": "missing-health",
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 100,
+    "maxRank": 200,
+    "maxRankLevel": 16
+   },
+   "verdict": "match",
+   "wiki": "Minimum Physical Damage: 100 + 55% bonusAd | 200 + 55% bonusAd"
+  },
+  {
+   "key": "Riven.R[1]",
+   "ability": "Blade of the Exile",
+   "label": "Wind Slash damage (maximum)",
+   "kind": "damage",
+   "damageType": "physical",
+   "ours": "300 + 165% bonusAd | 600 + 165% bonusAd",
+   "hits": null,
+   "variantOf": "missing-health",
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 300,
+    "maxRank": 600,
+    "maxRankLevel": 16
+   },
+   "verdict": "match",
+   "wiki": "Maximum Physical Damage: 300 + 165% bonusAd | 600 + 165% bonusAd"
+  },
+  {
+   "key": "Vi.Q[0]",
+   "ability": "Vault Breaker",
+   "label": "Damage (uncharged)",
+   "kind": "damage",
+   "damageType": "physical",
+   "ours": "40 + 60% bonusAd | 120 + 60% bonusAd",
+   "hits": null,
+   "variantOf": "charge",
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 40,
+    "maxRank": 120,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Minimum Physical Damage: 40 + 60% bonusAd | 120 + 60% bonusAd"
+  },
+  {
+   "key": "Vi.Q[1]",
+   "ability": "Vault Breaker",
+   "label": "Damage (fully charged)",
+   "kind": "damage",
+   "damageType": "physical",
+   "ours": "100 + 150% bonusAd | 300 + 150% bonusAd",
+   "hits": null,
+   "variantOf": "charge",
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 100,
+    "maxRank": 300,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Maximum Physical Damage: 100 + 150% bonusAd | 300 + 150% bonusAd"
+  },
+  {
+   "key": "Vi.E[0]",
+   "ability": "Relentless Force",
+   "label": "Bonus damage",
+   "kind": "damage",
+   "damageType": "physical",
+   "ours": "10 + 10% ad + 100% ap | 110 + 10% ad + 100% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": "net of the basic attack it empowers: the tooltip's 10-110 (+110% AD) includes the attack's own 100% AD",
+   "calculator": {
+    "rank1Level1": 16.1,
+    "maxRank": 118.73,
+    "maxRankLevel": 9
+   },
+   "verdict": "modelled",
+   "wiki": null
+  },
+  {
+   "key": "Vi.R[0]",
+   "ability": "Cease and Desist",
+   "label": "Damage",
+   "kind": "damage",
+   "damageType": "physical",
+   "ours": "150 + 90% bonusAd | 350 + 90% bonusAd",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 150,
+    "maxRank": 350,
+    "maxRankLevel": 16
+   },
+   "verdict": "match",
+   "wiki": "Physical Damage: 150 + 90% bonusAd | 350 + 90% bonusAd"
+  },
+  {
+   "key": "Xerath.Q[0]",
+   "ability": "Arcanopulse",
+   "label": "Damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "70 + 90% ap | 230 + 90% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 70,
+    "maxRank": 230,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Magic Damage: 70 + 90% ap | 230 + 90% ap"
+  },
+  {
+   "key": "Xerath.W[0]",
+   "ability": "Eye of Destruction",
+   "label": "Damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "50 + 65% ap | 190 + 65% ap",
+   "hits": null,
+   "variantOf": "sweet-spot",
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 50,
+    "maxRank": 190,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Magic Damage: 50 + 65% ap | 190 + 65% ap"
+  },
+  {
+   "key": "Xerath.W[1]",
+   "ability": "Eye of Destruction",
+   "label": "Centre damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "83.35 + 108.36% ap | 316.73 + 108.36% ap",
+   "hits": null,
+   "variantOf": "sweet-spot",
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 83.35,
+    "maxRank": 316.73,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Increased Damage: 83.35 + 108.36% ap | 316.73 + 108.36% ap"
+  },
+  {
+   "key": "Xerath.E[0]",
+   "ability": "Shocking Orb",
+   "label": "Damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "70 + 45% ap | 190 + 45% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 70,
+    "maxRank": 190,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Magic Damage: 70 + 45% ap | 190 + 45% ap"
+  },
+  {
+   "key": "Xerath.R[0]",
+   "ability": "Rite of the Arcane",
+   "label": "Damage per shot",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "170 + 45% ap | 270 + 45% ap",
+   "hits": [
+    4,
+    5,
+    6
+   ],
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 170,
+    "maxRank": 270,
+    "maxRankLevel": 16
+   },
+   "verdict": "match",
+   "wiki": "Magic Damage: 170 + 45% ap | 270 + 45% ap"
+  },
+  {
+   "key": "Malphite.Q[0]",
+   "ability": "Seismic Shard",
+   "label": "Damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "70 + 60% ap | 270 + 60% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 70,
+    "maxRank": 270,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Magic Damage: 70 + 60% ap | 270 + 60% ap"
+  },
+  {
+   "key": "Malphite.W[0]",
+   "ability": "Thunderclap",
+   "label": "Bonus damage",
+   "kind": "damage",
+   "damageType": "physical",
+   "ours": "30 + 20% ap + 15% armor | 70 + 20% ap + 15% armor",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 36,
+    "maxRank": 81,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Additional Physical Damage: 30 + 20% ap + 15% armor | 70 + 20% ap + 15% armor"
+  },
+  {
+   "key": "Malphite.W[1]",
+   "ability": "Thunderclap",
+   "label": "Aftershock damage",
+   "kind": "damage",
+   "damageType": "physical",
+   "ours": "15 + 30% ap + 15% armor | 55 + 30% ap + 15% armor",
+   "hits": 3,
+   "variantOf": null,
+   "blend": "three aftershock attacks",
+   "calculator": {
+    "rank1Level1": 21,
+    "maxRank": 66,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Physical Damage: 15 + 30% ap + 15% armor | 55 + 30% ap + 15% armor"
+  },
+  {
+   "key": "Malphite.E[0]",
+   "ability": "Ground Slam",
+   "label": "Damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "60 + 40% armor + 60% ap | 200 + 40% armor + 60% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 76,
+    "maxRank": 229.35,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Magic Damage: 60 + 60% ap + 40% armor | 200 + 60% ap + 40% armor"
+  },
+  {
+   "key": "Malphite.R[0]",
+   "ability": "Unstoppable Force",
+   "label": "Damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "200 + 90% ap | 400 + 90% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 200,
+    "maxRank": 400,
+    "maxRankLevel": 16
+   },
+   "verdict": "match",
+   "wiki": "Magic Damage: 200 + 90% ap | 400 + 90% ap"
+  },
+  {
+   "key": "Nami.Q[0]",
+   "ability": "Aqua Prison",
+   "label": "Damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "90 + 50% ap | 310 + 50% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 90,
+    "maxRank": 310,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Magic Damage: 90 + 50% ap | 310 + 50% ap"
+  },
+  {
+   "key": "Nami.W[0]",
+   "ability": "Ebb and Flow",
+   "label": "Heal (ally)",
+   "kind": "heal",
+   "damageType": null,
+   "ours": "55 + 40% ap | 155 + 40% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 55,
+    "maxRank": 155,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Heal: 55 + 40% ap | 155 + 40% ap"
+  },
+  {
+   "key": "Nami.W[1]",
+   "ability": "Ebb and Flow",
+   "label": "Damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "60 + 50% ap | 200 + 50% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 60,
+    "maxRank": 200,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Magic Damage: 60 + 50% ap | 200 + 50% ap"
+  },
+  {
+   "key": "Nami.E[0]",
+   "ability": "Tidecaller's Blessing",
+   "label": "Bonus damage per hit",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "20 + 20% ap | 80 + 20% ap",
+   "hits": 3,
+   "variantOf": null,
+   "blend": "three empowered hits by the buffed ally",
+   "calculator": {
+    "rank1Level1": 20,
+    "maxRank": 80,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Bonus Magic Damage Per Hit: 20 + 20% ap | 80 + 20% ap"
+  },
+  {
+   "key": "Nami.R[0]",
+   "ability": "Tidal Wave",
+   "label": "Damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "150 + 60% ap | 350 + 60% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 150,
+    "maxRank": 350,
+    "maxRankLevel": 16
+   },
+   "verdict": "match",
+   "wiki": "Magic Damage: 150 + 60% ap | 350 + 60% ap"
+  },
+  {
+   "key": "Syndra.Q[0]",
+   "ability": "Dark Sphere",
+   "label": "Damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "90 + 70% ap | 230 + 70% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 90,
+    "maxRank": 230,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Magic Damage: 90 + 70% ap | 230 + 70% ap"
+  },
+  {
+   "key": "Syndra.W[0]",
+   "ability": "Force of Will",
+   "label": "Damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "70 + 65% ap | 190 + 65% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 70,
+    "maxRank": 190,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Magic Damage: 70 + 65% ap | 190 + 65% ap"
+  },
+  {
+   "key": "Syndra.E[0]",
+   "ability": "Scatter the Weak",
+   "label": "Damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "60 + 60% ap | 200 + 60% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 60,
+    "maxRank": 200,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Magic Damage: 60 + 60% ap | 200 + 60% ap"
+  },
+  {
+   "key": "Syndra.R[0]",
+   "ability": "Unleashed Power",
+   "label": "Damage per sphere",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "80 + 20% ap | 160 + 20% ap",
+   "hits": 5,
+   "variantOf": null,
+   "blend": "five spheres assumed (3 to 7)",
+   "calculator": {
+    "rank1Level1": 80,
+    "maxRank": 160,
+    "maxRankLevel": 16
+   },
+   "verdict": "match",
+   "wiki": "Magic Damage per Sphere: 80 + 20% ap | 160 + 20% ap"
+  },
+  {
+   "key": "Kayle.Q[0]",
+   "ability": "Radiant Blast",
+   "label": "Damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "60 + 50% ap + 60% bonusAd | 180 + 50% ap + 60% bonusAd",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 60,
+    "maxRank": 180,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Magic Damage: 60 + 60% bonusAd + 50% ap | 180 + 60% bonusAd + 50% ap"
+  },
+  {
+   "key": "Kayle.W[0]",
+   "ability": "Celestial Blessing",
+   "label": "Heal (ally)",
+   "kind": "heal",
+   "damageType": null,
+   "ours": "55 + 25% ap | 155 + 25% ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 55,
+    "maxRank": 155,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Heal: 55 + 25% ap | 155 + 25% ap"
+  },
+  {
+   "key": "Kayle.E[0]",
+   "ability": "Starfire Spellblade",
+   "label": "Missing-health damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "0 + 8% targetMissingHealth + 1.5% per100:ap | 0 + 10% targetMissingHealth + 1.5% per100:ap",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 0,
+    "maxRank": 0,
+    "maxRankLevel": 9
+   },
+   "verdict": "match",
+   "wiki": "Bonus Magic Damage: 0 + 8% targetMissingHealth + 1.5% per100:ap | 0 + 10% targetMissingHealth + 1.5% per100:ap"
+  },
+  {
+   "key": "Kayle.R[0]",
+   "ability": "Divine Judgment",
+   "label": "Damage",
+   "kind": "damage",
+   "damageType": "magic",
+   "ours": "200 + 70% ap + 100% bonusAd | 400 + 70% ap + 100% bonusAd",
+   "hits": null,
+   "variantOf": null,
+   "blend": null,
+   "calculator": {
+    "rank1Level1": 200,
+    "maxRank": 400,
+    "maxRankLevel": 16
+   },
+   "verdict": "match",
+   "wiki": "Magic Damage: 200 + 100% bonusAd + 70% ap | 400 + 100% bonusAd + 70% ap"
+  }
+ ]
+}

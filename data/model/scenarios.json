@@ -1,0 +1,274 @@
+{
+ "meta": {
+  "patch": "16.23.1",
+  "default": "mid-bruiser",
+  "derivedBy": "packages/pipeline/src/derive-scenarios.ts",
+  "doc": "packages/engine/docs/scenarios.md"
+ },
+ "scenarios": [
+  {
+   "id": "mid-bruiser",
+   "label": "Mid game (level 11) vs bruiser",
+   "level": 11,
+   "fightDuration": 10,
+   "fightInterval": 90,
+   "minutesHeld": 15,
+   "target": {
+    "maxHealth": 2320,
+    "armor": 100,
+    "magicResist": 68,
+    "avgHealthPercent": 50
+   },
+   "targetsHit": 1.5,
+   "alliesAffected": 2,
+   "incoming": {
+    "physical": 0.5,
+    "magic": 0.45,
+    "true": 0.05
+   },
+   "baselineGold": 6350
+  },
+  {
+   "id": "early-squishy",
+   "label": "Early game (level 6) vs squishy",
+   "level": 6,
+   "fightDuration": 10,
+   "fightInterval": 90,
+   "minutesHeld": 15,
+   "target": {
+    "maxHealth": 1070,
+    "armor": 44,
+    "magicResist": 37,
+    "avgHealthPercent": 50
+   },
+   "targetsHit": 1.5,
+   "alliesAffected": 2,
+   "incoming": {
+    "physical": 0.5,
+    "magic": 0.45,
+    "true": 0.05
+   },
+   "baselineGold": 1850
+  },
+  {
+   "id": "early-bruiser",
+   "label": "Early game (level 6) vs bruiser",
+   "level": 6,
+   "fightDuration": 10,
+   "fightInterval": 90,
+   "minutesHeld": 15,
+   "target": {
+    "maxHealth": 1270,
+    "armor": 60,
+    "magicResist": 45,
+    "avgHealthPercent": 50
+   },
+   "targetsHit": 1.5,
+   "alliesAffected": 2,
+   "incoming": {
+    "physical": 0.5,
+    "magic": 0.45,
+    "true": 0.05
+   },
+   "baselineGold": 1850
+  },
+  {
+   "id": "early-tank",
+   "label": "Early game (level 6) vs tank",
+   "level": 6,
+   "fightDuration": 10,
+   "fightInterval": 90,
+   "minutesHeld": 15,
+   "target": {
+    "maxHealth": 1300,
+    "armor": 77,
+    "magicResist": 58,
+    "avgHealthPercent": 50
+   },
+   "targetsHit": 1.5,
+   "alliesAffected": 2,
+   "incoming": {
+    "physical": 0.5,
+    "magic": 0.45,
+    "true": 0.05
+   },
+   "baselineGold": 1850
+  },
+  {
+   "id": "mid-squishy",
+   "label": "Mid game (level 11) vs squishy",
+   "level": 11,
+   "fightDuration": 10,
+   "fightInterval": 90,
+   "minutesHeld": 15,
+   "target": {
+    "maxHealth": 1700,
+    "armor": 65,
+    "magicResist": 43,
+    "avgHealthPercent": 50
+   },
+   "targetsHit": 1.5,
+   "alliesAffected": 2,
+   "incoming": {
+    "physical": 0.5,
+    "magic": 0.45,
+    "true": 0.05
+   },
+   "baselineGold": 6350
+  },
+  {
+   "id": "mid-tank",
+   "label": "Mid game (level 11) vs tank",
+   "level": 11,
+   "fightDuration": 10,
+   "fightInterval": 90,
+   "minutesHeld": 15,
+   "target": {
+    "maxHealth": 2400,
+    "armor": 155,
+    "magicResist": 113,
+    "avgHealthPercent": 50
+   },
+   "targetsHit": 1.5,
+   "alliesAffected": 2,
+   "incoming": {
+    "physical": 0.5,
+    "magic": 0.45,
+    "true": 0.05
+   },
+   "baselineGold": 6350
+  },
+  {
+   "id": "late-squishy",
+   "label": "Late game (level 16) vs squishy",
+   "level": 16,
+   "fightDuration": 10,
+   "fightInterval": 90,
+   "minutesHeld": 15,
+   "target": {
+    "maxHealth": 2460,
+    "armor": 91,
+    "magicResist": 51,
+    "avgHealthPercent": 50
+   },
+   "targetsHit": 1.5,
+   "alliesAffected": 2,
+   "incoming": {
+    "physical": 0.5,
+    "magic": 0.45,
+    "true": 0.05
+   },
+   "baselineGold": 12150
+  },
+  {
+   "id": "late-bruiser",
+   "label": "Late game (level 16) vs bruiser",
+   "level": 16,
+   "fightDuration": 10,
+   "fightInterval": 90,
+   "minutesHeld": 15,
+   "target": {
+    "maxHealth": 3620,
+    "armor": 150,
+    "magicResist": 97,
+    "avgHealthPercent": 50
+   },
+   "targetsHit": 1.5,
+   "alliesAffected": 2,
+   "incoming": {
+    "physical": 0.5,
+    "magic": 0.45,
+    "true": 0.05
+   },
+   "baselineGold": 12150
+  },
+  {
+   "id": "late-tank",
+   "label": "Late game (level 16) vs tank",
+   "level": 16,
+   "fightDuration": 10,
+   "fightInterval": 90,
+   "minutesHeld": 15,
+   "target": {
+    "maxHealth": 3760,
+    "armor": 255,
+    "magicResist": 183,
+    "avgHealthPercent": 50
+   },
+   "targetsHit": 1.5,
+   "alliesAffected": 2,
+   "incoming": {
+    "physical": 0.5,
+    "magic": 0.45,
+    "true": 0.05
+   },
+   "baselineGold": 12150
+  },
+  {
+   "id": "full-squishy",
+   "label": "Full build (level 18) vs squishy",
+   "level": 18,
+   "fightDuration": 10,
+   "fightInterval": 90,
+   "minutesHeld": 15,
+   "target": {
+    "maxHealth": 2810,
+    "armor": 102,
+    "magicResist": 55,
+    "avgHealthPercent": 50
+   },
+   "targetsHit": 1.5,
+   "alliesAffected": 2,
+   "incoming": {
+    "physical": 0.5,
+    "magic": 0.45,
+    "true": 0.05
+   },
+   "baselineGold": 15050
+  },
+  {
+   "id": "full-bruiser",
+   "label": "Full build (level 18) vs bruiser",
+   "level": 18,
+   "fightDuration": 10,
+   "fightInterval": 90,
+   "minutesHeld": 15,
+   "target": {
+    "maxHealth": 4230,
+    "armor": 173,
+    "magicResist": 110,
+    "avgHealthPercent": 50
+   },
+   "targetsHit": 1.5,
+   "alliesAffected": 2,
+   "incoming": {
+    "physical": 0.5,
+    "magic": 0.45,
+    "true": 0.05
+   },
+   "baselineGold": 15050
+  },
+  {
+   "id": "full-tank",
+   "label": "Full build (level 18) vs tank",
+   "level": 18,
+   "fightDuration": 10,
+   "fightInterval": 90,
+   "minutesHeld": 15,
+   "target": {
+    "maxHealth": 4410,
+    "armor": 303,
+    "magicResist": 217,
+    "avgHealthPercent": 50
+   },
+   "targetsHit": 1.5,
+   "alliesAffected": 2,
+   "incoming": {
+    "physical": 0.5,
+    "magic": 0.45,
+    "true": 0.05
+   },
+   "baselineGold": 15050
+  }
+ ]
+}

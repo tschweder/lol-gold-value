@@ -1,0 +1,27 @@
+{
+  "name": "lol-gold-value",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Gold Value - League of Legends gold-efficiency tool: wiki stat efficiency plus valued passives and champion fit (patch 16.23.1)",
+  "workspaces": ["packages/*"],
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "data:update": "node packages/pipeline/src/update.ts",
+    "data:validate": "node packages/pipeline/src/validate.ts",
+    "data:items": "node packages/pipeline/src/build-items.ts",
+    "data:icons": "node packages/pipeline/src/fetch-icons.ts",
+    "data:model": "node packages/pipeline/src/derive-stat-values.ts && node packages/pipeline/src/derive-scenarios.ts",
+    "models:stubs": "node packages/pipeline/src/generate-model-stubs.ts",
+    "item": "node packages/engine/cli.ts item",
+    "champion": "node packages/engine/cli.ts champion"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.8.0",
+    "vitest": "^3.2.0"
+  }
+}

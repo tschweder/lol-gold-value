@@ -1,0 +1,35 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Apprehend|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Darius
+|skill        = E
+|icon         = false
+|blurb        = {{sbc|Passive:}} {{ci|Darius}} gains {{as|{{sti|armor penetration}}}}.
+|blurb2       = {{sbc|Active:}} '''Darius''' sweeps in a cone in the target direction, {{tip|slow|slowing}} and {{tip|airborne|pulling}} enemies hit towards him.
+|description  = {{sbc|Passive:}} '''Darius''' gains {{sti|armor penetration|{{as|armor penetration}}}}.
+|leveling     = {{st|Armor Penetration|{{ap|20 to 40}}%}}
+|icon2        = Apprehend.png
+|description2 = {{sbc|Active:}} '''Darius''' sweeps his axe in a cone in the target direction, granting {{tip|sight}} of the area for 1 second while {{tip|airborne|pulling}} enemies hit towards him. Upon arrival, they rebound {{tt|150|Estimated}} units off of him, remaining {{tip|airborne}} and becoming {{tip|slow|slowed}} by 40% for 1 second.
+|description3 = '''''Darius''' is unable to move or cast {{ai|Decimate|Darius}} or {{ai|Noxian Guillotine|Darius}} for {{fd|0.4}} seconds after Apprehend's cast time.''
+|effect radius= {{tip|er|icononly = true}} 535
+|angle        = {{tip|er|icononly = true}} 50{{degree}}
+|cooldown     = {{ap|26 to 16}}
+|cast time    = {{fd|0.25}}
+|cost         = {{ap|70 to 30}}
+|costtype     = mana
+|targeting    = Direction
+|affects      = Enemies
+|damagetype   = 
+|spellshield  = True
+|spelleffects = 
+|projectile   = False
+|notes        = 
+* Enemies hit by ''Apprehend'' will quickly be dragged to '''Darius''' before rebounding over a longer period.
+** The {{tip|slow}} duration starts as soon as the target rebounds off of '''Darius'''<!-- , meaning 50% {{tip|Tenacity}} will leave the target not slowed at all after the {{tip|airborne}} ends.
+** This is disregarding stat update timing, which means that the target's movement speed may still be reduced for up-to {{fd|0.25}} seconds after the slow ends-->.
+** {{pending for test}}: The rebound location is determined when the target reaches '''Darius' '''location.
+** The rebound's forced movement's duration is roughly {{fd|0.5}} seconds, finishing before the {{tip|airborne}} duration ends.
+** {{pending for test}}: There is no {{tip|stun}} applied for the same duration of the {{tip|airborne}}, meaning {{tip|brittle}} cannot extend the disable duration. It will not increase the {{tip|slow}} duration in most situations because of the negative tenacity falling off before the slow is applied.
+* After the pull, '''Darius''' will attempt to basic attack the closest pulled target, prioritizing enemy champions.
+* The armor penetration {{tip|stacks multiplicatively}} with other forms of [[Armor_penetration#Percentage_armor_penetration|percentage armor penetration]].
+{{Effect at cast time end}}
+{{ct|cast|spells=true,false,false,false,false}}
+}}

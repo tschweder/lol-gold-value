@@ -1,0 +1,28 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Aqua Prison|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Nami
+|skill        = Q
+|icon         = Aqua Prison.png
+|blurb        = {{sbc|Active:}} {{ci|Nami}} tosses a bubble that lands at the target location, dealing {{as|magic damage}} to enemies within as well as briefly {{tip|standard sight|revealing}} and {{tip|suspension|suspending}} them.
+|blurb4      = {{sbc|{{tip|Suspension|nolink=true}}}} The target is stunned, but also marked as {{tip|airborne}}. Suspension can be reduced by {{sti|Tenacity}}.
+|description  = {{sbc|Active:}} '''Nami''' launches a bubble at the target location that lands {{tt|after {{rutngt|0.7}}|after the cast time ends}}, dealing {{as|magic damage}} to enemies hit and {{tip|suspension|suspending}} them for {{fd|1.5}} seconds, during which they are {{tip|standard sight|revealed}}.
+|description2 = ''Allied champions are granted {{ai|Surging Tides|Nami}} in a slightly larger area.''
+|leveling     = {{st|Magic Damage|{{ap|90 to 310}} {{as|(+ 50% AP)}}}}
+|target range = 850
+|cooldown     = {{ap|12 to 8}}
+|cast time    = {{fd|0.25}}
+|effect radius= {{dv|{{tip|cr|icononly = true}} {{tt|200|Effect radius for enemies}}|{{tt|225|Effect radius for Surging Tides on allies, could also be 160 + edge radius, this is pending for test}}}}
+|cost         = 60
+|costtype     = mana
+|targeting    = Location
+|affects      = Enemies
+|damagetype   = Magic
+|spellshield  = True
+|spelleffects = Area of effect
+|projectile   = True
+|grounded     = 
+|knockdown    = 
+|outofrange   = walk to location
+|notes        = 
+* The combined time from the start of the cast time to the bubble landing is {{rutngt|0.25}} + {{rutngt|0.7}} = {{fd|0.99}} seconds.
+* ''Aqua Prison'' provides the status effect that allows {{ai|Last Breath|Yasuo}} to be cast.<ref>[http://www.reddit.com/r/leagueoflegends/comments/1s0gkx/were_the_yasuo_team_ama/cdsp1op Yasuo Reddit AMA]</ref>
+}}

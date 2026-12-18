@@ -1,0 +1,2199 @@
+{
+ "_meta": {
+  "description": "How individual wiki item pages talk about passive/active value in their 'Cost Analysis' sections.",
+  "generated_on": "2026-12-04",
+  "how_the_section_is_built": "Template:Item info/var -> {{Cost Analysis}}: automatic stat list from {{#invoke:Gold value|costAnalysis}}, then the page's hand-written |goldvalue=, then an automatic efficiency line ({{gec}}), then hand-written |goldefficiency=. Hand-written parts use the same stat constants via {{#var:ad}}, {{#var:ohdmg}}, ...",
+  "sample_count": 42,
+  "classes_covered": [
+   "AD",
+   "AP",
+   "MR",
+   "armor",
+   "assassin",
+   "attack speed",
+   "boots",
+   "burn",
+   "crit",
+   "enchanter",
+   "epic",
+   "fighter",
+   "gold generation",
+   "haste",
+   "healing",
+   "health",
+   "lethality",
+   "lifesteal",
+   "mana",
+   "marksman",
+   "movement",
+   "omnivamp",
+   "on-hit",
+   "penetration",
+   "stacking",
+   "starter",
+   "support",
+   "tank",
+   "tenacity"
+  ],
+  "pages_scanned_for_handwritten_sections": 222,
+  "pages_with_handwritten_goldvalue_or_goldefficiency": 59,
+  "explicit_minimum_worth_phrase_found": false,
+  "explicit_minimum_worth_note": "Searched all 222 item pages (outside patch history) for 'must be worth' / 'worth at least' / prose gold-efficiency claims: none. The deficit is only exposed as the hover tooltip on the efficiency percentage. implied_min_passive_value_gold below is our restatement of that tooltip (price - stat value) from the main table.",
+  "item_page_vs_main_table_discrepancies": {
+   "note": "On these sampled pages the hand-written section redefines the page-level total, so 'base stats are N%' on the item page already includes a passive, while the Gold_efficiency table does not.",
+   "items": [
+    {
+     "item": "Overlord's Bloodmail",
+     "item_page_base_stats_pct": 101.45,
+     "main_table_pct": 86.87,
+     "item_page_delta_gold": 47.92,
+     "main_table_delta_gold": -433.33
+    },
+    {
+     "item": "Guinsoo's Rageblade",
+     "item_page_base_stats_pct": 97.5,
+     "main_table_pct": 75.83,
+     "item_page_delta_gold": -75.0,
+     "main_table_delta_gold": -725.0
+    },
+    {
+     "item": "Wit's End",
+     "item_page_base_stats_pct": 118.99,
+     "main_table_pct": 84.17,
+     "item_page_delta_gold": 531.67,
+     "main_table_delta_gold": -443.33
+    },
+    {
+     "item": "Terminus",
+     "item_page_base_stats_pct": 85.83,
+     "main_table_pct": 64.17,
+     "item_page_delta_gold": -425.0,
+     "main_table_delta_gold": -1075.0
+    },
+    {
+     "item": "Nashor's Tooth",
+     "item_page_base_stats_pct": 144.31,
+     "main_table_pct": 124.14,
+     "item_page_delta_gold": 1285.0,
+     "main_table_delta_gold": 700.0
+    },
+    {
+     "item": "Rabadon's Deathcap",
+     "item_page_base_stats_pct": 96.57,
+     "main_table_pct": 74.29,
+     "item_page_delta_gold": -120.0,
+     "main_table_delta_gold": -900.0
+    },
+    {
+     "item": "Warmog's Armor",
+     "item_page_base_stats_pct": 106.02,
+     "main_table_pct": 95.7,
+     "item_page_delta_gold": 186.67,
+     "main_table_delta_gold": -133.33
+    },
+    {
+     "item": "Spirit Visage",
+     "item_page_base_stats_pct": 111.73,
+     "main_table_pct": 106.17,
+     "item_page_delta_gold": 316.67,
+     "main_table_delta_gold": 166.67
+    },
+    {
+     "item": "Dawncore",
+     "item_page_base_stats_pct": 100.0,
+     "main_table_pct": 84.0,
+     "item_page_delta_gold": 0.0,
+     "main_table_delta_gold": -400.0
+    }
+   ]
+  },
+  "rendering_bugs_seen": [
+   "Swiftmarch: '{{gec|Swiftmarch|{{#var:ap}}}}' lacks the leading '+', so it prints '2% [-980g]'.",
+   "Overlord's Bloodmail: break-even line prints '-55 bonus health' because the item is already above 100%.",
+   "Rod of Ages: float noise 'Total Gold Value = 3499.9967'.",
+   "Doran's Shield: 97.18% on the item page vs 97.19% in the main table (Template:gec divides the 2-decimal rounded total; Module:Item stat table divides the unrounded total)."
+  ]
+ },
+ "patterns": {
+  "P1_base_stats_line": {
+   "description": "Auto-generated line on every current item: \"<Item>'s base stats are N% gold efficient.\" with a hover tooltip showing (stat value - price) in gold.",
+   "template": "{{gec|Item}} after {{#invoke:Gold value|costAnalysis}} ; tooltip = round2(total - buy)",
+   "what_it_implies": "A negative tooltip is the implicit 'gold deficit' the unvalued passive/active must cover. The current wiki never writes 'the passive must be worth at least X gold' in prose; that wording was used on item pages around 2014 (see League_of_Legends_Wiki:Discussions/Gold_Efficiency) and has been replaced by this tooltip.",
+   "examples": [
+    "Liandry's Torment 66.67% [-1000g]",
+    "Thornmail 77.55% [-550g]",
+    "Sunfire Aegis 86.9% [-366.67g]",
+    "Kraken Slayer 94.51% [-164.58g]",
+    "Infinity Edge 103.57% [+125g] (crit damage valued at 0)"
+   ],
+   "sampled_items": [
+    "Infinity Edge",
+    "Kraken Slayer",
+    "Yun Tal Wildarrows",
+    "Black Cleaver",
+    "Sterak's Gage",
+    "Titanic Hydra",
+    "Overlord's Bloodmail",
+    "Blade of the Ruined King",
+    "Guinsoo's Rageblade",
+    "Wit's End",
+    "Terminus",
+    "Nashor's Tooth",
+    "Rabadon's Deathcap",
+    "Liandry's Torment",
+    "Rod of Ages",
+    "Mejai's Soulstealer",
+    "Force of Nature",
+    "Jak'Sho, The Protean",
+    "Warmog's Armor",
+    "Dead Man's Plate",
+    "Heartsteel",
+    "Sunfire Aegis",
+    "Thornmail",
+    "Spirit Visage",
+    "Ardent Censer",
+    "Staff of Flowing Water",
+    "Dawncore",
+    "Locket of the Iron Solari",
+    "Ionian Boots of Lucidity",
+    "Swiftmarch",
+    "Crimson Lucidity",
+    "Youmuu's Ghostblade",
+    "Voltaic Cyclosword",
+    "Hubris",
+    "Doran's Shield",
+    "Cull"
+   ]
+  },
+  "P2_reference_item_line": {
+   "description": "For items that anchor a stat value the efficiency line is replaced by: 'Although not a basic item, X is the item from which the gold value for the stat S is derived (approximately G per point/percentage of S).'",
+   "examples": [
+    "Last Whisper -> armor penetration 41.67",
+    "Serrated Dirk -> lethality 30",
+    "Sorcerer's Shoes -> magic penetration 46.67",
+    "Mercury's Treads -> tenacity 10.33",
+    "Recurve Bow -> on-hit damage 21.67",
+    "Gluttonous Greaves -> omnivamp 56"
+   ],
+   "sampled_items": [
+    "Gluttonous Greaves",
+    "Mercury's Treads",
+    "Sorcerer's Shoes",
+    "Serrated Dirk",
+    "Last Whisper",
+    "Recurve Bow"
+   ]
+  },
+  "P3_conditional_stats_at_full_value": {
+   "description": "A passive/active that grants ordinary stats while a condition holds is valued as if those stats were permanent, then reported as 'While <effect> is active, X becomes N% gold efficient'. No uptime weighting.",
+   "examples": [
+    "Black Cleaver Fervor 20 MS = 240g -> 129.39%",
+    "Force of Nature Steadfast 6% MS + 70 MR = 1790.63g -> 150.63%",
+    "Dead Man's Plate 20 MS at max Momentum -> 87.37%",
+    "Voltaic Cyclosword Firmament 15/12 lethality",
+    "Youmuu's Wraith Step 20%/15% MS = 1302.1g/976.58g"
+   ],
+   "sampled_items": [
+    "Yun Tal Wildarrows",
+    "Black Cleaver",
+    "Terminus",
+    "Force of Nature",
+    "Jak'Sho, The Protean",
+    "Dead Man's Plate",
+    "Ardent Censer",
+    "Staff of Flowing Water",
+    "Crimson Lucidity",
+    "Youmuu's Ghostblade",
+    "Voltaic Cyclosword"
+   ]
+  },
+  "P4_stacking_per_stack_and_full": {
+   "description": "Stacking items: gold value per stack, value at full stacks, sometimes the break-even stack count.",
+   "examples": [
+    "Mejai's: +100g/stack, 100% at 9 stacks, 254.51% fully stacked",
+    "Rod of Ages: +116.67g/stack, 134.62% at 10 stacks",
+    "Dark Seal 4 AP/stack",
+    "Tear/Manamune/Archangel's/Winter's Approach per Manaflow charge",
+    "Hubris 15/10 AD + 3/2 per stack",
+    "Heartsteel +266.67g per 100 HP gained",
+    "Gluttonous Greaves 72.51%-100% from Slay stacks",
+    "Yun Tal 0-25% crit"
+   ],
+   "sampled_items": [
+    "Yun Tal Wildarrows",
+    "Guinsoo's Rageblade",
+    "Terminus",
+    "Rod of Ages",
+    "Mejai's Soulstealer",
+    "Heartsteel",
+    "Gluttonous Greaves",
+    "Hubris"
+   ]
+  },
+  "P5_stat_conversion_passives": {
+   "description": "Passives that convert one stat into another are valued (a) from the item's own stats and (b) as a marginal rate 'per 100 of the source stat from other sources'. The (a) part is often written back into the page-level total, so the item page's 'base stats' efficiency silently includes the passive and differs from the main table.",
+   "examples": [
+    "Rabadon's: 30% of own 130 AP = 39 AP = 780g (page says 96.57%, table says 74.29%); +600g per 100 AP elsewhere",
+    "Overlord's Bloodmail: 2.5% bonus HP -> AD, +87.5g per 100 HP",
+    "Riftmaker 2% HP -> AP",
+    "Warmog's 12% bonus HP",
+    "Archangel's/Seraph's mana -> AP, Manamune/Muramana mana -> AD, Winter's/Fimbulwinter mana -> HP",
+    "Dawncore per 100% base mana regen = +400g",
+    "Jak'Sho +30% bonus resists",
+    "Titanic Hydra 1%/0.5% max HP on-hit"
+   ],
+   "sampled_items": [
+    "Sterak's Gage",
+    "Titanic Hydra",
+    "Overlord's Bloodmail",
+    "Nashor's Tooth",
+    "Rabadon's Deathcap",
+    "Jak'Sho, The Protean",
+    "Warmog's Armor",
+    "Spirit Visage",
+    "Dawncore",
+    "Swiftmarch"
+   ]
+  },
+  "P6_on_hit_damage_as_a_stat": {
+   "description": "Flat on-hit damage from a passive is priced at 21.67g per point (Recurve Bow residual), regardless of damage type, target resistances or attack speed.",
+   "examples": [
+    "Wit's End 45 on-hit = 975g (page: 118.99% vs table 84.17%)",
+    "Guinsoo's 30 on-hit = 650g",
+    "Terminus 30 on-hit = 650g",
+    "Nashor's 15 + 15% AP = 27 on-hit = 585g, +325g per 100 AP",
+    "BotRK +21.67g per point of current-health on-hit",
+    "Ardent Censer 20 on-hit = 433.33g"
+   ],
+   "sampled_items": [
+    "Titanic Hydra",
+    "Blade of the Ruined King",
+    "Guinsoo's Rageblade",
+    "Wit's End",
+    "Terminus",
+    "Nashor's Tooth",
+    "Ardent Censer",
+    "Recurve Bow"
+   ]
+  },
+  "P7_ally_buff_multiplied_by_targets": {
+   "description": "Aura/ally buffs are valued per affected champion and multiplied by the number of champions buffed.",
+   "examples": [
+    "Ardent Censer: 1058.33g per buffed champion; 146.31% caster only, 194.41%-338.73% with 2-5 champions",
+    "Staff of Flowing Water: 1550g per champion; 166.67% to 442.22%"
+   ],
+   "sampled_items": [
+    "Ardent Censer",
+    "Staff of Flowing Water"
+   ]
+  },
+  "P8_break_even_statements": {
+   "description": "Solves for the amount of an outside quantity at which the item reaches exactly 100%.",
+   "examples": [
+    "Sterak's Gage is 100% at 110.1 base AD",
+    "Mejai's at 9 stacks",
+    "Swiftmarch at 209.52 / 220 total MS",
+    "Tear of the Goddess at N bonus mana",
+    "Overlord's Bloodmail (currently renders a nonsensical negative: '-55 bonus health' because the item is already >100%)"
+   ],
+   "sampled_items": [
+    "Sterak's Gage",
+    "Overlord's Bloodmail",
+    "Mejai's Soulstealer",
+    "Swiftmarch",
+    "Cull"
+   ]
+  },
+  "P9_champion_dependent_ranges": {
+   "description": "Where the passive scales with a champion base stat the page shows the extremes over the roster instead of picking a champion.",
+   "examples": [
+    "Sterak's Gage (50% base AD as bonus AD): 63.85% on level-1 Orianna (44 base AD) to 137.19% on level-20 Mega Gnar (178.09 base AD)"
+   ],
+   "sampled_items": [
+    "Sterak's Gage"
+   ]
+  },
+  "P10_melee_ranged_split": {
+   "description": "Effects with different melee/ranged numbers are shown as '(melee / ranged)' pairs via {{rd}}.",
+   "examples": [
+    "Hubris 15/10 AD",
+    "Experimental Hexplate",
+    "Crimson Lucidity 10%/8% MS",
+    "Titanic Hydra",
+    "Riftmaker omnivamp 10%/6%",
+    "Doran's Shield"
+   ],
+   "sampled_items": [
+    "Titanic Hydra",
+    "Crimson Lucidity",
+    "Youmuu's Ghostblade",
+    "Voltaic Cyclosword",
+    "Hubris",
+    "Doran's Shield"
+   ]
+  },
+  "P11_regen_and_gold_generation": {
+   "description": "Flat regeneration is priced with the HISTORICAL flat-regen constants (36g per HP5, 60g per MP5); generated gold is counted 1:1.",
+   "examples": [
+    "Doran's Shield Endure: 25 HP5 = 900g -> 297.18%",
+    "Warmog's Heart at 2000 bonus HP: 300 HP5 = 10800g -> 454.41%",
+    "Doran's Ring Drain",
+    "Guardian's Orb",
+    "Cull +1g of value per 1g earned"
+   ],
+   "sampled_items": [
+    "Warmog's Armor",
+    "Doran's Shield",
+    "Cull"
+   ]
+  },
+  "P12_not_valued": {
+   "description": "Effects that are not stat grants get no number at all: damage procs and burns, percent damage amplification, shields, heals, armor/MR shred, crowd control, summoner-spell/ultimate haste, spell shields, stasis and other actives.",
+   "examples": [
+    "Kraken Slayer proc",
+    "Sunfire Aegis Immolate",
+    "Liandry's burn and damage amp",
+    "Thornmail reflect/Grievous Wounds",
+    "Black Cleaver Carve (30% armor reduction)",
+    "Sterak's Lifeline shield",
+    "Locket of the Iron Solari shield",
+    "Ionian Boots summoner spell haste",
+    "Infinity Edge crit damage (valued 0)"
+   ],
+   "sampled_items": [
+    "Infinity Edge",
+    "Kraken Slayer",
+    "Black Cleaver",
+    "Sterak's Gage",
+    "Liandry's Torment",
+    "Dead Man's Plate",
+    "Sunfire Aegis",
+    "Thornmail",
+    "Locket of the Iron Solari",
+    "Ionian Boots of Lucidity",
+    "Voltaic Cyclosword"
+   ]
+  }
+ },
+ "samples": [
+  {
+   "item": "Infinity Edge",
+   "classes": [
+    "AD",
+    "crit"
+   ],
+   "page_url": "https://wiki.leagueoflegends.com/en-us/Infinity_Edge",
+   "page_parser_cache_time_utc": "20261203022029",
+   "main_table": {
+    "cost": 3500,
+    "stat_gold_value": 3625.0,
+    "efficiency_pct": 103.57,
+    "gold_delta_vs_cost": 125.0
+   },
+   "implied_min_passive_value_gold": null,
+   "patterns": [
+    "P1_base_stats_line",
+    "P12_not_valued"
+   ],
+   "key_numbers": "75 AD + 25% crit = 3625g on 3500g; +30% crit damage contributes 0g.",
+   "rendered_cost_analysis": [
+    "Gold Value",
+    "- 75 attack damage = 2625",
+    "- 25% critical strike chance = 1000",
+    "- Total Gold Value = 3625",
+    "Gold efficiency",
+    "- Infinity Edge's base stats are 103.57% [+125g] gold efficient."
+   ],
+   "handwritten_goldvalue_wikitext": null,
+   "handwritten_goldefficiency_wikitext": null
+  },
+  {
+   "item": "Kraken Slayer",
+   "classes": [
+    "AD",
+    "on-hit",
+    "marksman"
+   ],
+   "page_url": "https://wiki.leagueoflegends.com/en-us/Kraken_Slayer",
+   "page_parser_cache_time_utc": "20261129090505",
+   "main_table": {
+    "cost": 3000,
+    "stat_gold_value": 2835.42,
+    "efficiency_pct": 94.51,
+    "gold_delta_vs_cost": -164.58
+   },
+   "implied_min_passive_value_gold": 164.58,
+   "patterns": [
+    "P1_base_stats_line",
+    "P12_not_valued"
+   ],
+   "key_numbers": "Stats 2835.42g on 3000g (-164.58g). The on-hit proc is not valued even though Recurve Bow-style on-hit is priced elsewhere (it is an every-third-attack proc, not a per-hit stat).",
+   "rendered_cost_analysis": [
+    "Gold Value",
+    "- 45 attack damage = 1575",
+    "- 40% attack speed = 1000",
+    "- 4% movement speed = 260.42",
+    "- Total Gold Value = 2835.42",
+    "Gold efficiency",
+    "- Kraken Slayer's base stats are 94.51% [-164.58g] gold efficient."
+   ],
+   "handwritten_goldvalue_wikitext": null,
+   "handwritten_goldefficiency_wikitext": null
+  },
+  {
+   "item": "Yun Tal Wildarrows",
+   "classes": [
+    "AD",
+    "crit",
+    "marksman"
+   ],
+   "page_url": "https://wiki.leagueoflegends.com/en-us/Yun_Tal_Wildarrows",
+   "page_parser_cache_time_utc": "20261129092801",
+   "main_table": {
+    "cost": 3000,
+    "stat_gold_value": 2875.0,
+    "efficiency_pct": 95.83,
+    "gold_delta_vs_cost": -125.0
+   },
+   "implied_min_passive_value_gold": 125.0,
+   "patterns": [
+    "P1_base_stats_line",
+    "P4_stacking_per_stack_and_full",
+    "P3_conditional_stats_at_full_value"
+   ],
+   "key_numbers": "0-25% crit from stacks = 0-1000g; Flurry 30% AS = 750g; 95.83% -> 129.17% stacked -> 154.17% with Flurry.",
+   "rendered_cost_analysis": [
+    "Gold Value",
+    "- 50 attack damage = 1750",
+    "- 45% attack speed = 1125",
+    "- 0% critical strike chance = 0",
+    "- Total Gold Value = 2875",
+    "Practice Makes Lethal Gold Value",
+    "- 0% - 25% critical strike chance = 0 - 1000",
+    " - Total Gold Value = 2875 - 3875",
+    "Flurry Gold Value",
+    "- 30% attack speed = 750",
+    " - Total Gold Value = 3625 - 4625",
+    "Gold efficiency",
+    "- Yun Tal Wildarrows' base stats are 95.83% [-125g] gold efficient.",
+    "- Yun Tal Wildarrows' gold efficiency is further increased by an additional 0.27% for every Practice Makes Lethal stack up to 129.17% [+875g] fully stacked.",
+    "- Yun Tal Wildarrows becomes 120.83% [+625g] - 154.17% [+1625g] gold efficient while Flurry is active."
+   ],
+   "handwritten_goldvalue_wikitext": "{{gold value|Practice Makes Lethal Gold Value|nolink=}}\n* 0% - 25% [[critical strike chance]] = {{g|{{#expr:{{#var:crit}}*0}}}} - {{g|{{#expr:{{#var:crit}}*25}}}}\n** '''Total Gold Value''' =  {{g|{{#var:total}}}} - {{g|{{#vardefineecho:stacked|{{#expr:{{#var:total}}+{{#var:crit}}*25}}}}}}\n{{gold value|Flurry Gold Value|nolink=}}\n* 30% [[attack speed]] = {{g|{{#expr:{{#var:as}}*30}}}}\n** '''Total Gold Value''' = {{g|{{#expr:{{#var:total}}+{{#var:as}}*30}}}} - {{g|{{#expr:{{#var:total}}+{{#var:crit}}*25+{{#var:as}}*30}}}}",
+   "handwritten_goldefficiency_wikitext": "* {{iis|Yun Tal Wildarrows}} gold efficiency is further increased by an additional {{gec|Yun Tal Wildarrows|+{{#var:crit}}*0.2}} for every {{sbc|Practice Makes Lethal}} stack up to {{gec|Yun Tal Wildarrows|{{#var:stacked}}}} fully stacked.\n* {{ii|Yun Tal Wildarrows}} becomes {{gec|Yun Tal Wildarrows|{{#expr:{{#var:total}}+{{#var:as}}*30}}}} - {{gec|Yun Tal Wildarrows|{{#expr:{{#var:total}}+{{#var:crit}}*25+{{#var:as}}*30}}}} gold efficient while {{sbc|Flurry}} is active."
+  },
+  {
+   "item": "Black Cleaver",
+   "classes": [
+    "AD",
+    "fighter"
+   ],
+   "page_url": "https://wiki.leagueoflegends.com/en-us/Black_Cleaver",
+   "page_parser_cache_time_utc": "20261203201343",
+   "main_table": {
+    "cost": 3000,
+    "stat_gold_value": 3641.67,
+    "efficiency_pct": 121.39,
+    "gold_delta_vs_cost": 641.67
+   },
+   "implied_min_passive_value_gold": null,
+   "patterns": [
+    "P1_base_stats_line",
+    "P3_conditional_stats_at_full_value",
+    "P12_not_valued"
+   ],
+   "key_numbers": "Base 3641.67g (121.39%); Fervor 20 MS = 240g -> 129.39%. Carve armor shred unvalued.",
+   "rendered_cost_analysis": [
+    "Gold Value",
+    "- 45 attack damage = 1575",
+    "- 20 ability haste = 1000",
+    "- 400 health = 1066.67",
+    "- Total Gold Value = 3641.67",
+    "Fervor Gold Value",
+    "- 20 movement speed = 240",
+    " - Total Gold Value = 3881.67",
+    "Gold efficiency",
+    "- Black Cleaver's base stats are 121.39% [+641.67g] gold efficient.",
+    "- While Fervor is active, Black Cleaver becomes 129.39% [+881.67g] gold efficient."
+   ],
+   "handwritten_goldvalue_wikitext": "{{gold value|Fervor Gold Value|nolink=}}\n* 20 [[movement speed]] = {{g|{{#vardefineecho:fervor|{{#expr:{{#var:msflat}}*20}}}}}}\n** '''Total Gold Value ''' = {{g|{{#vardefineecho:fervortotal|{{#expr:{{#var:total}}+{{#var:fervor}}}}}}}}",
+   "handwritten_goldefficiency_wikitext": "* While {{sbc|Fervor}} is active, {{ii|Black Cleaver}} becomes {{gec|Black Cleaver|{{#var:fervortotal}}}} gold efficient."
+  },
+  {
+   "item": "Sterak's Gage",
+   "classes": [
+    "AD",
+    "fighter",
+    "tank"
+   ],
+   "page_url": "https://wiki.leagueoflegends.com/en-us/Sterak's_Gage",
+   "page_parser_cache_time_utc": "20261203201432",
+   "main_table": {
+    "cost": 3200,
+    "stat_gold_value": 1273.33,
+    "efficiency_pct": 39.79,
+    "gold_delta_vs_cost": -1926.67
+   },
+   "implied_min_passive_value_gold": 1926.67,
+   "patterns": [
+    "P1_base_stats_line",
+    "P5_stat_conversion_passives",
+    "P8_break_even_statements",
+    "P9_champion_dependent_ranges",
+    "P12_not_valued"
+   ],
+   "key_numbers": "Stats only 1273.33g on 3200g (39.79%, -1926.67g). 50% base AD: 100% at 110.1 base AD; 63.85% (lvl-1 Orianna) to 137.19% (lvl-20 Mega Gnar). Lifeline shield unvalued.",
+   "rendered_cost_analysis": [
+    "Gold Value",
+    "- 400 health = 1066.67",
+    "- 20% tenacity = 206.67",
+    "- Total Gold Value = 1273.33",
+    "Lowest base AD value (44 base AD)",
+    "- 22 attack damage = 770",
+    " - Total Gold Value = 2043.33",
+    "Highest base AD value (178.091 base AD)",
+    "- 89.0455 attack damage = 3116.5925",
+    " - Total Gold Value = 4389.9225",
+    "Gold efficiency",
+    "- Sterak's Gage's base stats are 39.79% [-1926.67g] gold efficient.",
+    "- Sterak's Gage is 100% [+0g] gold efficient at 110.1 base attack damage, when the item grants 55.05 bonus attack damage due to The Claws That Catch.",
+    "- Sterak's Gage is 63.85% [-1156.67g] gold efficient on a level 1 Orianna due to The Claws That Catch.",
+    "- Sterak's Gage is 137.19% [+1189.92g] gold efficient on a level 20 Mega Gnar due to The Claws That Catch."
+   ],
+   "handwritten_goldvalue_wikitext": "<!--\n-->{{#vardefine:lowestBaseADChamp|{{Highest lowest stats|ad|lvl=1|size=1|sortby=bottom|get=champ}}}}<!--\n-->{{#vardefine:lowestBaseAD|{{Highest lowest stats|ad|lvl=1|size=1|sortby=bottom|get=stat}}}}<!--\n-->{{#vardefine:highestBaseADChamp|{{Highest lowest stats|ad|lvl=20|size=1|sortby=top|get=champ}}}}<!--\n-->{{#vardefine:highestBaseAD|{{Highest lowest stats|ad|lvl=20|size=1|sortby=top|get=stat}}}}<!--\n-->{{#vardefine:sterakADratio|0.5}}<!--\n-->{{gold value|Lowest base AD value ({{fd|{{#var:lowestBaseAD}}}} base AD)|nolink=}}\n* {{fd|{{#expr:{{#var:lowestBaseAD}}*{{#var:sterakADratio}}}}}} [[attack damage]] = {{g|{{#expr:{{#var:lowestBaseAD}}*{{#var:sterakADratio}}*{{#var:ad}}}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:lowestADvalue|{{#expr:{{#var:total}}+{{#var:lowestBaseAD}}*{{#var:sterakADratio}}*{{#var:ad}}}}}}}}\n{{gold value|Highest base AD value ({{fd|{{#var:highestBaseAD}}}} base AD)|nolink=}}\n* {{fd|{{#expr:{{#var:highestBaseAD}}*{{#var:sterakADratio}}}}}} [[attack damage]] = {{g|{{#expr:{{#var:highestBaseAD}}*{{#var:sterakADratio}}*{{#var:ad}}}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:highestADvalue|{{#expr:{{#var:total}}+{{#var:highestBaseAD}}*{{#var:sterakADratio}}*{{#var:ad}}}}}}}}",
+   "handwritten_goldefficiency_wikitext": "* {{ii|Sterak's Gage}} is {{gec|Sterak's Gage|{{cid|Sterak's Gage|buy}}}} gold efficient at {{fd|{{#expr:({{cid|Sterak's Gage|buy}}-{{#var:total}})/{{#var:ad}}/{{#var:sterakADratio}} round 2}}}} '''base''' attack damage, when the item grants {{fd|{{#expr:({{cid|Sterak's Gage|buy}}-{{#var:total}})/{{#var:ad}}/{{#var:sterakADratio}}*{{#var:sterakADratio}} round 2}}}} '''bonus''' attack damage due to {{sbc|The Claws That Catch}}.\n* {{ii|Sterak's Gage}} is {{gec|Sterak's Gage|{{#var:lowestADvalue}}}} gold efficient on a level 1 {{#var:lowestBaseADChamp}} due to {{sbc|The Claws That Catch}}.\n* {{ii|Sterak's Gage}} is {{gec|Sterak's Gage|{{#var:highestADvalue}}}} gold efficient on a level 20 {{#var:highestBaseADChamp}} due to {{sbc|The Claws That Catch}}."
+  },
+  {
+   "item": "Titanic Hydra",
+   "classes": [
+    "AD",
+    "fighter",
+    "on-hit",
+    "tank"
+   ],
+   "page_url": "https://wiki.leagueoflegends.com/en-us/Titanic_Hydra",
+   "page_parser_cache_time_utc": "20261129085635",
+   "main_table": {
+    "cost": 3300,
+    "stat_gold_value": 3000.0,
+    "efficiency_pct": 90.91,
+    "gold_delta_vs_cost": -300.0
+   },
+   "implied_min_passive_value_gold": 300.0,
+   "patterns": [
+    "P1_base_stats_line",
+    "P5_stat_conversion_passives",
+    "P6_on_hit_damage_as_a_stat",
+    "P10_melee_ranged_split"
+   ],
+   "key_numbers": "Cleave: 1%/0.5% max HP on-hit -> 6/3 on-hit from its own 600 HP = 130g/65g; +21.67g/10.83g per 100 max HP.",
+   "rendered_cost_analysis": [
+    "Gold Value",
+    "- 40 attack damage = 1400",
+    "- 600 health = 1600",
+    "- Total Gold Value = 3000",
+    "Cleave Gold Value (from base stats)",
+    "- ( 6 / 3) on-hit physical damage = ( 130 / 65)",
+    " - Total Gold Value = ( 3130 / 3065)",
+    "Cleave Gold Value per 100 Health from outside sources",
+    "- ( 1 / 0.5) on-hit physical damage (from Cleave) = ( 21.67 / 10.83)",
+    "Gold efficiency",
+    "- Titanic Hydra's base stats are 90.91% [-300g] gold efficient.",
+    "- Titanic Hydra's gold efficiency due to Cleave is increased by ( 0.66% [+21.67g] / 0.33% [+10.83g]) for every 100 maximum health from all sources, including base health and Titanic Hydra's health."
+   ],
+   "handwritten_goldvalue_wikitext": "{{gold value|Cleave Gold Value (from base stats)|nolink=}}\n* {{rd|{{fd|{{#vardefineecho:baseohdmgmelee|{{#expr:{{cid|Titanic Hydra|hp}}*{{#vardefineecho:hppercenttoohdmgmelee|0.01}}}}}}}}|{{fd|{{#vardefineecho:baseohdmgranged|{{#expr:{{cid|Titanic Hydra|hp}}*{{#vardefineecho:hppercenttoohdmgranged|0.005}}}}}}}}}} [[on-hit]] [[physical damage]] = {{rd|{{g|{{#expr:{{#var:ohdmg}}*{{#var:baseohdmgmelee}} round 2}}}}|{{g|{{#expr:{{#var:ohdmg}}*{{#var:baseohdmgranged}} round 2}}}}}}\n** '''Total Gold Value''' = {{rd|{{g|{{#expr:{{#var:total}}+{{cid|Titanic Hydra|hp}}*{{#var:hppercenttoohdmgmelee}}*{{#var:ohdmg}} round 2}}}}|{{g|{{#expr:{{#var:total}}+{{cid|Titanic Hydra|hp}}*{{#var:hppercenttoohdmgranged}}*{{#var:ohdmg}} round 2}}}}}}\n{{gold value|Cleave Gold Value per 100 Health from outside sources|nolink=}}\n* {{rd|{{fd|{{#expr:{{#var:hppercenttoohdmgmelee}}*100}}}}|{{fd|{{#expr:{{#var:hppercenttoohdmgranged}}*100}}}}}} [[on-hit]] [[physical damage]] (from Cleave) = {{rd|{{g|{{#vardefineecho:perhpmelee|{{#expr:{{#var:ohdmg}}*{{#var:hppercenttoohdmgmelee}}*100 round 2}}}}}}|{{g|{{#vardefineecho:perhpranged|{{#expr:{{#var:ohdmg}}*{{#var:hppercenttoohdmgranged}}*100 round 2}}}}}}}}",
+   "handwritten_goldefficiency_wikitext": "* {{iis|Titanic Hydra}} gold efficiency due to {{sbc|Cleave}} is increased by {{rd|{{gec|Titanic Hydra|+{{#var:perhpmelee}}}}|{{gec|Titanic Hydra|+{{#var:perhpranged}}}}}} for every {{as|100 '''maximum''' health}} from all sources, including '''base''' health and '''Titanic Hydra's''' health. <!-- Made clarification because on-hit damage doesn't add to the base stats' efficiency since it's range split -->"
+  },
+  {
+   "item": "Overlord's Bloodmail",
+   "classes": [
+    "AD",
+    "fighter",
+    "tank"
+   ],
+   "page_url": "https://wiki.leagueoflegends.com/en-us/Overlord's_Bloodmail",
+   "page_parser_cache_time_utc": "20261129085528",
+   "main_table": {
+    "cost": 3300,
+    "stat_gold_value": 2866.67,
+    "efficiency_pct": 86.87,
+    "gold_delta_vs_cost": -433.33
+   },
+   "implied_min_passive_value_gold": 433.33,
+   "patterns": [
+    "P1_base_stats_line",
+    "P5_stat_conversion_passives",
+    "P8_break_even_statements"
+   ],
+   "key_numbers": "Tyranny 2.5% bonus HP as AD: 13.75 AD = 481.25g from own HP folded into the total (item page 101.45% vs main table 86.87%); +87.5g per 100 bonus HP. Break-even line renders '-55 bonus health' (wiki template bug when already >100%).",
+   "rendered_cost_analysis": [
+    "Gold Value",
+    "- 40 attack damage = 1400",
+    "- 550 health = 1466.67",
+    "- Total Gold Value = 2866.67",
+    "Tyranny Gold Value (from base stats)",
+    "- 13.75 attack damage = 481.25",
+    " - Total Gold Value = 3347.92",
+    "Tyranny Gold Value per 100 bonus Health from outside sources",
+    "- 2.5 attack damage = 87.5",
+    "Gold efficiency",
+    "- Overlord's Bloodmail's base stats are 101.45% [+47.92g] gold efficient.",
+    "- Overlord's Bloodmail's gold efficiency due to Tyranny is increased by 2.65% [+87.5g] for every 100 bonus health from other sources.",
+    "- Overlord's Bloodmail becomes 100% gold efficient at -55 bonus health from other sources (which grants an additional -1.375 bonus attack damage from Tyranny)."
+   ],
+   "handwritten_goldvalue_wikitext": "{{gold value|Tyranny Gold Value (from base stats)|nolink=}}\n* {{fd|{{#expr:{{cid|Overlord's Bloodmail|hp}}*{{#vardefineecho:hppercenttoad|0.025}}}}}} [[attack damage]] = {{g|{{#expr:{{cid|Overlord's Bloodmail|hp}}*{{#var:hppercenttoad}}*{{#var:ad}}}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:total|{{#expr:{{#var:total}}+{{cid|Overlord's Bloodmail|hp}}*{{#var:hppercenttoad}}*{{#var:ad}}}}}}}}\n{{gold value|Tyranny Gold Value per 100 bonus Health from outside sources|nolink=}}\n* {{fd|{{#expr:{{#var:hppercenttoad}}*100}}}} [[attack damage]] = {{g|{{#expr:{{#vardefineecho:perhp|{{#expr:{{#var:ad}}*{{#var:hppercenttoad}}*1}}}}*100}}}}",
+   "handwritten_goldefficiency_wikitext": "* {{iis|Overlord's Bloodmail}} gold efficiency due to {{sbc|Tyranny}} is increased by {{gec|Overlord's Bloodmail|+{{#expr:{{#var:ad}}*{{#var:hppercenttoad}}*100}}}} for every {{as|100 '''bonus''' health}} from other sources.\n* {{ii|Overlord's Bloodmail}} becomes 100% gold efficient at {{as|{{#vardefineecho:hpforefficient|{{#expr:({{cid|Overlord's Bloodmail|buy}}-{{#var:total}})/({{#var:perhp}}) round0}}}} '''bonus''' health}} from other sources (which grants an additional {{as|{{fd|{{#expr:{{#var:hpforefficient}}*{{#var:hppercenttoad}}}}}} '''bonus''' attack damage}} from {{sbc|Tyranny}})."
+  },
+  {
+   "item": "Blade of the Ruined King",
+   "classes": [
+    "AD",
+    "on-hit",
+    "lifesteal"
+   ],
+   "page_url": "https://wiki.leagueoflegends.com/en-us/Blade_of_the_Ruined_King",
+   "page_parser_cache_time_utc": "20261203022107",
+   "main_table": {
+    "cost": 3200,
+    "stat_gold_value": 2560.5,
+    "efficiency_pct": 80.02,
+    "gold_delta_vs_cost": -639.5
+   },
+   "implied_min_passive_value_gold": 639.5,
+   "patterns": [
+    "P1_base_stats_line",
+    "P6_on_hit_damage_as_a_stat"
+   ],
+   "key_numbers": "Stats 2560.5g on 3200g (80.02%, -639.5g). Mist's Edge valued at +21.67g per point of on-hit damage dealt, i.e. per 11 (melee) / 17 (ranged) current target HP.",
+   "rendered_cost_analysis": [
+    "Gold Value",
+    "- 40 attack damage = 1400",
+    "- 25% attack speed = 625",
+    "- 10% life steal = 535.5",
+    "- Total Gold Value = 2560.5",
+    "Gold efficiency",
+    "- Blade of the Ruined King's base stats are 80.02% [-639.5g] gold efficient.",
+    "- For every ( 11 / 17) the target's current health has, Blade of the Ruined King's gold efficiency is further increased by an additional 0.68% [+21.666666g] for every on-hit damage dealt by Mist's Edge."
+   ],
+   "handwritten_goldvalue_wikitext": null,
+   "handwritten_goldefficiency_wikitext": "* For every {{as|{{rd|{{#expr:1/0.09 round 0}}|{{#expr:1/0.06 round 0}}}} the target's '''current''' health|hp}} has, {{iis|Blade of the Ruined King}} gold efficiency is further increased by an additional {{gec|Blade of the Ruined King|+{{#var:ohdmg}}}} for every [[On-hit|on-hit damage]] dealt by ''Mist's Edge''."
+  },
+  {
+   "item": "Guinsoo's Rageblade",
+   "classes": [
+    "on-hit",
+    "AD",
+    "AP",
+    "attack speed"
+   ],
+   "page_url": "https://wiki.leagueoflegends.com/en-us/Guinsoo's_Rageblade",
+   "page_parser_cache_time_utc": "20261204034126",
+   "main_table": {
+    "cost": 3000,
+    "stat_gold_value": 2275.0,
+    "efficiency_pct": 75.83,
+    "gold_delta_vs_cost": -725.0
+   },
+   "implied_min_passive_value_gold": 725.0,
+   "patterns": [
+    "P1_base_stats_line",
+    "P6_on_hit_damage_as_a_stat",
+    "P4_stacking_per_stack_and_full"
+   ],
+   "key_numbers": "Wrath 30 on-hit = 650g (folded into total: page says 97.5%, main table 75.83%); +200g per Seething Strike stack (8% AS), 124.17% at 4 stacks.",
+   "rendered_cost_analysis": [
+    "Gold Value",
+    "- 30 ability power = 600",
+    "- 30 attack damage = 1050",
+    "- 25% attack speed = 625",
+    "- Total Gold Value = 2275",
+    "Wrath Gold Value",
+    "- 30 on-hit magic damage = 650",
+    " - Total Gold Value = 2925",
+    "Seething Strike Gold Value per stack",
+    "- 8% attack speed = 200",
+    "Fully stacked Seething Strike Gold Value",
+    "- 32% attack speed = 800",
+    " - Total Gold Value = 3725",
+    "Gold efficiency",
+    "- Guinsoo's Rageblade's base stats are 97.5% [-75g] gold efficient.",
+    "- Guinsoo's Rageblade's gold efficiency is increased by 6.67% [+200g] for every stack of Seething Strike.",
+    "- While Seething Strike is fully stacked Guinsoo's Rageblade becomes 124.17% [+725g] gold efficient and every source of on-hit damage is increased by 33.33%."
+   ],
+   "handwritten_goldvalue_wikitext": "{{gold value|Wrath Gold Value|nolink=}}\n* 30 [[on-hit]] [[magic damage]] = {{g|{{#expr:{{#var:ohdmg}}*30 round 2}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:total|{{#expr:{{#var:total}}+{{#var:ohdmg}}*30 round 2}}}}}}\n\t\n{{gold value|Seething Strike Gold Value per stack|nolink=}}\t\n* 8% [[attack speed]] = {{g|{{#vardefineecho:seething1|{{#expr:{{#var:as}}*8}}}}}} \n\n{{gold value|Fully stacked Seething Strike Gold Value|nolink=}}\t\n* 32% [[attack speed]] = {{g|{{#expr:{{#var:as}}*32}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:seethingFull|{{#expr:{{#var:total}}+{{#var:as}}*32 round 2}}}}}}",
+   "handwritten_goldefficiency_wikitext": "* {{iis|Guinsoo's Rageblade}} gold efficiency is increased by {{gec|Guinsoo's Rageblade|+{{#var:seething1}}}} for every stack of {{sbc|Seething Strike}}.\n* While {{sbc|Seething Strike}} is fully stacked {{ii|Guinsoo's Rageblade}} becomes {{gec|Guinsoo's Rageblade|{{#var:seethingFull}}}} gold efficient and every source of on-hit damage is increased by {{fd|{{#expr:(1/3)*100 round 2}}}}%."
+  },
+  {
+   "item": "Wit's End",
+   "classes": [
+    "on-hit",
+    "attack speed",
+    "MR"
+   ],
+   "page_url": "https://wiki.leagueoflegends.com/en-us/Wit's_End",
+   "page_parser_cache_time_utc": "20261129085214",
+   "main_table": {
+    "cost": 2800,
+    "stat_gold_value": 2356.67,
+    "efficiency_pct": 84.17,
+    "gold_delta_vs_cost": -443.33
+   },
+   "implied_min_passive_value_gold": 443.33,
+   "patterns": [
+    "P1_base_stats_line",
+    "P6_on_hit_damage_as_a_stat"
+   ],
+   "key_numbers": "Fray 45 on-hit magic damage = 975g folded into total: page 118.99% vs main table 84.17%.",
+   "rendered_cost_analysis": [
+    "Gold Value",
+    "- 50% attack speed = 1250",
+    "- 45 magic resistance = 900",
+    "- 20% tenacity = 206.67",
+    "- Total Gold Value = 2356.67",
+    "Fray Gold Value",
+    "- 45 on-hit magic damage = 975",
+    " - Total Gold Value = 3331.67",
+    "Gold efficiency",
+    "- Wit's End's base stats are 118.99% [+531.67g] gold efficient."
+   ],
+   "handwritten_goldvalue_wikitext": "{{gold value|Fray Gold Value|nolink=}}\n* 45 [[on-hit]] [[magic damage]] = {{g|{{#expr:{{#var:ohdmg}}*45 round2}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:total|{{#expr:{{#var:total}}+{{#var:ohdmg}}*45 round 2}}}}}}",
+   "handwritten_goldefficiency_wikitext": null
+  },
+  {
+   "item": "Terminus",
+   "classes": [
+    "on-hit",
+    "AD",
+    "penetration"
+   ],
+   "page_url": "https://wiki.leagueoflegends.com/en-us/Terminus",
+   "page_parser_cache_time_utc": "20261129092343",
+   "main_table": {
+    "cost": 3000,
+    "stat_gold_value": 1925.0,
+    "efficiency_pct": 64.17,
+    "gold_delta_vs_cost": -1075.0
+   },
+   "implied_min_passive_value_gold": 1075.0,
+   "patterns": [
+    "P1_base_stats_line",
+    "P6_on_hit_damage_as_a_stat",
+    "P4_stacking_per_stack_and_full",
+    "P3_conditional_stats_at_full_value"
+   ],
+   "key_numbers": "Shadow 30 on-hit = 650g; Light stacks 6-8 armor+MR each; Dark stacks 10% armor pen (416.67g) + 10% magic pen (461.5g) each; 197.65%-205.65% at max. Only place the wiki prices %pen from a passive.",
+   "rendered_cost_analysis": [
+    "Gold Value",
+    "- 30 attack damage = 1050",
+    "- 35% attack speed = 875",
+    "- Total Gold Value = 1925",
+    "Shadow Gold Value",
+    "- 30 on-hit damage = 650",
+    " - Total Gold Value = 2575",
+    "Juxtaposition Gold Value per Light stack",
+    "- 6 - 8 armor = 120 - 160",
+    "- 6 - 8 magic resistance = 120 - 160",
+    " - Gold Value = 240 - 320",
+    "Juxtaposition Gold Value at maximum Light stacks",
+    "- 18 - 24 armor = 360 - 480",
+    "- 18 - 24 magic resistance = 360 - 480",
+    " - Gold Value = 720 - 960",
+    "Juxtaposition Gold Value per Dark stack",
+    "- 10% armor penetration = 416.67",
+    "- 10% magic penetration = 461.5",
+    " - Gold Value = 878.17",
+    "Juxtaposition Gold Value at maximum Dark stacks",
+    "- 30% armor penetration = 1250",
+    "- 30% magic penetration = 1384.5",
+    " - Gold Value = 2634.5",
+    "Juxtaposition Gold Value at maximum Light and Dark stacks",
+    "- 18 - 24 armor = 360 - 480",
+    "- 18 - 24 magic resistance = 360 - 480",
+    "- 30% armor penetration = 1250",
+    "- 30% magic penetration = 1384.5",
+    " - Gold Value = 3354.5 - 3594.5",
+    " - Total Gold Value = 5929.5 - 6169.5",
+    "Gold efficiency",
+    "- Terminus' base stats are 85.83% [-425g] gold efficient.",
+    "- Terminus' gold efficiency increases by 8% [+240g] - 10.67% [+320g] per Light stack, up to 24% [+720g] - 32% [+960g] at maximum stacks.",
+    "- Terminus' gold efficiency increases by 29.27% [+878.17g] per Dark stack, up to 87.82% [+2634.5g] at maximum stacks.",
+    "- Terminus becomes 197.65% [+2929.5g] - 205.65% [+3169.5g] gold efficient at maximum stacks of both Light and Dark."
+   ],
+   "handwritten_goldvalue_wikitext": "{{gold value|Shadow Gold Value|nolink=}}\n* 30 [[on-hit damage]] = {{g|{{#expr:{{#var:ohdmg}}*30 round2}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:total|{{#expr:{{#var:total}}+{{#var:ohdmg}}*30 round2}}}}}}\n\n{{gold value|Juxtaposition Gold Value per Light stack|nolink=}}\n* 6 - 8 [[armor]] = {{g|{{#vardefineecho:juxtapositionar1|{{#expr:{{#var:armor}}*6}}}}}} - {{g|{{#vardefineecho:juxtapositionar18|{{#expr:{{#var:armor}}*8}}}}}}\n* 6 - 8 [[magic resistance]] = {{g|{{#vardefineecho:juxtapositionmr1|{{#expr:{{#var:mr}}*6}}}}}} - {{g|{{#vardefineecho:juxtapositionmr18|{{#expr:{{#var:mr}}*8}}}}}}\n** '''Gold Value''' = {{g|{{#vardefineecho:juxtapositionlight1|{{#expr:{{#var:juxtapositionar1}}+{{#var:juxtapositionmr1}}}}}}}} - {{g|{{#vardefineecho:juxtapositionlight18|{{#expr:{{#var:juxtapositionar18}}+{{#var:juxtapositionmr18}}}}}}}}\n\n{{gold value|Juxtaposition Gold Value at maximum Light stacks|nolink=}}\n* 18 - 24 [[armor]] = {{g|{{#vardefineecho:juxtapositionmaxar1|{{#expr:{{#var:armor}}*18}}}}}} - {{g|{{#vardefineecho:juxtapositionmaxar18|{{#expr:{{#var:armor}}*24}}}}}}\n* 18 - 24 [[magic resistance]] = {{g|{{#vardefineecho:juxtapositionmaxmr1|{{#expr:{{#var:mr}}*18}}}}}} - {{g|{{#vardefineecho:juxtapositionmaxmr18|{{#expr:{{#var:mr}}*24}}}}}}\n** '''Gold Value''' = {{g|{{#vardefineecho:juxtapositionlightmax1|{{#expr:{{#var:juxtapositionmaxar1}}+{{#var:juxtapositionmaxmr1}}}}}}}} - {{g|{{#vardefineecho:juxtapositionlightmax18|{{#expr:{{#var:juxtapositionmaxar18}}+{{#var:juxtapositionmaxmr18}}}}}}}}\n\n{{gold value|Juxtaposition Gold Value per Dark stack|nolink=}}\n* 10% [[armor penetration]] = {{g|{{#vardefineecho:juxtapositionarpen|{{#expr:{{#var:armpen}}*10 round2}}}}}}\n* 10% [[magic penetration]] = {{g|{{#vardefineecho:juxtapositionmpen|{{#expr:{{#var:mpen}}*10 round2}}}}}}\n** '''Gold Value''' = {{g|{{#vardefineecho:juxtapositiondark|{{#expr:{{#var:juxtapositionarpen}}+{{#var:juxtapositionmpen}}}}}}}}\n\n{{gold value|Juxtaposition Gold Value at maximum Dark stacks|nolink=}}\n* 30% [[armor penetration]] = {{g|{{#vardefineecho:juxtapositionmaxarpen|{{#expr:{{#var:armpen}}*30 round2}}}}}}\n* 30% [[magic penetration]] = {{g|{{#vardefineecho:juxtapositionmaxmpen|{{#expr:{{#var:mpen}}*30 round2}}}}}}\n** '''Gold Value''' = {{g|{{#vardefineecho:juxtapositiondarkmax|{{#expr:{{#var:juxtapositionmaxarpen}}+{{#var:juxtapositionmaxmpen}}}}}}}}\n\n{{gold value|Juxtaposition Gold Value at maximum Light and Dark stacks|nolink=}}\n* 18 - 24 [[armor]] = {{g|{{#vardefineecho:juxtapositionmaxar1|{{#expr:{{#var:armor}}*18}}}}}} - {{g|{{#vardefineecho:juxtapositionmaxar18|{{#expr:{{#var:armor}}*24}}}}}}\n* 18 - 24 [[magic resistance]] = {{g|{{#vardefineecho:juxtapositionmaxmr1|{{#expr:{{#var:mr}}*18}}}}}} - {{g|{{#vardefineecho:juxtapositionmaxmr18|{{#expr:{{#var:mr}}*24}}}}}}\n* 30% [[armor penetration]] = {{g|{{#vardefineecho:juxtapositionmaxarpen|{{#expr:{{#var:armpen}}*30 round2}}}}}}\n* 30% [[magic penetration]] = {{g|{{#vardefineecho:juxtapositionmaxmpen|{{#expr:{{#var:mpen}}*30 round2}}}}}}\n** '''Gold Value''' = {{g|{{#vardefineecho:juxtapositionmax1|{{#expr:{{#var:juxtapositionlightmax1}}+{{#var:juxtapositiondarkmax}}}}}}}} - {{g|{{#vardefineecho:juxtapositionmax18|{{#expr:{{#var:juxtapositionlightmax18}}+{{#var:juxtapositiondarkmax}}}}}}}}\n*** '''Total Gold Value''' = {{g|{{#vardefineecho:juxtapositiontotalmax1|{{#expr:{{#var:total}}+{{#var:juxtapositionmax1}}}}}}}} - {{g|{{#vardefineecho:juxtapositiontotalmax18|{{#expr:{{#var:total}}+{{#var:juxtapositionmax18}}}}}}}}",
+   "handwritten_goldefficiency_wikitext": "* {{iis|Terminus}} gold efficiency increases by {{gec|Terminus|+{{#var:juxtapositionlight1}}}} - {{gec|Terminus|+{{#var:juxtapositionlight18}}}} per ''Light'' stack, up to {{gec|Terminus|+{{#var:juxtapositionlightmax1}}}} - {{gec|Terminus|+{{#var:juxtapositionlightmax18}}}} at maximum stacks.\n* {{iis|Terminus}} gold efficiency increases by {{gec|Terminus|+{{#var:juxtapositiondark}}}} per ''Dark'' stack, up to {{gec|Terminus|+{{#var:juxtapositiondarkmax}}}} at maximum stacks.\n* {{ii|Terminus}} becomes {{gec|Terminus|{{#var:juxtapositiontotalmax1}}}} - {{gec|Terminus|{{#var:juxtapositiontotalmax18}}}} gold efficient at maximum stacks of both ''Light'' and ''Dark''."
+  },
+  {
+   "item": "Nashor's Tooth",
+   "classes": [
+    "AP",
+    "on-hit",
+    "attack speed"
+   ],
+   "page_url": "https://wiki.leagueoflegends.com/en-us/Nashor's_Tooth",
+   "page_parser_cache_time_utc": "20261129085204",
+   "main_table": {
+    "cost": 2900,
+    "stat_gold_value": 3600.0,
+    "efficiency_pct": 124.14,
+    "gold_delta_vs_cost": 700.0
+   },
+   "implied_min_passive_value_gold": null,
+   "patterns": [
+    "P1_base_stats_line",
+    "P6_on_hit_damage_as_a_stat",
+    "P5_stat_conversion_passives"
+   ],
+   "key_numbers": "Icathian Bite 15 + 15% AP: 27 on-hit from own AP = 585g folded into total (page 144.31% vs table 124.14%); +325g per 100 AP.",
+   "rendered_cost_analysis": [
+    "Gold Value",
+    "- 80 ability power = 1600",
+    "- 15 ability haste = 750",
+    "- 50% attack speed = 1250",
+    "- Total Gold Value = 3600",
+    "Icathian Bite Gold Value (from base stats)",
+    "- 15 + 12 = 27 on-hit magic damage = 585",
+    " - Total Gold Value = 4185",
+    "Icathian Bite Gold Value per 100 AP",
+    "- 15 on-hit magic damage = 325",
+    "Gold efficiency",
+    "- Nashor's Tooth's base stats are 144.31% [+1285g] gold efficient.",
+    "- Nashor's Tooth's gold efficiency due to Icathian Bite is increased by 11.21% [+325g] for every 100 ability power from other sources."
+   ],
+   "handwritten_goldvalue_wikitext": "{{gold value|Icathian Bite Gold Value (from base stats)|nolink=}}\n* 15 + {{tt|{{#expr:{{cid|Nashor's Tooth|ap}}*{{#vardefineecho:nashorratio|0.15}}}}|From its own AP}}{{equals}}{{ap|15+{{cid|Nashor's Tooth|ap}}*{{#var:nashorratio}}}} [[on-hit]] [[magic damage]] = {{g|{{#expr:{{#var:ohdmg}}*(15+{{cid|Nashor's Tooth|ap}}*{{#var:nashorratio}}) round 2}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:total|{{#expr:{{#var:total}}+{{#var:ohdmg}}*(15+{{cid|Nashor's Tooth|ap}}*{{#var:nashorratio}}) round 2}}}}}}\n{{gold value|Icathian Bite Gold Value per 100 AP|nolink=}}\n* {{ap|100*{{#var:nashorratio}}}} [[on-hit]] [[magic damage]] = {{g|{{#vardefineecho:per100ap|{{#expr:{{#var:ohdmg}}*({{#var:nashorratio}}*100) round 2}}}}}}",
+   "handwritten_goldefficiency_wikitext": "* {{iis|Nashor's Tooth}} gold efficiency due to {{sbc|Icathian Bite}} is increased by {{gec|Nashor's Tooth|+{{#var:per100ap}}}} for every {{as|100 ability power}} from other sources."
+  },
+  {
+   "item": "Rabadon's Deathcap",
+   "classes": [
+    "AP"
+   ],
+   "page_url": "https://wiki.leagueoflegends.com/en-us/Rabadon's_Deathcap",
+   "page_parser_cache_time_utc": "20261129085318",
+   "main_table": {
+    "cost": 3500,
+    "stat_gold_value": 2600.0,
+    "efficiency_pct": 74.29,
+    "gold_delta_vs_cost": -900.0
+   },
+   "implied_min_passive_value_gold": 900.0,
+   "patterns": [
+    "P1_base_stats_line",
+    "P5_stat_conversion_passives"
+   ],
+   "key_numbers": "30% AP: 39 AP from own 130 = 780g folded in (page 96.57% vs table 74.29%); +600g per 100 AP from elsewhere.",
+   "rendered_cost_analysis": [
+    "Gold Value",
+    "- 130 ability power = 2600",
+    "- Total Gold Value = 2600",
+    "- 39 ability power (from passive) = 780",
+    " - Total Gold Value = 3380",
+    "Passive Gold Value",
+    "- 30 ability power (for every 100 ability power) = 600",
+    "Gold efficiency",
+    "- Rabadon's Deathcap's base stats are 96.57% [-120g] gold efficient.",
+    "- Rabadon's Deathcap gold efficiency due to Magical Opus is further increased by 17.14% [+600g] for every 100 ability power obtained from other sources."
+   ],
+   "handwritten_goldvalue_wikitext": "* {{ap|{{cid|Rabadon's Deathcap|ap}}*{{#vardefineecho:rabadonratio|0.3}}}} [[ability power]] (from passive) = {{g|{{#expr:{{#var:ap}}*{{cid|Rabadon's Deathcap|ap}}*{{#var:rabadonratio}}}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:total|{{#expr:{{#var:total}}+{{#var:ap}}*{{cid|Rabadon's Deathcap|ap}}*{{#var:rabadonratio}}}}}}}}\n{{gold value|Passive Gold Value|nolink=}}\n* {{ap|{{#var:rabadonratio}}*100}} [[ability power]] (for every 100 ability power) = {{g|{{#expr:{{#var:ap}}*{{#var:rabadonratio}}*100}}}}",
+   "handwritten_goldefficiency_wikitext": "* {{ii|Rabadon's Deathcap}} gold efficiency due to {{sbc|Magical Opus}} is further increased by {{gec|Rabadon's Deathcap|+{{#expr:{{#var:ap}}*{{#var:rabadonratio}}*100}}}} for every 100 ability power obtained from other sources."
+  },
+  {
+   "item": "Liandry's Torment",
+   "classes": [
+    "AP",
+    "burn"
+   ],
+   "page_url": "https://wiki.leagueoflegends.com/en-us/Liandry's_Torment",
+   "page_parser_cache_time_utc": "20261129085532",
+   "main_table": {
+    "cost": 3000,
+    "stat_gold_value": 2000.0,
+    "efficiency_pct": 66.67,
+    "gold_delta_vs_cost": -1000.0
+   },
+   "implied_min_passive_value_gold": 1000.0,
+   "patterns": [
+    "P1_base_stats_line",
+    "P12_not_valued"
+   ],
+   "key_numbers": "60 AP + 300 HP = 2000g on 3000g: 66.67%, -1000g. Burn and damage amplification carry the entire deficit, unvalued.",
+   "rendered_cost_analysis": [
+    "Gold Value",
+    "- 60 ability power = 1200",
+    "- 300 health = 800",
+    "- Total Gold Value = 2000",
+    "Gold efficiency",
+    "- Liandry's Torment's base stats are 66.67% [-1000g] gold efficient."
+   ],
+   "handwritten_goldvalue_wikitext": null,
+   "handwritten_goldefficiency_wikitext": null
+  },
+  {
+   "item": "Rod of Ages",
+   "classes": [
+    "AP",
+    "stacking",
+    "mana"
+   ],
+   "page_url": "https://wiki.leagueoflegends.com/en-us/Rod_of_Ages",
+   "page_parser_cache_time_utc": "20261129085204",
+   "main_table": {
+    "cost": 2600,
+    "stat_gold_value": 2333.33,
+    "efficiency_pct": 89.74,
+    "gold_delta_vs_cost": -266.67
+   },
+   "implied_min_passive_value_gold": 266.67,
+   "patterns": [
+    "P1_base_stats_line",
+    "P4_stacking_per_stack_and_full"
+   ],
+   "key_numbers": "+116.67g per stack (3 AP, 10 HP, 30 mana); 89.74% -> 134.62% at 10 stacks. Rendering shows float noise (3499.9967).",
+   "rendered_cost_analysis": [
+    "Gold Value",
+    "- 45 ability power = 900",
+    "- 350 health = 933.33",
+    "- 500 mana = 500",
+    "- Total Gold Value = 2333.33",
+    "Passive Gold Value (per Stack)",
+    "- 3 ability power = 60",
+    "- 10 health = 26.66667",
+    "- 30 mana = 30",
+    " - Gold Value per stack = 116.66667",
+    "Passive Gold Value (Fully Stacked)",
+    "- 30 ability power = 600",
+    "- 100 health = 266.6667",
+    "- 300 mana = 300",
+    " - Gold Value from 10 Stacks = 1166.6667",
+    " - Total Gold Value = 3499.9967",
+    "Gold efficiency",
+    "- Rod of Ages' base stats are 89.74% [-266.67g] gold efficient.",
+    "- Rod of Ages' gold efficiency due to its passive increases by 4.49% [+116.66667g] per stack.",
+    "- At maximum stacks of its passive, Rod of Ages is 134.62% [+900g] gold efficient."
+   ],
+   "handwritten_goldvalue_wikitext": "{{gold value|Passive Gold Value (per Stack)|nolink=}}\n* 3 [[ability power]] = {{g|{{#vardefineecho:perstackAp|{{#expr:{{#var:ap}}*3}}}}}}\n* 10 [[health]] = {{g|{{#vardefineecho:perstackHealth|{{#expr:{{#var:hp}}*10}}}}}}\n* 30 [[mana]] = {{g|{{#vardefineecho:perstackMana|{{#expr:{{#var:mana}}*30}}}}}}\n** Gold Value per stack = {{g|{{#vardefineecho:perstack|{{#expr:{{#var:perstackAp}}+{{#var:perstackHealth}}+{{#var:perstackMana}}}}}}}}\n{{gold value|Passive Gold Value (Fully Stacked)|nolink=}}\n* 30 [[ability power]] = {{g|{{#expr:{{#var:perstackAp}}*10}}}}\n* 100 [[health]] = {{g|{{#expr:{{#var:perstackHealth}}*10}}}}\n* 300 [[mana]] = {{g|{{#expr:{{#var:perstackMana}}*10}}}}\n** '''Gold Value from 10 Stacks ''' = {{g|{{#expr:{{#var:perstack}}*10}}}}\n** '''Total Gold Value ''' = {{g|{{#vardefineecho:fullstacks|{{#expr:{{#var:total}}+{{#var:perstack}}*10}}}}}}",
+   "handwritten_goldefficiency_wikitext": "* {{iis|Rod of Ages}} gold efficiency due to its passive increases by {{gec|Rod of Ages|+{{#var:perstack}}}} per stack.\n* At maximum stacks of its passive, {{ii|Rod of Ages}} is {{gec|Rod of Ages|{{#var:fullstacks}}}} gold efficient."
+  },
+  {
+   "item": "Mejai's Soulstealer",
+   "classes": [
+    "AP",
+    "stacking"
+   ],
+   "page_url": "https://wiki.leagueoflegends.com/en-us/Mejai's_Soulstealer",
+   "page_parser_cache_time_utc": "20261129085203",
+   "main_table": {
+    "cost": 1500,
+    "stat_gold_value": 666.67,
+    "efficiency_pct": 44.44,
+    "gold_delta_vs_cost": -833.33
+   },
+   "implied_min_passive_value_gold": 833.33,
+   "patterns": [
+    "P1_base_stats_line",
+    "P4_stacking_per_stack_and_full",
+    "P8_break_even_statements"
+   ],
+   "key_numbers": "44.44% at 0 stacks; +100g/stack; 100% at 9 stacks; 154.51% at 10 (adds 10% MS = 651.05g); 254.51% at 25.",
+   "rendered_cost_analysis": [
+    "Gold Value",
+    "- 20 ability power = 400",
+    "- 100 health = 266.67",
+    "- Total Gold Value = 666.67",
+    "Glory Gold Value (per Stack)",
+    "- 5 ability power = 100",
+    "Glory Gold Value (10 Stacks)",
+    "- 50 ability power = 1000",
+    "- 10% movement speed = 651.05",
+    " - Stacks Gold Value = 1651.05",
+    " - Total Gold Value = 2317.72",
+    "Glory Gold Value (Fully Stacked)",
+    "- 125 ability power = 2500",
+    "- 10% movement speed = 651.05",
+    " - Stacks Gold Value = 3151.05",
+    " - Total Gold Value = 3817.72",
+    "Gold efficiency",
+    "- Mejai's Soulstealer's base stats are 44.44% [-833.33g] gold efficient.",
+    "- Mejai's Soulstealer's gold efficiency increases by 6.67% [+100g] per stack.",
+    "- Mejai's Soulstealer becomes 100% gold efficient at 9 stacks.",
+    "- At 10 stacks, Mejai's Soulstealer is 154.51% [+817.72g] gold efficient.",
+    "- At maximum stacks, Mejai's Soulstealer is 254.51% [+2317.72g] gold efficient."
+   ],
+   "handwritten_goldvalue_wikitext": "{{gold value|Glory Gold Value (per Stack)|nolink=}}\n* 5 [[ability power]] = {{g|{{#vardefineecho:perstack|{{#expr:{{#var:ap}}*5}}}}}}\n{{gold value|Glory Gold Value (10 Stacks)|nolink=}}\n* 50 [[ability power]] = {{g|{{#expr:{{#var:ap}}*50}}}}\n* 10% [[movement speed]] = {{g|{{#expr:{{#var:ms}}*10}}}}\n** '''Stacks Gold Value ''' = {{g|{{#expr:{{#var:ap}}*50+{{#var:ms}}*10}}}}\n** '''Total Gold Value ''' = {{g|{{#vardefineecho:tenstacks|{{#expr:{{#var:total}}+{{#var:ap}}*50+{{#var:ms}}*10}}}}}}\n{{gold value|Glory Gold Value (Fully Stacked)|nolink=}}\n* 125 [[ability power]] = {{g|{{#expr:{{#var:ap}}*125}}}}\n* 10% [[movement speed]] = {{g|{{#expr:{{#var:ms}}*10}}}}\n** '''Stacks Gold Value ''' = {{g|{{#expr:{{#var:ap}}*125+{{#var:ms}}*10}}}}\n** '''Total Gold Value ''' = {{g|{{#vardefineecho:fullstacks|{{#expr:{{#var:total}}+{{#var:ap}}*125+{{#var:ms}}*10}}}}}}",
+   "handwritten_goldefficiency_wikitext": "* {{iis|Mejai's Soulstealer}} gold efficiency increases by {{gec|Mejai's Soulstealer|+{{#var:perstack}}}} per stack.\n* {{ii|Mejai's Soulstealer}} becomes 100% gold efficient at {{#expr:ceil(({{#invoke:ItemData|get|Mejai's Soulstealer|buy}}-{{#var:total}})/{{#var:perstack}})}} stacks.\n* At 10 stacks, {{ii|Mejai's Soulstealer}} is {{gec|Mejai's Soulstealer|{{#var:tenstacks}}}} gold efficient.\n* At maximum stacks, {{ii|Mejai's Soulstealer}} is {{gec|Mejai's Soulstealer|{{#var:fullstacks}}}} gold efficient."
+  },
+  {
+   "item": "Force of Nature",
+   "classes": [
+    "tank",
+    "MR"
+   ],
+   "page_url": "https://wiki.leagueoflegends.com/en-us/Force_of_Nature",
+   "page_parser_cache_time_utc": "20261129085215",
+   "main_table": {
+    "cost": 2800,
+    "stat_gold_value": 2427.09,
+    "efficiency_pct": 86.68,
+    "gold_delta_vs_cost": -372.91
+   },
+   "implied_min_passive_value_gold": 372.91,
+   "patterns": [
+    "P1_base_stats_line",
+    "P3_conditional_stats_at_full_value"
+   ],
+   "key_numbers": "Base 2427.09g (86.68%); Steadfast 6% MS + 70 MR = 1790.63g -> 150.63% fully stacked.",
+   "rendered_cost_analysis": [
+    "Gold Value",
+    "- 400 health = 1066.67",
+    "- 55 magic resistance = 1100",
+    "- 4% movement speed = 260.42",
+    "- Total Gold Value = 2427.09",
+    "Steadfast Gold Value",
+    "- 6% movement speed = 390.63",
+    "- 70 magic resistance = 1400",
+    " - Total Gold Value = 4217.72",
+    "Gold efficiency",
+    "- Force of Nature's base stats are 86.68% [-372.91g] gold efficient.",
+    "- While Steadfast is fully stacked, Force of Nature's gold efficiency is increased to 150.63% [+1417.72g]."
+   ],
+   "handwritten_goldvalue_wikitext": "{{gold value|Steadfast Gold Value|nolink=}} \n* 6% [[movement speed]] = {{g|{{#expr:{{#var:ms}}*6}}}}\n* 70 [[magic resistance]] = {{g|{{#expr:{{#var:mr}}*70}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:steadfast|{{#expr:{{#var:total}}+{{#var:ms}}*6+{{#var:mr}}*70}}}}}}",
+   "handwritten_goldefficiency_wikitext": "* While Steadfast is fully stacked, {{iis|Force of Nature}} gold efficiency is increased to {{gec|Force of Nature|{{#var:steadfast}}}}."
+  },
+  {
+   "item": "Jak'Sho, The Protean",
+   "classes": [
+    "tank"
+   ],
+   "page_url": "https://wiki.leagueoflegends.com/en-us/Jak'Sho,_The_Protean",
+   "page_parser_cache_time_utc": "20261129091827",
+   "main_table": {
+    "cost": 3200,
+    "stat_gold_value": 2733.33,
+    "efficiency_pct": 85.42,
+    "gold_delta_vs_cost": -466.67
+   },
+   "implied_min_passive_value_gold": 466.67,
+   "patterns": [
+    "P1_base_stats_line",
+    "P3_conditional_stats_at_full_value",
+    "P5_stat_conversion_passives"
+   ],
+   "key_numbers": "Voidborn Resilience +30% bonus resists: 13.5 armor + 13.5 MR = 540g -> 102.29%; +0.19% per additional point of bonus armor/MR elsewhere.",
+   "rendered_cost_analysis": [
+    "Gold Value",
+    "- 350 health = 933.33",
+    "- 45 armor = 900",
+    "- 45 magic resistance = 900",
+    "- Total Gold Value = 2733.33",
+    "Voidborn Resilience Gold Value",
+    "- 13.5 armor = 270",
+    "- 13.5 magic resistance = 270",
+    " - Total Gold Value = 3273.33",
+    "Gold efficiency",
+    "- Jak'Sho, The Protean's base stats are 85.42% [-466.67g] gold efficient.",
+    "- While Voidborn Resilience is active, Jak'Sho, The Protean's gold efficiency is increased to 102.29% [+73.33g] by its own bonus armor and bonus magic resistance and further increased by an additional 0.19% for every 1 bonus armor and additional 0.19% for every 1 bonus magic resistance obtained from other sources."
+   ],
+   "handwritten_goldvalue_wikitext": "{{gold value|Voidborn Resilience Gold Value|nolink=}} \n* 13.5 [[armor]] = {{g|{{#expr:{{#var:armor}}*13.5}}}}\n* 13.5 [[magic resistance]] = {{g|{{#expr:{{#var:mr}}*13.5}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:voidborn|{{#expr:{{#var:total}}+{{#var:armor}}*13.5+{{#var:mr}}*13.5}}}}}}",
+   "handwritten_goldefficiency_wikitext": "* While '''Voidborn Resilience''' is active, {{iis|Jak'Sho, The Protean}} gold efficiency is increased to {{gec|Jak'Sho, The Protean|{{#var:voidborn}}}} by its own {{as|bonus armor}} and {{as|bonus magic resistance}} and further increased by an additional {{gec|Jak'Sho, The Protean|+{{#var:armor}}*0.3}} for every 1 {{as|bonus armor}} and additional {{gec|Jak'Sho, The Protean|+{{#var:mr}}*0.3}} for every 1 {{as|bonus magic resistance}} obtained from other sources."
+  },
+  {
+   "item": "Warmog's Armor",
+   "classes": [
+    "tank",
+    "health"
+   ],
+   "page_url": "https://wiki.leagueoflegends.com/en-us/Warmog's_Armor",
+   "page_parser_cache_time_utc": "20261129085214",
+   "main_table": {
+    "cost": 3100,
+    "stat_gold_value": 2966.67,
+    "efficiency_pct": 95.7,
+    "gold_delta_vs_cost": -133.33
+   },
+   "implied_min_passive_value_gold": 133.33,
+   "patterns": [
+    "P1_base_stats_line",
+    "P5_stat_conversion_passives",
+    "P11_regen_and_gold_generation"
+   ],
+   "key_numbers": "Vitality +12% bonus HP: 120 HP = 320g folded in (page 106.02%). Warmog's Heart: 300 HP5 x 36g = 10800g -> 'at least 454.41%'. Shows how linear flat-regen pricing explodes.",
+   "rendered_cost_analysis": [
+    "Gold Value",
+    "- 1000 health = 2666.67",
+    "- 100% base health regeneration = 300",
+    "- Total Gold Value = 2966.67",
+    "Warmog's Vitality Gold Value (from base stats)",
+    "- 120 health = 320",
+    " - Total Gold Value = 3286.67",
+    "Warmog's Vitality Gold Value per 100 bonus health from other items",
+    "- 12 health = 32",
+    "Warmog's Heart Gold Value at 2000 bonus health",
+    "- 300 health regeneration = 10800",
+    " - Total Gold Value = 14086.67",
+    "Warmog's Heart Gold Value per 100 bonus health",
+    "- 15 health regeneration = 540",
+    "Gold efficiency",
+    "- Warmog's Armor's base stats are 106.02% [+186.67g] gold efficient.",
+    "- Warmog's Armor's gold efficiency due to Warmog's Vitality is increased by 1.03% [+32g] for every 100 bonus health from other items.",
+    "- While Warmog's Heart is active, Warmog's Armor's gold efficiency is increased to at least 454.41% [+10986.67g].",
+    " - This is further increased by 17.42% [+540g] for every 100 bonus health obtained from other sources."
+   ],
+   "handwritten_goldvalue_wikitext": "{{gold value|Warmog's Vitality Gold Value (from base stats)|nolink=}}\n* {{fd|{{#expr:{{cid|Warmog's Armor|hp}}*{{#vardefineecho:hptohp|0.12}}}}}} [[health]] = {{g|{{#expr:{{cid|Warmog's Armor|hp}}*{{#var:hptohp}}*{{#var:hp}} round 2}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:total|{{#expr:{{#var:total}}+{{cid|Warmog's Armor|hp}}*{{#var:hptohp}}*{{#var:hp}} round 2}}}}}}\n{{gold value|Warmog's Vitality Gold Value per 100 bonus health from other items|nolink=}}\n* {{#expr:{{#var:hptohp}}*100}} [[health]] = {{g|{{#vardefineecho:perhp|{{#expr:{{#var:hp}}*{{#var:hptohp}}*100 round 2}}}}}}\n{{gold value|Warmog's Heart Gold Value at {{#vardefineecho:heartthreshold|2000}} bonus health|nolink=}}\n* {{#expr:{{#var:heartthreshold}}*{{#vardefineecho:hptohp5|0.15}}}} [[health regeneration]] = {{g|{{#expr:{{#var:hp5flat}}*({{#var:heartthreshold}}*{{#var:hptohp5}})}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:heart2000|{{#expr:{{#var:total}}+{{#var:hp5flat}}*({{#var:heartthreshold}}*{{#var:hptohp5}})}}}}}}\n{{gold value|Warmog's Heart Gold Value per 100 bonus health|nolink=}}\n* {{#expr:100*{{#var:hptohp5}}}} [[health regeneration]] = {{g|{{#vardefineecho:heartper100|{{#expr:{{#var:hp5flat}}*(100*{{#var:hptohp5}})}}}}}}",
+   "handwritten_goldefficiency_wikitext": "* {{iis|Warmog's Armor}} gold efficiency due to {{sbc|Warmog's Vitality}} is increased by {{gec|Warmog's Armor|+{{#var:perhp}}}} for every {{as|100 '''bonus''' health}} from other items.\n* While {{sbc|Warmog's Heart}} is active, {{iis|Warmog's Armor}} gold efficiency is increased to at least {{gec|Warmog's Armor|{{#var:heart2000}}}}.\n** This is further increased by {{gec|Warmog's Armor|+{{#var:heartper100}}}} for every {{as|100 '''bonus''' health}} obtained from other sources."
+  },
+  {
+   "item": "Dead Man's Plate",
+   "classes": [
+    "tank",
+    "armor",
+    "movement"
+   ],
+   "page_url": "https://wiki.leagueoflegends.com/en-us/Dead_Man's_Plate",
+   "page_parser_cache_time_utc": "20261203022131",
+   "main_table": {
+    "cost": 2900,
+    "stat_gold_value": 2293.75,
+    "efficiency_pct": 79.09,
+    "gold_delta_vs_cost": -606.25
+   },
+   "implied_min_passive_value_gold": 606.25,
+   "patterns": [
+    "P1_base_stats_line",
+    "P3_conditional_stats_at_full_value",
+    "P12_not_valued"
+   ],
+   "key_numbers": "Base 2293.75g (79.09%, -606.25g); 20 flat MS at max Momentum = 240g -> 87.37%. Empowered-attack damage unvalued.",
+   "rendered_cost_analysis": [
+    "Gold Value",
+    "- 350 health = 933.33",
+    "- 55 armor = 1100",
+    "- 4% movement speed = 260.42",
+    "- Total Gold Value = 2293.75",
+    "Gold Value of maximum Momentum passive",
+    "- 20 flat movement speed = 240",
+    " - Total Gold Value = 2533.75",
+    "Gold efficiency",
+    "- Dead Man's Plate's base stats are 79.09% [-606.25g] gold efficient.",
+    "- Dead Man's Plate becomes 87.37% [-366.25g] gold efficient at maximum Momentum stacks."
+   ],
+   "handwritten_goldvalue_wikitext": "<!--\n-->{{#vardefine:lowestBaseADChamp|{{Highest lowest stats|ad|lvl=1|size=1|sortby=bottom|get=champ}}}}<!--\n-->{{#vardefine:lowestBaseAD|{{Highest lowest stats|ad|lvl=1|size=1|sortby=bottom|get=stat}}}}<!--\n-->{{#vardefine:highestBaseADChamp|{{Highest lowest stats|ad|lvl=18|size=1|sortby=top|get=champ}}}}<!--\n-->{{#vardefine:highestBaseAD|{{Highest lowest stats|ad|lvl=18|size=1|sortby=top|get=stat}}}}<!--\n-->{{gold value|Gold Value of maximum Momentum passive|nolink=}} \n* 20 flat [[movement speed]] = {{g|{{#expr:{{#var:msflat}}*20}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:passval|{{#expr:{{#var:total}}+{{#var:msflat}}*20 round 2}}}}}}",
+   "handwritten_goldefficiency_wikitext": "* {{ii|Dead Man's Plate}} becomes {{gec|Dead Man's Plate|{{#var:passval}}}} gold efficient at maximum ''Momentum'' stacks."
+  },
+  {
+   "item": "Heartsteel",
+   "classes": [
+    "tank",
+    "health",
+    "stacking"
+   ],
+   "page_url": "https://wiki.leagueoflegends.com/en-us/Heartsteel",
+   "page_parser_cache_time_utc": "20261203023208",
+   "main_table": {
+    "cost": 3000,
+    "stat_gold_value": 2700.0,
+    "efficiency_pct": 90.0,
+    "gold_delta_vs_cost": -300.0
+   },
+   "implied_min_passive_value_gold": 300.0,
+   "patterns": [
+    "P1_base_stats_line",
+    "P4_stacking_per_stack_and_full"
+   ],
+   "key_numbers": "90% base; +266.67g (8.89%) per 100 HP gained from Colossal Consumption; uncapped.",
+   "rendered_cost_analysis": [
+    "Gold Value",
+    "- 900 health = 2400",
+    "- 100% base health regeneration = 300",
+    "- Total Gold Value = 2700",
+    "Gold efficiency",
+    "- Heartsteel's base stats are 90% [-300g] gold efficient.",
+    "- Heartsteel gold efficiency is further increased by 8.89% [+266.6667g] for every 100 health gained from Colossal Consumption."
+   ],
+   "handwritten_goldvalue_wikitext": null,
+   "handwritten_goldefficiency_wikitext": "* {{ii|Heartsteel}} gold efficiency is further increased by {{gec|Heartsteel|+{{#expr:{{#var:hp}}*100}}}} for every 100 health gained from {{sbc|Colossal Consumption}}."
+  },
+  {
+   "item": "Sunfire Aegis",
+   "classes": [
+    "tank",
+    "armor"
+   ],
+   "page_url": "https://wiki.leagueoflegends.com/en-us/Sunfire_Aegis",
+   "page_parser_cache_time_utc": "20261129090509",
+   "main_table": {
+    "cost": 2800,
+    "stat_gold_value": 2433.33,
+    "efficiency_pct": 86.9,
+    "gold_delta_vs_cost": -366.67
+   },
+   "implied_min_passive_value_gold": 366.67,
+   "patterns": [
+    "P1_base_stats_line",
+    "P12_not_valued"
+   ],
+   "key_numbers": "2433.33g on 2800g: 86.9%, -366.67g; Immolate unvalued.",
+   "rendered_cost_analysis": [
+    "Gold Value",
+    "- 10 ability haste = 500",
+    "- 350 health = 933.33",
+    "- 50 armor = 1000",
+    "- Total Gold Value = 2433.33",
+    "Gold efficiency",
+    "- Sunfire Aegis' base stats are 86.9% [-366.67g] gold efficient."
+   ],
+   "handwritten_goldvalue_wikitext": null,
+   "handwritten_goldefficiency_wikitext": null
+  },
+  {
+   "item": "Thornmail",
+   "classes": [
+    "tank",
+    "armor"
+   ],
+   "page_url": "https://wiki.leagueoflegends.com/en-us/Thornmail",
+   "page_parser_cache_time_utc": "20261203022530",
+   "main_table": {
+    "cost": 2450,
+    "stat_gold_value": 1900.0,
+    "efficiency_pct": 77.55,
+    "gold_delta_vs_cost": -550.0
+   },
+   "implied_min_passive_value_gold": 550.0,
+   "patterns": [
+    "P1_base_stats_line",
+    "P12_not_valued"
+   ],
+   "key_numbers": "1900g on 2450g: 77.55%, -550g; reflect + Grievous Wounds unvalued.",
+   "rendered_cost_analysis": [
+    "Gold Value",
+    "- 150 health = 400",
+    "- 75 armor = 1500",
+    "- Total Gold Value = 1900",
+    "Gold efficiency",
+    "- Thornmail's base stats are 77.55% [-550g] gold efficient."
+   ],
+   "handwritten_goldvalue_wikitext": null,
+   "handwritten_goldefficiency_wikitext": null
+  },
+  {
+   "item": "Spirit Visage",
+   "classes": [
+    "tank",
+    "MR",
+    "healing"
+   ],
+   "page_url": "https://wiki.leagueoflegends.com/en-us/Spirit_Visage",
+   "page_parser_cache_time_utc": "20261203201345",
+   "main_table": {
+    "cost": 2700,
+    "stat_gold_value": 2866.67,
+    "efficiency_pct": 106.17,
+    "gold_delta_vs_cost": 166.67
+   },
+   "implied_min_passive_value_gold": null,
+   "patterns": [
+    "P1_base_stats_line",
+    "P5_stat_conversion_passives"
+   ],
+   "key_numbers": "Passive (+25% healing/shielding received) is valued only via regen: '25% base HP regen (from base regen of user) + 25% (from passive)' = 50% x 3g = 150g, folded in (page 111.73% vs table 106.17%).",
+   "rendered_cost_analysis": [
+    "Gold Value",
+    "- 10 ability haste = 500",
+    "- 400 health = 1066.67",
+    "- 100% base health regeneration = 300",
+    "- 50 magic resistance = 1000",
+    "- Total Gold Value = 2866.67",
+    "Passive Gold Value",
+    "- 25% base health regeneration (from base regen of user) + 25% (from passive) = 150",
+    " - Total Gold Value = 3016.67",
+    "Gold efficiency",
+    "- Spirit Visage's base stats are 111.73% [+316.67g] gold efficient."
+   ],
+   "handwritten_goldvalue_wikitext": "{{gold value|Passive Gold Value|nolink=}}\n* 25% [[base health regeneration]] (from base regen of user) + 25% (from [[passive]]) = {{g|{{#expr:{{#var:hp5}}*50}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:total|{{#expr:{{#var:total}}+{{#var:hp5}}*50}}}}}}",
+   "handwritten_goldefficiency_wikitext": null
+  },
+  {
+   "item": "Ardent Censer",
+   "classes": [
+    "support",
+    "enchanter"
+   ],
+   "page_url": "https://wiki.leagueoflegends.com/en-us/Ardent_Censer",
+   "page_parser_cache_time_utc": "20261129085613",
+   "main_table": {
+    "cost": 2200,
+    "stat_gold_value": 2160.42,
+    "efficiency_pct": 98.2,
+    "gold_delta_vs_cost": -39.58
+   },
+   "implied_min_passive_value_gold": 39.58,
+   "patterns": [
+    "P1_base_stats_line",
+    "P7_ally_buff_multiplied_by_targets",
+    "P6_on_hit_damage_as_a_stat",
+    "P3_conditional_stats_at_full_value"
+   ],
+   "key_numbers": "Sanctify 25% AS + 20 on-hit = 1058.33g per buffed champion; 98.2% -> 146.31% (caster) -> 194.41%-338.73% (2-5 champions).",
+   "rendered_cost_analysis": [
+    "Gold Value",
+    "- 45 ability power = 900",
+    "- 125% base mana regeneration = 500",
+    "- 4% movement speed = 260.42",
+    "- 10% heal and shield power = 500",
+    "- Total Gold Value = 2160.42",
+    "Sanctify Buff Value",
+    "- 25% attack speed = 625",
+    "- 20 on-hit magic damage = 433.33",
+    " - Gold Value = 1058.33",
+    " - Total Gold Value (1 ally + caster buffed) = 4277.08",
+    "Gold efficiency",
+    "- Ardent Censer's base stats are 98.2% [-39.58g] gold efficient.",
+    "- While Sanctify is active, Ardent Censer becomes 146.31% [+1018.75g] gold efficient on the caster.",
+    " - Ardent Censer becomes 194.41% [+2077.08g] - 338.73% [+5252.07g] gold efficient if all 2-4 allies (and the caster) are buffed by Sanctify."
+   ],
+   "handwritten_goldvalue_wikitext": "{{gold value|Sanctify Buff Value|nolink=}}\n* 25% [[attack speed]] = {{g|{{#expr:{{#var:as}}*25}}}}\n* 20 [[on-hit]] [[magic damage]] = {{g|{{#expr:{{#var:ohdmg}}*20 round2}}}}\n** '''Gold Value''' = {{g|{{#vardefineecho:sanctify|{{#expr:{{#var:as}}*25+{{#var:ohdmg}}*20 round2}}}}}}\n** '''Total Gold Value (1 ally + caster buffed)''' = {{g|{{#expr:{{#var:total}}+{{#var:sanctify}}*2}}}}",
+   "handwritten_goldefficiency_wikitext": "* While {{sbc|Sanctify}} is active, {{ii|Ardent Censer}} becomes {{gec|Ardent Censer|{{#expr:{{#var:total}}+{{#var:sanctify}}}}}} gold efficient on the caster.\n** {{ii|Ardent Censer}} becomes {{gec|Ardent Censer|{{#expr:{{#var:total}}+{{#var:sanctify}}*2}}}} - {{gec|Ardent Censer|{{#expr:{{#var:total}}+{{#var:sanctify}}*5}}}} gold efficient if all 2-4 allies (and the caster) are buffed by {{sbc|Sanctify}}."
+  },
+  {
+   "item": "Staff of Flowing Water",
+   "classes": [
+    "support",
+    "enchanter"
+   ],
+   "page_url": "https://wiki.leagueoflegends.com/en-us/Staff_of_Flowing_Water",
+   "page_parser_cache_time_utc": "20261203153946",
+   "main_table": {
+    "cost": 2250,
+    "stat_gold_value": 2200.0,
+    "efficiency_pct": 97.78,
+    "gold_delta_vs_cost": -50.0
+   },
+   "implied_min_passive_value_gold": 50.0,
+   "patterns": [
+    "P1_base_stats_line",
+    "P7_ally_buff_multiplied_by_targets",
+    "P3_conditional_stats_at_full_value"
+   ],
+   "key_numbers": "Rapids 40 AP + 15 AH = 1550g per champion; 97.78% -> 166.67% -> up to 442.22%.",
+   "rendered_cost_analysis": [
+    "Gold Value",
+    "- 35 ability power = 700",
+    "- 10 ability haste = 500",
+    "- 125% base mana regeneration = 500",
+    "- 10% heal and shield power = 500",
+    "- Total Gold Value = 2200",
+    "Rapids Ally Buff Gold Value",
+    "- 40 ability power = 800",
+    "- 15 ability haste = 750",
+    " - Gold Value = 1550",
+    " - Total Gold Value (1 ally + caster buffed) = 5300",
+    "Gold efficiency",
+    "- Staff of Flowing Water's base stats are 97.78% [-50g] gold efficient.",
+    "- While Rapids is active, Staff of Flowing Water becomes 166.67% [+1500g] gold efficient on the caster.",
+    " - Staff of Flowing Water becomes 235.56% [+3050g] - 442.22% [+7700g] gold efficient if 2-4 allies (and the caster) are buffed by Rapids."
+   ],
+   "handwritten_goldvalue_wikitext": "{{gold value|Rapids Ally Buff Gold Value|nolink=}}\n* 40 [[ability power]] = {{g|{{#expr:{{#var:ap}}*40}}}}\n* 15 [[ability haste]] = {{g|{{#expr:{{#var:ah}}*15}}}}\n** '''Gold Value''' = {{g|{{#vardefineecho:apah|{{#expr:({{#var:ap}}*40)+({{#var:ah}}*15)}}}}}}\n** '''Total Gold Value (1 ally + caster buffed)''' = {{g|{{#expr:{{#var:total}}+{{#var:apah}}*2}}}}",
+   "handwritten_goldefficiency_wikitext": "* While {{sbc|Rapids}} is active, {{ii|Staff of Flowing Water}} becomes {{gec|Staff of Flowing Water|{{#expr:(({{#var:total}})+({{#var:apah}}))}}}} gold efficient on the caster.\n** {{ii|Staff of Flowing Water}} becomes {{gec|Staff of Flowing Water|{{#expr:(({{#var:total}})+({{#var:apah}}*2))}}}} - {{gec|Staff of Flowing Water|{{#expr:(({{#var:total}})+({{#var:apah}}*5))}}}} gold efficient if 2-4 allies (and the caster) are buffed by {{sbc|Rapids}}."
+  },
+  {
+   "item": "Dawncore",
+   "classes": [
+    "support",
+    "enchanter"
+   ],
+   "page_url": "https://wiki.leagueoflegends.com/en-us/Dawncore",
+   "page_parser_cache_time_utc": "20261129092341",
+   "main_table": {
+    "cost": 2500,
+    "stat_gold_value": 2100.0,
+    "efficiency_pct": 84.0,
+    "gold_delta_vs_cost": -400.0
+   },
+   "implied_min_passive_value_gold": 400.0,
+   "patterns": [
+    "P1_base_stats_line",
+    "P5_stat_conversion_passives"
+   ],
+   "key_numbers": "First Light: per 100% base mana regen +15 AP and +2% HSP = 400g; own 100% regen folded into the total (2500g): item page says 100% vs main table 84%.",
+   "rendered_cost_analysis": [
+    "Gold Value",
+    "- 45 ability power = 900",
+    "- 100% base mana regeneration = 400",
+    "- 16% heal and shield power = 800",
+    "- Total Gold Value = 2100",
+    "First Light Gold Value (from base stats)",
+    "- 15 ability power = 300",
+    "- 2% heal and shield power = 100",
+    " - Total Gold Value = 2500",
+    "First Light Gold Value per 100% base mana regeneration",
+    "- 15 ability power = 300",
+    "- 2% heal and shield power = 100",
+    " - Total Stack Value = 400",
+    "Gold efficiency",
+    "- Dawncore's base stats are 100% [+0g] gold efficient.",
+    "- Dawncore's gold efficiency is increased by 16% [+400g] for every 100% base mana regeneration from other sources."
+   ],
+   "handwritten_goldvalue_wikitext": "<!--\n-->{{#vardefine:APconversion|15}}<!--\n-->{{#vardefine:HSPconversion|2}}<!--\n-->{{gold value|First Light Gold Value (from base stats)|nolink=}}\n* {{ap|{{cid|Dawncore|mp5}}*{{#var:APconversion}}*0.01}} [[ability power]] = {{g|{{#expr:{{cid|Dawncore|mp5}}*{{#var:APconversion}}*0.01*{{#var:ap}}}}}}\n* {{ap|{{cid|Dawncore|mp5}}*{{#var:HSPconversion}}*0.01}}% [[heal and shield power]] = {{g|{{#expr:{{cid|Dawncore|mp5}}*{{#var:HSPconversion}}*0.01*{{#var:hsp}}}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:total|{{#expr:{{#var:total}}+{{cid|Dawncore|mp5}}*{{#var:APconversion}}*0.01*{{#var:ap}}+{{cid|Dawncore|mp5}}*{{#var:HSPconversion}}*0.01*{{#var:hsp}}}}}}}}\n{{gold value|First Light Gold Value per 100% base mana regeneration|nolink=}}\n* {{#expr:{{#var:APconversion}}}} [[ability power]] = {{g|{{#expr:{{#var:ap}}*{{#var:APconversion}}}}}}\n* {{#expr:{{#var:HSPconversion}}}}% [[heal and shield power]] = {{g|{{#expr:{{#var:hsp}}*{{#var:HSPconversion}}}}}}\n** '''Total Stack Value''' = {{g|{{#vardefineecho:firstlight|{{#expr:{{#var:ap}}*{{#var:APconversion}}+{{#var:hsp}}*{{#var:HSPconversion}}}}}}}}",
+   "handwritten_goldefficiency_wikitext": "* {{iis|Dawncore}} gold efficiency is increased by {{gec|Dawncore|+{{#var:firstlight}}}} for every {{as|100% base mana regeneration}} from other sources."
+  },
+  {
+   "item": "Locket of the Iron Solari",
+   "classes": [
+    "support",
+    "tank"
+   ],
+   "page_url": "https://wiki.leagueoflegends.com/en-us/Locket_of_the_Iron_Solari",
+   "page_parser_cache_time_utc": "20261204034139",
+   "main_table": {
+    "cost": 2200,
+    "stat_gold_value": 2233.33,
+    "efficiency_pct": 101.52,
+    "gold_delta_vs_cost": 33.33
+   },
+   "implied_min_passive_value_gold": null,
+   "patterns": [
+    "P1_base_stats_line",
+    "P12_not_valued"
+   ],
+   "key_numbers": "2233.33g on 2200g: 101.52%; team shield active unvalued.",
+   "rendered_cost_analysis": [
+    "Gold Value",
+    "- 10 ability haste = 500",
+    "- 200 health = 533.33",
+    "- 30 armor = 600",
+    "- 30 magic resistance = 600",
+    "- Total Gold Value = 2233.33",
+    "Gold efficiency",
+    "- Locket of the Iron Solari's base stats are 101.52% [+33.33g] gold efficient."
+   ],
+   "handwritten_goldvalue_wikitext": null,
+   "handwritten_goldefficiency_wikitext": null
+  },
+  {
+   "item": "Gluttonous Greaves",
+   "classes": [
+    "boots",
+    "omnivamp"
+   ],
+   "page_url": "https://wiki.leagueoflegends.com/en-us/Gluttonous_Greaves",
+   "page_parser_cache_time_utc": "20261129093056",
+   "main_table": {
+    "cost": 1100,
+    "stat_gold_value": 764.0,
+    "efficiency_pct": 69.45,
+    "gold_delta_vs_cost": -336.0
+   },
+   "implied_min_passive_value_gold": 336.0,
+   "patterns": [
+    "P2_reference_item_line",
+    "P4_stacking_per_stack_and_full"
+   ],
+   "key_numbers": "Omnivamp anchor (56g/%). 764g (69.45%) at 0 stacks, 797.6g (72.51%) at 1 stack, 1100g = 100% at 10 Slay stacks by construction.",
+   "rendered_cost_analysis": [
+    "Gold Value",
+    "- 45 movement speed = 540",
+    "- 4% omnivamp = 224",
+    "- Total Gold Value = 764",
+    "Slay Gold Value per Stack",
+    "- 0.6% - 6% omnivamp = 33.6 - 336",
+    " - Total Gold Value = 797.6 - 1100",
+    "Gold efficiency",
+    "- Although not a basic item, Gluttonous Greaves is the item from which the gold value for the stat omnivamp is derived (approximately 56 per percentage of omnivamp).",
+    "- Gluttonous Greaves becomes 72.51% [-302.4g] - 100% [+0g] gold efficient from Slay stacks."
+   ],
+   "handwritten_goldvalue_wikitext": "{{gold value|Slay Gold Value per Stack|nolink=}}\n* 0.6% - 6% [[omnivamp]] = {{g|{{#expr:0.6*{{#var:omnivamp}} round 2}}}} - {{g|{{#expr:6*{{#var:omnivamp}} round 2}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:totalmin|{{#expr:{{#var:total}}+0.6*{{#var:omnivamp}} round 2}}}}}} -  {{g|{{#vardefineecho:totalmax|{{#expr:{{#var:total}}+6*{{#var:omnivamp}} round 2}}}}}}",
+   "handwritten_goldefficiency_wikitext": "* {{ii|Gluttonous Greaves}} becomes {{gec|Gluttonous Greaves|{{#var:totalmin}}}} - {{gec|Gluttonous Greaves|{{#var:totalmax}}}} gold efficient from {{sbc|Slay}} stacks."
+  },
+  {
+   "item": "Mercury's Treads",
+   "classes": [
+    "boots",
+    "MR",
+    "tenacity"
+   ],
+   "page_url": "https://wiki.leagueoflegends.com/en-us/Mercury's_Treads",
+   "page_parser_cache_time_utc": "20261204041134",
+   "main_table": {
+    "cost": 1250,
+    "stat_gold_value": 1250.0,
+    "efficiency_pct": 100.0,
+    "gold_delta_vs_cost": 0.0
+   },
+   "implied_min_passive_value_gold": null,
+   "patterns": [
+    "P2_reference_item_line"
+   ],
+   "key_numbers": "Tenacity anchor: 1250 - 540 - 400 = 310g for 30% -> 10.33g/%.",
+   "rendered_cost_analysis": [
+    "Gold Value",
+    "- 20 magic resistance = 400",
+    "- 45 movement speed = 540",
+    "- 30% tenacity = 310",
+    "- Total Gold Value = 1250",
+    "Gold efficiency",
+    "- Although not a basic item, Mercury's Treads is the item from which the gold value for the stat tenacity is derived (approximately 10.33 per percentage of tenacity)."
+   ],
+   "handwritten_goldvalue_wikitext": null,
+   "handwritten_goldefficiency_wikitext": null
+  },
+  {
+   "item": "Sorcerer's Shoes",
+   "classes": [
+    "boots",
+    "AP",
+    "penetration"
+   ],
+   "page_url": "https://wiki.leagueoflegends.com/en-us/Sorcerer's_Shoes",
+   "page_parser_cache_time_utc": "20261129085202",
+   "main_table": {
+    "cost": 1100,
+    "stat_gold_value": 1100.0,
+    "efficiency_pct": 100.0,
+    "gold_delta_vs_cost": 0.0
+   },
+   "implied_min_passive_value_gold": null,
+   "patterns": [
+    "P2_reference_item_line"
+   ],
+   "key_numbers": "Flat magic pen anchor: (1100 - 540)/12 = 46.67g.",
+   "rendered_cost_analysis": [
+    "Gold Value",
+    "- 45 movement speed = 540",
+    "- 12 magic penetration = 560",
+    "- Total Gold Value = 1100",
+    "Gold efficiency",
+    "- Although not a basic item, Sorcerer's Shoes is the item from which the gold value for the stat magic penetration is derived (approximately 46.67 per point of magic penetration)."
+   ],
+   "handwritten_goldvalue_wikitext": null,
+   "handwritten_goldefficiency_wikitext": null
+  },
+  {
+   "item": "Ionian Boots of Lucidity",
+   "classes": [
+    "boots",
+    "haste"
+   ],
+   "page_url": "https://wiki.leagueoflegends.com/en-us/Ionian_Boots_of_Lucidity",
+   "page_parser_cache_time_utc": "20261129085317",
+   "main_table": {
+    "cost": 900,
+    "stat_gold_value": 1040.0,
+    "efficiency_pct": 115.56,
+    "gold_delta_vs_cost": 140.0
+   },
+   "implied_min_passive_value_gold": null,
+   "patterns": [
+    "P1_base_stats_line",
+    "P12_not_valued"
+   ],
+   "key_numbers": "10 AH + 45 MS = 1040g on 900g: 115.56%; summoner spell haste not valued.",
+   "rendered_cost_analysis": [
+    "Gold Value",
+    "- 10 ability haste = 500",
+    "- 45 movement speed = 540",
+    "- Total Gold Value = 1040",
+    "Gold efficiency",
+    "- Ionian Boots of Lucidity's base stats are 115.56% [+140g] gold efficient."
+   ],
+   "handwritten_goldvalue_wikitext": null,
+   "handwritten_goldefficiency_wikitext": null
+  },
+  {
+   "item": "Swiftmarch",
+   "classes": [
+    "boots",
+    "movement"
+   ],
+   "page_url": "https://wiki.leagueoflegends.com/en-us/Swiftmarch",
+   "page_parser_cache_time_utc": "20261129093330",
+   "main_table": {
+    "cost": 1000,
+    "stat_gold_value": 780.0,
+    "efficiency_pct": 78.0,
+    "gold_delta_vs_cost": -220.0
+   },
+   "implied_min_passive_value_gold": 220.0,
+   "patterns": [
+    "P1_base_stats_line",
+    "P5_stat_conversion_passives",
+    "P8_break_even_statements"
+   ],
+   "key_numbers": "65 MS = 780g on 1000g (78%). Noxian Fervor: adaptive force per 20 total MS valued as 0.6 AD (21g) or 1 AP (20g); 100% at 209.52/220 total MS. One line renders '2% [-980g]' (template misuse on the wiki).",
+   "rendered_cost_analysis": [
+    "Gold Value",
+    "- 65 movement speed = 780",
+    "- Total Gold Value = 780",
+    "Noxian Fervor Gold Value per 20 Total Movement Speed",
+    "- 0.6 bonus Attack Damage or 1 Ability Power (Adaptive) = 21 or 20",
+    "Gold efficiency",
+    "- Swiftmarch's base stats are 78% [-220g] gold efficient.",
+    " - Swiftmarch's gold efficiency due to Noxian Fervor is further increased by 2% [-980g] for every 20 total movement speed obtained.",
+    "- Swiftmarch is 100% [+0g] gold efficient at 209.52 or 220 total movement speed due to Noxian Fervor."
+   ],
+   "handwritten_goldvalue_wikitext": "{{#vardefine:swiftmarchratio|0.05}}\n{{gold value|Noxian Fervor Gold Value per 20 Total Movement Speed|nolink=}}\n* {{adaptive|1}} = {{g|{{#expr:0.6*{{#var:ad}} round 2}}}} or {{g|{{#expr:{{#var:ap}} round 2}}}}",
+   "handwritten_goldefficiency_wikitext": "** {{ii|Swiftmarch}}'s gold efficiency due to {{sbc|Noxian Fervor}} is further increased by {{gec|Swiftmarch|{{#var:ap}}}} for every 20 {{as|'''total''' movement speed}} obtained.\n* {{ii|Swiftmarch}} is {{gec|Swiftmarch|{{cid|Swiftmarch|buy}}}} gold efficient at {{as|{{fd|{{#expr:({{cid|Swiftmarch|buy}}-{{#var:total}})/(0.6*{{#var:ad}})/{{#var:swiftmarchratio}} round 2}}}}|ad}} or {{as|{{fd|{{#expr:({{cid|Swiftmarch|buy}}-{{#var:total}})/{{#var:ap}}/{{#var:swiftmarchratio}} round 2}}}}|ap}} {{as|'''total''' movement speed}} due to {{sbc|Noxian Fervor}}."
+  },
+  {
+   "item": "Crimson Lucidity",
+   "classes": [
+    "boots",
+    "haste"
+   ],
+   "page_url": "https://wiki.leagueoflegends.com/en-us/Crimson_Lucidity",
+   "page_parser_cache_time_utc": "20261129093330",
+   "main_table": {
+    "cost": 900,
+    "stat_gold_value": 1540.0,
+    "efficiency_pct": 171.11,
+    "gold_delta_vs_cost": 640.0
+   },
+   "implied_min_passive_value_gold": null,
+   "patterns": [
+    "P1_base_stats_line",
+    "P3_conditional_stats_at_full_value",
+    "P10_melee_ranged_split"
+   ],
+   "key_numbers": "20 AH + 45 MS = 1540g on 900g upgrade price (171.11%); Noxian Haste 10%/8% MS = 651.05g/520.84g -> 243.45%/228.98%.",
+   "rendered_cost_analysis": [
+    "Gold Value",
+    "- 20 ability haste = 1000",
+    "- 45 movement speed = 540",
+    "- Total Gold Value = 1540",
+    "Noxian Haste Gold Value",
+    "- ( 10% / 8%) movement speed = ( 651.05 / 520.84)",
+    " - Total Gold Value = ( 2191.05 / 2060.84)",
+    "Gold efficiency",
+    "- Crimson Lucidity's base stats are 171.11% [+640g] gold efficient.",
+    "- While Noxian Haste is active, Crimson Lucidity becomes ( 243.45% [+1291.05g] / 228.98% [+1160.84g]) gold efficient."
+   ],
+   "handwritten_goldvalue_wikitext": "{{gold value|Noxian Haste Gold Value|nolink=}}\n* {{rd|10%|8%}} [[movement speed]] = {{rd|{{g|{{#expr:{{#var:ms}}*10}}}}|{{g|{{#expr:{{#var:ms}}*8}}}}}}\n** '''Total Gold Value ''' = {{rd|{{g|{{#vardefineecho:crimsonluciditytotalmelee|{{#expr:{{#var:total}}+{{#var:ms}}*10}}}}}}|{{g|{{#vardefineecho:crimsonluciditytotalranged|{{#expr:{{#var:total}}+{{#var:ms}}*8}}}}}}}}",
+   "handwritten_goldefficiency_wikitext": "* While {{sbc|Noxian Haste}} is active, {{ii|Crimson Lucidity}} becomes {{rd|{{gec|Crimson Lucidity|{{#var:crimsonluciditytotalmelee}}}}|{{gec|Crimson Lucidity|{{#var:crimsonluciditytotalranged}}}}}} gold efficient."
+  },
+  {
+   "item": "Youmuu's Ghostblade",
+   "classes": [
+    "lethality",
+    "AD",
+    "assassin"
+   ],
+   "page_url": "https://wiki.leagueoflegends.com/en-us/Youmuu's_Ghostblade",
+   "page_parser_cache_time_utc": "20261129085229",
+   "main_table": {
+    "cost": 2800,
+    "stat_gold_value": 2725.42,
+    "efficiency_pct": 97.34,
+    "gold_delta_vs_cost": -74.58
+   },
+   "implied_min_passive_value_gold": 74.58,
+   "patterns": [
+    "P1_base_stats_line",
+    "P3_conditional_stats_at_full_value",
+    "P10_melee_ranged_split"
+   ],
+   "key_numbers": "Base 97.34%; Haunt 20 MS = 240g -> 105.91%; Wraith Step active 20%/15% MS = +1302.1g/+976.58g (+46.5%/+34.88%).",
+   "rendered_cost_analysis": [
+    "Gold Value",
+    "- 55 attack damage = 1925",
+    "- 4% movement speed = 260.42",
+    "- 18 lethality = 540",
+    "- Total Gold Value = 2725.42",
+    "Haunt Gold Value",
+    "- 20 flat movement speed = 240",
+    " - Total Gold Value = 2965.42",
+    "Wraith Step Gold Value",
+    "- ( 20% / 15%) movement speed = ( 1302.1 / 976.575)",
+    "Gold efficiency",
+    "- Youmuu's Ghostblade's base stats are 97.34% [-74.58g] gold efficient.",
+    "- While Haunt is active, Youmuu's Ghostblade becomes 105.91% [+165.42g] gold efficient.",
+    "- While Wraith Step is active Youmuu's Ghostblade's gold efficiency is increased by ( +46.5% [+1302.1g] / +34.88% [+976.575g])."
+   ],
+   "handwritten_goldvalue_wikitext": "{{gold value|Haunt Gold Value|nolink=}}\n* 20 flat [[movement speed]] = {{g|{{#vardefineecho:haunt|{{#expr:{{#var:msflat}}*20}}}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:haunttotal|{{#expr:{{#var:total}}+{{#var:haunt}}}}}}}}\n{{gold value|Wraith Step Gold Value|nolink=}}\n* {{rd|20%|15%}} [[movement speed]] = {{rd|{{g|{{#vardefineecho:wraithmelee|{{#expr:{{#var:ms}}*20}}}}}}|{{g|{{#vardefineecho:wraithranged|{{#expr:{{#var:ms}}*15}}}}}}}}",
+   "handwritten_goldefficiency_wikitext": "* While {{sbc|Haunt}} is active, {{ii|Youmuu's Ghostblade}} becomes {{gec|Youmuu's Ghostblade|{{#var:haunttotal}}}} gold efficient.\n* While {{sbc|Wraith Step}} is active {{iis|Youmuu's Ghostblade}} gold efficiency is increased by {{rd|+{{gec|Youmuu's Ghostblade|+{{#var:wraithmelee}}}}|+{{gec|Youmuu's Ghostblade|+{{#var:wraithranged}}}}}}."
+  },
+  {
+   "item": "Voltaic Cyclosword",
+   "classes": [
+    "lethality",
+    "AD",
+    "assassin"
+   ],
+   "page_url": "https://wiki.leagueoflegends.com/en-us/Voltaic_Cyclosword",
+   "page_parser_cache_time_utc": "20261204040639",
+   "main_table": {
+    "cost": 3000,
+    "stat_gold_value": 2725.0,
+    "efficiency_pct": 90.83,
+    "gold_delta_vs_cost": -275.0
+   },
+   "implied_min_passive_value_gold": 275.0,
+   "patterns": [
+    "P1_base_stats_line",
+    "P3_conditional_stats_at_full_value",
+    "P10_melee_ranged_split",
+    "P12_not_valued"
+   ],
+   "key_numbers": "Base 90.83% (-275g); Firmament 15/12 lethality = 450g/360g -> 105.83%/102.83%. Energized damage and slow unvalued.",
+   "rendered_cost_analysis": [
+    "Gold Value",
+    "- 55 attack damage = 1925",
+    "- 10 ability haste = 500",
+    "- 10 lethality = 300",
+    "- Total Gold Value = 2725",
+    "Firmament Gold Value",
+    "- ( 15 / 12) lethality = ( 450 / 360)",
+    " - Total Gold Value = ( 3175 / 3085)",
+    "Gold efficiency",
+    "- Voltaic Cyclosword's base stats are 90.83% [-275g] gold efficient.",
+    "- While Firmament is active, Voltaic Cyclosword becomes ( 105.83% [+175g] / 102.83% [+85g]) gold efficient."
+   ],
+   "handwritten_goldvalue_wikitext": "{{gold value|Firmament Gold Value|nolink=}}\n* {{rd|15|12}} [[lethality]] = {{rd|{{g|{{#vardefineecho:firmamentmelee|{{#expr:{{#var:lethality}}*15}}}}}}|{{g|{{#vardefineecho:firmamentranged|{{#expr:{{#var:lethality}}*12}}}}}}}}\n** '''Total Gold Value''' = {{rd|{{g|{{#vardefineecho:firmamentmeleetotal|{{#expr:{{#var:total}}+{{#var:firmamentmelee}}}}}}}}|{{g|{{#vardefineecho:firmamentrangedtotal|{{#expr:{{#var:total}}+{{#var:firmamentranged}}}}}}}}}}",
+   "handwritten_goldefficiency_wikitext": "* While {{sbc|Firmament}} is active, {{ii|Voltaic Cyclosword}} becomes {{rd|{{gec|Voltaic Cyclosword|{{#var:firmamentmeleetotal}}}}|{{gec|Voltaic Cyclosword|{{#var:firmamentrangedtotal}}}}}} gold efficient."
+  },
+  {
+   "item": "Hubris",
+   "classes": [
+    "lethality",
+    "AD",
+    "assassin",
+    "stacking"
+   ],
+   "page_url": "https://wiki.leagueoflegends.com/en-us/Hubris",
+   "page_parser_cache_time_utc": "20261129092342",
+   "main_table": {
+    "cost": 2800,
+    "stat_gold_value": 2965.0,
+    "efficiency_pct": 105.89,
+    "gold_delta_vs_cost": 165.0
+   },
+   "implied_min_passive_value_gold": null,
+   "patterns": [
+    "P1_base_stats_line",
+    "P4_stacking_per_stack_and_full",
+    "P10_melee_ranged_split"
+   ],
+   "key_numbers": "105.89% base; Eminence +15/10 AD (525g/350g) then +3/2 AD (105g/70g) per stack, uncapped.",
+   "rendered_cost_analysis": [
+    "Gold Value",
+    "- 55 attack damage = 1925",
+    "- 10 ability haste = 500",
+    "- 18 lethality = 540",
+    "- Total Gold Value = 2965",
+    "Eminence Gold Value",
+    "- ( 15 / 10) attack damage = ( 525 / 350)",
+    "Eminence Gold Value per Stack",
+    "- ( 3 / 2) attack damage = ( 105 / 70)",
+    "Gold efficiency",
+    "- Hubris' base stats are 105.89% [+165g] gold efficient.",
+    "- Hubris' gold efficiency while Eminence is active increases by ( 18.75% [+525g] / 12.5% [+350g]), further increased by ( 3.75% [+105g] / 2.5% [+70g]) for each stack."
+   ],
+   "handwritten_goldvalue_wikitext": "{{gold value|Eminence Gold Value|nolink=}}\n* {{rd|15|10}} [[attack damage]] = {{g|{{rd|{{#vardefineecho:basebonusmelee|{{#expr:{{#var:ad}}*15}}}}|{{#vardefineecho:basebonusranged|{{#expr:{{#var:ad}}*10}}}}}}}}\n\n{{gold value|Eminence Gold Value per Stack|nolink=}}\n* {{rd|3|2}} [[attack damage]] = {{g|{{rd|{{#vardefineecho:perrankmelee|{{#expr:{{#var:ad}}*3}}}}|{{#vardefineecho:perrankranged|{{#expr:{{#var:ad}}*2}}}}}}}}",
+   "handwritten_goldefficiency_wikitext": "* {{iis|Hubris}} gold efficiency while {{sbc|Eminence}} is active increases by {{rd|{{gec|Hubris|+{{#var:basebonusmelee}}}}|{{gec|Hubris|+{{#var:basebonusranged}}}}}}, further increased by {{rd|{{gec|Hubris|+{{#var:perrankmelee}}}}|{{gec|Hubris|+{{#var:perrankranged}}}}}} for each stack."
+  },
+  {
+   "item": "Serrated Dirk",
+   "classes": [
+    "lethality",
+    "AD",
+    "epic"
+   ],
+   "page_url": "https://wiki.leagueoflegends.com/en-us/Serrated_Dirk",
+   "page_parser_cache_time_utc": "20261129085638",
+   "main_table": {
+    "cost": 1000,
+    "stat_gold_value": 1000.0,
+    "efficiency_pct": 100.0,
+    "gold_delta_vs_cost": 0.0
+   },
+   "implied_min_passive_value_gold": null,
+   "patterns": [
+    "P2_reference_item_line"
+   ],
+   "key_numbers": "Lethality anchor: (1000 - 700)/10 = 30g.",
+   "rendered_cost_analysis": [
+    "Gold Value",
+    "- 20 attack damage = 700",
+    "- 10 lethality = 300",
+    "- Total Gold Value = 1000",
+    "Gold efficiency",
+    "- Although not a basic item, Serrated Dirk is the item from which the gold value for the stat lethality is derived (approximately 30 per point of lethality)."
+   ],
+   "handwritten_goldvalue_wikitext": null,
+   "handwritten_goldefficiency_wikitext": null
+  },
+  {
+   "item": "Last Whisper",
+   "classes": [
+    "AD",
+    "penetration",
+    "epic"
+   ],
+   "page_url": "https://wiki.leagueoflegends.com/en-us/Last_Whisper",
+   "page_parser_cache_time_utc": "20261203022037",
+   "main_table": {
+    "cost": 1450,
+    "stat_gold_value": 1450.0,
+    "efficiency_pct": 100.0,
+    "gold_delta_vs_cost": 0.0
+   },
+   "implied_min_passive_value_gold": null,
+   "patterns": [
+    "P2_reference_item_line"
+   ],
+   "key_numbers": "% armor pen anchor: (1450 - 700)/18 = 41.67g.",
+   "rendered_cost_analysis": [
+    "Gold Value",
+    "- 20 attack damage = 700",
+    "- 18% armor penetration = 750",
+    "- Total Gold Value = 1450",
+    "Gold efficiency",
+    "- Although not a basic item, Last Whisper is the item from which the gold value for the stat armor penetration is derived (approximately 41.67 per percentage of armor penetration)."
+   ],
+   "handwritten_goldvalue_wikitext": null,
+   "handwritten_goldefficiency_wikitext": null
+  },
+  {
+   "item": "Recurve Bow",
+   "classes": [
+    "on-hit",
+    "attack speed",
+    "epic"
+   ],
+   "page_url": "https://wiki.leagueoflegends.com/en-us/Recurve_Bow",
+   "page_parser_cache_time_utc": "20261129085205",
+   "main_table": {
+    "cost": 700,
+    "stat_gold_value": 375.0,
+    "efficiency_pct": 53.57,
+    "gold_delta_vs_cost": -325.0
+   },
+   "implied_min_passive_value_gold": 325.0,
+   "patterns": [
+    "P2_reference_item_line",
+    "P6_on_hit_damage_as_a_stat"
+   ],
+   "key_numbers": "On-hit anchor: (700 - 375)/15 = 21.67g.",
+   "rendered_cost_analysis": [
+    "Gold Value",
+    "- 15% attack speed = 375",
+    "- Total Gold Value = 375",
+    "- 15 on-hit damage = 325",
+    " - Total Gold Value = 700",
+    "Gold efficiency",
+    "- Although not a basic item, Recurve Bow is the item from which the gold value for the stat on-hit damage is derived (approximately 21.67 per point of on-hit damage)."
+   ],
+   "handwritten_goldvalue_wikitext": "* 15 [[On-hit effect|on-hit damage]] = {{g|{{#expr:{{#var:ohdmg}}*15 round 2}}}}\n** '''Total Gold Value''' = {{g|{{#expr:{{#var:total}}+{{#var:ohdmg}}*15 round 2}}}}",
+   "handwritten_goldefficiency_wikitext": null
+  },
+  {
+   "item": "Doran's Shield",
+   "classes": [
+    "starter",
+    "tank"
+   ],
+   "page_url": "https://wiki.leagueoflegends.com/en-us/Doran's_Shield",
+   "page_parser_cache_time_utc": "20261129085205",
+   "main_table": {
+    "cost": 450,
+    "stat_gold_value": 437.33,
+    "efficiency_pct": 97.19,
+    "gold_delta_vs_cost": -12.67
+   },
+   "implied_min_passive_value_gold": 12.67,
+   "patterns": [
+    "P1_base_stats_line",
+    "P11_regen_and_gold_generation",
+    "P10_melee_ranged_split"
+   ],
+   "key_numbers": "437.33g on 450g (97.18% on the page, 97.19% in the main table: different rounding order). Endure: 25/18.75 HP5 x 36g = 900g/675g -> 'up to 297.18%/247.18%'.",
+   "rendered_cost_analysis": [
+    "Gold Value",
+    "- 110 health = 293.33",
+    "- 4 health regeneration = 144",
+    "- Total Gold Value = 437.33",
+    "Health Regeneration Gold Value",
+    "- 25 health regeneration = 900",
+    " - Total Gold Value = 1337.33",
+    "Reduced/Ranged Health Regeneration Gold Value",
+    "- 18.75 health regeneration = 675",
+    " - Total Gold Value = 1112.33",
+    "Gold efficiency",
+    "- Doran's Shield's base stats are 97.18% [-12.67g] gold efficient.",
+    "- Doran's Shield is up to ( 297.18% [+887.33g] / 247.18% [+662.33g]) gold efficient while affected by the increased health regeneration from Endure."
+   ],
+   "handwritten_goldvalue_wikitext": "{{gold value|Health Regeneration Gold Value|nolink=}}\n* {{fd|{{#vardefineecho:hp5passivemelee|{{#expr:(40/8)*5}}}}}} [[health regeneration]] = {{g|{{#expr:{{#var:hp5flat}}*{{#var:hp5passivemelee}}}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:passvalmelee|{{#expr:{{#var:total}}+{{#var:hp5flat}}*{{#var:hp5passivemelee}}}}}}}}\n{{gold value|Reduced/Ranged Health Regeneration Gold Value|nolink=}}\n* {{fd|{{#vardefineecho:hp5passiveranged|{{#expr:(30/8)*5}}}}}} [[health regeneration]] = {{g|{{#expr:{{#var:hp5flat}}*{{#var:hp5passiveranged}}}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:passvalranged|{{#expr:{{#var:total}}+{{#var:hp5flat}}*{{#var:hp5passiveranged}}}}}}}}",
+   "handwritten_goldefficiency_wikitext": "* {{ii|Doran's Shield}} is up to {{rd|{{gec|Doran's Shield|{{#var:passvalmelee}}}}|{{gec|Doran's Shield|{{#var:passvalranged}}}}}} gold efficient while affected by the increased health regeneration from {{sbc|Endure}}."
+  },
+  {
+   "item": "Cull",
+   "classes": [
+    "starter",
+    "AD",
+    "gold generation"
+   ],
+   "page_url": "https://wiki.leagueoflegends.com/en-us/Cull",
+   "page_parser_cache_time_utc": "20261203022140",
+   "main_table": {
+    "cost": 450,
+    "stat_gold_value": 245.0,
+    "efficiency_pct": 54.44,
+    "gold_delta_vs_cost": -205.0
+   },
+   "implied_min_passive_value_gold": 205.0,
+   "patterns": [
+    "P1_base_stats_line",
+    "P11_regen_and_gold_generation",
+    "P8_break_even_statements"
+   ],
+   "key_numbers": "245g on 450g (54.44%). Gold from Reap counted 1:1: +1g per 1g, 76.67% at +100g, 154.44% after the 350g payout; on-hit heal explicitly 'not counted'.",
+   "rendered_cost_analysis": [
+    "Gold Value",
+    "- 7 attack damage = 245",
+    "- Total Gold Value = 245",
+    "Gold efficiency",
+    "- Cull's base stats are 54.44% [-205g] gold efficient.",
+    "- Cull's gold efficiency is further increased by 0.22% [+1g] for each additional 1 received from Reap, up to a maximum of 76.67% [-105g] at an additional 100.",
+    " - After achieving the maximum, you gain an additional 350 which causes Cull to be 154.44% [+245g] gold efficient without counting the on-hit heal.",
+    "- Earning the maximum 450 from Reap and selling Cull results in a profit of 180."
+   ],
+   "handwritten_goldvalue_wikitext": null,
+   "handwritten_goldefficiency_wikitext": "* {{iis|Cull}} gold efficiency is further increased by {{gec|Cull|+1}} for each additional {{g|1}} received from {{sbc|Reap}}, up to a maximum of {{gec|Cull|345}} at an additional {{g|100}}.\n** After achieving the maximum, you gain an additional {{g|350}} which causes {{ii|Cull}} to be {{gec|Cull|695}} gold efficient without counting the [[on-hit]] [[heal]].\n* Earning the maximum {{g|450}} from {{sbc|Reap}} and selling {{ii|Cull}} results in a profit of {{g|180}}."
+  }
+ ],
+ "all_handwritten_sections": {
+  "Archangel's Staff": {
+   "goldvalue": "* {{fd|{{#expr:{{cid|Archangel's Staff|mana}}*{{#vardefineecho:manapercenttoap|0.01}}}}}} [[ability power]] (from Awe) = {{g|{{#expr:{{cid|Archangel's Staff|mana}}*{{#var:manapercenttoap}}*{{#var:ap}}}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:total|{{#expr:{{#var:total}}+{{cid|Archangel's Staff|mana}}*{{#var:manapercenttoap}}*{{#var:ap}}}}}}}}\n{{gold value|Gold Value per 100 bonus Mana from outside sources|nolink=}}\n* {{fd|{{#expr:{{#var:manapercenttoap}}*100}}}} [[ability power]] (from Awe) = {{g|{{#expr:{{#var:ap}}*{{#var:manapercenttoap}}*100}}}}\n{{gold value|Gold Value per stack (non-champion)|nolink=}}\n* 5 [[mana]] = {{g|{{#expr:{{#var:mana}}*5}}}}\n* {{fd|{{#expr:{{#var:manapercenttoap}}*5}}}} [[ability power]] (from Awe) = {{g|{{#expr:{{#var:ap}}*{{#var:manapercenttoap}}*5 round1}}}}\n** '''Total Stack Value''' = {{g|{{#vardefineecho:stacknc|{{#expr:{{#var:ap}}*{{#var:manapercenttoap}}*5+{{#var:mana}}*5 round1}}}}}}\n{{gold value|Gold Value per stack (champion)|nolink=}}\n* 10 [[mana]] = {{g|{{#expr:{{#var:mana}}*10}}}}\n* {{fd|{{#expr:{{#var:manapercenttoap}}*10}}}} [[ability power]] (from Awe) = {{g|{{#expr:{{#var:ap}}*{{#var:manapercenttoap}}*10 round1}}}}\n** '''Total Stack Value''' = {{g|{{#vardefineecho:stackc|{{#expr:{{#var:ap}}*{{#var:manapercenttoap}}*10+{{#var:mana}}*10 round1}}}}}}",
+   "goldefficiency": "* {{iis|Archangel's Staff}} gold efficiency due to {{sbc|Manaflow}} is increased by {{gec|Archangel's Staff|+{{#var:stacknc}}}} for each charge gained from non-champions, further increased by {{gec|Archangel's Staff|+{{#var:stackc}}}} for each charge gained from champions, also increasing by {{gec|Archangel's Staff|+{{#expr:{{#var:ap}}*{{#var:manapercenttoap}}*100}}}} for every {{as|100 '''bonus''' mana}} from other sources."
+  },
+  "Black Cleaver": {
+   "goldvalue": "{{gold value|Fervor Gold Value|nolink=}}\n* 20 [[movement speed]] = {{g|{{#vardefineecho:fervor|{{#expr:{{#var:msflat}}*20}}}}}}\n** '''Total Gold Value ''' = {{g|{{#vardefineecho:fervortotal|{{#expr:{{#var:total}}+{{#var:fervor}}}}}}}}",
+   "goldefficiency": "* While {{sbc|Fervor}} is active, {{ii|Black Cleaver}} becomes {{gec|Black Cleaver|{{#var:fervortotal}}}} gold efficient."
+  },
+  "Blade of the Ruined King": {
+   "goldefficiency": "* For every {{as|{{rd|{{#expr:1/0.09 round 0}}|{{#expr:1/0.06 round 0}}}} the target's '''current''' health|hp}} has, {{iis|Blade of the Ruined King}} gold efficiency is further increased by an additional {{gec|Blade of the Ruined King|+{{#var:ohdmg}}}} for every [[On-hit|on-hit damage]] dealt by ''Mist's Edge''."
+  },
+  "Ardent Censer": {
+   "goldvalue": "{{gold value|Sanctify Buff Value|nolink=}}\n* 25% [[attack speed]] = {{g|{{#expr:{{#var:as}}*25}}}}\n* 20 [[on-hit]] [[magic damage]] = {{g|{{#expr:{{#var:ohdmg}}*20 round2}}}}\n** '''Gold Value''' = {{g|{{#vardefineecho:sanctify|{{#expr:{{#var:as}}*25+{{#var:ohdmg}}*20 round2}}}}}}\n** '''Total Gold Value (1 ally + caster buffed)''' = {{g|{{#expr:{{#var:total}}+{{#var:sanctify}}*2}}}}",
+   "goldefficiency": "* While {{sbc|Sanctify}} is active, {{ii|Ardent Censer}} becomes {{gec|Ardent Censer|{{#expr:{{#var:total}}+{{#var:sanctify}}}}}} gold efficient on the caster.\n** {{ii|Ardent Censer}} becomes {{gec|Ardent Censer|{{#expr:{{#var:total}}+{{#var:sanctify}}*2}}}} - {{gec|Ardent Censer|{{#expr:{{#var:total}}+{{#var:sanctify}}*5}}}} gold efficient if all 2-4 allies (and the caster) are buffed by {{sbc|Sanctify}}."
+  },
+  "Cosmic Drive": {
+   "goldvalue": "{{gold value|Spelldance Gold Value|nolink=}}\n* 20 [[movement speed]] = {{g|{{#vardefineecho:spelldance|{{#expr:{{#var:msflat}}*20}}}}}}\n** '''Total Gold Value ''' = {{g|{{#vardefineecho:cosmictotal|{{#expr:{{#var:total}}+{{#var:spelldance}}}}}}}}",
+   "goldefficiency": "* While {{sbc|Spelldance}} is active, {{ii|Cosmic Drive}} becomes {{gec|Cosmic Drive|{{#var:cosmictotal}}}} gold efficient."
+  },
+  "Crimson Lucidity": {
+   "goldvalue": "{{gold value|Noxian Haste Gold Value|nolink=}}\n* {{rd|10%|8%}} [[movement speed]] = {{rd|{{g|{{#expr:{{#var:ms}}*10}}}}|{{g|{{#expr:{{#var:ms}}*8}}}}}}\n** '''Total Gold Value ''' = {{rd|{{g|{{#vardefineecho:crimsonluciditytotalmelee|{{#expr:{{#var:total}}+{{#var:ms}}*10}}}}}}|{{g|{{#vardefineecho:crimsonluciditytotalranged|{{#expr:{{#var:total}}+{{#var:ms}}*8}}}}}}}}",
+   "goldefficiency": "* While {{sbc|Noxian Haste}} is active, {{ii|Crimson Lucidity}} becomes {{rd|{{gec|Crimson Lucidity|{{#var:crimsonluciditytotalmelee}}}}|{{gec|Crimson Lucidity|{{#var:crimsonluciditytotalranged}}}}}} gold efficient."
+  },
+  "Bandlepipes": {
+   "goldvalue": "{{gold value|Fanfare Gold Value|nolink=}}\n* 20 [[movement speed]] = {{g|{{#vardefineecho:fanfarems|{{#expr:{{#var:msflat}}*20}}}}}}\n* {{rd|30%|20%}} [[attack speed]] = {{rd|{{g|{{#vardefineecho:fanfareasmelee|{{#expr:{{#var:as}}*30}}}}}}|{{g|{{#vardefineecho:fanfareasranged|{{#expr:{{#var:as}}*20}}}}}}}}\n** '''Total Gold Value ''' = {{rd|{{g|{{#vardefineecho:fanfarevalmelee|{{#expr:{{#var:total}}+{{#var:fanfarems}}+{{#var:fanfareasmelee}}}}}}}}|{{g|{{#vardefineecho:fanfarevalranged|{{#expr:{{#var:total}}+{{#var:fanfarems}}+{{#var:fanfareasranged}}}}}}}}}}",
+   "goldefficiency": "* While {{sbc|Fanfare}} is active, {{ii|Bandlepipes}} becomes {{rd|{{gec|Bandlepipes|{{#var:fanfarevalmelee}}}}|{{gec|Bandlepipes|{{#var:fanfarevalranged}}}}}} gold efficient."
+  },
+  "Doran's Shield": {
+   "goldvalue": "{{gold value|Health Regeneration Gold Value|nolink=}}\n* {{fd|{{#vardefineecho:hp5passivemelee|{{#expr:(40/8)*5}}}}}} [[health regeneration]] = {{g|{{#expr:{{#var:hp5flat}}*{{#var:hp5passivemelee}}}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:passvalmelee|{{#expr:{{#var:total}}+{{#var:hp5flat}}*{{#var:hp5passivemelee}}}}}}}}\n{{gold value|Reduced/Ranged Health Regeneration Gold Value|nolink=}}\n* {{fd|{{#vardefineecho:hp5passiveranged|{{#expr:(30/8)*5}}}}}} [[health regeneration]] = {{g|{{#expr:{{#var:hp5flat}}*{{#var:hp5passiveranged}}}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:passvalranged|{{#expr:{{#var:total}}+{{#var:hp5flat}}*{{#var:hp5passiveranged}}}}}}}}",
+   "goldefficiency": "* {{ii|Doran's Shield}} is up to {{rd|{{gec|Doran's Shield|{{#var:passvalmelee}}}}|{{gec|Doran's Shield|{{#var:passvalranged}}}}}} gold efficient while affected by the increased health regeneration from {{sbc|Endure}}."
+  },
+  "Doran's Ring": {
+   "goldvalue": "<!--\n-->{{#vardefine:manalessvalue|{{#expr:{{#var:total}}+{{#var:hp5flat}}*5*0.45}}}}<!--\n-->{{#vardefine:manalessvaluecombat|{{#expr:{{#var:total}}+{{#var:hp5flat}}*5*0.45*2}}}}<!--\n-->{{#vardefine:totalcombat|{{#expr:{{#var:total}}+{{#var:mp5flat}}*5*2}}}}<!--\n-->{{#vardefine:total|{{#expr:{{#var:total}}+{{#var:mp5flat}}*5}}}}\n* 5-10 flat [[mana regeneration]] = {{g|{{#expr:{{#var:mp5flat}}*5}}}} -  {{g|{{#expr:{{#var:mp5flat}}*5*2}}}}\n** '''Total Gold Value''' = {{g|{{#var:total}}}} - {{g|{{#var:totalcombat}}}}\n{{gold value|Manaless/Full Mana Passive Gold Value|nolink=}}\n* 2.25-4.5 flat [[health regeneration]] = {{g|{{#expr:{{#var:hp5flat}}5*0.45}}}} - {{g|{{#expr:{{#var:hp5flat}}5*0.45*2}}}}\n** '''Total Gold Value''' = {{g|{{#var:manalessvalue}}}} -  {{g|{{#var:manalessvaluecombat}}}}",
+   "goldefficiency": "** {{ii|Doran's Ring}} is {{gec|Doran's Ring|{{#var:totalcombat}}}} gold efficient due to {{sbc|Drain}} when dealing damage to an enemy champion.\n* {{ii|Doran's Ring}} is {{gec|Doran's Ring|{{#var:manalessvalue}}}} gold efficient on [[manaless]] or full mana champions due to {{sbc|Drain}}, when not in combat.\n** {{ii|Doran's Ring}} is {{gec|Doran's Ring|{{#var:manalessvaluecombat}}}} gold efficient due to {{sbc|Drain}} when full mana or [[manaless]] while dealing damage to an enemy champion."
+  },
+  "Force of Nature": {
+   "goldvalue": "{{gold value|Steadfast Gold Value|nolink=}} \n* 6% [[movement speed]] = {{g|{{#expr:{{#var:ms}}*6}}}}\n* 70 [[magic resistance]] = {{g|{{#expr:{{#var:mr}}*70}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:steadfast|{{#expr:{{#var:total}}+{{#var:ms}}*6+{{#var:mr}}*70}}}}}}",
+   "goldefficiency": "* While Steadfast is fully stacked, {{iis|Force of Nature}} gold efficiency is increased to {{gec|Force of Nature|{{#var:steadfast}}}}."
+  },
+  "Elixir of Iron": {
+   "goldvalue": "{{gold value}}\n* 300 [[health]] = {{g|{{#expr:{{#var:hp}}*300}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:total|{{#expr:{{#var:hp}}*300}}}}}}",
+   "goldefficiency": "* After consuming {{ii|Elixir of Iron}}, it becomes {{gec}} gold efficient.",
+   "automaticgv": "false",
+   "automaticge": "false"
+  },
+  "Elixir of Sorcery": {
+   "goldvalue": "{{gold value}}\n* 50 [[ability power]] = {{g|{{#expr:{{#var:ap}}*50}}}}\n* 15 flat [[mana regeneration]] = {{g|{{#expr:{{#var:mp5flat}}*15}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:total|{{#expr:{{#var:ap}}*50+{{#var:mp5flat}}*15}}}}}}",
+   "goldefficiency": "* After consuming {{ii|Elixir of Sorcery}}, it becomes {{gec}} gold efficient.",
+   "automaticgv": "false",
+   "automaticge": "false"
+  },
+  "Elixir of Wrath": {
+   "goldvalue": "{{gold value}}\n* 30 [[attack damage]] = {{g|{{#expr:{{#var:ad}}*30}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:total|{{#expr:{{#var:ad}}*30}}}}}}",
+   "goldefficiency": "* After consuming {{ii|Elixir of Wrath}}, it becomes {{gec}} gold efficient.",
+   "automaticgv": "false",
+   "automaticge": "false"
+  },
+  "Dead Man's Plate": {
+   "goldvalue": "<!--\n-->{{#vardefine:lowestBaseADChamp|{{Highest lowest stats|ad|lvl=1|size=1|sortby=bottom|get=champ}}}}<!--\n-->{{#vardefine:lowestBaseAD|{{Highest lowest stats|ad|lvl=1|size=1|sortby=bottom|get=stat}}}}<!--\n-->{{#vardefine:highestBaseADChamp|{{Highest lowest stats|ad|lvl=18|size=1|sortby=top|get=champ}}}}<!--\n-->{{#vardefine:highestBaseAD|{{Highest lowest stats|ad|lvl=18|size=1|sortby=top|get=stat}}}}<!--\n-->{{gold value|Gold Value of maximum Momentum passive|nolink=}} \n* 20 flat [[movement speed]] = {{g|{{#expr:{{#var:msflat}}*20}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:passval|{{#expr:{{#var:total}}+{{#var:msflat}}*20 round 2}}}}}}",
+   "goldefficiency": "* {{ii|Dead Man's Plate}} becomes {{gec|Dead Man's Plate|{{#var:passval}}}} gold efficient at maximum ''Momentum'' stacks."
+  },
+  "Cull": {
+   "goldefficiency": "* {{iis|Cull}} gold efficiency is further increased by {{gec|Cull|+1}} for each additional {{g|1}} received from {{sbc|Reap}}, up to a maximum of {{gec|Cull|345}} at an additional {{g|100}}.\n** After achieving the maximum, you gain an additional {{g|350}} which causes {{ii|Cull}} to be {{gec|Cull|695}} gold efficient without counting the [[on-hit]] [[heal]].\n* Earning the maximum {{g|450}} from {{sbc|Reap}} and selling {{ii|Cull}} results in a profit of {{g|180}}."
+  },
+  "Dark Seal": {
+   "goldvalue": "{{gold value|Glory Gold Value per stack|nolink=}}\n* 4 [[ability power]] = {{g|{{#vardefineecho:onestack|{{#expr:{{#var:ap}}*4}}}}}}\n{{gold value|Fully Stacked Glory Gold Value|nolink=}}\n* 40 [[ability power]] = {{g|{{#expr:{{#var:ap}}*40}}}}\n** '''Total Gold Value ''' = {{g|{{#vardefineecho:stackedglory|{{#expr:{{#var:total}}+{{#var:ap}}*40}}}}}}",
+   "goldefficiency": "* {{iis|Dark Seal}} gold efficiency is increased by {{gec|Dark Seal|+{{#var:onestack}}}} for each stack of {{sbc|Glory}}, up to {{gec|Dark Seal|{{#var:stackedglory}}}} at maximum stacks."
+  },
+  "Endless Hunger": {
+   "goldvalue": "<!--\n-->{{#vardefine:endlesshungerADratio|0.1}}\n{{gold value|Famine Gold Value (from base stats)|nolink=}}\n* {{rd|13|11}} [[ability haste]] = {{rd|{{g|{{#vardefineecho:endlesshungerbasemeleefamine|{{#expr:{{#var:ah}}*5+{{#var:ah}}*8}}}}}}|{{g|{{#vardefineecho:endlesshungerbaserangedfamine|{{#expr:{{#var:ah}}*5+{{#var:ah}}*6}}}}}}}}\n** '''Total Gold Value''' = {{rd|{{g|{{#vardefineecho:endlesshungertotalmeleecalculation|{{#expr:{{#var:total}}+{{#var:endlesshungerbasemeleefamine}}}}}}}}|{{g|{{#vardefineecho:endlesshungertotalrangedcalculation|{{#expr:{{#var:total}}+{{#var:endlesshungerbaserangedfamine}}}}}}}}}}\n{{gold value|Famine Gold Value per 10 bonus AD from outside sources|nolink=}}\n* {{rd|1.3|1}} [[ability haste]] = {{rd|{{g|{{#expr:{{#var:ah}}*1.3}}}}|{{g|{{#var:ah}}}}}}\n{{gold value|Feast Gold Value|nolink=}}\n* 15% [[omnivamp]] = {{g|{{#vardefineecho:endlesshungerfeast|{{#expr:15*{{#var:omnivamp}} round 2}}}}}}",
+   "goldefficiency": "* {{ii|Endless Hunger}} with the [[ability haste]] granted by {{sbc|Famine}} without any additional sources is {{rd|{{gec|Endless Hunger|{{#var:endlesshungertotalmeleecalculation}}}}|{{gec|Endless Hunger|{{#var:endlesshungertotalrangedcalculation}}}}}} gold efficient.\n* {{ii|Endless Hunger}} gold efficiency due to {{sbc|Famine}} is further increased by {{gec|Endless Hunger|{{#var:ah}}}} for every {{as|{{rd|7.69|10}} '''bonus''' attack damage}} obtained from other sources.\n* {{ii|Endless Hunger}} with the [[ability haste]] granted by {{sbc|Famine}} without any additional sources becomes {{rd|{{gec|Endless Hunger|{{#var:endlesshungertotalmeleecalculation}}+{{#var:endlesshungerfeast}}}}|{{gec|Endless Hunger|{{#var:endlesshungertotalrangedcalculation}}+{{#var:endlesshungerfeast}}}}}} gold efficient when {{sbc|Feast}} triggers."
+  },
+  "Fimbulwinter": {
+   "goldvalue": "* {{fd|{{#expr:{{cid|Fimbulwinter|mana}}*{{#vardefineecho:manapercenttohp|0.15}}}}}} [[health]] (from Awe) = {{g|{{#expr:{{cid|Fimbulwinter|mana}}*{{#var:manapercenttohp}}*{{#var:hp}}}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:total|{{#expr:{{#var:total}}+{{cid|Fimbulwinter|mana}}*{{#var:manapercenttohp}}*{{#var:hp}}}}}}}}\n{{gold value|Gold Value per 100 bonus Mana from outside sources|nolink=}}\n* {{fd|{{#expr:{{#var:manapercenttohp}}*100}}}} [[health]] (from Awe) = {{g|{{#expr:{{#var:hp}}*{{#var:manapercenttohp}}*100}}}}",
+   "goldefficiency": "* {{iis|Fimbulwinter}} gold efficiency due to {{sbc|Awe}} is increased by {{gec|Fimbulwinter|+{{#expr:{{#var:hp}}*{{#var:manapercenttohp}}*100}}}} for every {{as|100 '''bonus''' mana}} from other sources."
+  },
+  "Dawncore": {
+   "goldvalue": "<!--\n-->{{#vardefine:APconversion|15}}<!--\n-->{{#vardefine:HSPconversion|2}}<!--\n-->{{gold value|First Light Gold Value (from base stats)|nolink=}}\n* {{ap|{{cid|Dawncore|mp5}}*{{#var:APconversion}}*0.01}} [[ability power]] = {{g|{{#expr:{{cid|Dawncore|mp5}}*{{#var:APconversion}}*0.01*{{#var:ap}}}}}}\n* {{ap|{{cid|Dawncore|mp5}}*{{#var:HSPconversion}}*0.01}}% [[heal and shield power]] = {{g|{{#expr:{{cid|Dawncore|mp5}}*{{#var:HSPconversion}}*0.01*{{#var:hsp}}}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:total|{{#expr:{{#var:total}}+{{cid|Dawncore|mp5}}*{{#var:APconversion}}*0.01*{{#var:ap}}+{{cid|Dawncore|mp5}}*{{#var:HSPconversion}}*0.01*{{#var:hsp}}}}}}}}\n{{gold value|First Light Gold Value per 100% base mana regeneration|nolink=}}\n* {{#expr:{{#var:APconversion}}}} [[ability power]] = {{g|{{#expr:{{#var:ap}}*{{#var:APconversion}}}}}}\n* {{#expr:{{#var:HSPconversion}}}}% [[heal and shield power]] = {{g|{{#expr:{{#var:hsp}}*{{#var:HSPconversion}}}}}}\n** '''Total Stack Value''' = {{g|{{#vardefineecho:firstlight|{{#expr:{{#var:ap}}*{{#var:APconversion}}+{{#var:hsp}}*{{#var:HSPconversion}}}}}}}}",
+   "goldefficiency": "* {{iis|Dawncore}} gold efficiency is increased by {{gec|Dawncore|+{{#var:firstlight}}}} for every {{as|100% base mana regeneration}} from other sources."
+  },
+  "Experimental Hexplate": {
+   "goldvalue": "{{gold value|Overdrive Gold Value|nolink=}}\n* {{rd|50%|25%}} [[attack speed]] = {{rd|{{g|{{#vardefineecho:experimentalhexplateasmelee|{{#expr:{{#var:as}}*50}}}}}}|{{g|{{#vardefineecho:experimentalhexplateasranged|{{#expr:{{#var:as}}*25}}}}}}}}\n* {{rd|20%|10%}} [[movement speed]] = {{rd|{{g|{{#vardefineecho:experimentalhexplatemsmelee|{{#expr:{{#var:ms}}*20}}}}}}|{{g|{{#vardefineecho:experimentalhexplatemsranged|{{#expr:{{#var:ms}}*10}}}}}}}}\n** '''Total Gold Value''' = {{rd|{{g|{{#vardefineecho:experimentalhexplatemelee|{{#expr:{{#var:total}}+{{#var:experimentalhexplateasmelee}}+{{#var:experimentalhexplatemsmelee}}}}}}}}|{{g|{{#vardefineecho:experimentalhexplateranged|{{#expr:{{#var:total}}+{{#var:experimentalhexplateasranged}}+{{#var:experimentalhexplatemsranged}}}}}}}}}}",
+   "goldefficiency": "* {{ii|Experimental Hexplate}} becomes {{rd|{{gec|Experimental Hexplate|{{#var:experimentalhexplatemelee}}}}|{{gec|Experimental Hexplate|{{#var:experimentalhexplateranged}}}}}} gold efficient while {{sbc|Overdrive}} is active.",
+   "goldvalue2": "{{gold value|Overdrive Gold Value|nolink=}}\n* 50% [[attack speed]] = {{g|{{#expr:{{#var:as}}*50}}}}\n* 20% [[movement speed]] = {{g|{{#expr:{{#var:ms}}*20}}}}\n*** '''Total Gold Value''' = {{g|{{#vardefineecho:asms|{{#expr:{{#var:ms}}*20+{{#var:as}}*50}}}}+{{#expr:{{#var:total}}}}}}",
+   "goldefficiency2": "* {{ii|T.U.R.B.O.}} becomes {{gec|T.U.R.B.O.|{{#expr:{{#var:total}}+({{#var:asms}}}}}} gold efficient while {{sbc|Overdrive}} is active."
+  },
+  "Gluttonous Greaves": {
+   "goldvalue": "{{gold value|Slay Gold Value per Stack|nolink=}}\n* 0.6% - 6% [[omnivamp]] = {{g|{{#expr:0.6*{{#var:omnivamp}} round 2}}}} - {{g|{{#expr:6*{{#var:omnivamp}} round 2}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:totalmin|{{#expr:{{#var:total}}+0.6*{{#var:omnivamp}} round 2}}}}}} -  {{g|{{#vardefineecho:totalmax|{{#expr:{{#var:total}}+6*{{#var:omnivamp}} round 2}}}}}}",
+   "goldefficiency": "* {{ii|Gluttonous Greaves}} becomes {{gec|Gluttonous Greaves|{{#var:totalmin}}}} - {{gec|Gluttonous Greaves|{{#var:totalmax}}}} gold efficient from {{sbc|Slay}} stacks."
+  },
+  "Diadem of Songs": {
+   "goldvalue": "* {{fd|{{#expr:{{cid|Diadem of Songs|mana}}*{{#vardefineecho:manapercenttohsp|0.005}}}}}}% [[heal and shield power]] (from Harmony) = {{g|{{#expr:{{cid|Diadem of Songs|mana}}*{{#var:manapercenttohsp}}*{{#var:hsp}}}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:total|{{#expr:{{#var:total}}+{{cid|Diadem of Songs|mana}}*{{#var:manapercenttohsp}}*{{#var:hsp}}}}}}}}\n{{gold value|Gold Value per 100 bonus Mana from outside sources|nolink=}}\n* {{fd|{{#expr:{{#var:manapercenttohsp}}*100}}}}% [[heal and shield power]] (from Harmony) = {{g|{{#expr:{{#var:hsp}}*{{#var:manapercenttohsp}}*100}}}}",
+   "goldefficiency": "* {{iis|Diadem of Songs}} gold efficiency due to {{sbc|Harmony}} is increased by {{gec|Diadem of Songs|+{{#expr:{{#var:hsp}}*{{#var:manapercenttohsp}}*100}}}} for every {{as|100 '''bonus''' mana}} from other sources."
+  },
+  "Guinsoo's Rageblade": {
+   "goldvalue": "{{gold value|Wrath Gold Value|nolink=}}\n* 30 [[on-hit]] [[magic damage]] = {{g|{{#expr:{{#var:ohdmg}}*30 round 2}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:total|{{#expr:{{#var:total}}+{{#var:ohdmg}}*30 round 2}}}}}}\n\t\n{{gold value|Seething Strike Gold Value per stack|nolink=}}\t\n* 8% [[attack speed]] = {{g|{{#vardefineecho:seething1|{{#expr:{{#var:as}}*8}}}}}} \n\n{{gold value|Fully stacked Seething Strike Gold Value|nolink=}}\t\n* 32% [[attack speed]] = {{g|{{#expr:{{#var:as}}*32}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:seethingFull|{{#expr:{{#var:total}}+{{#var:as}}*32 round 2}}}}}}",
+   "goldefficiency": "* {{iis|Guinsoo's Rageblade}} gold efficiency is increased by {{gec|Guinsoo's Rageblade|+{{#var:seething1}}}} for every stack of {{sbc|Seething Strike}}.\n* While {{sbc|Seething Strike}} is fully stacked {{ii|Guinsoo's Rageblade}} becomes {{gec|Guinsoo's Rageblade|{{#var:seethingFull}}}} gold efficient and every source of on-hit damage is increased by {{fd|{{#expr:(1/3)*100 round 2}}}}%."
+  },
+  "Hexdrinker": {
+   "goldvalue": "{{gold value|Passive Gold Value|nolink=}}"
+  },
+  "Guardian's Orb": {
+   "goldvalue": "<!--\n-->{{#vardefine:manalessvalue|{{#expr:{{#var:total}}+{{#var:hp5flat}}*15}}}}<!--\n-->{{#vardefine:total|{{#expr:{{#var:total}}+{{#var:mp5flat}}*10}}}}\n* 10 flat [[mana regeneration]] = {{g|{{#expr:{{#var:mp5flat}}*10}}}}\n** '''Total Gold Value''' = {{g|{{#var:total}}}}\n{{gold value|Manaless Passive Gold Value|nolink=}}\n* 15 flat [[health regeneration]] = {{g|{{#expr:{{#var:hp5flat}}*15}}}}\n** '''Total Gold Value''' = {{g|{{#var:manalessvalue}}}}",
+   "goldefficiency": "* {{ii|Guardian's Orb}} is {{gec|Guardian's Orb|{{#var:manalessvalue}}}} gold efficient on [[manaless]] champions due to {{sbc|Recovery}}."
+  },
+  "Heartsteel": {
+   "goldefficiency": "* {{ii|Heartsteel}} gold efficiency is further increased by {{gec|Heartsteel|+{{#expr:{{#var:hp}}*100}}}} for every 100 health gained from {{sbc|Colossal Consumption}}."
+  },
+  "Jak'Sho, The Protean": {
+   "goldvalue": "{{gold value|Voidborn Resilience Gold Value|nolink=}} \n* 13.5 [[armor]] = {{g|{{#expr:{{#var:armor}}*13.5}}}}\n* 13.5 [[magic resistance]] = {{g|{{#expr:{{#var:mr}}*13.5}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:voidborn|{{#expr:{{#var:total}}+{{#var:armor}}*13.5+{{#var:mr}}*13.5}}}}}}",
+   "goldefficiency": "* While '''Voidborn Resilience''' is active, {{iis|Jak'Sho, The Protean}} gold efficiency is increased to {{gec|Jak'Sho, The Protean|{{#var:voidborn}}}} by its own {{as|bonus armor}} and {{as|bonus magic resistance}} and further increased by an additional {{gec|Jak'Sho, The Protean|+{{#var:armor}}*0.3}} for every 1 {{as|bonus armor}} and additional {{gec|Jak'Sho, The Protean|+{{#var:mr}}*0.3}} for every 1 {{as|bonus magic resistance}} obtained from other sources."
+  },
+  "Hubris": {
+   "goldvalue": "{{gold value|Eminence Gold Value|nolink=}}\n* {{rd|15|10}} [[attack damage]] = {{g|{{rd|{{#vardefineecho:basebonusmelee|{{#expr:{{#var:ad}}*15}}}}|{{#vardefineecho:basebonusranged|{{#expr:{{#var:ad}}*10}}}}}}}}\n\n{{gold value|Eminence Gold Value per Stack|nolink=}}\n* {{rd|3|2}} [[attack damage]] = {{g|{{rd|{{#vardefineecho:perrankmelee|{{#expr:{{#var:ad}}*3}}}}|{{#vardefineecho:perrankranged|{{#expr:{{#var:ad}}*2}}}}}}}}",
+   "goldefficiency": "* {{iis|Hubris}} gold efficiency while {{sbc|Eminence}} is active increases by {{rd|{{gec|Hubris|+{{#var:basebonusmelee}}}}|{{gec|Hubris|+{{#var:basebonusranged}}}}}}, further increased by {{rd|{{gec|Hubris|+{{#var:perrankmelee}}}}|{{gec|Hubris|+{{#var:perrankranged}}}}}} for each stack."
+  },
+  "Immortal Path": {
+   "goldvalue": "{{gold value|Slay Gold Value per Stack|nolink=}}\n* 0.6% - 6% [[omnivamp]] = {{g|{{#expr:0.6*{{#var:omnivamp}} round 2}}}} - {{g|{{#expr:6*{{#var:omnivamp}} round 2}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:totalmin|{{#expr:{{#var:total}}+0.6*{{#var:omnivamp}} round 2}}}}}} -  {{g|{{#vardefineecho:totalmax|{{#expr:{{#var:total}}+6*{{#var:omnivamp}} round 2}}}}}}",
+   "goldefficiency": "* {{ii|Immortal Path}} becomes {{gec|Immortal Path|{{#var:totalmin}}}} - {{gec|Immortal Path|{{#var:totalmax}}}} gold efficient from {{sbc|Slay}} stacks."
+  },
+  "Mejai's Soulstealer": {
+   "goldvalue": "{{gold value|Glory Gold Value (per Stack)|nolink=}}\n* 5 [[ability power]] = {{g|{{#vardefineecho:perstack|{{#expr:{{#var:ap}}*5}}}}}}\n{{gold value|Glory Gold Value (10 Stacks)|nolink=}}\n* 50 [[ability power]] = {{g|{{#expr:{{#var:ap}}*50}}}}\n* 10% [[movement speed]] = {{g|{{#expr:{{#var:ms}}*10}}}}\n** '''Stacks Gold Value ''' = {{g|{{#expr:{{#var:ap}}*50+{{#var:ms}}*10}}}}\n** '''Total Gold Value ''' = {{g|{{#vardefineecho:tenstacks|{{#expr:{{#var:total}}+{{#var:ap}}*50+{{#var:ms}}*10}}}}}}\n{{gold value|Glory Gold Value (Fully Stacked)|nolink=}}\n* 125 [[ability power]] = {{g|{{#expr:{{#var:ap}}*125}}}}\n* 10% [[movement speed]] = {{g|{{#expr:{{#var:ms}}*10}}}}\n** '''Stacks Gold Value ''' = {{g|{{#expr:{{#var:ap}}*125+{{#var:ms}}*10}}}}\n** '''Total Gold Value ''' = {{g|{{#vardefineecho:fullstacks|{{#expr:{{#var:total}}+{{#var:ap}}*125+{{#var:ms}}*10}}}}}}",
+   "goldefficiency": "* {{iis|Mejai's Soulstealer}} gold efficiency increases by {{gec|Mejai's Soulstealer|+{{#var:perstack}}}} per stack.\n* {{ii|Mejai's Soulstealer}} becomes 100% gold efficient at {{#expr:ceil(({{#invoke:ItemData|get|Mejai's Soulstealer|buy}}-{{#var:total}})/{{#var:perstack}})}} stacks.\n* At 10 stacks, {{ii|Mejai's Soulstealer}} is {{gec|Mejai's Soulstealer|{{#var:tenstacks}}}} gold efficient.\n* At maximum stacks, {{ii|Mejai's Soulstealer}} is {{gec|Mejai's Soulstealer|{{#var:fullstacks}}}} gold efficient."
+  },
+  "Phage": {
+   "goldvalue": "{{gold value|Rage Gold Value|nolink=}}\n* 20 [[movement speed]] = {{g|{{#vardefineecho:rage|{{#expr:{{#var:msflat}}*20}}}}}}\n** '''Total Gold Value ''' = {{g|{{#vardefineecho:ragetotal|{{#expr:{{#var:total}}+{{#var:rage}}}}}}}}",
+   "goldefficiency": "* While {{sbc|Rage}} is active, {{ii|Phage}} becomes {{gec|Phage|{{#var:ragetotal}}}} gold efficient."
+  },
+  "Rod of Ages": {
+   "goldvalue": "{{gold value|Passive Gold Value (per Stack)|nolink=}}\n* 3 [[ability power]] = {{g|{{#vardefineecho:perstackAp|{{#expr:{{#var:ap}}*3}}}}}}\n* 10 [[health]] = {{g|{{#vardefineecho:perstackHealth|{{#expr:{{#var:hp}}*10}}}}}}\n* 30 [[mana]] = {{g|{{#vardefineecho:perstackMana|{{#expr:{{#var:mana}}*30}}}}}}\n** Gold Value per stack = {{g|{{#vardefineecho:perstack|{{#expr:{{#var:perstackAp}}+{{#var:perstackHealth}}+{{#var:perstackMana}}}}}}}}\n{{gold value|Passive Gold Value (Fully Stacked)|nolink=}}\n* 30 [[ability power]] = {{g|{{#expr:{{#var:perstackAp}}*10}}}}\n* 100 [[health]] = {{g|{{#expr:{{#var:perstackHealth}}*10}}}}\n* 300 [[mana]] = {{g|{{#expr:{{#var:perstackMana}}*10}}}}\n** '''Gold Value from 10 Stacks ''' = {{g|{{#expr:{{#var:perstack}}*10}}}}\n** '''Total Gold Value ''' = {{g|{{#vardefineecho:fullstacks|{{#expr:{{#var:total}}+{{#var:perstack}}*10}}}}}}",
+   "goldefficiency": "* {{iis|Rod of Ages}} gold efficiency due to its passive increases by {{gec|Rod of Ages|+{{#var:perstack}}}} per stack.\n* At maximum stacks of its passive, {{ii|Rod of Ages}} is {{gec|Rod of Ages|{{#var:fullstacks}}}} gold efficient."
+  },
+  "Nashor's Tooth": {
+   "goldvalue": "{{gold value|Icathian Bite Gold Value (from base stats)|nolink=}}\n* 15 + {{tt|{{#expr:{{cid|Nashor's Tooth|ap}}*{{#vardefineecho:nashorratio|0.15}}}}|From its own AP}}{{equals}}{{ap|15+{{cid|Nashor's Tooth|ap}}*{{#var:nashorratio}}}} [[on-hit]] [[magic damage]] = {{g|{{#expr:{{#var:ohdmg}}*(15+{{cid|Nashor's Tooth|ap}}*{{#var:nashorratio}}) round 2}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:total|{{#expr:{{#var:total}}+{{#var:ohdmg}}*(15+{{cid|Nashor's Tooth|ap}}*{{#var:nashorratio}}) round 2}}}}}}\n{{gold value|Icathian Bite Gold Value per 100 AP|nolink=}}\n* {{ap|100*{{#var:nashorratio}}}} [[on-hit]] [[magic damage]] = {{g|{{#vardefineecho:per100ap|{{#expr:{{#var:ohdmg}}*({{#var:nashorratio}}*100) round 2}}}}}}",
+   "goldefficiency": "* {{iis|Nashor's Tooth}} gold efficiency due to {{sbc|Icathian Bite}} is increased by {{gec|Nashor's Tooth|+{{#var:per100ap}}}} for every {{as|100 ability power}} from other sources."
+  },
+  "Recurve Bow": {
+   "goldvalue": "* 15 [[On-hit effect|on-hit damage]] = {{g|{{#expr:{{#var:ohdmg}}*15 round 2}}}}\n** '''Total Gold Value''' = {{g|{{#expr:{{#var:total}}+{{#var:ohdmg}}*15 round 2}}}}"
+  },
+  "Manamune": {
+   "goldvalue": "* {{fd|{{#expr:{{cid|Manamune|mana}}*{{#vardefineecho:manapercenttoad|0.02}}}}}} [[attack damage]] (from Awe) = {{g|{{#expr:{{cid|Manamune|mana}}*{{#var:manapercenttoad}}*{{#var:ad}}}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:total|{{#expr:{{#var:total}}+{{cid|Manamune|mana}}*{{#var:manapercenttoad}}*{{#var:ad}}}}}}}}\n{{gold value|Gold Value per 100 bonus Mana from outside sources|nolink=}}\n* {{fd|{{#expr:{{#var:manapercenttoad}}*100}}}} [[attack damage]] (from Awe) = {{g|{{#expr:{{#vardefineecho:permana|{{#expr:{{#var:ad}}*{{#var:manapercenttoad}}*1}}}}*100}}}}\n{{gold value|Gold Value per stack (non-champion)|nolink=}}\n* 3 [[mana]] = {{g|{{#expr:{{#var:mana}}*3}}}}\n* {{fd|{{#expr:{{#var:manapercenttoad}}*3}}}} [[attack damage]] (from Awe) = {{g|{{#expr:{{#var:ad}}*{{#var:manapercenttoad}}*3 round1}}}}\n** '''Total Stack Value''' = {{g|{{#vardefineecho:stacknc|{{#expr:{{#var:ad}}*{{#var:manapercenttoad}}*3+{{#var:mana}}*3 round1}}}}}}\n{{gold value|Gold Value per stack (champion)|nolink=}}\n* 6 [[mana]] = {{g|{{#expr:{{#var:mana}}*6}}}}\n* {{fd|{{#expr:{{#var:manapercenttoad}}*6}}}} [[attack damage]] (from Awe) = {{g|{{#expr:{{#var:ad}}*{{#var:manapercenttoad}}*6 round1}}}}\n** '''Total Stack Value''' = {{g|{{#vardefineecho:stackc|{{#expr:{{#var:ad}}*{{#var:manapercenttoad}}*6+{{#var:mana}}*6 round1}}}}}}",
+   "goldefficiency": "* {{iis|Manamune}} gold efficiency due to {{sbc|Manaflow}} is increased by {{gec|Manamune|+{{#var:stacknc}}}} for each charge gained from non-champions, further increased by {{gec|Manamune|+{{#var:stackc}}}} for each charge gained from champions, also increasing by {{gec|Manamune|+{{#expr:{{#var:ad}}*{{#var:manapercenttoad}}*100}}}} for every {{as|100 '''maximum''' mana}} from other sources."
+  },
+  "Rabadon's Deathcap": {
+   "goldvalue": "* {{ap|{{cid|Rabadon's Deathcap|ap}}*{{#vardefineecho:rabadonratio|0.3}}}} [[ability power]] (from passive) = {{g|{{#expr:{{#var:ap}}*{{cid|Rabadon's Deathcap|ap}}*{{#var:rabadonratio}}}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:total|{{#expr:{{#var:total}}+{{#var:ap}}*{{cid|Rabadon's Deathcap|ap}}*{{#var:rabadonratio}}}}}}}}\n{{gold value|Passive Gold Value|nolink=}}\n* {{ap|{{#var:rabadonratio}}*100}} [[ability power]] (for every 100 ability power) = {{g|{{#expr:{{#var:ap}}*{{#var:rabadonratio}}*100}}}}",
+   "goldefficiency": "* {{ii|Rabadon's Deathcap}} gold efficiency due to {{sbc|Magical Opus}} is further increased by {{gec|Rabadon's Deathcap|+{{#expr:{{#var:ap}}*{{#var:rabadonratio}}*100}}}} for every 100 ability power obtained from other sources."
+  },
+  "Maw of Malmortius": {
+   "goldvalue": "{{gold value|Lifeline omnivamp Gold Value|nolink=}}\n* 10% [[omnivamp]] = {{g|{{#expr:10*{{#var:omnivamp}} round 2}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:lifeline|{{#expr:{{#var:total}}+10*{{#var:omnivamp}} round 2}}}}}}",
+   "goldefficiency": "* {{ii|Maw of Malmortius}} becomes {{gec|Maw of Malmortius|{{#var:lifeline}}}} gold efficient when {{sbc|Lifeline}} triggers."
+  },
+  "Overlord's Bloodmail": {
+   "goldvalue": "{{gold value|Tyranny Gold Value (from base stats)|nolink=}}\n* {{fd|{{#expr:{{cid|Overlord's Bloodmail|hp}}*{{#vardefineecho:hppercenttoad|0.025}}}}}} [[attack damage]] = {{g|{{#expr:{{cid|Overlord's Bloodmail|hp}}*{{#var:hppercenttoad}}*{{#var:ad}}}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:total|{{#expr:{{#var:total}}+{{cid|Overlord's Bloodmail|hp}}*{{#var:hppercenttoad}}*{{#var:ad}}}}}}}}\n{{gold value|Tyranny Gold Value per 100 bonus Health from outside sources|nolink=}}\n* {{fd|{{#expr:{{#var:hppercenttoad}}*100}}}} [[attack damage]] = {{g|{{#expr:{{#vardefineecho:perhp|{{#expr:{{#var:ad}}*{{#var:hppercenttoad}}*1}}}}*100}}}}",
+   "goldefficiency": "* {{iis|Overlord's Bloodmail}} gold efficiency due to {{sbc|Tyranny}} is increased by {{gec|Overlord's Bloodmail|+{{#expr:{{#var:ad}}*{{#var:hppercenttoad}}*100}}}} for every {{as|100 '''bonus''' health}} from other sources.\n* {{ii|Overlord's Bloodmail}} becomes 100% gold efficient at {{as|{{#vardefineecho:hpforefficient|{{#expr:({{cid|Overlord's Bloodmail|buy}}-{{#var:total}})/({{#var:perhp}}) round0}}}} '''bonus''' health}} from other sources (which grants an additional {{as|{{fd|{{#expr:{{#var:hpforefficient}}*{{#var:hppercenttoad}}}}}} '''bonus''' attack damage}} from {{sbc|Tyranny}})."
+  },
+  "Muramana": {
+   "goldvalue": "* {{fd|{{#expr:{{#invoke:ItemData|get|Muramana|mana}}*{{#vardefineecho:manapercenttoad|0.02}}}}}} [[attack damage]] (from Awe) = {{g|{{#expr:{{#invoke:ItemData|get|Muramana|mana}}*{{#var:manapercenttoad}}*{{#var:ad}}}}}}\n*  {{fd|{{#expr:{{#invoke:ItemData|get|Muramana|mana}}*{{#vardefineecho:manapercenttoohdmg|0.012}}}}}} [[on-hit]] [[physical damage]] (from Shock) = {{g|{{#expr:{{#invoke:ItemData|get|Muramana|mana}}*{{#var:manapercenttoohdmg}}*{{#var:ohdmg}} round 2}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:total|{{#expr:{{#var:total}}+{{#invoke:ItemData|get|Muramana|mana}}*{{#var:manapercenttoad}}*{{#var:ad}}+{{#invoke:ItemData|get|Muramana|mana}}*{{#var:manapercenttoohdmg}}*{{#var:ohdmg}} round 2}}}}}}\n{{gold value|Gold Value per 100 Mana from other sources|nolink=}}\n* {{fd|{{#expr:{{#var:manapercenttoad}}*100}}}} [[attack damage]] (from Awe) = {{g|{{#vardefineecho:adper100mana|{{#expr:{{#var:ad}}*{{#var:manapercenttoad}}*100 round 2}}}}}}\n* {{fd|{{#expr:{{#var:manapercenttoohdmg}}*100}}}} [[on-hit]] [[physical damage]] (from Shock) = {{g|{{#vardefineecho:ohdmgper100mana|{{#expr:{{#var:ohdmg}}*{{#var:manapercenttoohdmg}}*100 round 2}}}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:totalper100mana|{{#expr:{{#var:adper100mana}}+{{#var:ohdmgper100mana}} round 2}}}}}}",
+   "goldefficiency": "* {{iis|Muramana}} gold efficiency due to {{sbc|Awe}} is increased by {{gec|Manamune|+{{#var:totalper100mana}}}} for every {{as|100 '''maximum''' mana}} from sources that are not '''Muramana''' including base mana."
+  },
+  "Riftmaker": {
+   "goldvalue": "{{gold value|Void Infusion Gold Value (from base stats)|nolink=}}\n* {{fd|{{#expr:{{cid|Riftmaker|hp}}*{{#vardefineecho:hppercenttoap|0.02}}}}}} [[ability power]] = {{g|{{#expr:{{cid|Riftmaker|hp}}*{{#var:hppercenttoap}}*{{#var:ap}}}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:total|{{#expr:{{#var:total}}+{{cid|Riftmaker|hp}}*{{#var:hppercenttoap}}*{{#var:ap}}}}}}}}\n{{gold value|Void Infusion Gold Value per 100 bonus health from outside sources|nolink=}}\n* {{fd|{{#expr:{{#var:hppercenttoap}}*100}}}} [[ability power]] = {{g|{{#vardefineecho:perhp|{{#expr:{{#var:ap}}*{{#var:hppercenttoap}}*100}}}}}}\n{{gold value|Void Corruption omnivamp Gold Value|nolink=}}\n* {{rd|10% [[omnivamp]]|6% [[omnivamp]]}} = {{rd|{{g|{{#vardefineecho:vampmelee|{{#expr:10*{{#var:omnivamp}} round 2}}}}}}|{{g|{{#vardefineecho:vampranged|{{#expr:6*{{#var:omnivamp}} round 2}}}}}}}}",
+   "goldefficiency": "* {{iis|Riftmaker}} gold efficiency due to {{sbc|Void Infusion}} is increased by {{gec|Riftmaker|+{{#var:perhp}}}} for every {{as|100 '''bonus''' health}} from other sources.\n* While {{sbc|Void Corruption}} is fully stacked, {{iis|Riftmaker}} gold efficiency is increased by {{rd|{{gec|Riftmaker|+{{#var:vampmelee}}}}|{{gec|Riftmaker|+{{#var:vampranged}}}}}}."
+  },
+  "Protoplasm Harness": {
+   "goldvalue": "{{gold value|Lifeline Gold Value|nolink=}}\n* 100 - 311.76 [[health]] = {{g|{{#expr:100*{{#var:hp}} round 2}}}} - {{g|{{#expr:311.76*{{#var:hp}} round 2}}}}\n* 25% [[tenacity]] = {{g|{{#expr:25*{{#var:tenacity}} round 2}}}}\n* 10% [[movement speed]] = {{g|{{#expr:10*{{#var:ms}} round 2}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:lifeline|{{#expr:{{#var:total}}+100*{{#var:hp}}+25*{{#var:tenacity}}+10*{{#var:ms}} round 2}}}}}} - {{g|{{#vardefineecho:lifelinemax|{{#expr:{{#var:total}}+311.76*{{#var:hp}}+25*{{#var:tenacity}}+10*{{#var:ms}} round 2}}}}}}",
+   "goldefficiency": "* {{ii|Protoplasm Harness}} becomes {{gec|Protoplasm Harness|{{#var:lifeline}}}} - {{gec|Protoplasm Harness|{{#var:lifelinemax}}}} gold efficient when {{sbc|Lifeline}} triggers."
+  },
+  "Tear of the Goddess": {
+   "goldvalue": "{{gold value|Gold Value per stack (non-champion)|nolink=}}\n* 3 [[mana]] = {{g|{{#vardefineecho:stacknc|{{#expr:{{#var:mana}}*3}}}}}}\n{{gold value|Gold Value per stack (champion)|nolink=}}\n* 6 [[mana]] = {{g|{{#vardefineecho:stackc|{{#expr:{{#var:mana}}*6}}}}}}\n{{gold value|Fully Stacked Gold Value|nolink=}}\n* 360 [[mana]] = {{g|{{#expr:{{#var:mana}}*360}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:stacked|{{#expr:{{#var:total}}+{{#var:mana}}*360}}}}}}",
+   "goldefficiency": "* {{iis|Tear of the Goddess}} gold efficiency due to {{sbc|Manaflow}} is increased by {{gec|Tear of the Goddess|+{{#var:stacknc}}}} for each charge gained from non-champions, further increased by {{gec|Tear of the Goddess|+{{#var:stackc}}}} for each charge gained from champions.\n* {{ii|Tear of the Goddess}} becomes 100% gold efficient at {{#expr:({{#invoke:ItemData|get|Tear of the Goddess|buy}}-{{#var:total}})/{{#var:mana}} round0}} '''bonus''' mana from {{sbc|Manaflow}}.\n* {{ii|Tear of the Goddess}} is {{gec|Tear of the Goddess|{{#var:stacked}}}} gold efficient while at maximum stacks of {{sbc|Manaflow}}."
+  },
+  "Spirit Visage": {
+   "goldvalue": "{{gold value|Passive Gold Value|nolink=}}\n* 25% [[base health regeneration]] (from base regen of user) + 25% (from [[passive]]) = {{g|{{#expr:{{#var:hp5}}*50}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:total|{{#expr:{{#var:total}}+{{#var:hp5}}*50}}}}}}"
+  },
+  "Seraph's Embrace": {
+   "goldvalue": "* {{fd|{{#expr:{{cid|Seraph's Embrace|mana}}*{{#vardefineecho:manapercenttoap|0.02}}}}}} [[ability power]] (from Awe) = {{g|{{#expr:{{cid|Seraph's Embrace|mana}}*{{#var:manapercenttoap}}*{{#var:ap}}}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:total|{{#expr:{{#var:total}}+{{cid|Seraph's Embrace|mana}}*{{#var:manapercenttoap}}*{{#var:ap}}}}}}}}\n{{gold value|Gold Value per 100 bonus Mana from outside sources|nolink=}}\n* {{fd|{{#expr:{{#var:manapercenttoap}}*100}}}} [[ability power]] (from Awe) = {{g|{{#expr:{{#var:ap}}*{{#var:manapercenttoap}}*100}}}}",
+   "goldefficiency": "* {{iis|Seraph's Embrace}} gold efficiency due to {{sbc|Awe}} is increased by {{gec|Seraph's Embrace|+{{#expr:{{#var:ap}}*{{#var:manapercenttoap}}*100}}}} for every {{as|100 '''bonus''' mana}} from other sources."
+  },
+  "Statikk Shiv": {
+   "goldvalue": "{{Gold value}}"
+  },
+  "Staff of Flowing Water": {
+   "goldvalue": "{{gold value|Rapids Ally Buff Gold Value|nolink=}}\n* 40 [[ability power]] = {{g|{{#expr:{{#var:ap}}*40}}}}\n* 15 [[ability haste]] = {{g|{{#expr:{{#var:ah}}*15}}}}\n** '''Gold Value''' = {{g|{{#vardefineecho:apah|{{#expr:({{#var:ap}}*40)+({{#var:ah}}*15)}}}}}}\n** '''Total Gold Value (1 ally + caster buffed)''' = {{g|{{#expr:{{#var:total}}+{{#var:apah}}*2}}}}",
+   "goldefficiency": "* While {{sbc|Rapids}} is active, {{ii|Staff of Flowing Water}} becomes {{gec|Staff of Flowing Water|{{#expr:(({{#var:total}})+({{#var:apah}}))}}}} gold efficient on the caster.\n** {{ii|Staff of Flowing Water}} becomes {{gec|Staff of Flowing Water|{{#expr:(({{#var:total}})+({{#var:apah}}*2))}}}} - {{gec|Staff of Flowing Water|{{#expr:(({{#var:total}})+({{#var:apah}}*5))}}}} gold efficient if 2-4 allies (and the caster) are buffed by {{sbc|Rapids}}."
+  },
+  "Titanic Hydra": {
+   "goldvalue": "{{gold value|Cleave Gold Value (from base stats)|nolink=}}\n* {{rd|{{fd|{{#vardefineecho:baseohdmgmelee|{{#expr:{{cid|Titanic Hydra|hp}}*{{#vardefineecho:hppercenttoohdmgmelee|0.01}}}}}}}}|{{fd|{{#vardefineecho:baseohdmgranged|{{#expr:{{cid|Titanic Hydra|hp}}*{{#vardefineecho:hppercenttoohdmgranged|0.005}}}}}}}}}} [[on-hit]] [[physical damage]] = {{rd|{{g|{{#expr:{{#var:ohdmg}}*{{#var:baseohdmgmelee}} round 2}}}}|{{g|{{#expr:{{#var:ohdmg}}*{{#var:baseohdmgranged}} round 2}}}}}}\n** '''Total Gold Value''' = {{rd|{{g|{{#expr:{{#var:total}}+{{cid|Titanic Hydra|hp}}*{{#var:hppercenttoohdmgmelee}}*{{#var:ohdmg}} round 2}}}}|{{g|{{#expr:{{#var:total}}+{{cid|Titanic Hydra|hp}}*{{#var:hppercenttoohdmgranged}}*{{#var:ohdmg}} round 2}}}}}}\n{{gold value|Cleave Gold Value per 100 Health from outside sources|nolink=}}\n* {{rd|{{fd|{{#expr:{{#var:hppercenttoohdmgmelee}}*100}}}}|{{fd|{{#expr:{{#var:hppercenttoohdmgranged}}*100}}}}}} [[on-hit]] [[physical damage]] (from Cleave) = {{rd|{{g|{{#vardefineecho:perhpmelee|{{#expr:{{#var:ohdmg}}*{{#var:hppercenttoohdmgmelee}}*100 round 2}}}}}}|{{g|{{#vardefineecho:perhpranged|{{#expr:{{#var:ohdmg}}*{{#var:hppercenttoohdmgranged}}*100 round 2}}}}}}}}",
+   "goldefficiency": "* {{iis|Titanic Hydra}} gold efficiency due to {{sbc|Cleave}} is increased by {{rd|{{gec|Titanic Hydra|+{{#var:perhpmelee}}}}|{{gec|Titanic Hydra|+{{#var:perhpranged}}}}}} for every {{as|100 '''maximum''' health}} from all sources, including '''base''' health and '''Titanic Hydra's''' health. <!-- Made clarification because on-hit damage doesn't add to the base stats' efficiency since it's range split -->"
+  },
+  "Sterak's Gage": {
+   "goldvalue": "<!--\n-->{{#vardefine:lowestBaseADChamp|{{Highest lowest stats|ad|lvl=1|size=1|sortby=bottom|get=champ}}}}<!--\n-->{{#vardefine:lowestBaseAD|{{Highest lowest stats|ad|lvl=1|size=1|sortby=bottom|get=stat}}}}<!--\n-->{{#vardefine:highestBaseADChamp|{{Highest lowest stats|ad|lvl=20|size=1|sortby=top|get=champ}}}}<!--\n-->{{#vardefine:highestBaseAD|{{Highest lowest stats|ad|lvl=20|size=1|sortby=top|get=stat}}}}<!--\n-->{{#vardefine:sterakADratio|0.5}}<!--\n-->{{gold value|Lowest base AD value ({{fd|{{#var:lowestBaseAD}}}} base AD)|nolink=}}\n* {{fd|{{#expr:{{#var:lowestBaseAD}}*{{#var:sterakADratio}}}}}} [[attack damage]] = {{g|{{#expr:{{#var:lowestBaseAD}}*{{#var:sterakADratio}}*{{#var:ad}}}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:lowestADvalue|{{#expr:{{#var:total}}+{{#var:lowestBaseAD}}*{{#var:sterakADratio}}*{{#var:ad}}}}}}}}\n{{gold value|Highest base AD value ({{fd|{{#var:highestBaseAD}}}} base AD)|nolink=}}\n* {{fd|{{#expr:{{#var:highestBaseAD}}*{{#var:sterakADratio}}}}}} [[attack damage]] = {{g|{{#expr:{{#var:highestBaseAD}}*{{#var:sterakADratio}}*{{#var:ad}}}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:highestADvalue|{{#expr:{{#var:total}}+{{#var:highestBaseAD}}*{{#var:sterakADratio}}*{{#var:ad}}}}}}}}",
+   "goldefficiency": "* {{ii|Sterak's Gage}} is {{gec|Sterak's Gage|{{cid|Sterak's Gage|buy}}}} gold efficient at {{fd|{{#expr:({{cid|Sterak's Gage|buy}}-{{#var:total}})/{{#var:ad}}/{{#var:sterakADratio}} round 2}}}} '''base''' attack damage, when the item grants {{fd|{{#expr:({{cid|Sterak's Gage|buy}}-{{#var:total}})/{{#var:ad}}/{{#var:sterakADratio}}*{{#var:sterakADratio}} round 2}}}} '''bonus''' attack damage due to {{sbc|The Claws That Catch}}.\n* {{ii|Sterak's Gage}} is {{gec|Sterak's Gage|{{#var:lowestADvalue}}}} gold efficient on a level 1 {{#var:lowestBaseADChamp}} due to {{sbc|The Claws That Catch}}.\n* {{ii|Sterak's Gage}} is {{gec|Sterak's Gage|{{#var:highestADvalue}}}} gold efficient on a level 20 {{#var:highestBaseADChamp}} due to {{sbc|The Claws That Catch}}."
+  },
+  "Sword of Blossoming Dawn": {
+   "goldvalue": "<!--\n-->{{#vardefine:swordofblossomingdawnhsratio|0.1}}\n{{gold value|Effervescence Gold Value (from base stats)|nolink=}}\n* 14.4% [[attack speed]] = {{g|{{#vardefineecho:swordofblossomingbaseeffervescence|{{#expr:{{#var:as}}*14.4}}}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:swordofblossomingtotalcalculation|{{#expr:{{#var:total}}+{{#var:swordofblossomingbaseeffervescence}}}}}}}}\n{{gold value|Effervescence Gold Value per 1% bonus Heal and Shield Power from outside sources|nolink=}}\n* 1.2% [[attack speed]] = {{g|{{#expr:{{#var:as}}*1.2}}}}",
+   "goldefficiency": "* {{ii|Sword of Blossoming Dawn}} with the [[attack speed]] granted by {{sbc|Effervescence}} without any additional sources is {{gec|Sword of Blossoming Dawn|{{#var:swordofblossomingtotalcalculation}}}} gold efficient.\n* {{ii|Sword of Blossoming Dawn}} gold efficiency due to {{sbc|Effervescence}} is further increased by {{gec|Sword of Blossoming Dawn|{{#expr:{{#var:as}}*1.2}}}} for every {{as|1% heal and shield power}} obtained from other sources."
+  },
+  "Terminus": {
+   "goldvalue": "{{gold value|Shadow Gold Value|nolink=}}\n* 30 [[on-hit damage]] = {{g|{{#expr:{{#var:ohdmg}}*30 round2}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:total|{{#expr:{{#var:total}}+{{#var:ohdmg}}*30 round2}}}}}}\n\n{{gold value|Juxtaposition Gold Value per Light stack|nolink=}}\n* 6 - 8 [[armor]] = {{g|{{#vardefineecho:juxtapositionar1|{{#expr:{{#var:armor}}*6}}}}}} - {{g|{{#vardefineecho:juxtapositionar18|{{#expr:{{#var:armor}}*8}}}}}}\n* 6 - 8 [[magic resistance]] = {{g|{{#vardefineecho:juxtapositionmr1|{{#expr:{{#var:mr}}*6}}}}}} - {{g|{{#vardefineecho:juxtapositionmr18|{{#expr:{{#var:mr}}*8}}}}}}\n** '''Gold Value''' = {{g|{{#vardefineecho:juxtapositionlight1|{{#expr:{{#var:juxtapositionar1}}+{{#var:juxtapositionmr1}}}}}}}} - {{g|{{#vardefineecho:juxtapositionlight18|{{#expr:{{#var:juxtapositionar18}}+{{#var:juxtapositionmr18}}}}}}}}\n\n{{gold value|Juxtaposition Gold Value at maximum Light stacks|nolink=}}\n* 18 - 24 [[armor]] = {{g|{{#vardefineecho:juxtapositionmaxar1|{{#expr:{{#var:armor}}*18}}}}}} - {{g|{{#vardefineecho:juxtapositionmaxar18|{{#expr:{{#var:armor}}*24}}}}}}\n* 18 - 24 [[magic resistance]] = {{g|{{#vardefineecho:juxtapositionmaxmr1|{{#expr:{{#var:mr}}*18}}}}}} - {{g|{{#vardefineecho:juxtapositionmaxmr18|{{#expr:{{#var:mr}}*24}}}}}}\n** '''Gold Value''' = {{g|{{#vardefineecho:juxtapositionlightmax1|{{#expr:{{#var:juxtapositionmaxar1}}+{{#var:juxtapositionmaxmr1}}}}}}}} - {{g|{{#vardefineecho:juxtapositionlightmax18|{{#expr:{{#var:juxtapositionmaxar18}}+{{#var:juxtapositionmaxmr18}}}}}}}}\n\n{{gold value|Juxtaposition Gold Value per Dark stack|nolink=}}\n* 10% [[armor penetration]] = {{g|{{#vardefineecho:juxtapositionarpen|{{#expr:{{#var:armpen}}*10 round2}}}}}}\n* 10% [[magic penetration]] = {{g|{{#vardefineecho:juxtapositionmpen|{{#expr:{{#var:mpen}}*10 round2}}}}}}\n** '''Gold Value''' = {{g|{{#vardefineecho:juxtapositiondark|{{#expr:{{#var:juxtapositionarpen}}+{{#var:juxtapositionmpen}}}}}}}}\n\n{{gold value|Juxtaposition Gold Value at maximum Dark stacks|nolink=}}\n* 30% [[armor penetration]] = {{g|{{#vardefineecho:juxtapositionmaxarpen|{{#expr:{{#var:armpen}}*30 round2}}}}}}\n* 30% [[magic penetration]] = {{g|{{#vardefineecho:juxtapositionmaxmpen|{{#expr:{{#var:mpen}}*30 round2}}}}}}\n** '''Gold Value''' = {{g|{{#vardefineecho:juxtapositiondarkmax|{{#expr:{{#var:juxtapositionmaxarpen}}+{{#var:juxtapositionmaxmpen}}}}}}}}\n\n{{gold value|Juxtaposition Gold Value at maximum Light and Dark stacks|nolink=}}\n* 18 - 24 [[armor]] = {{g|{{#vardefineecho:juxtapositionmaxar1|{{#expr:{{#var:armor}}*18}}}}}} - {{g|{{#vardefineecho:juxtapositionmaxar18|{{#expr:{{#var:armor}}*24}}}}}}\n* 18 - 24 [[magic resistance]] = {{g|{{#vardefineecho:juxtapositionmaxmr1|{{#expr:{{#var:mr}}*18}}}}}} - {{g|{{#vardefineecho:juxtapositionmaxmr18|{{#expr:{{#var:mr}}*24}}}}}}\n* 30% [[armor penetration]] = {{g|{{#vardefineecho:juxtapositionmaxarpen|{{#expr:{{#var:armpen}}*30 round2}}}}}}\n* 30% [[magic penetration]] = {{g|{{#vardefineecho:juxtapositionmaxmpen|{{#expr:{{#var:mpen}}*30 round2}}}}}}\n** '''Gold Value''' = {{g|{{#vardefineecho:juxtapositionmax1|{{#expr:{{#var:juxtapositionlightmax1}}+{{#var:juxtapositiondarkmax}}}}}}}} - {{g|{{#vardefineecho:juxtapositionmax18|{{#expr:{{#var:juxtapositionlightmax18}}+{{#var:juxtapositiondarkmax}}}}}}}}\n*** '''Total Gold Value''' = {{g|{{#vardefineecho:juxtapositiontotalmax1|{{#expr:{{#var:total}}+{{#var:juxtapositionmax1}}}}}}}} - {{g|{{#vardefineecho:juxtapositiontotalmax18|{{#expr:{{#var:total}}+{{#var:juxtapositionmax18}}}}}}}}",
+   "goldefficiency": "* {{iis|Terminus}} gold efficiency increases by {{gec|Terminus|+{{#var:juxtapositionlight1}}}} - {{gec|Terminus|+{{#var:juxtapositionlight18}}}} per ''Light'' stack, up to {{gec|Terminus|+{{#var:juxtapositionlightmax1}}}} - {{gec|Terminus|+{{#var:juxtapositionlightmax18}}}} at maximum stacks.\n* {{iis|Terminus}} gold efficiency increases by {{gec|Terminus|+{{#var:juxtapositiondark}}}} per ''Dark'' stack, up to {{gec|Terminus|+{{#var:juxtapositiondarkmax}}}} at maximum stacks.\n* {{ii|Terminus}} becomes {{gec|Terminus|{{#var:juxtapositiontotalmax1}}}} - {{gec|Terminus|{{#var:juxtapositiontotalmax18}}}} gold efficient at maximum stacks of both ''Light'' and ''Dark''."
+  },
+  "Swiftmarch": {
+   "goldvalue": "{{#vardefine:swiftmarchratio|0.05}}\n{{gold value|Noxian Fervor Gold Value per 20 Total Movement Speed|nolink=}}\n* {{adaptive|1}} = {{g|{{#expr:0.6*{{#var:ad}} round 2}}}} or {{g|{{#expr:{{#var:ap}} round 2}}}}",
+   "goldefficiency": "** {{ii|Swiftmarch}}'s gold efficiency due to {{sbc|Noxian Fervor}} is further increased by {{gec|Swiftmarch|{{#var:ap}}}} for every 20 {{as|'''total''' movement speed}} obtained.\n* {{ii|Swiftmarch}} is {{gec|Swiftmarch|{{cid|Swiftmarch|buy}}}} gold efficient at {{as|{{fd|{{#expr:({{cid|Swiftmarch|buy}}-{{#var:total}})/(0.6*{{#var:ad}})/{{#var:swiftmarchratio}} round 2}}}}|ad}} or {{as|{{fd|{{#expr:({{cid|Swiftmarch|buy}}-{{#var:total}})/{{#var:ap}}/{{#var:swiftmarchratio}} round 2}}}}|ap}} {{as|'''total''' movement speed}} due to {{sbc|Noxian Fervor}}."
+  },
+  "Wit's End": {
+   "goldvalue": "{{gold value|Fray Gold Value|nolink=}}\n* 45 [[on-hit]] [[magic damage]] = {{g|{{#expr:{{#var:ohdmg}}*45 round2}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:total|{{#expr:{{#var:total}}+{{#var:ohdmg}}*45 round 2}}}}}}"
+  },
+  "Warmog's Armor": {
+   "goldvalue": "{{gold value|Warmog's Vitality Gold Value (from base stats)|nolink=}}\n* {{fd|{{#expr:{{cid|Warmog's Armor|hp}}*{{#vardefineecho:hptohp|0.12}}}}}} [[health]] = {{g|{{#expr:{{cid|Warmog's Armor|hp}}*{{#var:hptohp}}*{{#var:hp}} round 2}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:total|{{#expr:{{#var:total}}+{{cid|Warmog's Armor|hp}}*{{#var:hptohp}}*{{#var:hp}} round 2}}}}}}\n{{gold value|Warmog's Vitality Gold Value per 100 bonus health from other items|nolink=}}\n* {{#expr:{{#var:hptohp}}*100}} [[health]] = {{g|{{#vardefineecho:perhp|{{#expr:{{#var:hp}}*{{#var:hptohp}}*100 round 2}}}}}}\n{{gold value|Warmog's Heart Gold Value at {{#vardefineecho:heartthreshold|2000}} bonus health|nolink=}}\n* {{#expr:{{#var:heartthreshold}}*{{#vardefineecho:hptohp5|0.15}}}} [[health regeneration]] = {{g|{{#expr:{{#var:hp5flat}}*({{#var:heartthreshold}}*{{#var:hptohp5}})}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:heart2000|{{#expr:{{#var:total}}+{{#var:hp5flat}}*({{#var:heartthreshold}}*{{#var:hptohp5}})}}}}}}\n{{gold value|Warmog's Heart Gold Value per 100 bonus health|nolink=}}\n* {{#expr:100*{{#var:hptohp5}}}} [[health regeneration]] = {{g|{{#vardefineecho:heartper100|{{#expr:{{#var:hp5flat}}*(100*{{#var:hptohp5}})}}}}}}",
+   "goldefficiency": "* {{iis|Warmog's Armor}} gold efficiency due to {{sbc|Warmog's Vitality}} is increased by {{gec|Warmog's Armor|+{{#var:perhp}}}} for every {{as|100 '''bonus''' health}} from other items.\n* While {{sbc|Warmog's Heart}} is active, {{iis|Warmog's Armor}} gold efficiency is increased to at least {{gec|Warmog's Armor|{{#var:heart2000}}}}.\n** This is further increased by {{gec|Warmog's Armor|+{{#var:heartper100}}}} for every {{as|100 '''bonus''' health}} obtained from other sources."
+  },
+  "Trinity Force": {
+   "goldvalue": "{{gold value|Quicken Gold Value|nolink=}}\n* 20 [[movement speed]] = {{g|{{#vardefineecho:quicken|{{#expr:{{#var:msflat}}*20}}}}}}\n** '''Total Gold Value ''' = {{g|{{#vardefineecho:quickentotal|{{#expr:{{#var:total}}+{{#var:quicken}}}}}}}}",
+   "goldefficiency": "* While {{sbc|Quicken}} is active, {{ii|Trinity Force}} becomes {{gec|Trinity Force|{{#var:quickentotal}}}} gold efficient."
+  },
+  "Youmuu's Ghostblade": {
+   "goldvalue": "{{gold value|Haunt Gold Value|nolink=}}\n* 20 flat [[movement speed]] = {{g|{{#vardefineecho:haunt|{{#expr:{{#var:msflat}}*20}}}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:haunttotal|{{#expr:{{#var:total}}+{{#var:haunt}}}}}}}}\n{{gold value|Wraith Step Gold Value|nolink=}}\n* {{rd|20%|15%}} [[movement speed]] = {{rd|{{g|{{#vardefineecho:wraithmelee|{{#expr:{{#var:ms}}*20}}}}}}|{{g|{{#vardefineecho:wraithranged|{{#expr:{{#var:ms}}*15}}}}}}}}",
+   "goldefficiency": "* While {{sbc|Haunt}} is active, {{ii|Youmuu's Ghostblade}} becomes {{gec|Youmuu's Ghostblade|{{#var:haunttotal}}}} gold efficient.\n* While {{sbc|Wraith Step}} is active {{iis|Youmuu's Ghostblade}} gold efficiency is increased by {{rd|+{{gec|Youmuu's Ghostblade|+{{#var:wraithmelee}}}}|+{{gec|Youmuu's Ghostblade|+{{#var:wraithranged}}}}}}."
+  },
+  "Winter's Approach": {
+   "goldvalue": "* {{fd|{{#expr:{{cid|Winter's Approach|mana}}*{{#vardefineecho:manapercenttohp|0.15}}}}}} [[health]] (from Awe) = {{g|{{#expr:{{cid|Winter's Approach|mana}}*{{#var:manapercenttohp}}*{{#var:hp}}}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:total|{{#expr:{{#var:total}}+{{cid|Winter's Approach|mana}}*{{#var:manapercenttohp}}*{{#var:hp}}}}}}}}\n{{gold value|Gold Value per 100 bonus Mana from outside sources|nolink=}}\n* {{fd|{{#expr:{{#var:manapercenttohp}}*100}}}} [[health]] (from Awe) = {{g|{{#expr:{{#var:hp}}*{{#var:manapercenttohp}}*100}}}}\n{{gold value|Gold Value per stack (non-champion)|nolink=}}\n* 3 [[mana]] = {{g|{{#expr:{{#var:mana}}*3}}}}\n* {{fd|{{#expr:{{#var:manapercenttohp}}*3}}}} [[health]] (from Awe) = {{g|{{#expr:{{#var:hp}}*{{#var:manapercenttohp}}*3 round1}}}}\n** '''Total Stack Value''' = {{g|{{#vardefineecho:stacknc|{{#expr:{{#var:hp}}*{{#var:manapercenttohp}}*3+{{#var:mana}}*3 round1}}}}}}\n{{gold value|Gold Value per stack (champion)|nolink=}}\n* 6 [[mana]] = {{g|{{#expr:{{#var:mana}}*6}}}}\n* {{fd|{{#expr:{{#var:manapercenttohp}}*6}}}} [[health]] (from Awe) = {{g|{{#expr:{{#var:hp}}*{{#var:manapercenttohp}}*6 round1}}}}\n** '''Total Stack Value''' = {{g|{{#vardefineecho:stackc|{{#expr:{{#var:hp}}*{{#var:manapercenttohp}}*6+{{#var:mana}}*6 round1}}}}}}",
+   "goldefficiency": "* {{iis|Winter's Approach}} gold efficiency due to {{sbc|Manaflow}} is increased by {{gec|Winter's Approach|+{{#var:stacknc}}}} for each charge gained from non-champions, further increased by {{gec|Winter's Approach|+{{#var:stackc}}}} for each charge gained from champions, also increasing by {{gec|Winter's Approach|+{{#expr:{{#var:hp}}*{{#var:manapercenttohp}}*100}}}} for every {{as|100 '''bonus''' mana}} from other sources."
+  },
+  "Voltaic Cyclosword": {
+   "goldvalue": "{{gold value|Firmament Gold Value|nolink=}}\n* {{rd|15|12}} [[lethality]] = {{rd|{{g|{{#vardefineecho:firmamentmelee|{{#expr:{{#var:lethality}}*15}}}}}}|{{g|{{#vardefineecho:firmamentranged|{{#expr:{{#var:lethality}}*12}}}}}}}}\n** '''Total Gold Value''' = {{rd|{{g|{{#vardefineecho:firmamentmeleetotal|{{#expr:{{#var:total}}+{{#var:firmamentmelee}}}}}}}}|{{g|{{#vardefineecho:firmamentrangedtotal|{{#expr:{{#var:total}}+{{#var:firmamentranged}}}}}}}}}}",
+   "goldefficiency": "* While {{sbc|Firmament}} is active, {{ii|Voltaic Cyclosword}} becomes {{rd|{{gec|Voltaic Cyclosword|{{#var:firmamentmeleetotal}}}}|{{gec|Voltaic Cyclosword|{{#var:firmamentrangedtotal}}}}}} gold efficient."
+  },
+  "Yun Tal Wildarrows": {
+   "goldvalue": "{{gold value|Practice Makes Lethal Gold Value|nolink=}}\n* 0% - 25% [[critical strike chance]] = {{g|{{#expr:{{#var:crit}}*0}}}} - {{g|{{#expr:{{#var:crit}}*25}}}}\n** '''Total Gold Value''' =  {{g|{{#var:total}}}} - {{g|{{#vardefineecho:stacked|{{#expr:{{#var:total}}+{{#var:crit}}*25}}}}}}\n{{gold value|Flurry Gold Value|nolink=}}\n* 30% [[attack speed]] = {{g|{{#expr:{{#var:as}}*30}}}}\n** '''Total Gold Value''' = {{g|{{#expr:{{#var:total}}+{{#var:as}}*30}}}} - {{g|{{#expr:{{#var:total}}+{{#var:crit}}*25+{{#var:as}}*30}}}}",
+   "goldefficiency": "* {{iis|Yun Tal Wildarrows}} gold efficiency is further increased by an additional {{gec|Yun Tal Wildarrows|+{{#var:crit}}*0.2}} for every {{sbc|Practice Makes Lethal}} stack up to {{gec|Yun Tal Wildarrows|{{#var:stacked}}}} fully stacked.\n* {{ii|Yun Tal Wildarrows}} becomes {{gec|Yun Tal Wildarrows|{{#expr:{{#var:total}}+{{#var:as}}*30}}}} - {{gec|Yun Tal Wildarrows|{{#expr:{{#var:total}}+{{#var:crit}}*25+{{#var:as}}*30}}}} gold efficient while {{sbc|Flurry}} is active."
+  },
+  "Whispering Circlet": {
+   "goldvalue": "* {{fd|{{#expr:{{cid|Whispering Circlet|mana}}*{{#vardefineecho:manapercenttohsp|0.005}}}}}}% [[heal and shield power]] (from Harmony) = {{g|{{#expr:{{cid|Whispering Circlet|mana}}*{{#var:manapercenttohsp}}*{{#var:hsp}}}}}}\n** '''Total Gold Value''' = {{g|{{#vardefineecho:total|{{#expr:{{#var:total}}+{{cid|Whispering Circlet|mana}}*{{#var:manapercenttohsp}}*{{#var:hsp}}}}}}}}\n{{gold value|Gold Value per 100 bonus Mana from outside sources|nolink=}}\n* {{fd|{{#expr:{{#var:manapercenttohsp}}*100}}}}% [[heal and shield power]] (from Harmony) = {{g|{{#expr:{{#var:hsp}}*{{#var:manapercenttohsp}}*100}}}}\n{{gold value|Gold Value per stack (non-champion)|nolink=}}\n* 4 [[mana]] = {{g|{{#expr:{{#var:mana}}*4}}}}\n* {{fd|{{#expr:{{#var:manapercenttohsp}}*4}}}}% [[heal and shield power]] (from Harmony) = {{g|{{#expr:{{#var:hsp}}*{{#var:manapercenttohsp}}*4 round1}}}}\n** '''Total Stack Value''' = {{g|{{#vardefineecho:stacknc|{{#expr:{{#var:hsp}}*{{#var:manapercenttohsp}}*4+{{#var:mana}}*4 round1}}}}}}\n{{gold value|Gold Value per stack (champion)|nolink=}}\n* 8 [[mana]] = {{g|{{#expr:{{#var:mana}}*8}}}}\n* {{fd|{{#expr:{{#var:manapercenttohsp}}*8}}}}% [[heal and shield power]] (from Harmony) = {{g|{{#expr:{{#var:hsp}}*{{#var:manapercenttohsp}}*8 round1}}}}\n** '''Total Stack Value''' = {{g|{{#vardefineecho:stackc|{{#expr:{{#var:hsp}}*{{#var:manapercenttohsp}}*8+{{#var:mana}}*8 round1}}}}}}",
+   "goldefficiency": "* {{iis|Whispering Circlet}} gold efficiency due to {{sbc|Manaflow}} is increased by {{gec|Whispering Circlet|+{{#var:stacknc}}}} for each charge gained from non-champions, further increased by {{gec|Whispering Circlet|+{{#var:stackc}}}} for each charge gained from champions, also increasing by {{gec|Whispering Circlet|+{{#expr:{{#var:hsp}}*{{#var:manapercenttohsp}}*100}}}} for every {{as|100 '''bonus''' mana}} from other sources."
+  }
+ }
+}

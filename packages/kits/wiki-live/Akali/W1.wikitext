@@ -1,0 +1,30 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Twilight Shroud|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Akali
+|skill        = W
+|disp_name    = Twilight Shroud
+|icon         = Twilight Shroud.png
+|description  = {{sbc|Active:}} '''Akali''' restores {{sti|{{as|100 energy}}}} over {{fd|0.4}} seconds and gains {{sti|ms|{{as|'''bonus''' movement speed}}}} that decays over 2 seconds. She also detonates a smoke bomb a fixed distance away in the target direction, creating a circular shroud that expands over the next 5 seconds into a ring. The shroud does not permeate terrain, and will expand toward nearby enemy champions. While the shroud is active, '''Akali's''' {{as|'''maximum''' energy}} is increased by {{as|100|energy}}.
+|leveling     = {{st|Bonus Movement Speed|{{ap|30 to 50}}%}}
+{{st|Shroud Duration|{{ap|5 to 7}} seconds}}
+|description2 = Entering the shroud renders '''Akali''' {{tip|invisibility|invisible}}, unless she is {{tip|dash|dashing}}.
+|description3 = Declaring a basic attack or casting an ability will break the invisibility and prevent '''Akali''' from entering it again for {{pp|changedisplay=true|round=3|1;0.9;0.825;0.725;0.625|1;7;10;13;16}} seconds, refreshing on subsequent attacks and casts.
+|description4 = ''The {{ai|Shuriken Flip|Akali|marked}} section of Twilight Shroud will linger for the mark's duration, even after the shroud ends.''
+|description5 = '''''Akali''' can move during Twilight Shroud's cast time.''
+|target range = 250
+|effect radius= {{dv|{{tt|350|Minimum radius. Estimated.}}|{{tt|1175|Maximum radius. Estimated.}}}}
+|speed        = <!--{{tt|X|Expansion speed}}-->
+|cooldown     = {{ap|20 to 16}}
+|cdstart      = post-effect
+|cast time    = {{fd|0.25}}
+|queue time   = {{fd|0.5}}
+|targeting    = Direction
+|affects      = Self, Enemies
+|notes        = 
+* '''Akali''' will also not gain the {{tip|invisibility}} if she is {{si|Recall|Recalling}}.
+* It is possible for '''Akali''' to detonate the smoke bomb on the far side of terrain from her current location.
+* ''Twilight Shroud's'' effects begin at the start of the cast time.
+* Using a basic attack breaks the stealth at the start of the attack windup.
+<!-- Blurb -->
+|blurb        = {{sbc|Active:}} {{ci|Akali}} restores {{as|{{sti|energy}}}} and gains a brief burst of {{sti|ms|{{as|move speed}}}}. She also drops a smoke shroud that makes her {{tip|invisibility|invisible}}, attacking or using abilities will briefly reveal her.
+|blurb2      = The shroud will expand into a ring over a few seconds, during which '''Akali''' gains increased {{as|energy}}.
+}}

@@ -1,0 +1,38 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Five Point Strike|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Akali
+|skill        = Q
+|icon         = Five Point Strike.png
+|description  = {{sbc|Active:}} '''Akali''' unleashes kunai in a cone in the target direction, dealing {{as|magic damage}} to enemies hit. Targets beyond a certain range are also {{tip|slow|slowed}} by 50% for {{fd|0.5}} seconds.
+|leveling     = {{st|Magic Damage|{{ap|45 to 145}} {{as|(+ 65% AD)}} {{as|(+ 60% AP)}}}}
+|target range = {{dv|500|{{tt|120|Range offset for applying the slow}}}}
+|width        = {{tt|350|Maximum width. Estimated.}}
+|angle        = 20{{degree}}
+|cooldown     = {{fd|1.5}}
+|cast time    = {{pp|0.25 to 0.175 for 4|1;6;11;16|round=3}}
+|cost         = {{ap|110 to 70}}
+|costtype     = Energy
+|queue time   = {{fd|0.5}}
+|targeting    = Direction
+|affects      = Enemies, Self
+|damagetype   = Magic
+|spellshield  = True
+|spelleffects = spellaoe
+|projectile   = True
+|notes        = 
+* ''Five Point Strike'' will hit enemies after only {{pp|0.25*0.75 to 0.175*0.75 for 4|1;6;11;16|round=3}} seconds (75% of cast time) into the cast time.
+** Due to [[tick and updates|any actions only starting on integer game ticks]], the effective cast time rounds up to {{pp|0.264;0.231;0.231;0.198|1;6;11;16|round=3}} and the hit will occur at {{pp|0.198;0.198;0.165;0.132|1;6;11;16|round=3}} seconds into it.
+{{Effect at cast time end}}
+|damage       = true
+|damageextra  = 
+* This ability's damage is calculated based on the caster's stats at the time of its initial application and does not change dynamically.
+|damagedetails=
+{{Infobox damage
+|dtitle      = Akali - Five Point Strike: Hit
+|dtype       = m
+|dtags       = ability,area
+|dproperties = 
+|dnotes      = 
+}}
+<!-- Blurb -->
+|blurb        = {{sbc|Active:}} {{ci|Akali}} throws out a cone of kunai that deals {{as|magic damage}} to enemies hit. Targets hit at maximum range are briefly {{tip|slow|slowed}}.
+}}

@@ -1,0 +1,1180 @@
+{
+ "_meta": {
+  "description": "Every stat the League of Legends wiki assigns a gold value to, with the reference item and arithmetic, re-derived from current data.",
+  "generated_on": "2026-12-04",
+  "live_patch": {
+   "riot_data_dragon": "16.23.1",
+   "wiki_patch_name": "V26.23 (released 2026-11-18)"
+  },
+  "sources": {
+   "gold_efficiency_page": "https://wiki.leagueoflegends.com/en-us/Gold_efficiency",
+   "gold_efficiency_page_revision": {
+    "revid": 4014965,
+    "timestamp": "2026-05-01T22:51:40Z",
+    "user": "Krante1",
+    "comment": "a bit of bold never hurt anyone // /* {{Anchor|All items base efficiency}}Comparison of all items' efficiency */"
+   },
+   "gold_efficiency_page_parser_cache_time_utc": "20261129085524",
+   "values_module": "https://wiki.leagueoflegends.com/en-us/Module:Gold_value/data",
+   "values_module_revision": {
+    "revid": 4089674,
+    "timestamp": "2026-10-23T22:57:17Z",
+    "user": "1Dawn2Dusk3",
+    "comment": "[[V26.21]]"
+   },
+   "calculator_module": "https://wiki.leagueoflegends.com/en-us/Module:Gold_value",
+   "item_data_module": "https://wiki.leagueoflegends.com/en-us/Module:ItemData/data",
+   "item_data_module_revision": {
+    "revid": 4095269,
+    "timestamp": "2026-11-17T23:01:12Z",
+    "user": "Tylobic",
+    "comment": "[[V26.23]]"
+   },
+   "data_dragon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/item.json"
+  },
+  "patch_the_wiki_says_it_reflects": {
+   "gold_efficiency_page": "The article text states no patch. Values are injected at render time from Module:Gold value/data via {{#invoke:Gold value|wikivaluedefine}}; item costs/stats via {{cid|...}} from Module:ItemData/data.",
+   "values_module_header_comment": "-- Last checked: V14.21  (stale comment; the module itself was last edited 2026-10-23 with edit summary '[[V26.21]]')",
+   "item_data_module_last_edit_summary": "[[V26.23]]",
+   "conclusion": "Item costs/stats reflect V26.23 (= Data Dragon 16.23.1). The per-stat gold values are HARD-CODED constants last touched for V26.21, not recomputed from item data; all of them still re-derive correctly from 16.23.1 costs except the known hand-rounding cases flagged per stat."
+  },
+  "formula": "gold_efficiency% = 100 * gold_value / item_price ; gold_value = sum over item stats of (amount * gold_per_point). Stats without an entry in Module:Gold value/data are skipped.",
+  "anchor_rule_quote": "A stat's gold value is derived from the least expensive basic item that provides only that stat",
+  "precision_note": "To reproduce wiki numbers exactly use the stored constants below (gold_per_point), not the exact re-derived fractions. Module comment: 'Recurring numbers should be expressed with six decimals (rounded)'.",
+  "rederivation_tolerance": "rederived_matches_wiki is true when |exact - wiki| <= 6e-6 (six-decimal storage)."
+ },
+ "stats": [
+  {
+   "key": "ad",
+   "wiki_name": "attack damage",
+   "gold_per_point": 35,
+   "unit": "per 1 attack damage",
+   "tier": "basic_reference_item",
+   "reference_item": "Long Sword",
+   "value_shown_on_gold_efficiency_page": 35.0,
+   "used_by_automatic_item_table": true,
+   "notes": "Cheapest basic item granting only AD. Pickaxe and B. F. Sword are shown on the page as cheaper per point (bulk discount) but are NOT the anchor.",
+   "derivation": {
+    "from_ddragon_16.23.1": {
+     "source": "ddragon",
+     "item_id": "1036",
+     "item_cost": 350,
+     "stat_amount": 10.0,
+     "subtracted": [],
+     "arithmetic": "350 / 10.0 = 35.000000",
+     "exact": 35.0
+    },
+    "from_wiki_itemdata": {
+     "source": "wiki_itemdata",
+     "item_id": 1036,
+     "item_cost": 350,
+     "stat_amount": 10,
+     "subtracted": [],
+     "arithmetic": "350 / 10 = 35.000000",
+     "exact": 35.0
+    }
+   },
+   "rederived_matches_wiki": true,
+   "rederived_minus_wiki": 0.0,
+   "sources_agree": true,
+   "itemdata_items_with_this_stat": 84
+  },
+  {
+   "key": "ah",
+   "wiki_name": "ability haste",
+   "gold_per_point": 50,
+   "unit": "per 1 ability haste",
+   "tier": "basic_reference_item",
+   "reference_item": "Glowing Mote",
+   "value_shown_on_gold_efficiency_page": 50.0,
+   "used_by_automatic_item_table": true,
+   "notes": "Glowing Mote is the only pure-AH basic item.",
+   "derivation": {
+    "from_ddragon_16.23.1": {
+     "source": "ddragon",
+     "item_id": "2022",
+     "item_cost": 250,
+     "stat_amount": 5.0,
+     "subtracted": [],
+     "arithmetic": "250 / 5.0 = 50.000000",
+     "exact": 50.0
+    },
+    "from_wiki_itemdata": {
+     "source": "wiki_itemdata",
+     "item_id": 2022,
+     "item_cost": 250,
+     "stat_amount": 5,
+     "subtracted": [],
+     "arithmetic": "250 / 5 = 50.000000",
+     "exact": 50.0
+    }
+   },
+   "rederived_matches_wiki": true,
+   "rederived_minus_wiki": 0.0,
+   "sources_agree": true,
+   "itemdata_items_with_this_stat": 104
+  },
+  {
+   "key": "ap",
+   "wiki_name": "ability power",
+   "gold_per_point": 20,
+   "unit": "per 1 ability power",
+   "tier": "basic_reference_item",
+   "reference_item": "Amplifying Tome",
+   "value_shown_on_gold_efficiency_page": 20.0,
+   "used_by_automatic_item_table": true,
+   "notes": "Blasting Wand / Needlessly Large Rod are cheaper per AP but are not the anchor.",
+   "derivation": {
+    "from_ddragon_16.23.1": {
+     "source": "ddragon",
+     "item_id": "1052",
+     "item_cost": 400,
+     "stat_amount": 20.0,
+     "subtracted": [],
+     "arithmetic": "400 / 20.0 = 20.000000",
+     "exact": 20.0
+    },
+    "from_wiki_itemdata": {
+     "source": "wiki_itemdata",
+     "item_id": 1052,
+     "item_cost": 400,
+     "stat_amount": 20,
+     "subtracted": [],
+     "arithmetic": "400 / 20 = 20.000000",
+     "exact": 20.0
+    }
+   },
+   "rederived_matches_wiki": true,
+   "rederived_minus_wiki": 0.0,
+   "sources_agree": true,
+   "itemdata_items_with_this_stat": 77
+  },
+  {
+   "key": "armor",
+   "wiki_name": "armor",
+   "gold_per_point": 20,
+   "unit": "per 1 armor",
+   "tier": "basic_reference_item",
+   "reference_item": "Cloth Armor",
+   "value_shown_on_gold_efficiency_page": 20.0,
+   "used_by_automatic_item_table": true,
+   "notes": "Chain Vest is cheaper per armor but is not the anchor.",
+   "derivation": {
+    "from_ddragon_16.23.1": {
+     "source": "ddragon",
+     "item_id": "1029",
+     "item_cost": 300,
+     "stat_amount": 15.0,
+     "subtracted": [],
+     "arithmetic": "300 / 15.0 = 20.000000",
+     "exact": 20.0
+    },
+    "from_wiki_itemdata": {
+     "source": "wiki_itemdata",
+     "item_id": 1029,
+     "item_cost": 300,
+     "stat_amount": 15,
+     "subtracted": [],
+     "arithmetic": "300 / 15 = 20.000000",
+     "exact": 20.0
+    }
+   },
+   "rederived_matches_wiki": true,
+   "rederived_minus_wiki": 0.0,
+   "sources_agree": true,
+   "itemdata_items_with_this_stat": 39
+  },
+  {
+   "key": "mr",
+   "wiki_name": "magic resistance",
+   "gold_per_point": 20,
+   "unit": "per 1 magic resistance",
+   "tier": "basic_reference_item",
+   "reference_item": "Null-Magic Mantle",
+   "value_shown_on_gold_efficiency_page": 20.0,
+   "used_by_automatic_item_table": true,
+   "notes": "Negatron Cloak is cheaper per MR but is not the anchor.",
+   "derivation": {
+    "from_ddragon_16.23.1": {
+     "source": "ddragon",
+     "item_id": "1033",
+     "item_cost": 400,
+     "stat_amount": 20.0,
+     "subtracted": [],
+     "arithmetic": "400 / 20.0 = 20.000000",
+     "exact": 20.0
+    },
+    "from_wiki_itemdata": {
+     "source": "wiki_itemdata",
+     "item_id": 1033,
+     "item_cost": 400,
+     "stat_amount": 20,
+     "subtracted": [],
+     "arithmetic": "400 / 20 = 20.000000",
+     "exact": 20.0
+    }
+   },
+   "rederived_matches_wiki": true,
+   "rederived_minus_wiki": 0.0,
+   "sources_agree": true,
+   "itemdata_items_with_this_stat": 33
+  },
+  {
+   "key": "hp",
+   "wiki_name": "health",
+   "gold_per_point": 2.666667,
+   "unit": "per 1 health",
+   "tier": "basic_reference_item",
+   "reference_item": "Ruby Crystal",
+   "value_shown_on_gold_efficiency_page": 2.666667,
+   "used_by_automatic_item_table": true,
+   "notes": "Stored as 2.666667 (six decimals). Giant's Belt is cheaper per HP but is not the anchor.",
+   "derivation": {
+    "from_ddragon_16.23.1": {
+     "source": "ddragon",
+     "item_id": "1028",
+     "item_cost": 400,
+     "stat_amount": 150.0,
+     "subtracted": [],
+     "arithmetic": "400 / 150.0 = 2.666667",
+     "exact": 2.666667
+    },
+    "from_wiki_itemdata": {
+     "source": "wiki_itemdata",
+     "item_id": 1028,
+     "item_cost": 400,
+     "stat_amount": 150,
+     "subtracted": [],
+     "arithmetic": "400 / 150 = 2.666667",
+     "exact": 2.666667
+    }
+   },
+   "rederived_matches_wiki": true,
+   "rederived_minus_wiki": 0.0,
+   "sources_agree": true,
+   "itemdata_items_with_this_stat": 103
+  },
+  {
+   "key": "mana",
+   "wiki_name": "mana",
+   "gold_per_point": 1,
+   "unit": "per 1 mana",
+   "tier": "basic_reference_item",
+   "reference_item": "Sapphire Crystal",
+   "value_shown_on_gold_efficiency_page": 1.0,
+   "used_by_automatic_item_table": true,
+   "notes": "",
+   "derivation": {
+    "from_ddragon_16.23.1": {
+     "source": "ddragon",
+     "item_id": "1027",
+     "item_cost": 300,
+     "stat_amount": 300.0,
+     "subtracted": [],
+     "arithmetic": "300 / 300.0 = 1.000000",
+     "exact": 1.0
+    },
+    "from_wiki_itemdata": {
+     "source": "wiki_itemdata",
+     "item_id": 1027,
+     "item_cost": 300,
+     "stat_amount": 300,
+     "subtracted": [],
+     "arithmetic": "300 / 300 = 1.000000",
+     "exact": 1.0
+    }
+   },
+   "rederived_matches_wiki": true,
+   "rederived_minus_wiki": 0.0,
+   "sources_agree": true,
+   "itemdata_items_with_this_stat": 24
+  },
+  {
+   "key": "hp5",
+   "wiki_name": "base health regeneration",
+   "gold_per_point": 3,
+   "unit": "per 1% base health regeneration",
+   "tier": "basic_reference_item",
+   "reference_item": "Rejuvenation Bead",
+   "value_shown_on_gold_efficiency_page": 3.0,
+   "used_by_automatic_item_table": true,
+   "notes": "Percent of BASE health regeneration: 1 point = +1% base HP regen. Value is therefore champion-independent in the wiki even though the stat's real yield scales with the champion's base regen.",
+   "derivation": {
+    "from_ddragon_16.23.1": {
+     "source": "ddragon",
+     "item_id": "1006",
+     "item_cost": 300,
+     "stat_amount": 100.0,
+     "subtracted": [],
+     "arithmetic": "300 / 100.0 = 3.000000",
+     "exact": 3.0
+    },
+    "from_wiki_itemdata": {
+     "source": "wiki_itemdata",
+     "item_id": 1006,
+     "item_cost": 300,
+     "stat_amount": 100,
+     "subtracted": [],
+     "arithmetic": "300 / 100 = 3.000000",
+     "exact": 3.0
+    }
+   },
+   "rederived_matches_wiki": true,
+   "rederived_minus_wiki": 0.0,
+   "sources_agree": true,
+   "itemdata_items_with_this_stat": 20
+  },
+  {
+   "key": "mp5",
+   "wiki_name": "base mana regeneration",
+   "gold_per_point": 4,
+   "unit": "per 1% base mana regeneration",
+   "tier": "basic_reference_item",
+   "reference_item": "Faerie Charm",
+   "value_shown_on_gold_efficiency_page": 4.0,
+   "used_by_automatic_item_table": true,
+   "notes": "Percent of BASE mana regeneration: 1 point = +1% base mana regen. Worth nothing on manaless champions but still counted.",
+   "derivation": {
+    "from_ddragon_16.23.1": {
+     "source": "ddragon",
+     "item_id": "1004",
+     "item_cost": 200,
+     "stat_amount": 50.0,
+     "subtracted": [],
+     "arithmetic": "200 / 50.0 = 4.000000",
+     "exact": 4.0
+    },
+    "from_wiki_itemdata": {
+     "source": "wiki_itemdata",
+     "item_id": 1004,
+     "item_cost": 200,
+     "stat_amount": 50,
+     "subtracted": [],
+     "arithmetic": "200 / 50 = 4.000000",
+     "exact": 4.0
+    }
+   },
+   "rederived_matches_wiki": true,
+   "rederived_minus_wiki": 0.0,
+   "sources_agree": true,
+   "itemdata_items_with_this_stat": 26
+  },
+  {
+   "key": "crit",
+   "wiki_name": "critical strike chance",
+   "gold_per_point": 40,
+   "unit": "per 1% critical strike chance",
+   "tier": "basic_reference_item",
+   "reference_item": "Cloak of Agility",
+   "value_shown_on_gold_efficiency_page": 40.0,
+   "used_by_automatic_item_table": true,
+   "notes": "Linear price per 1% crit; the wiki does not model crit's interaction with AD / crit damage or the 100% cap.",
+   "derivation": {
+    "from_ddragon_16.23.1": {
+     "source": "ddragon",
+     "item_id": "1018",
+     "item_cost": 600,
+     "stat_amount": 15.0,
+     "subtracted": [],
+     "arithmetic": "600 / 15.0 = 40.000000",
+     "exact": 40.0
+    },
+    "from_wiki_itemdata": {
+     "source": "wiki_itemdata",
+     "item_id": 1018,
+     "item_cost": 600,
+     "stat_amount": 15,
+     "subtracted": [],
+     "arithmetic": "600 / 15 = 40.000000",
+     "exact": 40.0
+    }
+   },
+   "rederived_matches_wiki": true,
+   "rederived_minus_wiki": 0.0,
+   "sources_agree": true,
+   "itemdata_items_with_this_stat": 25
+  },
+  {
+   "key": "as",
+   "wiki_name": "attack speed",
+   "gold_per_point": 25,
+   "unit": "per 1% bonus attack speed",
+   "tier": "basic_reference_item",
+   "reference_item": "Dagger",
+   "value_shown_on_gold_efficiency_page": 25.0,
+   "used_by_automatic_item_table": true,
+   "notes": "Per 1% bonus attack speed (relative to the champion's attack-speed ratio), valued identically for every champion.",
+   "derivation": {
+    "from_ddragon_16.23.1": {
+     "source": "ddragon",
+     "item_id": "1042",
+     "item_cost": 250,
+     "stat_amount": 10.0,
+     "subtracted": [],
+     "arithmetic": "250 / 10.0 = 25.000000",
+     "exact": 25.0
+    },
+    "from_wiki_itemdata": {
+     "source": "wiki_itemdata",
+     "item_id": 1042,
+     "item_cost": 250,
+     "stat_amount": 10,
+     "subtracted": [],
+     "arithmetic": "250 / 10 = 25.000000",
+     "exact": 25.0
+    }
+   },
+   "rederived_matches_wiki": true,
+   "rederived_minus_wiki": 0.0,
+   "sources_agree": true,
+   "itemdata_items_with_this_stat": 43
+  },
+  {
+   "key": "msflat",
+   "wiki_name": "movement speed",
+   "gold_per_point": 12,
+   "unit": "per 1 flat movement speed",
+   "tier": "basic_reference_item",
+   "reference_item": "Boots",
+   "value_shown_on_gold_efficiency_page": 12.0,
+   "used_by_automatic_item_table": true,
+   "notes": "Boots give 25 flat MS for 300g. Used for every flat MS source (tier-2 boots, Fervor/Rage-style passives).",
+   "derivation": {
+    "from_ddragon_16.23.1": {
+     "source": "ddragon",
+     "item_id": "1001",
+     "item_cost": 300,
+     "stat_amount": 25.0,
+     "subtracted": [],
+     "arithmetic": "300 / 25.0 = 12.000000",
+     "exact": 12.0
+    },
+    "from_wiki_itemdata": {
+     "source": "wiki_itemdata",
+     "item_id": 1001,
+     "item_cost": 300,
+     "stat_amount": 25,
+     "subtracted": [],
+     "arithmetic": "300 / 25 = 12.000000",
+     "exact": 12.0
+    }
+   },
+   "rederived_matches_wiki": true,
+   "rederived_minus_wiki": 0.0,
+   "sources_agree": true,
+   "itemdata_items_with_this_stat": 19
+  },
+  {
+   "key": "armpen",
+   "wiki_name": "armor penetration",
+   "gold_per_point": 41.666667,
+   "unit": "per 1% armor penetration",
+   "tier": "secondary_reference_item (composite, other stats subtracted)",
+   "reference_item": "Last Whisper",
+   "value_shown_on_gold_efficiency_page": 41.666667,
+   "used_by_automatic_item_table": true,
+   "notes": "Percent armor penetration. Derived by subtracting Last Whisper's AD at the Long Sword rate. Linear price for a multiplicative, target-dependent stat.",
+   "derivation": {
+    "from_ddragon_16.23.1": {
+     "source": "ddragon",
+     "item_id": "3035",
+     "item_cost": 1450,
+     "stat_amount": 18.0,
+     "subtracted": [
+      {
+       "stat": "ad",
+       "amount": 20.0,
+       "gold_per_point": 35,
+       "gold": 700.0
+      }
+     ],
+     "arithmetic": "(1450 - 20.0*35) / 18.0 = 41.666667",
+     "exact": 41.666667
+    },
+    "from_wiki_itemdata": {
+     "source": "wiki_itemdata",
+     "item_id": 3035,
+     "item_cost": 1450,
+     "stat_amount": 18,
+     "subtracted": [
+      {
+       "stat": "ad",
+       "amount": 20,
+       "gold_per_point": 35,
+       "gold": 700
+      }
+     ],
+     "arithmetic": "(1450 - 20*35) / 18 = 41.666667",
+     "exact": 41.666667
+    }
+   },
+   "rederived_matches_wiki": true,
+   "rederived_minus_wiki": 0.0,
+   "sources_agree": true,
+   "itemdata_items_with_this_stat": 7
+  },
+  {
+   "key": "hsp",
+   "wiki_name": "heal and shield power",
+   "gold_per_point": 50,
+   "unit": "per 1% heal and shield power",
+   "tier": "secondary_reference_item (composite, other stats subtracted)",
+   "reference_item": "Forbidden Idol",
+   "value_shown_on_gold_efficiency_page": 50.0,
+   "used_by_automatic_item_table": true,
+   "notes": "Derived by subtracting Forbidden Idol's base mana regen at the Faerie Charm rate. Also used for 'hspunique'.",
+   "derivation": {
+    "from_ddragon_16.23.1": {
+     "source": "ddragon",
+     "item_id": "3114",
+     "item_cost": 600,
+     "stat_amount": 8.0,
+     "subtracted": [
+      {
+       "stat": "mp5",
+       "amount": 50.0,
+       "gold_per_point": 4,
+       "gold": 200.0
+      }
+     ],
+     "arithmetic": "(600 - 50.0*4) / 8.0 = 50.000000",
+     "exact": 50.0
+    },
+    "from_wiki_itemdata": {
+     "source": "wiki_itemdata",
+     "item_id": 3114,
+     "item_cost": 600,
+     "stat_amount": 8,
+     "subtracted": [
+      {
+       "stat": "mp5",
+       "amount": 50,
+       "gold_per_point": 4,
+       "gold": 200
+      }
+     ],
+     "arithmetic": "(600 - 50*4) / 8 = 50.000000",
+     "exact": 50.0
+    }
+   },
+   "rederived_matches_wiki": true,
+   "rederived_minus_wiki": 0.0,
+   "sources_agree": true,
+   "itemdata_items_with_this_stat": 16
+  },
+  {
+   "key": "lethality",
+   "wiki_name": "lethality",
+   "gold_per_point": 30,
+   "unit": "per 1 lethality",
+   "tier": "secondary_reference_item (composite, other stats subtracted)",
+   "reference_item": "Serrated Dirk",
+   "value_shown_on_gold_efficiency_page": 30.0,
+   "used_by_automatic_item_table": true,
+   "notes": "Derived by subtracting Serrated Dirk's AD. Flat armor penetration; real value depends on target armor.",
+   "derivation": {
+    "from_ddragon_16.23.1": {
+     "source": "ddragon",
+     "item_id": "3134",
+     "item_cost": 1000,
+     "stat_amount": 10.0,
+     "subtracted": [
+      {
+       "stat": "ad",
+       "amount": 20.0,
+       "gold_per_point": 35,
+       "gold": 700.0
+      }
+     ],
+     "arithmetic": "(1000 - 20.0*35) / 10.0 = 30.000000",
+     "exact": 30.0
+    },
+    "from_wiki_itemdata": {
+     "source": "wiki_itemdata",
+     "item_id": 3134,
+     "item_cost": 1000,
+     "stat_amount": 10,
+     "subtracted": [
+      {
+       "stat": "ad",
+       "amount": 20,
+       "gold_per_point": 35,
+       "gold": 700
+      }
+     ],
+     "arithmetic": "(1000 - 20*35) / 10 = 30.000000",
+     "exact": 30.0
+    }
+   },
+   "rederived_matches_wiki": true,
+   "rederived_minus_wiki": 0.0,
+   "sources_agree": true,
+   "itemdata_items_with_this_stat": 21
+  },
+  {
+   "key": "lifesteal",
+   "wiki_name": "life steal",
+   "gold_per_point": 53.55,
+   "unit": "per 1% life steal",
+   "tier": "secondary_reference_item (composite, other stats subtracted)",
+   "reference_item": "Vampiric Scepter",
+   "value_shown_on_gold_efficiency_page": 53.55,
+   "used_by_automatic_item_table": true,
+   "notes": "Derived by subtracting Vampiric Scepter's AD. Exact residual is 375/7 = 53.571429 but the module stores 53.55 (hand-typed; ~0.04% low). Reproduce the wiki with 53.55.",
+   "derivation": {
+    "from_ddragon_16.23.1": {
+     "source": "ddragon",
+     "item_id": "1053",
+     "item_cost": 900,
+     "stat_amount": 7.0,
+     "subtracted": [
+      {
+       "stat": "ad",
+       "amount": 15.0,
+       "gold_per_point": 35,
+       "gold": 525.0
+      }
+     ],
+     "arithmetic": "(900 - 15.0*35) / 7.0 = 53.571429",
+     "exact": 53.571429
+    },
+    "from_wiki_itemdata": {
+     "source": "wiki_itemdata",
+     "item_id": 1053,
+     "item_cost": 900,
+     "stat_amount": 7,
+     "subtracted": [
+      {
+       "stat": "ad",
+       "amount": 15,
+       "gold_per_point": 35,
+       "gold": 525
+      }
+     ],
+     "arithmetic": "(900 - 15*35) / 7 = 53.571429",
+     "exact": 53.571429
+    }
+   },
+   "rederived_matches_wiki": false,
+   "rederived_minus_wiki": 0.021429,
+   "sources_agree": true,
+   "itemdata_items_with_this_stat": 8
+  },
+  {
+   "key": "mpenflat",
+   "wiki_name": "magic penetration",
+   "gold_per_point": 46.666667,
+   "unit": "per 1 flat magic penetration",
+   "tier": "secondary_reference_item (composite, other stats subtracted)",
+   "reference_item": "Sorcerer's Shoes",
+   "value_shown_on_gold_efficiency_page": 46.666667,
+   "used_by_automatic_item_table": true,
+   "notes": "Derived from Sorcerer's Shoes after subtracting 45 flat MS at the Boots rate. The Gold_efficiency page lists this stat under secondary reference items.",
+   "derivation": {
+    "from_ddragon_16.23.1": {
+     "source": "ddragon",
+     "item_id": "3020",
+     "item_cost": 1100,
+     "stat_amount": 12.0,
+     "subtracted": [
+      {
+       "stat": "msflat",
+       "amount": 45.0,
+       "gold_per_point": 12,
+       "gold": 540.0
+      }
+     ],
+     "arithmetic": "(1100 - 45.0*12) / 12.0 = 46.666667",
+     "exact": 46.666667
+    },
+    "from_wiki_itemdata": {
+     "source": "wiki_itemdata",
+     "item_id": 3020,
+     "item_cost": 1100,
+     "stat_amount": 12,
+     "subtracted": [
+      {
+       "stat": "msflat",
+       "amount": 45,
+       "gold_per_point": 12,
+       "gold": 540
+      }
+     ],
+     "arithmetic": "(1100 - 45*12) / 12 = 46.666667",
+     "exact": 46.666667
+    }
+   },
+   "rederived_matches_wiki": true,
+   "rederived_minus_wiki": 0.0,
+   "sources_agree": true,
+   "itemdata_items_with_this_stat": 7
+  },
+  {
+   "key": "mpen",
+   "wiki_name": "magic penetration",
+   "gold_per_point": 46.15,
+   "unit": "per 1% magic penetration",
+   "tier": "secondary_reference_item (composite, other stats subtracted)",
+   "reference_item": "Blighting Jewel",
+   "value_shown_on_gold_efficiency_page": 46.15,
+   "used_by_automatic_item_table": true,
+   "notes": "Percent magic penetration from Blighting Jewel after subtracting its AP. Exact residual is 600/13 = 46.153846; module stores 46.15 (2 decimals).",
+   "derivation": {
+    "from_ddragon_16.23.1": {
+     "source": "ddragon",
+     "item_id": "4630",
+     "item_cost": 1100,
+     "stat_amount": 13.0,
+     "subtracted": [
+      {
+       "stat": "ap",
+       "amount": 25.0,
+       "gold_per_point": 20,
+       "gold": 500.0
+      }
+     ],
+     "arithmetic": "(1100 - 25.0*20) / 13.0 = 46.153846",
+     "exact": 46.153846
+    },
+    "from_wiki_itemdata": {
+     "source": "wiki_itemdata",
+     "item_id": 4630,
+     "item_cost": 1100,
+     "stat_amount": 13,
+     "subtracted": [
+      {
+       "stat": "ap",
+       "amount": 25,
+       "gold_per_point": 20,
+       "gold": 500
+      }
+     ],
+     "arithmetic": "(1100 - 25*20) / 13 = 46.153846",
+     "exact": 46.153846
+    }
+   },
+   "rederived_matches_wiki": false,
+   "rederived_minus_wiki": 0.003846,
+   "sources_agree": true,
+   "itemdata_items_with_this_stat": 6
+  },
+  {
+   "key": "omnivamp",
+   "wiki_name": "omnivamp",
+   "gold_per_point": 56,
+   "unit": "per 1% omnivamp",
+   "tier": "secondary_reference_item (composite, other stats subtracted)",
+   "reference_item": "Gluttonous Greaves",
+   "value_shown_on_gold_efficiency_page": 56.0,
+   "used_by_automatic_item_table": true,
+   "notes": "Derived from Gluttonous Greaves AT FULL PASSIVE STACKS: 4% base + 6% from 10 Slay stacks = 10%. Because the anchor includes a conditional passive, every other omnivamp item is valued at a rate that assumes a fully stacked boot. In the per-item table the Greaves themselves only count their 4% base (224g) and show 69.45%. Changed 46 -> 56 on 2026-10-23 (edit summary '[[V26.21]]').",
+   "derivation": {
+    "from_ddragon_16.23.1": {
+     "source": "ddragon",
+     "item_id": "3008",
+     "item_cost": 1100,
+     "stat_amount": 10.0,
+     "subtracted": [
+      {
+       "stat": "msflat",
+       "amount": 45.0,
+       "gold_per_point": 12,
+       "gold": 540.0
+      }
+     ],
+     "arithmetic": "(1100 - 45.0*12) / 10.0 = 56.000000",
+     "exact": 56.0,
+     "amount_note": "4.0% base + 6% from 10 stacks of the Slay passive"
+    },
+    "from_wiki_itemdata": {
+     "source": "wiki_itemdata",
+     "item_id": 3008,
+     "item_cost": 1100,
+     "stat_amount": 10,
+     "subtracted": [
+      {
+       "stat": "msflat",
+       "amount": 45,
+       "gold_per_point": 12,
+       "gold": 540
+      }
+     ],
+     "arithmetic": "(1100 - 45*12) / 10 = 56.000000",
+     "exact": 56.0,
+     "amount_note": "4% base + 6% from 10 stacks of the Slay passive"
+    }
+   },
+   "rederived_matches_wiki": true,
+   "rederived_minus_wiki": 0.0,
+   "sources_agree": true,
+   "itemdata_items_with_this_stat": 11
+  },
+  {
+   "key": "ohdmg",
+   "wiki_name": "on-hit damage",
+   "gold_per_point": 21.666666,
+   "unit": "per 1 on-hit damage",
+   "tier": "secondary_reference_item (composite, other stats subtracted)",
+   "reference_item": "Recurve Bow",
+   "value_shown_on_gold_efficiency_page": 21.666666,
+   "used_by_automatic_item_table": false,
+   "notes": "On-hit damage (flat, per attack). Derived from Recurve Bow's 15 on-hit passive after subtracting its 15% AS. NOT a key in ItemData stats, so it never enters the automatic per-item table; it is only used in hand-written cost analyses (Wit's End, Guinsoo's, Nashor's, Terminus, BotRK, Titanic Hydra, Muramana, Ardent Censer). Stored truncated as 21.666666. Physical and magic on-hit are priced identically.",
+   "derivation": {
+    "from_ddragon_16.23.1": {
+     "source": "ddragon",
+     "item_id": "1043",
+     "item_cost": 700,
+     "stat_amount": 15,
+     "subtracted": [
+      {
+       "stat": "as",
+       "amount": 15.0,
+       "gold_per_point": 25,
+       "gold": 375.0
+      }
+     ],
+     "arithmetic": "(700 - 15.0*25) / 15 = 21.666667",
+     "exact": 21.666667,
+     "amount_note": "amount taken from the item's passive text (15 on-hit), not a stat field"
+    },
+    "from_wiki_itemdata": {
+     "source": "wiki_itemdata",
+     "item_id": 1043,
+     "item_cost": 700,
+     "stat_amount": 15,
+     "subtracted": [
+      {
+       "stat": "as",
+       "amount": 15,
+       "gold_per_point": 25,
+       "gold": 375
+      }
+     ],
+     "arithmetic": "(700 - 15*25) / 15 = 21.666667",
+     "exact": 21.666667,
+     "amount_note": "amount taken from the item's passive text (15 on-hit), not a stat field"
+    }
+   },
+   "rederived_matches_wiki": true,
+   "rederived_minus_wiki": 1e-06,
+   "sources_agree": true,
+   "itemdata_items_with_this_stat": 0
+  },
+  {
+   "key": "tenacity",
+   "wiki_name": "tenacity",
+   "gold_per_point": 10.333334,
+   "unit": "per 1% tenacity",
+   "tier": "secondary_reference_item (composite, other stats subtracted)",
+   "reference_item": "Mercury's Treads",
+   "value_shown_on_gold_efficiency_page": 10.333334,
+   "used_by_automatic_item_table": true,
+   "notes": "Derived from Mercury's Treads after subtracting 45 flat MS and 20 MR. Added 2026-05-01. Stored as 10.333334.",
+   "derivation": {
+    "from_ddragon_16.23.1": {
+     "source": "ddragon",
+     "item_id": "3111",
+     "item_cost": 1250,
+     "stat_amount": 30.0,
+     "subtracted": [
+      {
+       "stat": "msflat",
+       "amount": 45.0,
+       "gold_per_point": 12,
+       "gold": 540.0
+      },
+      {
+       "stat": "mr",
+       "amount": 20.0,
+       "gold_per_point": 20,
+       "gold": 400.0
+      }
+     ],
+     "arithmetic": "(1250 - 45.0*12 - 20.0*20) / 30.0 = 10.333333",
+     "exact": 10.333333
+    },
+    "from_wiki_itemdata": {
+     "source": "wiki_itemdata",
+     "item_id": 3111,
+     "item_cost": 1250,
+     "stat_amount": 30,
+     "subtracted": [
+      {
+       "stat": "msflat",
+       "amount": 45,
+       "gold_per_point": 12,
+       "gold": 540
+      },
+      {
+       "stat": "mr",
+       "amount": 20,
+       "gold_per_point": 20,
+       "gold": 400
+      }
+     ],
+     "arithmetic": "(1250 - 45*12 - 20*20) / 30 = 10.333333",
+     "exact": 10.333333
+    }
+   },
+   "rederived_matches_wiki": true,
+   "rederived_minus_wiki": -1e-06,
+   "sources_agree": true,
+   "itemdata_items_with_this_stat": 8
+  },
+  {
+   "key": "ms",
+   "wiki_name": "movement speed",
+   "gold_per_point": 65.105,
+   "unit": "per 1% movement speed",
+   "tier": "averaged_over_epic_items",
+   "reference_item": [
+    "Aether Wisp",
+    "Rectrix",
+    "Winged Moonplate",
+    "Zeal"
+   ],
+   "value_shown_on_gold_efficiency_page": 65.105,
+   "used_by_automatic_item_table": true,
+   "notes": "No basic item grants %MS. Module comment: '[the AVERAGE of the total movement speed cost deducted from (Aether Wisp + Rectrix + Winged Moonplate + Zeal)] DIVIDED BY [the AVERAGE of the sum total % movement speed values among those items]'. Exact result is 65.104167; the module stores 65.105. Also used for 'msunique'.",
+   "derivation": {
+    "method": "mean(residual gold after subtracting the other stats) / mean(% MS) over the four epic items",
+    "from_ddragon_16.23.1": {
+     "rows": [
+      {
+       "item": "Aether Wisp",
+       "item_id": "3113",
+       "cost": 900,
+       "ms_percent": 4.0,
+       "other_stats": {
+        "ap": 30.0
+       },
+       "other_stats_gold": 600.0,
+       "residual_gold": 300.0,
+       "residual_per_percent": 75.0
+      },
+      {
+       "item": "Rectrix",
+       "item_id": "6690",
+       "cost": 775,
+       "ms_percent": 4.0,
+       "other_stats": {
+        "ad": 15.0
+       },
+       "other_stats_gold": 525.0,
+       "residual_gold": 250.0,
+       "residual_per_percent": 62.5
+      },
+      {
+       "item": "Winged Moonplate",
+       "item_id": "3066",
+       "cost": 800,
+       "ms_percent": 4.0,
+       "other_stats": {
+        "hp": 200.0
+       },
+       "other_stats_gold": 533.3334,
+       "residual_gold": 266.6666,
+       "residual_per_percent": 66.6667
+      },
+      {
+       "item": "Zeal",
+       "item_id": "3086",
+       "cost": 1200,
+       "ms_percent": 4.0,
+       "other_stats": {
+        "as": 15.0,
+        "crit": 15.0
+       },
+       "other_stats_gold": 975.0,
+       "residual_gold": 225.0,
+       "residual_per_percent": 56.25
+      }
+     ],
+     "arithmetic": "((300.0 + 250.0 + 266.6666 + 225.0) / 4) / 4 = 65.104163",
+     "exact": 65.104163
+    },
+    "from_wiki_itemdata": {
+     "rows": [
+      {
+       "item": "Aether Wisp",
+       "item_id": 3113,
+       "cost": 900,
+       "ms_percent": 4,
+       "other_stats": {
+        "ap": 30
+       },
+       "other_stats_gold": 600,
+       "residual_gold": 300,
+       "residual_per_percent": 75.0
+      },
+      {
+       "item": "Rectrix",
+       "item_id": 6690,
+       "cost": 775,
+       "ms_percent": 4,
+       "other_stats": {
+        "ad": 15
+       },
+       "other_stats_gold": 525,
+       "residual_gold": 250,
+       "residual_per_percent": 62.5
+      },
+      {
+       "item": "Winged Moonplate",
+       "item_id": 3066,
+       "cost": 800,
+       "ms_percent": 4,
+       "other_stats": {
+        "hp": 200
+       },
+       "other_stats_gold": 533.3334,
+       "residual_gold": 266.6666,
+       "residual_per_percent": 66.6667
+      },
+      {
+       "item": "Zeal",
+       "item_id": 3086,
+       "cost": 1200,
+       "ms_percent": 4,
+       "other_stats": {
+        "as": 15,
+        "crit": 15
+       },
+       "other_stats_gold": 975,
+       "residual_gold": 225,
+       "residual_per_percent": 56.25
+      }
+     ],
+     "exact": 65.104163
+    }
+   },
+   "rederived_matches_wiki": false,
+   "rederived_minus_wiki": -0.000838,
+   "sources_agree": true,
+   "itemdata_items_with_this_stat": 38
+  },
+  {
+   "key": "hp5flat",
+   "wiki_name": "health regeneration",
+   "gold_per_point": 36,
+   "unit": "per 1 health per 5 seconds (flat)",
+   "tier": "historical (no current reference item)",
+   "reference_item": null,
+   "value_shown_on_gold_efficiency_page": null,
+   "used_by_automatic_item_table": true,
+   "notes": "HISTORICAL anchor: 'from Rejuvenation Bead when it granted 5 Flat HP Regen for 180 Gold' (180/5 = 36). Still APPLIED to current items with flat regen in ItemData (Doran's Shield 4, Guardian's Horn 20) and in hand-written analyses (Doran's Ring, Warmog's Heart).",
+   "itemdata_items_with_this_stat": 2
+  },
+  {
+   "key": "mp5flat",
+   "wiki_name": "mana regeneration",
+   "gold_per_point": 60,
+   "unit": "per 1 mana per 5 seconds (flat)",
+   "tier": "historical (no current reference item)",
+   "reference_item": null,
+   "value_shown_on_gold_efficiency_page": null,
+   "used_by_automatic_item_table": false,
+   "notes": "HISTORICAL anchor: 'from Faerie Charm when it granted 3 Flat Mana Regen for 180 Gold' (180/3 = 60). Used in hand-written analyses (Doran's Ring, Guardian's Orb, Elixir of Sorcery).",
+   "itemdata_items_with_this_stat": 0
+  },
+  {
+   "key": "cdr",
+   "wiki_name": "cooldown reduction",
+   "gold_per_point": 26.666667,
+   "unit": "per 1% cooldown reduction",
+   "tier": "historical (no current reference item)",
+   "reference_item": null,
+   "value_shown_on_gold_efficiency_page": null,
+   "used_by_automatic_item_table": false,
+   "notes": "HISTORICAL (module comment: 'from Kindlegem'). No current item grants CDR; kept so removed-item pages still compute.",
+   "itemdata_items_with_this_stat": 0
+  },
+  {
+   "key": "pvamp",
+   "wiki_name": "physical vamp",
+   "gold_per_point": 38.583333,
+   "unit": "per 1% physical vamp",
+   "tier": "historical (no current reference item)",
+   "reference_item": null,
+   "value_shown_on_gold_efficiency_page": null,
+   "used_by_automatic_item_table": false,
+   "notes": "HISTORICAL. Module comment: 'estimated as lying between lifesteal and omnivamp. Currently no item grants this as a statistic'. Stale: 38.58 no longer lies between life steal (53.55) and omnivamp (56).",
+   "itemdata_items_with_this_stat": 0
+  },
+  {
+   "key": "spellvamp",
+   "wiki_name": "spell vamp",
+   "gold_per_point": 27.5,
+   "unit": "per 1% spell vamp",
+   "tier": "historical (no current reference item)",
+   "reference_item": null,
+   "value_shown_on_gold_efficiency_page": null,
+   "used_by_automatic_item_table": false,
+   "notes": "HISTORICAL. Page trivia: valued at 27.5 'until Hextech Revolver spell vamp was removed in V6.9'.",
+   "itemdata_items_with_this_stat": 0
+  },
+  {
+   "key": "critdamage",
+   "wiki_name": "critical strike damage",
+   "gold_per_point": 0,
+   "unit": "per 1% critical strike damage",
+   "tier": "placeholder (zero)",
+   "reference_item": null,
+   "value_shown_on_gold_efficiency_page": null,
+   "used_by_automatic_item_table": true,
+   "notes": "Explicit placeholder of 0. Module comment: 'assigning a real gold value to this makes no sense, but if i dont assign ANYTHING to this, my code doesnt work'. Infinity Edge's 30% crit damage is therefore worth 0 gold in the table.",
+   "itemdata_items_with_this_stat": 2
+  }
+ ],
+ "not_valued_by_the_wiki": [
+  {
+   "stat": "gp10 (gold per 10 seconds)",
+   "where": "ItemData stats key 'gp10' (World Atlas line, Doran's-style starters; 8 items)",
+   "wiki_handling": "Explicitly excluded: costAnalysis skips k == 'gp10'; f.baseefficiency skips it because Gold value/data has no 'gp10' entry. Cull's page values gold generated 1:1 by hand (+1g of value per 1g earned)."
+  },
+  {
+   "stat": "spec / spec2 (free-text special stats, e.g. '+{{adaptive|80}}', '+3 health on-hit')",
+   "where": "ItemData stats key 'spec' (10 items, mostly Arena prismatics)",
+   "wiki_handling": "Excluded (no numeric value). Swiftmarch's page values adaptive force by hand as 0.6 AD (21g) or 1 AP (20g) per point."
+  },
+  {
+   "stat": "critical strike damage",
+   "where": "ItemData stats key 'critdamage' (Infinity Edge +30%, 2 items)",
+   "wiki_handling": "Has an entry with val = 0, so it contributes 0 gold."
+  },
+  {
+   "stat": "ultimate haste / basic ability haste / summoner spell haste / item haste",
+   "where": "Only inside effect description text (e.g. Ionian Boots of Lucidity summoner spell haste, Malignance-style ultimate haste)",
+   "wiki_handling": "No gold value anywhere. Ionian Boots' cost analysis lists only 10 AH + 45 MS."
+  },
+  {
+   "stat": "flat armor penetration other than lethality, armor/MR reduction (shred)",
+   "where": "effect text (e.g. Black Cleaver Carve)",
+   "wiki_handling": "No gold value."
+  },
+  {
+   "stat": "damage procs, burns, shields, heals, damage amplification, damage reduction, crowd control, actives",
+   "where": "effect text",
+   "wiki_handling": "No gold value. The Gold_efficiency page: effects 'are only taken into account if they provide stats with a gold value'."
+  },
+  {
+   "stat": "health per level / scaling stats, percent bonus stats (e.g. +30% AP)",
+   "where": "effect text",
+   "wiki_handling": "Not automatic. Some item pages convert them by hand to flat stats (Rabadon's 30% of its own 130 AP = 39 AP = 780g)."
+  }
+ ],
+ "alternative_tables_on_other_modules": {
+  "Module:OrnnGoldEfficiency": {
+   "note": "Separate hard-coded per-stat rates used to distribute 1000g of Masterwork upgrade value; they differ from the gold-efficiency constants.",
+   "values": {
+    "ah": 31.25,
+    "ap": 20,
+    "ad": 35,
+    "as": 30,
+    "armor": 20,
+    "mr": 18,
+    "hp": "1/0.375 .. 1/0.36 depending on number of upgradeable stats"
+   }
+  }
+ }
+}

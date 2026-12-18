@@ -1,0 +1,25 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Dark Matter|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Veigar
+|skill        = W
+|icon         = Dark Matter.png
+|blurb        = {{sbc|Active:}} {{ci|Veigar}} casts down a mass of dark matter that strikes the target location after a brief delay, dealing {{as|magic damage}} to enemies hit.
+|blurb2      = The cooldown is {{sti|cdr|reduced}} based on stacks of ''{{ai|Phenomenal Evil Power|Veigar|Phenomenal Evil}}''.
+|description  = {{sbc|Active:}} '''Veigar''' casts down a mass of dark matter that strikes the target location after a {{rutngt|1.2}} {{tt|delay|from the start of the cast time}}, granting {{tip|sight}} of the area during the delay and afterwards dealing {{as|magic damage}} to enemies hit.
+|description2 = ''Dark Matter's'' {{sti|cooldown}} is reduced based on stacks of ''{{ai|Phenomenal Evil Power|Veigar|Phenomenal Evil}}''.
+|leveling     = {{st|Magic Damage|{{ap|85 to 305}} {{as|(+ {{ap|70 to 110}}% AP)}}}}
+|cooldown     = {{pp|type=[[File:Phenomenal_Evil_Power.png|20px|link=Veigar#Phenomenal_Evil_Power]] [[Veigar#Phenomenal_Evil_Power|Phenomenal Evil]] stacks|8*0.9^(x-1);...;0|0 to 900 for 19;...;∞|formula=8 * 0.9^N. ''N{{equals}}Number of times that 50 Phenomenal Evil stacks are earned.''}}
+|cost         = {{ap|60 to 80}}
+|cast time    = {{fd|0.25}}
+|costtype     = mana
+|target range = 950
+|effect radius= {{tip|cr|icononly = true}} {{fd|240}}
+|targeting    = Location
+|affects      = Enemies
+|damagetype   = Magic
+|spellshield  = True
+|spelleffects = Area of effect
+|outofrange   = walk to location
+|notes        = 
+* The delay starts at the beginning of the cast time.
+** If '''Veigar''' dies during the cast time, ''Dark Matter'' will still successfully fall from the sky.
+}}

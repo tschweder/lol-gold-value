@@ -1,0 +1,29 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Defile|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Karthus
+|skill        = E
+|icon         = false
+|blurb        = {{sbc|Passive:}} {{ci|Karthus}} restores {{sti|{{as|mana}}}} whenever he kills an enemy.
+|blurb2       = {{sbc|Toggle:}} '''Karthus''' surrounds himself in a necrotic [[aura]] that continually deals {{as|magic damage}} to all nearby enemies, quickly draining his own {{sti|mana}}.
+|description  = {{sbc|Passive:}} '''Karthus''' restores {{sti|{{as|mana}}}} whenever he kills an enemy.
+|leveling     = {{st|Mana Restored|{{as|{{ap|10 to 50}}|mana}}}}
+|icon2        = Defile.png
+|description2 = {{sbc|Toggle:}} '''Karthus''' surrounds himself in a necrotic [[aura]] that deals {{as|magic damage}} every {{fd|0.25}} seconds to all nearby enemies.
+|leveling2    = {{st|Magic Damage Per Tick|{{ap|30/4 to 110/4}} {{as|(+ 5% AP)}}|Damage Per Second|{{ap|30 to 110}} {{as|(+ 20% AP)}}}}
+|description3 = Toggling ''Defile'' off triggers a final tick of damage. ''Defile'' is toggled off automatically if '''Karthus''' becomes unable to pay its {{sti|{{as|mana}}}} cost.
+|description4 = ''Defile cannot be toggled off during {{ai|Death Defied|Karthus}}.''
+|effect radius= {{tip|cr|icononly = true}} 550
+|cost         = {{ap|30 to 78}}
+|costtype     = Mana per second
+|static = {{fd|0.5}}
+|cast time = none
+|targeting    = Auto
+|affects = Self, Enemies
+|damagetype   = Magic
+|spelleffects = aoedot
+|spellshield  = False
+|notes = 
+* Toggled abilities do not count as ability activations for the purposes of on-cast effects such as {{tip|Spellblade}} and triggering {{ais|Force Pulse|Kassadin}} passive.
+* ''Defile'' will restore {{tip|mana}} if '''Karthus''' destroys an enemy structure.
+* ''Defile'' re-calculates its damage with each tick based on changes in '''Karthus's''' {{as|ability power}} or an increase in the rank of ''Defile'' without the need to toggle it off and on again.
+* ''Defile'' will toggle off automatically if '''Karthus''' enters {{tip|resurrection}}.
+}}

@@ -1,0 +1,31 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Baleful Strike|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Veigar
+|skill        = Q
+|icon         = Baleful Strike.png
+|blurb        = {{sbc|Active:}} {{ci|Veigar}} blasts a dark bolt in the target direction that deals {{as|magic damage}} to the first two enemies hit.
+|blurb2      = If this kills an enemy, it generates a stack of ''{{ai|Phenomenal Evil Power|Veigar|Phenomenal Evil}}''. Large {{tip|minions}} and {{tip|monsters}} generate more stacks.
+|description  = {{sbc|Active:}} '''Veigar''' blasts a dark bolt in the target direction that deals {{as|magic damage}} to the first two enemies hit.
+|leveling     = {{st|Magic Damage|{{ap|80 to 240}} {{as|(+ {{ap|50 to 70}}% AP)}}}}
+|description2 = If this kills an enemy, it generates 1 stack of ''{{ai|Phenomenal Evil Power|Veigar|Phenomenal Evil}}'', tripled against large {{tip|minions}} and {{tip|monsters}}.
+|cooldown     = {{ap|6 to 4}}
+|cost         = {{ap|30 to 50}}
+|cast time    = {{fd|0.25}}
+|costtype     = mana
+|target range = {{dv|{{tip|cr|icononly = true}} 1050|{{tip|er|icononly = true}} 990}}
+|width        = {{tip|er|icononly = true}} 140
+|speed        = 2200
+|targeting    = Direction
+|affects      = Enemies
+|damagetype   = Magic
+|spellshield  = True
+|spelleffects = spellaoe
+|projectile   = True
+|grounded     = 
+|knockdown    = 
+|notes        = 
+* Killing two enemy champions with ''Baleful Strike'' grants {{tt|{{as|+14 AP}}|+12 from Phenomenal Evil Power and +2 from Baleful Strike}}.
+* ''Baleful Strike'' will only grant stacks of {{ai|Phenomenal Evil Power|Veigar|Phenomenal Evil}} from its bolt, and not any additional effect that would kill other units from the same cast.
+* The stacks are added immediately on enemy kill (on next game tick).
+**If the first target was killed, the second hit may deal 1 damage more on enemies further along the missile's flight path.
+{{Effect at cast time end}}
+}}

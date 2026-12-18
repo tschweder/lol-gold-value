@@ -1,0 +1,1597 @@
+{
+ "meta": {
+  "patch": "16.23.1",
+  "note": "Test fixture - see make-fixture-kits.ts. Not the production kits.",
+  "counts": {
+   "champions": 7
+  }
+ },
+ "kits": [
+  {
+   "id": "Karthus",
+   "key": 30,
+   "name": "Karthus",
+   "tags": [
+    "Mage"
+   ],
+   "archetype": "mage",
+   "adaptive": "magic",
+   "attackType": "ranged",
+   "attackRange": 450,
+   "resource": "Mana",
+   "usesMana": true,
+   "base": {
+    "health": [
+     620,
+     110
+    ],
+    "mana": [
+     467,
+     31
+    ],
+    "armor": [
+     21,
+     4.7
+    ],
+    "magicResist": [
+     30,
+     1.3
+    ],
+    "attackDamage": [
+     46,
+     3.25
+    ],
+    "attackSpeed": 0.625,
+    "attackSpeedRatio": 0.625,
+    "attackSpeedGrowthPercent": 2.11,
+    "healthRegen": [
+     6.5,
+     0.55
+    ],
+    "manaRegen": [
+     8,
+     0.8
+    ],
+    "moveSpeed": 335
+   },
+   "autoUptime": 0.25,
+   "abilities": {
+    "Q": {
+     "slot": "Q",
+     "name": "Lay Waste",
+     "maxRank": 5,
+     "cooldown": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "cost": [
+      20,
+      25,
+      30,
+      35,
+      40
+     ],
+     "costType": "mana",
+     "isToggle": false,
+     "targeting": "aoe",
+     "parts": [
+      {
+       "kind": "damage",
+       "damageType": "magic",
+       "hitShare": 0.8,
+       "base": [
+        40,
+        59,
+        78,
+        97,
+        116
+       ],
+       "ratios": [
+        {
+         "stat": "ap",
+         "coeff": 0.35
+        }
+       ]
+      }
+     ]
+    },
+    "W": {
+     "slot": "W",
+     "name": "Wall of Pain",
+     "maxRank": 5,
+     "cooldown": [
+      15,
+      15,
+      15,
+      15,
+      15
+     ],
+     "cost": [
+      70,
+      70,
+      70,
+      70,
+      70
+     ],
+     "costType": "mana",
+     "isToggle": false,
+     "targeting": "aoe",
+     "parts": []
+    },
+    "E": {
+     "slot": "E",
+     "name": "Defile",
+     "maxRank": 5,
+     "cooldown": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "cost": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "costType": "mana",
+     "isToggle": true,
+     "targeting": "aoe",
+     "parts": [
+      {
+       "kind": "damage",
+       "damageType": "magic",
+       "perSecond": true,
+       "base": [
+        30,
+        50,
+        70,
+        90,
+        110
+       ],
+       "ratios": [
+        {
+         "stat": "ap",
+         "coeff": 0.2
+        }
+       ]
+      }
+     ],
+     "costPerSecond": [
+      30,
+      42,
+      54,
+      66,
+      78
+     ]
+    },
+    "R": {
+     "slot": "R",
+     "name": "Requiem",
+     "maxRank": 3,
+     "cooldown": [
+      200,
+      180,
+      160
+     ],
+     "cost": [
+      100,
+      100,
+      100
+     ],
+     "costType": "mana",
+     "isToggle": false,
+     "targeting": "global",
+     "parts": [
+      {
+       "kind": "damage",
+       "damageType": "magic",
+       "base": [
+        200,
+        350,
+        500
+       ],
+       "ratios": [
+        {
+         "stat": "ap",
+         "coeff": 0.7
+        }
+       ]
+      }
+     ],
+     "maxTargets": 5
+    }
+   },
+   "parseQuality": "full",
+   "overridesApplied": [
+    "R hits every enemy (global, maxTargets 5)",
+    "Q cooldown set to 1 s (data: 0 s with 2 ammo; the spell is recast about once a second)",
+    "E cost is per second (toggle)"
+   ],
+   "icon": "Karthus.png"
+  },
+  {
+   "id": "Anivia",
+   "key": 34,
+   "name": "Anivia",
+   "tags": [
+    "Mage"
+   ],
+   "archetype": "mage",
+   "adaptive": "magic",
+   "attackType": "ranged",
+   "attackRange": 600,
+   "resource": "Mana",
+   "usesMana": true,
+   "base": {
+    "health": [
+     550,
+     92
+    ],
+    "mana": [
+     495,
+     45
+    ],
+    "armor": [
+     19,
+     4.1
+    ],
+    "magicResist": [
+     30,
+     1.3
+    ],
+    "attackDamage": [
+     51,
+     3.2
+    ],
+    "attackSpeed": 0.658,
+    "attackSpeedRatio": 0.625,
+    "attackSpeedGrowthPercent": 1.68,
+    "healthRegen": [
+     5.5,
+     0.55
+    ],
+    "manaRegen": [
+     8,
+     0.8
+    ],
+    "moveSpeed": 325
+   },
+   "autoUptime": 0.25,
+   "abilities": {
+    "Q": {
+     "slot": "Q",
+     "name": "Flash Frost",
+     "maxRank": 5,
+     "cooldown": [
+      11,
+      10,
+      9,
+      8,
+      7
+     ],
+     "cost": [
+      80,
+      85,
+      90,
+      95,
+      100
+     ],
+     "costType": "mana",
+     "isToggle": false,
+     "targeting": "aoe",
+     "parts": [
+      {
+       "kind": "damage",
+       "damageType": "magic",
+       "hitShare": 0.7,
+       "base": [
+        50,
+        70,
+        90,
+        110,
+        130
+       ],
+       "ratios": [
+        {
+         "stat": "ap",
+         "coeff": 0.25
+        }
+       ]
+      },
+      {
+       "kind": "damage",
+       "damageType": "magic",
+       "hitShare": 0.7,
+       "base": [
+        60,
+        95,
+        130,
+        165,
+        200
+       ],
+       "ratios": [
+        {
+         "stat": "ap",
+         "coeff": 0.45
+        }
+       ]
+      }
+     ]
+    },
+    "W": {
+     "slot": "W",
+     "name": "Crystallize",
+     "maxRank": 5,
+     "cooldown": [
+      17,
+      17,
+      17,
+      17,
+      17
+     ],
+     "cost": [
+      70,
+      70,
+      70,
+      70,
+      70
+     ],
+     "costType": "mana",
+     "isToggle": false,
+     "targeting": "aoe",
+     "parts": []
+    },
+    "E": {
+     "slot": "E",
+     "name": "Frostbite",
+     "maxRank": 5,
+     "cooldown": [
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "cost": [
+      50,
+      50,
+      50,
+      50,
+      50
+     ],
+     "costType": "mana",
+     "isToggle": false,
+     "targeting": "single",
+     "parts": [
+      {
+       "kind": "damage",
+       "damageType": "magic",
+       "base": [
+        55,
+        80,
+        105,
+        130,
+        155
+       ],
+       "ratios": [
+        {
+         "stat": "ap",
+         "coeff": 0.55
+        }
+       ]
+      },
+      {
+       "kind": "damage",
+       "damageType": "magic",
+       "hitShare": 0.7,
+       "base": [
+        55,
+        80,
+        105,
+        130,
+        155
+       ],
+       "ratios": [
+        {
+         "stat": "ap",
+         "coeff": 0.55
+        }
+       ]
+      }
+     ]
+    },
+    "R": {
+     "slot": "R",
+     "name": "Glacial Storm",
+     "maxRank": 3,
+     "cooldown": [
+      4,
+      3,
+      2
+     ],
+     "cost": [
+      60,
+      60,
+      60
+     ],
+     "costType": "mana",
+     "isToggle": true,
+     "targeting": "aoe",
+     "parts": [
+      {
+       "kind": "damage",
+       "damageType": "magic",
+       "perSecond": true,
+       "hitShare": 0.7,
+       "base": [
+        90,
+        135,
+        180
+       ],
+       "ratios": [
+        {
+         "stat": "ap",
+         "coeff": 0.375
+        }
+       ]
+      }
+     ],
+     "costPerSecond": [
+      35,
+      45,
+      55
+     ],
+     "cooldownStartsOnEnd": true
+    }
+   },
+   "parseQuality": "full",
+   "overridesApplied": [
+    "Q is a recast, not a toggle",
+    "E second part = doubled damage against chilled targets at 70% reliability",
+    "R cost per second 35/45/55 (bin manacostpersecond)"
+   ],
+   "icon": "Anivia.png"
+  },
+  {
+   "id": "Jinx",
+   "key": 222,
+   "name": "Jinx",
+   "tags": [
+    "Marksman"
+   ],
+   "archetype": "marksman",
+   "adaptive": "physical",
+   "attackType": "ranged",
+   "attackRange": 525,
+   "resource": "Mana",
+   "usesMana": true,
+   "base": {
+    "health": [
+     610,
+     105
+    ],
+    "mana": [
+     260,
+     50
+    ],
+    "armor": [
+     26,
+     4.2
+    ],
+    "magicResist": [
+     33,
+     1.1
+    ],
+    "attackDamage": [
+     59,
+     3
+    ],
+    "attackSpeed": 0.625,
+    "attackSpeedRatio": 0.625,
+    "attackSpeedGrowthPercent": 1,
+    "healthRegen": [
+     3.75,
+     0.5
+    ],
+    "manaRegen": [
+     6.7,
+     1
+    ],
+    "moveSpeed": 325
+   },
+   "autoUptime": 0.85,
+   "abilities": {
+    "Q": {
+     "slot": "Q",
+     "name": "Switcheroo!",
+     "maxRank": 5,
+     "cooldown": [
+      0.9,
+      0.9,
+      0.9,
+      0.9,
+      0.9
+     ],
+     "cost": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "costType": "mana",
+     "isToggle": true,
+     "targeting": "single",
+     "parts": []
+    },
+    "W": {
+     "slot": "W",
+     "name": "Zap!",
+     "maxRank": 5,
+     "cooldown": [
+      8,
+      7,
+      6,
+      5,
+      4
+     ],
+     "cost": [
+      40,
+      45,
+      50,
+      55,
+      60
+     ],
+     "costType": "mana",
+     "isToggle": false,
+     "targeting": "single",
+     "parts": [
+      {
+       "kind": "damage",
+       "damageType": "physical",
+       "hitShare": 0.7,
+       "base": [
+        10,
+        60,
+        110,
+        160,
+        210
+       ],
+       "ratios": [
+        {
+         "stat": "ad",
+         "coeff": 1.4
+        }
+       ]
+      }
+     ]
+    },
+    "E": {
+     "slot": "E",
+     "name": "Flame Chompers!",
+     "maxRank": 5,
+     "cooldown": [
+      24,
+      20.5,
+      17,
+      13.5,
+      10
+     ],
+     "cost": [
+      90,
+      90,
+      90,
+      90,
+      90
+     ],
+     "costType": "mana",
+     "isToggle": false,
+     "targeting": "aoe",
+     "parts": [
+      {
+       "kind": "damage",
+       "damageType": "magic",
+       "hitShare": 0.4,
+       "base": [
+        90,
+        140,
+        190,
+        240,
+        290
+       ],
+       "ratios": [
+        {
+         "stat": "ap",
+         "coeff": 1
+        }
+       ]
+      }
+     ]
+    },
+    "R": {
+     "slot": "R",
+     "name": "Super Mega Death Rocket!",
+     "maxRank": 3,
+     "cooldown": [
+      85,
+      65,
+      45
+     ],
+     "cost": [
+      100,
+      100,
+      100
+     ],
+     "costType": "mana",
+     "isToggle": false,
+     "targeting": "single",
+     "parts": [
+      {
+       "kind": "damage",
+       "damageType": "physical",
+       "hitShare": 0.6,
+       "base": [
+        200,
+        350,
+        500
+       ],
+       "ratios": [
+        {
+         "stat": "bonusAd",
+         "coeff": 1.2
+        }
+       ]
+      },
+      {
+       "kind": "damage",
+       "damageType": "physical",
+       "base": [
+        0,
+        0,
+        0
+       ],
+       "ratios": [
+        {
+         "stat": "targetMissingHealth",
+         "coeff": [
+          0.25,
+          0.3,
+          0.35
+         ]
+        }
+       ],
+       "hitShare": 0.6
+      }
+     ]
+    }
+   },
+   "parseQuality": "full",
+   "overridesApplied": [
+    "Q (weapon swap) has no direct damage part",
+    "R: maximum damage at 60% reliability plus 25/30/35% missing health (not in the parsed formulas)"
+   ],
+   "icon": "Jinx.png"
+  },
+  {
+   "id": "Zed",
+   "key": 238,
+   "name": "Zed",
+   "tags": [
+    "Assassin"
+   ],
+   "archetype": "assassin",
+   "adaptive": "physical",
+   "attackType": "melee",
+   "attackRange": 125,
+   "resource": "Energy",
+   "usesMana": false,
+   "base": {
+    "health": [
+     654,
+     99
+    ],
+    "mana": [
+     0,
+     0
+    ],
+    "armor": [
+     32,
+     4.7
+    ],
+    "magicResist": [
+     29,
+     2.05
+    ],
+    "attackDamage": [
+     63,
+     3.4
+    ],
+    "attackSpeed": 0.651,
+    "attackSpeedRatio": 0.651,
+    "attackSpeedGrowthPercent": 3.3,
+    "healthRegen": [
+     7,
+     0.65
+    ],
+    "manaRegen": [
+     0,
+     0
+    ],
+    "moveSpeed": 345
+   },
+   "autoUptime": 0.45,
+   "abilities": {
+    "Q": {
+     "slot": "Q",
+     "name": "Razor Shuriken",
+     "maxRank": 5,
+     "cooldown": [
+      6,
+      6,
+      6,
+      6,
+      6
+     ],
+     "cost": [
+      75,
+      70,
+      65,
+      60,
+      55
+     ],
+     "costType": "energy",
+     "isToggle": false,
+     "targeting": "single",
+     "parts": [
+      {
+       "kind": "damage",
+       "damageType": "physical",
+       "hitShare": 0.8,
+       "base": [
+        80,
+        120,
+        160,
+        200,
+        240
+       ],
+       "ratios": [
+        {
+         "stat": "bonusAd",
+         "coeff": 1
+        }
+       ]
+      }
+     ]
+    },
+    "W": {
+     "slot": "W",
+     "name": "Living Shadow",
+     "maxRank": 5,
+     "cooldown": [
+      20,
+      19,
+      18,
+      17,
+      16
+     ],
+     "cost": [
+      40,
+      35,
+      30,
+      25,
+      20
+     ],
+     "costType": "energy",
+     "isToggle": false,
+     "targeting": "single",
+     "parts": []
+    },
+    "E": {
+     "slot": "E",
+     "name": "Shadow Slash",
+     "maxRank": 5,
+     "cooldown": [
+      5,
+      4.5,
+      4,
+      3.5,
+      3
+     ],
+     "cost": [
+      40,
+      40,
+      40,
+      40,
+      40
+     ],
+     "costType": "energy",
+     "isToggle": false,
+     "targeting": "aoe",
+     "parts": [
+      {
+       "kind": "damage",
+       "damageType": "physical",
+       "base": [
+        70,
+        92.5,
+        115,
+        137.5,
+        160
+       ],
+       "ratios": [
+        {
+         "stat": "bonusAd",
+         "coeff": 0.7
+        }
+       ]
+      }
+     ]
+    },
+    "R": {
+     "slot": "R",
+     "name": "Death Mark",
+     "maxRank": 3,
+     "cooldown": [
+      120,
+      110,
+      100
+     ],
+     "cost": [
+      0,
+      0,
+      0
+     ],
+     "costType": "energy",
+     "isToggle": false,
+     "targeting": "single",
+     "parts": [
+      {
+       "kind": "damage",
+       "damageType": "physical",
+       "base": [
+        0,
+        0,
+        0
+       ],
+       "ratios": [
+        {
+         "stat": "ad",
+         "coeff": 1
+        }
+       ]
+      },
+      {
+       "kind": "damage",
+       "damageType": "physical",
+       "base": [
+        0,
+        0,
+        0
+       ],
+       "ratios": [
+        {
+         "stat": "ad",
+         "coeff": [
+          0.75,
+          1.2,
+          1.65
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "parseQuality": "full",
+   "overridesApplied": [
+    "R mark detonation approximated as 0.75/1.2/1.65 total AD (25/40/55% of roughly 3 AD of damage dealt while marked)"
+   ],
+   "icon": "Zed.png"
+  },
+  {
+   "id": "Malphite",
+   "key": 54,
+   "name": "Malphite",
+   "tags": [
+    "Tank",
+    "Mage"
+   ],
+   "archetype": "tank",
+   "adaptive": "magic",
+   "attackType": "melee",
+   "attackRange": 125,
+   "resource": "Mana",
+   "usesMana": true,
+   "base": {
+    "health": [
+     665,
+     104
+    ],
+    "mana": [
+     280,
+     60
+    ],
+    "armor": [
+     40,
+     4.95
+    ],
+    "magicResist": [
+     28,
+     2.05
+    ],
+    "attackDamage": [
+     62,
+     4
+    ],
+    "attackSpeed": 0.736,
+    "attackSpeedRatio": 0.638,
+    "attackSpeedGrowthPercent": 3.4,
+    "healthRegen": [
+     7,
+     0.55
+    ],
+    "manaRegen": [
+     7.3,
+     0.55
+    ],
+    "moveSpeed": 335
+   },
+   "autoUptime": 0.5,
+   "abilities": {
+    "Q": {
+     "slot": "Q",
+     "name": "Seismic Shard",
+     "maxRank": 5,
+     "cooldown": [
+      8,
+      8,
+      8,
+      8,
+      8
+     ],
+     "cost": [
+      70,
+      75,
+      80,
+      85,
+      90
+     ],
+     "costType": "mana",
+     "isToggle": false,
+     "targeting": "single",
+     "parts": [
+      {
+       "kind": "damage",
+       "damageType": "magic",
+       "base": [
+        70,
+        120,
+        170,
+        220,
+        270
+       ],
+       "ratios": [
+        {
+         "stat": "ap",
+         "coeff": 0.6
+        }
+       ]
+      }
+     ]
+    },
+    "W": {
+     "slot": "W",
+     "name": "Thunderclap",
+     "maxRank": 5,
+     "cooldown": [
+      10,
+      9.5,
+      9,
+      8.5,
+      8
+     ],
+     "cost": [
+      30,
+      35,
+      40,
+      45,
+      50
+     ],
+     "costType": "mana",
+     "isToggle": false,
+     "targeting": "single",
+     "parts": [
+      {
+       "kind": "damage",
+       "damageType": "physical",
+       "base": [
+        30,
+        40,
+        50,
+        60,
+        70
+       ],
+       "ratios": [
+        {
+         "stat": "ap",
+         "coeff": 0.2
+        },
+        {
+         "stat": "armor",
+         "coeff": 0.15
+        }
+       ]
+      }
+     ]
+    },
+    "E": {
+     "slot": "E",
+     "name": "Ground Slam",
+     "maxRank": 5,
+     "cooldown": [
+      7,
+      7,
+      7,
+      7,
+      7
+     ],
+     "cost": [
+      50,
+      55,
+      60,
+      65,
+      70
+     ],
+     "costType": "mana",
+     "isToggle": false,
+     "targeting": "aoe",
+     "parts": [
+      {
+       "kind": "damage",
+       "damageType": "magic",
+       "base": [
+        60,
+        95,
+        130,
+        165,
+        200
+       ],
+       "ratios": [
+        {
+         "stat": "armor",
+         "coeff": 0.4
+        },
+        {
+         "stat": "ap",
+         "coeff": 0.6
+        }
+       ]
+      }
+     ]
+    },
+    "R": {
+     "slot": "R",
+     "name": "Unstoppable Force",
+     "maxRank": 3,
+     "cooldown": [
+      130,
+      115,
+      100
+     ],
+     "cost": [
+      100,
+      100,
+      100
+     ],
+     "costType": "mana",
+     "isToggle": false,
+     "targeting": "aoe",
+     "parts": [
+      {
+       "kind": "damage",
+       "damageType": "magic",
+       "base": [
+        200,
+        300,
+        400
+       ],
+       "ratios": [
+        {
+         "stat": "ap",
+         "coeff": 0.9
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "parseQuality": "full",
+   "overridesApplied": [
+    "E is not a toggle"
+   ],
+   "icon": "Malphite.png"
+  },
+  {
+   "id": "Riven",
+   "key": 92,
+   "name": "Riven",
+   "tags": [
+    "Fighter",
+    "Assassin"
+   ],
+   "archetype": "fighter",
+   "adaptive": "physical",
+   "attackType": "melee",
+   "attackRange": 125,
+   "resource": "None",
+   "usesMana": false,
+   "base": {
+    "health": [
+     630,
+     100
+    ],
+    "mana": [
+     0,
+     0
+    ],
+    "armor": [
+     33,
+     4.4
+    ],
+    "magicResist": [
+     32,
+     2.05
+    ],
+    "attackDamage": [
+     64,
+     3
+    ],
+    "attackSpeed": 0.625,
+    "attackSpeedRatio": 0.625,
+    "attackSpeedGrowthPercent": 3.5,
+    "healthRegen": [
+     8.5,
+     0.5
+    ],
+    "manaRegen": [
+     0,
+     0
+    ],
+    "moveSpeed": 340
+   },
+   "autoUptime": 0.65,
+   "abilities": {
+    "Q": {
+     "slot": "Q",
+     "name": "Broken Wings",
+     "maxRank": 5,
+     "cooldown": [
+      13,
+      13,
+      13,
+      13,
+      13
+     ],
+     "cost": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "costType": "none",
+     "isToggle": false,
+     "targeting": "aoe",
+     "parts": [
+      {
+       "kind": "damage",
+       "damageType": "physical",
+       "hitShare": 0.9,
+       "base": [
+        135,
+        225,
+        315,
+        405,
+        495
+       ],
+       "ratios": [
+        {
+         "stat": "bonusAd",
+         "coeff": [
+          1.8,
+          1.95,
+          2.1,
+          2.25,
+          2.4
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "W": {
+     "slot": "W",
+     "name": "Ki Burst",
+     "maxRank": 5,
+     "cooldown": [
+      11,
+      10,
+      9,
+      8,
+      7
+     ],
+     "cost": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "costType": "none",
+     "isToggle": false,
+     "targeting": "aoe",
+     "parts": [
+      {
+       "kind": "damage",
+       "damageType": "physical",
+       "base": [
+        65,
+        95,
+        125,
+        155,
+        185
+       ],
+       "ratios": [
+        {
+         "stat": "bonusAd",
+         "coeff": 1
+        }
+       ]
+      }
+     ]
+    },
+    "E": {
+     "slot": "E",
+     "name": "Valor",
+     "maxRank": 5,
+     "cooldown": [
+      10,
+      9,
+      8,
+      7,
+      6
+     ],
+     "cost": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "costType": "none",
+     "isToggle": false,
+     "targeting": "single",
+     "parts": [
+      {
+       "kind": "shield",
+       "recipient": "self",
+       "base": [
+        70,
+        95,
+        120,
+        145,
+        170
+       ],
+       "ratios": [
+        {
+         "stat": "bonusAd",
+         "coeff": 1.1
+        }
+       ]
+      }
+     ]
+    },
+    "R": {
+     "slot": "R",
+     "name": "Blade of the Exile",
+     "maxRank": 3,
+     "cooldown": [
+      120,
+      90,
+      60
+     ],
+     "cost": [
+      0,
+      0,
+      0
+     ],
+     "costType": "none",
+     "isToggle": false,
+     "targeting": "aoe",
+     "parts": [
+      {
+       "kind": "damage",
+       "damageType": "physical",
+       "hitShare": 0.8,
+       "base": [
+        50,
+        75,
+        100
+       ],
+       "ratios": [
+        {
+         "stat": "bonusAd",
+         "coeff": 0.275
+        }
+       ]
+      },
+      {
+       "kind": "damage",
+       "damageType": "physical",
+       "hitShare": 0.8,
+       "base": [
+        150,
+        225,
+        300
+       ],
+       "ratios": [
+        {
+         "stat": "bonusAd",
+         "coeff": 0.825
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "parseQuality": "full",
+   "overridesApplied": [
+    "Q = three slashes (formula × 3) at 90% reliability",
+    "R = mean of minimum and maximum Wind Slash damage; the 20% AD steroid is not modelled",
+    "Q/W/R are recasts, not toggles"
+   ],
+   "icon": "Riven.png"
+  },
+  {
+   "id": "Soraka",
+   "key": 16,
+   "name": "Soraka",
+   "tags": [
+    "Support",
+    "Mage"
+   ],
+   "archetype": "enchanter",
+   "adaptive": "magic",
+   "attackType": "ranged",
+   "attackRange": 550,
+   "resource": "Mana",
+   "usesMana": true,
+   "base": {
+    "health": [
+     605,
+     88
+    ],
+    "mana": [
+     425,
+     40
+    ],
+    "armor": [
+     32,
+     5
+    ],
+    "magicResist": [
+     30,
+     1.3
+    ],
+    "attackDamage": [
+     50,
+     3
+    ],
+    "attackSpeed": 0.625,
+    "attackSpeedRatio": 0.625,
+    "attackSpeedGrowthPercent": 2.14,
+    "healthRegen": [
+     2.5,
+     0.5
+    ],
+    "manaRegen": [
+     11.5,
+     0.4
+    ],
+    "moveSpeed": 325
+   },
+   "autoUptime": 0.25,
+   "abilities": {
+    "Q": {
+     "slot": "Q",
+     "name": "Starcall",
+     "maxRank": 5,
+     "cooldown": [
+      8,
+      7,
+      6,
+      5,
+      4
+     ],
+     "cost": [
+      45,
+      50,
+      55,
+      60,
+      65
+     ],
+     "costType": "mana",
+     "isToggle": false,
+     "targeting": "aoe",
+     "parts": [
+      {
+       "kind": "damage",
+       "damageType": "magic",
+       "hitShare": 0.7,
+       "base": [
+        85,
+        120,
+        155,
+        190,
+        225
+       ],
+       "ratios": [
+        {
+         "stat": "ap",
+         "coeff": 0.35
+        }
+       ]
+      },
+      {
+       "kind": "heal",
+       "recipient": "self",
+       "hitShare": 0.7,
+       "base": [
+        60,
+        75,
+        90,
+        105,
+        120
+       ],
+       "ratios": [
+        {
+         "stat": "ap",
+         "coeff": 0.3
+        }
+       ]
+      }
+     ]
+    },
+    "W": {
+     "slot": "W",
+     "name": "Astral Infusion",
+     "maxRank": 5,
+     "cooldown": [
+      6,
+      5,
+      4,
+      3,
+      2
+     ],
+     "cost": [
+      40,
+      45,
+      50,
+      55,
+      60
+     ],
+     "costType": "mana",
+     "isToggle": false,
+     "targeting": "single",
+     "parts": [
+      {
+       "kind": "heal",
+       "recipient": "ally",
+       "base": [
+        90,
+        110,
+        130,
+        150,
+        170
+       ],
+       "ratios": [
+        {
+         "stat": "ap",
+         "coeff": 0.5
+        }
+       ]
+      }
+     ]
+    },
+    "E": {
+     "slot": "E",
+     "name": "Equinox",
+     "maxRank": 5,
+     "cooldown": [
+      20,
+      19,
+      18,
+      17,
+      16
+     ],
+     "cost": [
+      70,
+      75,
+      80,
+      85,
+      90
+     ],
+     "costType": "mana",
+     "isToggle": false,
+     "targeting": "aoe",
+     "parts": [
+      {
+       "kind": "damage",
+       "damageType": "magic",
+       "hitShare": 0.5,
+       "base": [
+        70,
+        95,
+        120,
+        145,
+        170
+       ],
+       "ratios": [
+        {
+         "stat": "ap",
+         "coeff": 0.4
+        }
+       ]
+      }
+     ]
+    },
+    "R": {
+     "slot": "R",
+     "name": "Wish",
+     "maxRank": 3,
+     "cooldown": [
+      150,
+      135,
+      120
+     ],
+     "cost": [
+      100,
+      100,
+      100
+     ],
+     "costType": "mana",
+     "isToggle": false,
+     "targeting": "global",
+     "parts": [
+      {
+       "kind": "heal",
+       "recipient": "ally",
+       "base": [
+        150,
+        250,
+        350
+       ],
+       "ratios": [
+        {
+         "stat": "ap",
+         "coeff": 0.5
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "parseQuality": "full",
+   "overridesApplied": [
+    "R heals every ally (global)"
+   ],
+   "icon": "Soraka.png"
+  }
+ ]
+}

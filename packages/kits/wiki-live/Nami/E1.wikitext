@@ -1,0 +1,28 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Tidecaller's Blessing|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Nami
+|skill        = E
+|icon         = Tidecaller's Blessing.png
+|blurb        = {{sbc|Active:}} {{ci|Nami}} blesses herself or an allied champion for a few seconds, empowering their next three basic attacks or abilities to deal {{as|'''bonus''' magic damage}} and briefly {{tip|slow}} enemies.
+|description  = {{sbc|Active:}} '''Nami''' blesses herself or an allied champion for 6 seconds, empowering their next 3 [[basic attack]]s or [[champion ability|abilities]] to each deal {{as|'''bonus''' magic damage}} and {{tip|slow}} enemies for 1 second.
+|leveling     = {{st|Bonus Magic Damage Per Hit|{{ap|20 to 80}} {{as|(+ 20% AP)}}|Total Bonus Magic Damage|{{ap|20*3 to 80*3}} {{as|(+ 60% AP)}}}}
+{{st|Slow|{{ap|15 to 35}}% {{as|(+ 5% per 100 AP)}}}}
+|description2 = Empowered abilities that apply {{tip|area damage}} only deal {{pp|key=%|33 to 66}} of the '''bonus''' damage to non-champions.
+|target range = {{tip|cr|icononly=true}} 800
+|cooldown     = 11
+|cost         = {{ap|55 to 75}}
+|cast time = none
+|costtype     = mana
+|targeting    = Unit
+|affects = Self, Allies
+|damagetype   = Magic
+|spelleffects = proc
+|spellshield  = False
+|parry = True
+|notes   = 
+* ''Tidecaller's Blessing'' has a {{tip|forgiveness radius}} of 175 units.
+* The effect will not trigger against [[structures]] nor [[ward]]s.
+* The empowerment given to allies respects {{tip|enchantment redirection}}.
+* Damage instances of ''Tidecaller's Blessing'' beyond the first do not count as separate applications for the purposes of {{ri|Electrocute}}.
+|tips =
+* Allied champions can apply {{iis|Imperial Mandate}} {{nie|Coordinated Fire}} and trigger it on subsequent attacks on their own if '''Nami''' owns the item and empowers the ally with ''Tidecaller's Blessing'' .
+}}

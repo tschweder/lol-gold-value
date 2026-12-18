@@ -1,0 +1,24 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Illumination|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Lux
+|skill        = I
+|icon         = Illumination.png
+|blurb        = {{sbc|Innate:}} {{cis|Lux}} abilities apply a mark to enemies hit for a few seconds. Her basic attacks and ''{{ai|Final Spark|Lux}}'' consume the mark to deal {{as|'''bonus''' magic damage}}.
+|description  = {{sbc|Innate:}} '''Lux's''' {{tip|abilities}} apply a mark to enemies hit for 6 seconds, refreshing on subsequent hits. <br/><br/>'''Lux's''' {{tip|basic attacks}} {{tip|on-hit}}  and ''{{ai|Final Spark|Lux}}'' consume the mark to deal {{as|{{pplevel|30 to 200}}|magic damage}} {{as|(+ 35% AP)}} {{as|'''bonus''' magic damage}}.
+|targeting    = Passive
+|affects      = Enemies
+|damagetype   = Magic
+|spellshield  = special
+|spelleffects = Proc
+|parry        = unknown
+|projectile   = 
+|grounded     = 
+|knockdown    = 
+|notes        =
+* Starting an {{tip|attack windup}} against a target with a mark that is about to expire refreshes its duration to {{fd|0.25}} seconds. Casting ''{{ai|Final Spark|Lux}}'' refreshes the marks of all marked enemies to {{fd|1.25}} seconds if they are within {{tt|5000|Estimated}} units of the ability's casting position and have a mark with a remaining duration of less than 1 second.
+* {{tip|Spell shield}} prevents {{ai|Final Spark|Lux}} from consuming the mark.
+** The on-hit damage from ''Illumination'' via basic attack cannot be blocked by ''spell shield''.
+* ''Illumination'' will be consumed but not deal any damage if the basic attack is {{tip|blocked}}.
+* ''Illumination'' will not be consumed if the basic attack misses due to {{tip|blind}}.
+* ''Illumination'' will not be consumed if the basic attack misses due to {{tip|dodge}}.
+|yvideo       = 1Wq1wZIksPI
+}}

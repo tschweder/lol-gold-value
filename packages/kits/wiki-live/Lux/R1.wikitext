@@ -1,0 +1,29 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Final Spark|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Lux
+|skill        = R
+|icon         = Final Spark.png
+|blurb        = {{sbc|Active:}} {{ci|Lux}} fires a massive light beam in a line in the target direction that deals {{as|magic damage}} and briefly {{tip|standard sight|reveals}} enemies hit.
+|description  = {{sbc|Active:}} '''Lux''' fires a massive light beam in a line in the target direction that deals {{as|magic damage}} to enemies hit and {{tip|standard sight|reveals}} them for {{fd|1.5}} seconds, as well as grants {{tip|sight}} of the surrounding area.
+|leveling     = {{st|Magic Damage|{{ap|300 to 500}} {{as|(+ 120% AP)}}}}
+|range        = {{tip|er|icononly = true}} 3400
+|cast time    = 1
+|width        = {{tip|er|icononly = true}} 200
+|cooldown     = {{ap|60 to 40}}
+|cost         = 100
+|costtype     = Mana
+|targeting    = Direction
+|affects      = Enemies
+|damagetype   = Magic
+|spellshield  = True
+|spelleffects = Area of effect
+|projectile   = False
+|grounded     = 
+|knockdown    = 
+|notes        = 
+* ''Final Spark'' grants sight of its surroundings during the cast time and for {{fd|0.5}} seconds afterwards.
+{{Effect at cast time start}}
+* The ability will not preserve the caster's facing direction when using {{si|Flash}} and similar effects.
+{{ct|cast|cast={{ai|Lucent Singularity|Lux}} can only be recast if it is present. {{ai|Light Binding|Lux}} and {{ai|Prismatic Barrier|Lux}} are disabled.}}
+|flavorsound  = {{sm2|Lux_Original_R_2.ogg}} ''"By the light!"''
+|yvideo       = -PYzKgw9-Ps
+}}

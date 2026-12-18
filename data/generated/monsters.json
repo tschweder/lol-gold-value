@@ -1,0 +1,2087 @@
+{
+ "meta": {
+  "patch": "16.23.1",
+  "generatedAt": "2026-12-05T16:15:19.152Z",
+  "sources": {
+   "bin": "CommunityDragon 16.23 character bins game/data/characters/<x>/<x>.bin.json, map11.bin.json (16.23.8418428+branch.releases-16-23.content.release)",
+   "items": "data/raw/cdragon/items.cdtb.bin.json (jungle pets 1101-1103, same content build)",
+   "strings": "data/raw/cdragon/lol.stringtable.json (names)",
+   "ddragon": "Data Dragon 16.23.1 summoner.json (Smite cooldown, charges, range, icon)",
+   "wiki": "League wiki 2026-12-05: Module:SpellData/data, Smite, the monster pages (infobox starting level, spawn timers), Monster, Dragon pit, Baron pit, Template:Growth scaling — quotes in packages/monsters/src/facts.ts",
+   "fixtures": "data/fixtures/riot: 2 ranked games on 16.x (aggregate average champion level per minute only)"
+  },
+  "iconDirs": {
+   "monster": "img/monster",
+   "summoner": "img/summoner"
+  },
+  "growthFormula": {
+   "expression": "stat(level) = base + perLevel × (level − 1) × (0.7025 + 0.0175 × (level − 1))",
+   "source": "wiki Template:Growth scaling (the {{gs}} used by every monster infobox); base and perLevel from the character bins"
+  },
+  "monsterLevel": {
+   "rule": "level = clamp(round(average level of all 10 champions), startingLevel, maxLevel), taken when the monster spawns; Baron Nashor also levels up after spawning (30 s out of combat)",
+   "source": "wiki Monster \"Camp level\", Baron Nashor \"Delayed Evolution\", infobox startinglevel"
+  },
+  "levelByMinute": {
+   "source": "data/fixtures/riot (2 games, patch 16.16)",
+   "note": "EMPIRICAL, not a game rule: the game sets monster level from the average champion level, not from the clock. Use it to turn a \"game time\" slider into a level; `worked` values below use it.",
+   "values": [
+    {
+     "minute": 0,
+     "averageChampionLevel": 1,
+     "games": 2
+    },
+    {
+     "minute": 1,
+     "averageChampionLevel": 1,
+     "games": 2
+    },
+    {
+     "minute": 2,
+     "averageChampionLevel": 2,
+     "games": 2
+    },
+    {
+     "minute": 3,
+     "averageChampionLevel": 3.3,
+     "games": 2
+    },
+    {
+     "minute": 4,
+     "averageChampionLevel": 3.95,
+     "games": 2
+    },
+    {
+     "minute": 5,
+     "averageChampionLevel": 4.55,
+     "games": 2
+    },
+    {
+     "minute": 6,
+     "averageChampionLevel": 5.3,
+     "games": 2
+    },
+    {
+     "minute": 7,
+     "averageChampionLevel": 5.7,
+     "games": 2
+    },
+    {
+     "minute": 8,
+     "averageChampionLevel": 6.55,
+     "games": 2
+    },
+    {
+     "minute": 9,
+     "averageChampionLevel": 6.8,
+     "games": 2
+    },
+    {
+     "minute": 10,
+     "averageChampionLevel": 7.5,
+     "games": 2
+    },
+    {
+     "minute": 11,
+     "averageChampionLevel": 7.85,
+     "games": 2
+    },
+    {
+     "minute": 12,
+     "averageChampionLevel": 8.45,
+     "games": 2
+    },
+    {
+     "minute": 13,
+     "averageChampionLevel": 8.95,
+     "games": 2
+    },
+    {
+     "minute": 14,
+     "averageChampionLevel": 9.25,
+     "games": 2
+    },
+    {
+     "minute": 15,
+     "averageChampionLevel": 9.9,
+     "games": 2
+    },
+    {
+     "minute": 16,
+     "averageChampionLevel": 10.4,
+     "games": 2
+    },
+    {
+     "minute": 17,
+     "averageChampionLevel": 10.85,
+     "games": 2
+    },
+    {
+     "minute": 18,
+     "averageChampionLevel": 11.25,
+     "games": 2
+    },
+    {
+     "minute": 19,
+     "averageChampionLevel": 11.65,
+     "games": 2
+    },
+    {
+     "minute": 20,
+     "averageChampionLevel": 12.25,
+     "games": 2
+    },
+    {
+     "minute": 21,
+     "averageChampionLevel": 12.45,
+     "games": 2
+    },
+    {
+     "minute": 22,
+     "averageChampionLevel": 13,
+     "games": 2
+    },
+    {
+     "minute": 23,
+     "averageChampionLevel": 13.45,
+     "games": 2
+    },
+    {
+     "minute": 24,
+     "averageChampionLevel": 13.8,
+     "games": 2
+    },
+    {
+     "minute": 25,
+     "averageChampionLevel": 14.3,
+     "games": 2
+    },
+    {
+     "minute": 26,
+     "averageChampionLevel": 14.65,
+     "games": 2
+    },
+    {
+     "minute": 27,
+     "averageChampionLevel": 14.95,
+     "games": 2
+    },
+    {
+     "minute": 28,
+     "averageChampionLevel": 15.4,
+     "games": 2
+    },
+    {
+     "minute": 29,
+     "averageChampionLevel": 15.75,
+     "games": 2
+    },
+    {
+     "minute": 30,
+     "averageChampionLevel": 15.9,
+     "games": 2
+    },
+    {
+     "minute": 31,
+     "averageChampionLevel": 16.35,
+     "games": 2
+    },
+    {
+     "minute": 32,
+     "averageChampionLevel": 16.65,
+     "games": 2
+    },
+    {
+     "minute": 33,
+     "averageChampionLevel": 16.8,
+     "games": 2
+    },
+    {
+     "minute": 34,
+     "averageChampionLevel": 17.2,
+     "games": 2
+    },
+    {
+     "minute": 35,
+     "averageChampionLevel": 17.3,
+     "games": 1
+    },
+    {
+     "minute": 36,
+     "averageChampionLevel": 17.4,
+     "games": 1
+    }
+   ]
+  },
+  "excluded": [
+   {
+    "character": "sru_atakhan",
+    "why": "the bin and the map11 character list / camp \"Atakhan\" still ship it, but the wiki marks it removed in V26.01 (\";[[V26.01]] - Removed * Removed from the game.\"); the 16.16 fixtures record no Atakhan kill"
+   },
+   {
+    "character": "sru_dragon_ruined",
+    "why": "in the Rift character list but not one of the Dragon camp types on map11 (DragonFire, DragonEarth, DragonWater, DragonAir, DragonHextech, DragonChemtech, DragonElder, DragonParty); no level growth in its record — a mode / event variant"
+   },
+   {
+    "character": "sru_dragon",
+    "why": "generic dragon record (no element); the Dragon camp spawns the typed drakes above (DragonParty is a mutator type without its own character)"
+   },
+   {
+    "character": "sru_riftherald_mercenary",
+    "why": "the summoned ally Herald, not a monster to smite"
+   },
+   {
+    "character": "sru_horde_mini",
+    "why": "Voidmites: small monsters spawned by Voidgrubs, not epic"
+   },
+   {
+    "character": "sru_baronspawn",
+    "why": "Baron spawn-animation prop"
+   }
+  ],
+  "counts": {
+   "monsters": 10,
+   "minigame": 8,
+   "disagreements": 8
+  }
+ },
+ "smite": {
+  "key": "SummonerSmite",
+  "id": 11,
+  "name": "Smite",
+  "damageType": "true",
+  "scalesWithChampionLevel": false,
+  "bonusVsEpic": null,
+  "unaffectedByDamageAmplifiers": true,
+  "cooldown": 15,
+  "charges": 2,
+  "rechargeTime": 90,
+  "startingCharges": 1,
+  "secondChargeStartsAt": 48,
+  "range": 500,
+  "tiers": [
+   {
+    "id": "smite",
+    "name": "Smite",
+    "monsterDamage": 600,
+    "areaDamage": false,
+    "petDamage": 40,
+    "championDamage": null,
+    "championSlow": null,
+    "upgradeAtTreats": null,
+    "icon": "SummonerSmite.png",
+    "sources": {
+     "monsterDamage": "wiki",
+     "petDamage": "wiki",
+     "name": "stringtable",
+     "icon": "ddragon"
+    }
+   },
+   {
+    "id": "unleashed",
+    "name": "Unleashed Smite",
+    "monsterDamage": 1000,
+    "areaDamage": false,
+    "petDamage": 40,
+    "championDamage": 40,
+    "championSlow": {
+     "amount": 0.2,
+     "duration": 2
+    },
+    "upgradeAtTreats": 15,
+    "icon": "UnleashedSmite.png",
+    "sources": {
+     "monsterDamage": "wiki",
+     "championDamage": "wiki",
+     "championSlow": "wiki",
+     "upgradeAtTreats": "wiki",
+     "name": "stringtable",
+     "icon": "bin"
+    }
+   },
+   {
+    "id": "primal",
+    "name": "Primal Smite",
+    "monsterDamage": 1400,
+    "areaDamage": true,
+    "areaNote": "also hits the other monsters near the target. Wiki: \"and to all nearby monsters\" (full damage); the game string Spell_AvatarSmite_Shared_Passive says \"deals @f1@ true damage and half that damage to nearby monsters\". Irrelevant for a single epic monster",
+    "petDamage": 40,
+    "championDamage": 40,
+    "championSlow": {
+     "amount": 0.2,
+     "duration": 2
+    },
+    "upgradeAtTreats": 35,
+    "icon": "PrimalSmiteScorchclaw.png",
+    "iconByPet": {
+     "scorchclaw": "PrimalSmiteScorchclaw.png",
+     "gustwalker": "PrimalSmiteGustwalker.png",
+     "mosstomper": "PrimalSmiteMosstomper.png"
+    },
+    "sources": {
+     "monsterDamage": "wiki",
+     "championDamage": "wiki",
+     "upgradeAtTreats": "bin",
+     "name": "stringtable",
+     "icon": "bin"
+    }
+   }
+  ],
+  "sources": {
+   "cooldown": "ddragon",
+   "charges": "ddragon",
+   "range": "ddragon",
+   "rechargeTime": "wiki",
+   "startingCharges": "wiki",
+   "secondChargeStartsAt": "wiki",
+   "damage": "wiki",
+   "unaffectedByDamageAmplifiers": "wiki"
+  },
+  "notes": [
+   "Flat true damage: no champion-level scaling and no extra damage against epic monsters in 16.23 (the base tooltip reads \"@SmiteBaseDamage@ true damage to target large monster or lane minion\"; tier numbers from the wiki, the SummonerSmite spell bin is not exported).",
+   "True damage ignores armor and magic resist, so monster resistances do not change Smite; they matter only for the simulated team damage.",
+   "cooldown 15 s is the static cooldown between two casts; charges come back one per 90 s (recharge reduced by summoner spell haste).",
+   "The tier is set by the jungle pet (treats fed), not by champion level: a \"champion level\" slider should map to a tier, or the minigame should offer the tier directly.",
+   "Other-mode copy, not Summoner's Rift: the Ultimate Spellbook item spell ItemUltbookJunglerBootsActive has SmiteBaseDamage 450, SmiteUpradedDamage 900, SmiteBaseHeal 90 + 10% max health — not used."
+  ]
+ },
+ "monsters": [
+  {
+   "id": "baron",
+   "name": "Baron Nashor",
+   "character": "sru_baron",
+   "kind": "baron",
+   "tags": [
+    "Monster",
+    "Monster_Epic",
+    "Special_Void",
+    "Monster_Camp",
+    "Monster_Baron"
+   ],
+   "smiteable": true,
+   "minigame": true,
+   "icon": "baron.png",
+   "startingLevel": 11,
+   "maxLevel": 18,
+   "levelsUpAfterSpawn": true,
+   "health": {
+    "base": 16300,
+    "perLevel": 170,
+    "source": "bin"
+   },
+   "armor": {
+    "base": 34,
+    "perLevel": 8,
+    "source": "bin"
+   },
+   "magicResist": {
+    "base": 32,
+    "perLevel": 4,
+    "source": "bin"
+   },
+   "healthRegen": {
+    "value": 0,
+    "source": "bin"
+   },
+   "attackDamage": {
+    "base": 175,
+    "perLevel": 20,
+    "source": "bin"
+   },
+   "attackSpeed": 0.625,
+   "spawn": {
+    "firstSpawn": 1200,
+    "respawn": 360,
+    "source": "wiki"
+   },
+   "byLevel": [
+    {
+     "level": 11,
+     "health": 17791.75,
+     "armor": 104.2,
+     "magicResist": 67.1
+    },
+    {
+     "level": 12,
+     "health": 17973.65,
+     "armor": 112.76,
+     "magicResist": 71.38
+    },
+    {
+     "level": 13,
+     "health": 18161.5,
+     "armor": 121.6,
+     "magicResist": 75.8
+    },
+    {
+     "level": 14,
+     "health": 18355.3,
+     "armor": 130.72,
+     "magicResist": 80.36
+    },
+    {
+     "level": 15,
+     "health": 18555.05,
+     "armor": 140.12,
+     "magicResist": 85.06
+    },
+    {
+     "level": 16,
+     "health": 18760.75,
+     "armor": 149.8,
+     "magicResist": 89.9
+    },
+    {
+     "level": 17,
+     "health": 18972.4,
+     "armor": 159.76,
+     "magicResist": 94.88
+    },
+    {
+     "level": 18,
+     "health": 19190,
+     "armor": 170,
+     "magicResist": 100
+    }
+   ],
+   "worked": [
+    {
+     "minute": 20,
+     "averageChampionLevel": 12.25,
+     "level": 12,
+     "health": 17973.65
+    },
+    {
+     "minute": 25,
+     "averageChampionLevel": 14.3,
+     "level": 14,
+     "health": 18355.3
+    },
+    {
+     "minute": 30,
+     "averageChampionLevel": 15.9,
+     "level": 16,
+     "health": 18760.75
+    },
+    {
+     "minute": 35,
+     "averageChampionLevel": 17.3,
+     "level": 17,
+     "health": 18972.4
+    }
+   ],
+   "notes": [
+    "Levels up after spawning too: 30 s after leaving combat it takes the current camp level (wiki \"Delayed Evolution\")."
+   ]
+  },
+  {
+   "id": "infernal-drake",
+   "name": "Infernal Drake",
+   "character": "sru_dragon_fire",
+   "kind": "drake",
+   "element": "fire",
+   "tags": [
+    "Monster",
+    "Monster_Epic",
+    "Monster_Dragon",
+    "Monster_Camp"
+   ],
+   "smiteable": true,
+   "minigame": true,
+   "icon": "dragon_infernal.png",
+   "startingLevel": 6,
+   "maxLevel": 18,
+   "levelsUpAfterSpawn": false,
+   "health": {
+    "base": 3625,
+    "perLevel": 375,
+    "source": "bin"
+   },
+   "armor": {
+    "base": 34,
+    "perLevel": 8,
+    "source": "bin"
+   },
+   "magicResist": {
+    "base": 32,
+    "perLevel": 4,
+    "source": "bin"
+   },
+   "healthRegen": {
+    "value": 0,
+    "source": "bin"
+   },
+   "attackDamage": {
+    "base": 70,
+    "perLevel": 0,
+    "source": "bin"
+   },
+   "attackSpeed": 0.5,
+   "spawn": {
+    "firstSpawn": 300,
+    "respawn": 300,
+    "condition": "random element; from the 3rd drake on the element is fixed (Elemental Rift); after a team's 4th drake the camp spawns the Elder Dragon instead",
+    "source": "wiki"
+   },
+   "byLevel": [
+    {
+     "level": 6,
+     "health": 5106.25,
+     "armor": 65.6,
+     "magicResist": 47.8
+    },
+    {
+     "level": 7,
+     "health": 5441.88,
+     "armor": 72.76,
+     "magicResist": 51.38
+    },
+    {
+     "level": 8,
+     "health": 5790.63,
+     "armor": 80.2,
+     "magicResist": 55.1
+    },
+    {
+     "level": 9,
+     "health": 6152.5,
+     "armor": 87.92,
+     "magicResist": 58.96
+    },
+    {
+     "level": 10,
+     "health": 6527.5,
+     "armor": 95.92,
+     "magicResist": 62.96
+    },
+    {
+     "level": 11,
+     "health": 6915.63,
+     "armor": 104.2,
+     "magicResist": 67.1
+    },
+    {
+     "level": 12,
+     "health": 7316.88,
+     "armor": 112.76,
+     "magicResist": 71.38
+    },
+    {
+     "level": 13,
+     "health": 7731.25,
+     "armor": 121.6,
+     "magicResist": 75.8
+    },
+    {
+     "level": 14,
+     "health": 8158.75,
+     "armor": 130.72,
+     "magicResist": 80.36
+    },
+    {
+     "level": 15,
+     "health": 8599.38,
+     "armor": 140.12,
+     "magicResist": 85.06
+    },
+    {
+     "level": 16,
+     "health": 9053.13,
+     "armor": 149.8,
+     "magicResist": 89.9
+    },
+    {
+     "level": 17,
+     "health": 9520,
+     "armor": 159.76,
+     "magicResist": 94.88
+    },
+    {
+     "level": 18,
+     "health": 10000,
+     "armor": 170,
+     "magicResist": 100
+    }
+   ],
+   "worked": [
+    {
+     "minute": 5,
+     "averageChampionLevel": 4.55,
+     "level": 6,
+     "health": 5106.25
+    },
+    {
+     "minute": 8,
+     "averageChampionLevel": 6.55,
+     "level": 7,
+     "health": 5441.88
+    },
+    {
+     "minute": 10,
+     "averageChampionLevel": 7.5,
+     "level": 8,
+     "health": 5790.63
+    },
+    {
+     "minute": 14,
+     "averageChampionLevel": 9.25,
+     "level": 9,
+     "health": 6152.5
+    },
+    {
+     "minute": 15,
+     "averageChampionLevel": 9.9,
+     "level": 10,
+     "health": 6527.5
+    },
+    {
+     "minute": 18,
+     "averageChampionLevel": 11.25,
+     "level": 11,
+     "health": 6915.63
+    },
+    {
+     "minute": 20,
+     "averageChampionLevel": 12.25,
+     "level": 12,
+     "health": 7316.88
+    },
+    {
+     "minute": 25,
+     "averageChampionLevel": 14.3,
+     "level": 14,
+     "health": 8158.75
+    },
+    {
+     "minute": 30,
+     "averageChampionLevel": 15.9,
+     "level": 16,
+     "health": 9053.13
+    },
+    {
+     "minute": 35,
+     "averageChampionLevel": 17.3,
+     "level": 17,
+     "health": 9520
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "ocean-drake",
+   "name": "Ocean Drake",
+   "character": "sru_dragon_water",
+   "kind": "drake",
+   "element": "water",
+   "tags": [
+    "Monster",
+    "Monster_Epic",
+    "Monster_Dragon",
+    "Monster_Camp"
+   ],
+   "smiteable": true,
+   "minigame": true,
+   "icon": "dragon_ocean.png",
+   "startingLevel": 6,
+   "maxLevel": 18,
+   "levelsUpAfterSpawn": false,
+   "health": {
+    "base": 3625,
+    "perLevel": 375,
+    "source": "bin"
+   },
+   "armor": {
+    "base": 34,
+    "perLevel": 8,
+    "source": "bin"
+   },
+   "magicResist": {
+    "base": 32,
+    "perLevel": 4,
+    "source": "bin"
+   },
+   "healthRegen": {
+    "value": 0,
+    "source": "bin"
+   },
+   "attackDamage": {
+    "base": 70,
+    "perLevel": 0,
+    "source": "bin"
+   },
+   "attackSpeed": 0.5,
+   "spawn": {
+    "firstSpawn": 300,
+    "respawn": 300,
+    "condition": "random element; from the 3rd drake on the element is fixed (Elemental Rift); after a team's 4th drake the camp spawns the Elder Dragon instead",
+    "source": "wiki"
+   },
+   "byLevel": [
+    {
+     "level": 6,
+     "health": 5106.25,
+     "armor": 65.6,
+     "magicResist": 47.8
+    },
+    {
+     "level": 7,
+     "health": 5441.88,
+     "armor": 72.76,
+     "magicResist": 51.38
+    },
+    {
+     "level": 8,
+     "health": 5790.63,
+     "armor": 80.2,
+     "magicResist": 55.1
+    },
+    {
+     "level": 9,
+     "health": 6152.5,
+     "armor": 87.92,
+     "magicResist": 58.96
+    },
+    {
+     "level": 10,
+     "health": 6527.5,
+     "armor": 95.92,
+     "magicResist": 62.96
+    },
+    {
+     "level": 11,
+     "health": 6915.63,
+     "armor": 104.2,
+     "magicResist": 67.1
+    },
+    {
+     "level": 12,
+     "health": 7316.88,
+     "armor": 112.76,
+     "magicResist": 71.38
+    },
+    {
+     "level": 13,
+     "health": 7731.25,
+     "armor": 121.6,
+     "magicResist": 75.8
+    },
+    {
+     "level": 14,
+     "health": 8158.75,
+     "armor": 130.72,
+     "magicResist": 80.36
+    },
+    {
+     "level": 15,
+     "health": 8599.38,
+     "armor": 140.12,
+     "magicResist": 85.06
+    },
+    {
+     "level": 16,
+     "health": 9053.13,
+     "armor": 149.8,
+     "magicResist": 89.9
+    },
+    {
+     "level": 17,
+     "health": 9520,
+     "armor": 159.76,
+     "magicResist": 94.88
+    },
+    {
+     "level": 18,
+     "health": 10000,
+     "armor": 170,
+     "magicResist": 100
+    }
+   ],
+   "worked": [
+    {
+     "minute": 5,
+     "averageChampionLevel": 4.55,
+     "level": 6,
+     "health": 5106.25
+    },
+    {
+     "minute": 8,
+     "averageChampionLevel": 6.55,
+     "level": 7,
+     "health": 5441.88
+    },
+    {
+     "minute": 10,
+     "averageChampionLevel": 7.5,
+     "level": 8,
+     "health": 5790.63
+    },
+    {
+     "minute": 14,
+     "averageChampionLevel": 9.25,
+     "level": 9,
+     "health": 6152.5
+    },
+    {
+     "minute": 15,
+     "averageChampionLevel": 9.9,
+     "level": 10,
+     "health": 6527.5
+    },
+    {
+     "minute": 18,
+     "averageChampionLevel": 11.25,
+     "level": 11,
+     "health": 6915.63
+    },
+    {
+     "minute": 20,
+     "averageChampionLevel": 12.25,
+     "level": 12,
+     "health": 7316.88
+    },
+    {
+     "minute": 25,
+     "averageChampionLevel": 14.3,
+     "level": 14,
+     "health": 8158.75
+    },
+    {
+     "minute": 30,
+     "averageChampionLevel": 15.9,
+     "level": 16,
+     "health": 9053.13
+    },
+    {
+     "minute": 35,
+     "averageChampionLevel": 17.3,
+     "level": 17,
+     "health": 9520
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "mountain-drake",
+   "name": "Mountain Drake",
+   "character": "sru_dragon_earth",
+   "kind": "drake",
+   "element": "earth",
+   "tags": [
+    "Monster",
+    "Monster_Epic",
+    "Monster_Dragon",
+    "Monster_Camp"
+   ],
+   "smiteable": true,
+   "minigame": true,
+   "icon": "dragon_mountain.png",
+   "startingLevel": 6,
+   "maxLevel": 18,
+   "levelsUpAfterSpawn": false,
+   "health": {
+    "base": 4200,
+    "perLevel": 430,
+    "source": "bin"
+   },
+   "armor": {
+    "base": 34,
+    "perLevel": 8,
+    "source": "bin"
+   },
+   "magicResist": {
+    "base": 32,
+    "perLevel": 4,
+    "source": "bin"
+   },
+   "healthRegen": {
+    "value": 0,
+    "source": "bin"
+   },
+   "attackDamage": {
+    "base": 105,
+    "perLevel": 0,
+    "source": "bin"
+   },
+   "attackSpeed": 0.25,
+   "spawn": {
+    "firstSpawn": 300,
+    "respawn": 300,
+    "condition": "random element; from the 3rd drake on the element is fixed (Elemental Rift); after a team's 4th drake the camp spawns the Elder Dragon instead",
+    "source": "wiki"
+   },
+   "byLevel": [
+    {
+     "level": 6,
+     "health": 5898.5,
+     "armor": 65.6,
+     "magicResist": 47.8
+    },
+    {
+     "level": 7,
+     "health": 6283.35,
+     "armor": 72.76,
+     "magicResist": 51.38
+    },
+    {
+     "level": 8,
+     "health": 6683.25,
+     "armor": 80.2,
+     "magicResist": 55.1
+    },
+    {
+     "level": 9,
+     "health": 7098.2,
+     "armor": 87.92,
+     "magicResist": 58.96
+    },
+    {
+     "level": 10,
+     "health": 7528.2,
+     "armor": 95.92,
+     "magicResist": 62.96
+    },
+    {
+     "level": 11,
+     "health": 7973.25,
+     "armor": 104.2,
+     "magicResist": 67.1
+    },
+    {
+     "level": 12,
+     "health": 8433.35,
+     "armor": 112.76,
+     "magicResist": 71.38
+    },
+    {
+     "level": 13,
+     "health": 8908.5,
+     "armor": 121.6,
+     "magicResist": 75.8
+    },
+    {
+     "level": 14,
+     "health": 9398.7,
+     "armor": 130.72,
+     "magicResist": 80.36
+    },
+    {
+     "level": 15,
+     "health": 9903.95,
+     "armor": 140.12,
+     "magicResist": 85.06
+    },
+    {
+     "level": 16,
+     "health": 10424.25,
+     "armor": 149.8,
+     "magicResist": 89.9
+    },
+    {
+     "level": 17,
+     "health": 10959.6,
+     "armor": 159.76,
+     "magicResist": 94.88
+    },
+    {
+     "level": 18,
+     "health": 11510,
+     "armor": 170,
+     "magicResist": 100
+    }
+   ],
+   "worked": [
+    {
+     "minute": 5,
+     "averageChampionLevel": 4.55,
+     "level": 6,
+     "health": 5898.5
+    },
+    {
+     "minute": 8,
+     "averageChampionLevel": 6.55,
+     "level": 7,
+     "health": 6283.35
+    },
+    {
+     "minute": 10,
+     "averageChampionLevel": 7.5,
+     "level": 8,
+     "health": 6683.25
+    },
+    {
+     "minute": 14,
+     "averageChampionLevel": 9.25,
+     "level": 9,
+     "health": 7098.2
+    },
+    {
+     "minute": 15,
+     "averageChampionLevel": 9.9,
+     "level": 10,
+     "health": 7528.2
+    },
+    {
+     "minute": 18,
+     "averageChampionLevel": 11.25,
+     "level": 11,
+     "health": 7973.25
+    },
+    {
+     "minute": 20,
+     "averageChampionLevel": 12.25,
+     "level": 12,
+     "health": 8433.35
+    },
+    {
+     "minute": 25,
+     "averageChampionLevel": 14.3,
+     "level": 14,
+     "health": 9398.7
+    },
+    {
+     "minute": 30,
+     "averageChampionLevel": 15.9,
+     "level": 16,
+     "health": 10424.25
+    },
+    {
+     "minute": 35,
+     "averageChampionLevel": 17.3,
+     "level": 17,
+     "health": 10959.6
+    }
+   ],
+   "notes": [
+    "Mountain Drake has its own health in the bin (4200 + 430/level); the wiki models it as the drake numbers × 1.15."
+   ]
+  },
+  {
+   "id": "cloud-drake",
+   "name": "Cloud Drake",
+   "character": "sru_dragon_air",
+   "kind": "drake",
+   "element": "air",
+   "tags": [
+    "Monster",
+    "Monster_Epic",
+    "Monster_Dragon",
+    "Monster_Camp"
+   ],
+   "smiteable": true,
+   "minigame": true,
+   "icon": "dragon_cloud.png",
+   "startingLevel": 6,
+   "maxLevel": 18,
+   "levelsUpAfterSpawn": false,
+   "health": {
+    "base": 3625,
+    "perLevel": 375,
+    "source": "bin"
+   },
+   "armor": {
+    "base": 34,
+    "perLevel": 8,
+    "source": "bin"
+   },
+   "magicResist": {
+    "base": 32,
+    "perLevel": 4,
+    "source": "bin"
+   },
+   "healthRegen": {
+    "value": 0,
+    "source": "bin"
+   },
+   "attackDamage": {
+    "base": 35,
+    "perLevel": 0,
+    "source": "bin"
+   },
+   "attackSpeed": 1,
+   "spawn": {
+    "firstSpawn": 300,
+    "respawn": 300,
+    "condition": "random element; from the 3rd drake on the element is fixed (Elemental Rift); after a team's 4th drake the camp spawns the Elder Dragon instead",
+    "source": "wiki"
+   },
+   "byLevel": [
+    {
+     "level": 6,
+     "health": 5106.25,
+     "armor": 65.6,
+     "magicResist": 47.8
+    },
+    {
+     "level": 7,
+     "health": 5441.88,
+     "armor": 72.76,
+     "magicResist": 51.38
+    },
+    {
+     "level": 8,
+     "health": 5790.63,
+     "armor": 80.2,
+     "magicResist": 55.1
+    },
+    {
+     "level": 9,
+     "health": 6152.5,
+     "armor": 87.92,
+     "magicResist": 58.96
+    },
+    {
+     "level": 10,
+     "health": 6527.5,
+     "armor": 95.92,
+     "magicResist": 62.96
+    },
+    {
+     "level": 11,
+     "health": 6915.63,
+     "armor": 104.2,
+     "magicResist": 67.1
+    },
+    {
+     "level": 12,
+     "health": 7316.88,
+     "armor": 112.76,
+     "magicResist": 71.38
+    },
+    {
+     "level": 13,
+     "health": 7731.25,
+     "armor": 121.6,
+     "magicResist": 75.8
+    },
+    {
+     "level": 14,
+     "health": 8158.75,
+     "armor": 130.72,
+     "magicResist": 80.36
+    },
+    {
+     "level": 15,
+     "health": 8599.38,
+     "armor": 140.12,
+     "magicResist": 85.06
+    },
+    {
+     "level": 16,
+     "health": 9053.13,
+     "armor": 149.8,
+     "magicResist": 89.9
+    },
+    {
+     "level": 17,
+     "health": 9520,
+     "armor": 159.76,
+     "magicResist": 94.88
+    },
+    {
+     "level": 18,
+     "health": 10000,
+     "armor": 170,
+     "magicResist": 100
+    }
+   ],
+   "worked": [
+    {
+     "minute": 5,
+     "averageChampionLevel": 4.55,
+     "level": 6,
+     "health": 5106.25
+    },
+    {
+     "minute": 8,
+     "averageChampionLevel": 6.55,
+     "level": 7,
+     "health": 5441.88
+    },
+    {
+     "minute": 10,
+     "averageChampionLevel": 7.5,
+     "level": 8,
+     "health": 5790.63
+    },
+    {
+     "minute": 14,
+     "averageChampionLevel": 9.25,
+     "level": 9,
+     "health": 6152.5
+    },
+    {
+     "minute": 15,
+     "averageChampionLevel": 9.9,
+     "level": 10,
+     "health": 6527.5
+    },
+    {
+     "minute": 18,
+     "averageChampionLevel": 11.25,
+     "level": 11,
+     "health": 6915.63
+    },
+    {
+     "minute": 20,
+     "averageChampionLevel": 12.25,
+     "level": 12,
+     "health": 7316.88
+    },
+    {
+     "minute": 25,
+     "averageChampionLevel": 14.3,
+     "level": 14,
+     "health": 8158.75
+    },
+    {
+     "minute": 30,
+     "averageChampionLevel": 15.9,
+     "level": 16,
+     "health": 9053.13
+    },
+    {
+     "minute": 35,
+     "averageChampionLevel": 17.3,
+     "level": 17,
+     "health": 9520
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "hextech-drake",
+   "name": "Hextech Drake",
+   "character": "sru_dragon_hextech",
+   "kind": "drake",
+   "element": "hextech",
+   "tags": [
+    "Monster",
+    "Monster_Epic",
+    "Monster_Dragon",
+    "Monster_Camp"
+   ],
+   "smiteable": true,
+   "minigame": true,
+   "icon": "dragon_hextech.png",
+   "startingLevel": 6,
+   "maxLevel": 18,
+   "levelsUpAfterSpawn": false,
+   "health": {
+    "base": 3625,
+    "perLevel": 375,
+    "source": "bin"
+   },
+   "armor": {
+    "base": 34,
+    "perLevel": 8,
+    "source": "bin"
+   },
+   "magicResist": {
+    "base": 32,
+    "perLevel": 4,
+    "source": "bin"
+   },
+   "healthRegen": {
+    "value": 0,
+    "source": "bin"
+   },
+   "attackDamage": {
+    "base": 47,
+    "perLevel": 0,
+    "source": "bin"
+   },
+   "attackSpeed": 0.75,
+   "spawn": {
+    "firstSpawn": 300,
+    "respawn": 300,
+    "condition": "random element; from the 3rd drake on the element is fixed (Elemental Rift); after a team's 4th drake the camp spawns the Elder Dragon instead",
+    "source": "wiki"
+   },
+   "byLevel": [
+    {
+     "level": 6,
+     "health": 5106.25,
+     "armor": 65.6,
+     "magicResist": 47.8
+    },
+    {
+     "level": 7,
+     "health": 5441.88,
+     "armor": 72.76,
+     "magicResist": 51.38
+    },
+    {
+     "level": 8,
+     "health": 5790.63,
+     "armor": 80.2,
+     "magicResist": 55.1
+    },
+    {
+     "level": 9,
+     "health": 6152.5,
+     "armor": 87.92,
+     "magicResist": 58.96
+    },
+    {
+     "level": 10,
+     "health": 6527.5,
+     "armor": 95.92,
+     "magicResist": 62.96
+    },
+    {
+     "level": 11,
+     "health": 6915.63,
+     "armor": 104.2,
+     "magicResist": 67.1
+    },
+    {
+     "level": 12,
+     "health": 7316.88,
+     "armor": 112.76,
+     "magicResist": 71.38
+    },
+    {
+     "level": 13,
+     "health": 7731.25,
+     "armor": 121.6,
+     "magicResist": 75.8
+    },
+    {
+     "level": 14,
+     "health": 8158.75,
+     "armor": 130.72,
+     "magicResist": 80.36
+    },
+    {
+     "level": 15,
+     "health": 8599.38,
+     "armor": 140.12,
+     "magicResist": 85.06
+    },
+    {
+     "level": 16,
+     "health": 9053.13,
+     "armor": 149.8,
+     "magicResist": 89.9
+    },
+    {
+     "level": 17,
+     "health": 9520,
+     "armor": 159.76,
+     "magicResist": 94.88
+    },
+    {
+     "level": 18,
+     "health": 10000,
+     "armor": 170,
+     "magicResist": 100
+    }
+   ],
+   "worked": [
+    {
+     "minute": 5,
+     "averageChampionLevel": 4.55,
+     "level": 6,
+     "health": 5106.25
+    },
+    {
+     "minute": 8,
+     "averageChampionLevel": 6.55,
+     "level": 7,
+     "health": 5441.88
+    },
+    {
+     "minute": 10,
+     "averageChampionLevel": 7.5,
+     "level": 8,
+     "health": 5790.63
+    },
+    {
+     "minute": 14,
+     "averageChampionLevel": 9.25,
+     "level": 9,
+     "health": 6152.5
+    },
+    {
+     "minute": 15,
+     "averageChampionLevel": 9.9,
+     "level": 10,
+     "health": 6527.5
+    },
+    {
+     "minute": 18,
+     "averageChampionLevel": 11.25,
+     "level": 11,
+     "health": 6915.63
+    },
+    {
+     "minute": 20,
+     "averageChampionLevel": 12.25,
+     "level": 12,
+     "health": 7316.88
+    },
+    {
+     "minute": 25,
+     "averageChampionLevel": 14.3,
+     "level": 14,
+     "health": 8158.75
+    },
+    {
+     "minute": 30,
+     "averageChampionLevel": 15.9,
+     "level": 16,
+     "health": 9053.13
+    },
+    {
+     "minute": 35,
+     "averageChampionLevel": 17.3,
+     "level": 17,
+     "health": 9520
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "chemtech-drake",
+   "name": "Chemtech Drake",
+   "character": "sru_dragon_chemtech",
+   "kind": "drake",
+   "element": "chemtech",
+   "tags": [
+    "Monster",
+    "Monster_Epic",
+    "Monster_Dragon",
+    "Monster_Camp"
+   ],
+   "smiteable": true,
+   "minigame": true,
+   "icon": "dragon_chemtech.png",
+   "startingLevel": 6,
+   "maxLevel": 18,
+   "levelsUpAfterSpawn": false,
+   "health": {
+    "base": 3625,
+    "perLevel": 375,
+    "source": "bin"
+   },
+   "armor": {
+    "base": 34,
+    "perLevel": 8,
+    "source": "bin"
+   },
+   "magicResist": {
+    "base": 32,
+    "perLevel": 4,
+    "source": "bin"
+   },
+   "healthRegen": {
+    "value": 0,
+    "source": "bin"
+   },
+   "attackDamage": {
+    "base": 47,
+    "perLevel": 0,
+    "source": "bin"
+   },
+   "attackSpeed": 0.5,
+   "spawn": {
+    "firstSpawn": 300,
+    "respawn": 300,
+    "condition": "random element; from the 3rd drake on the element is fixed (Elemental Rift); after a team's 4th drake the camp spawns the Elder Dragon instead",
+    "source": "wiki"
+   },
+   "byLevel": [
+    {
+     "level": 6,
+     "health": 5106.25,
+     "armor": 65.6,
+     "magicResist": 47.8
+    },
+    {
+     "level": 7,
+     "health": 5441.88,
+     "armor": 72.76,
+     "magicResist": 51.38
+    },
+    {
+     "level": 8,
+     "health": 5790.63,
+     "armor": 80.2,
+     "magicResist": 55.1
+    },
+    {
+     "level": 9,
+     "health": 6152.5,
+     "armor": 87.92,
+     "magicResist": 58.96
+    },
+    {
+     "level": 10,
+     "health": 6527.5,
+     "armor": 95.92,
+     "magicResist": 62.96
+    },
+    {
+     "level": 11,
+     "health": 6915.63,
+     "armor": 104.2,
+     "magicResist": 67.1
+    },
+    {
+     "level": 12,
+     "health": 7316.88,
+     "armor": 112.76,
+     "magicResist": 71.38
+    },
+    {
+     "level": 13,
+     "health": 7731.25,
+     "armor": 121.6,
+     "magicResist": 75.8
+    },
+    {
+     "level": 14,
+     "health": 8158.75,
+     "armor": 130.72,
+     "magicResist": 80.36
+    },
+    {
+     "level": 15,
+     "health": 8599.38,
+     "armor": 140.12,
+     "magicResist": 85.06
+    },
+    {
+     "level": 16,
+     "health": 9053.13,
+     "armor": 149.8,
+     "magicResist": 89.9
+    },
+    {
+     "level": 17,
+     "health": 9520,
+     "armor": 159.76,
+     "magicResist": 94.88
+    },
+    {
+     "level": 18,
+     "health": 10000,
+     "armor": 170,
+     "magicResist": 100
+    }
+   ],
+   "worked": [
+    {
+     "minute": 5,
+     "averageChampionLevel": 4.55,
+     "level": 6,
+     "health": 5106.25
+    },
+    {
+     "minute": 8,
+     "averageChampionLevel": 6.55,
+     "level": 7,
+     "health": 5441.88
+    },
+    {
+     "minute": 10,
+     "averageChampionLevel": 7.5,
+     "level": 8,
+     "health": 5790.63
+    },
+    {
+     "minute": 14,
+     "averageChampionLevel": 9.25,
+     "level": 9,
+     "health": 6152.5
+    },
+    {
+     "minute": 15,
+     "averageChampionLevel": 9.9,
+     "level": 10,
+     "health": 6527.5
+    },
+    {
+     "minute": 18,
+     "averageChampionLevel": 11.25,
+     "level": 11,
+     "health": 6915.63
+    },
+    {
+     "minute": 20,
+     "averageChampionLevel": 12.25,
+     "level": 12,
+     "health": 7316.88
+    },
+    {
+     "minute": 25,
+     "averageChampionLevel": 14.3,
+     "level": 14,
+     "health": 8158.75
+    },
+    {
+     "minute": 30,
+     "averageChampionLevel": 15.9,
+     "level": 16,
+     "health": 9053.13
+    },
+    {
+     "minute": 35,
+     "averageChampionLevel": 17.3,
+     "level": 17,
+     "health": 9520
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "elder-dragon",
+   "name": "Elder Dragon",
+   "character": "sru_dragon_elder",
+   "kind": "elder",
+   "tags": [
+    "Monster",
+    "Monster_Epic",
+    "Monster_Dragon",
+    "Monster_Camp"
+   ],
+   "smiteable": true,
+   "minigame": true,
+   "icon": "dragon_elder.png",
+   "startingLevel": 13,
+   "maxLevel": 18,
+   "levelsUpAfterSpawn": false,
+   "health": {
+    "base": 11500,
+    "perLevel": 575,
+    "source": "bin"
+   },
+   "armor": {
+    "base": 34,
+    "perLevel": 8,
+    "source": "bin"
+   },
+   "magicResist": {
+    "base": 32,
+    "perLevel": 4,
+    "source": "bin"
+   },
+   "healthRegen": {
+    "value": 0,
+    "source": "bin"
+   },
+   "attackDamage": {
+    "base": 150,
+    "perLevel": 0,
+    "source": "bin"
+   },
+   "attackSpeed": 0.5,
+   "spawn": {
+    "firstSpawn": null,
+    "respawn": 360,
+    "condition": "spawns 6:00 after a team kills its 4th elemental drake, then respawns 6:00 after each kill",
+    "source": "wiki"
+   },
+   "byLevel": [
+    {
+     "level": 13,
+     "health": 17796.25,
+     "armor": 121.6,
+     "magicResist": 75.8
+    },
+    {
+     "level": 14,
+     "health": 18451.75,
+     "armor": 130.72,
+     "magicResist": 80.36
+    },
+    {
+     "level": 15,
+     "health": 19127.38,
+     "armor": 140.12,
+     "magicResist": 85.06
+    },
+    {
+     "level": 16,
+     "health": 19823.13,
+     "armor": 149.8,
+     "magicResist": 89.9
+    },
+    {
+     "level": 17,
+     "health": 20539,
+     "armor": 159.76,
+     "magicResist": 94.88
+    },
+    {
+     "level": 18,
+     "health": 21275,
+     "armor": 170,
+     "magicResist": 100
+    }
+   ],
+   "worked": [
+    {
+     "minute": 25,
+     "averageChampionLevel": 14.3,
+     "level": 14,
+     "health": 18451.75
+    },
+    {
+     "minute": 30,
+     "averageChampionLevel": 15.9,
+     "level": 16,
+     "health": 19823.13
+    },
+    {
+     "minute": 35,
+     "averageChampionLevel": 17.3,
+     "level": 17,
+     "health": 20539
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "rift-herald",
+   "name": "Rift Herald",
+   "character": "sru_riftherald",
+   "kind": "herald",
+   "tags": [
+    "Monster",
+    "Monster_Large",
+    "Monster_Epic",
+    "Special_Void",
+    "Monster_Camp",
+    "Monster_RiftHerald"
+   ],
+   "smiteable": true,
+   "minigame": false,
+   "icon": "riftherald.png",
+   "startingLevel": 9,
+   "maxLevel": 18,
+   "levelsUpAfterSpawn": false,
+   "health": {
+    "base": 7000,
+    "perLevel": 700,
+    "source": "bin"
+   },
+   "armor": {
+    "base": 34,
+    "perLevel": 8,
+    "source": "bin"
+   },
+   "magicResist": {
+    "base": 32,
+    "perLevel": 4,
+    "source": "bin"
+   },
+   "healthRegen": {
+    "value": 0,
+    "source": "bin"
+   },
+   "attackDamage": {
+    "base": 60,
+    "perLevel": 10,
+    "source": "bin"
+   },
+   "attackSpeed": 0.4000000059604645,
+   "spawn": {
+    "firstSpawn": 900,
+    "respawn": null,
+    "despawn": 1185,
+    "despawnInCombat": 1195,
+    "condition": "once per game; Baron Nashor takes the pit at 20:00",
+    "source": "wiki"
+   },
+   "byLevel": [
+    {
+     "level": 9,
+     "health": 11718,
+     "armor": 87.92,
+     "magicResist": 58.96
+    },
+    {
+     "level": 10,
+     "health": 12418,
+     "armor": 95.92,
+     "magicResist": 62.96
+    },
+    {
+     "level": 11,
+     "health": 13142.5,
+     "armor": 104.2,
+     "magicResist": 67.1
+    },
+    {
+     "level": 12,
+     "health": 13891.5,
+     "armor": 112.76,
+     "magicResist": 71.38
+    },
+    {
+     "level": 13,
+     "health": 14665,
+     "armor": 121.6,
+     "magicResist": 75.8
+    },
+    {
+     "level": 14,
+     "health": 15463,
+     "armor": 130.72,
+     "magicResist": 80.36
+    },
+    {
+     "level": 15,
+     "health": 16285.5,
+     "armor": 140.12,
+     "magicResist": 85.06
+    },
+    {
+     "level": 16,
+     "health": 17132.5,
+     "armor": 149.8,
+     "magicResist": 89.9
+    },
+    {
+     "level": 17,
+     "health": 18004,
+     "armor": 159.76,
+     "magicResist": 94.88
+    },
+    {
+     "level": 18,
+     "health": 18900,
+     "armor": 170,
+     "magicResist": 100
+    }
+   ],
+   "worked": [
+    {
+     "minute": 15,
+     "averageChampionLevel": 9.9,
+     "level": 10,
+     "health": 12418
+    },
+    {
+     "minute": 18,
+     "averageChampionLevel": 11.25,
+     "level": 11,
+     "health": 13142.5
+    }
+   ],
+   "notes": [
+    "Smiteable epic monster, not in the minigame's Baron / Drake / Elder list."
+   ]
+  },
+  {
+   "id": "voidgrub",
+   "name": "Voidgrubs",
+   "character": "sru_horde",
+   "kind": "voidgrub",
+   "tags": [
+    "Monster",
+    "Monster_Large",
+    "Monster_Epic",
+    "Special_Void",
+    "Monster_Camp",
+    "Monster_Horde"
+   ],
+   "smiteable": true,
+   "minigame": false,
+   "icon": "grub.png",
+   "startingLevel": 7,
+   "maxLevel": 18,
+   "levelsUpAfterSpawn": false,
+   "health": {
+    "base": 1300,
+    "perLevel": 200,
+    "source": "bin"
+   },
+   "armor": {
+    "base": 34,
+    "perLevel": 8,
+    "source": "bin"
+   },
+   "magicResist": {
+    "base": 32,
+    "perLevel": 4,
+    "source": "bin"
+   },
+   "healthRegen": {
+    "value": 0,
+    "source": "bin"
+   },
+   "attackDamage": {
+    "base": 12,
+    "perLevel": 2,
+    "source": "bin"
+   },
+   "attackSpeed": 1,
+   "spawn": {
+    "firstSpawn": 480,
+    "respawn": null,
+    "despawn": 885,
+    "despawnInCombat": 895,
+    "groupSize": 3,
+    "condition": "once per game, a group of 3 (each Voidgrub has the stats below)",
+    "source": "wiki"
+   },
+   "byLevel": [
+    {
+     "level": 7,
+     "health": 2269,
+     "armor": 72.76,
+     "magicResist": 51.38
+    },
+    {
+     "level": 8,
+     "health": 2455,
+     "armor": 80.2,
+     "magicResist": 55.1
+    },
+    {
+     "level": 9,
+     "health": 2648,
+     "armor": 87.92,
+     "magicResist": 58.96
+    },
+    {
+     "level": 10,
+     "health": 2848,
+     "armor": 95.92,
+     "magicResist": 62.96
+    },
+    {
+     "level": 11,
+     "health": 3055,
+     "armor": 104.2,
+     "magicResist": 67.1
+    },
+    {
+     "level": 12,
+     "health": 3269,
+     "armor": 112.76,
+     "magicResist": 71.38
+    },
+    {
+     "level": 13,
+     "health": 3490,
+     "armor": 121.6,
+     "magicResist": 75.8
+    },
+    {
+     "level": 14,
+     "health": 3718,
+     "armor": 130.72,
+     "magicResist": 80.36
+    },
+    {
+     "level": 15,
+     "health": 3953,
+     "armor": 140.12,
+     "magicResist": 85.06
+    },
+    {
+     "level": 16,
+     "health": 4195,
+     "armor": 149.8,
+     "magicResist": 89.9
+    },
+    {
+     "level": 17,
+     "health": 4444,
+     "armor": 159.76,
+     "magicResist": 94.88
+    },
+    {
+     "level": 18,
+     "health": 4700,
+     "armor": 170,
+     "magicResist": 100
+    }
+   ],
+   "worked": [
+    {
+     "minute": 8,
+     "averageChampionLevel": 6.55,
+     "level": 7,
+     "health": 2269
+    },
+    {
+     "minute": 10,
+     "averageChampionLevel": 7.5,
+     "level": 8,
+     "health": 2455
+    },
+    {
+     "minute": 14,
+     "averageChampionLevel": 9.25,
+     "level": 9,
+     "health": 2648
+    }
+   ],
+   "notes": [
+    "Smiteable epic monster, not in the minigame's Baron / Drake / Elder list."
+   ]
+  }
+ ],
+ "disagreements": [
+  {
+   "subject": "Smite: treats needed for Unleashed Smite",
+   "bin": "pet items 1101/1102/1103 Breakpoint1 = 20 (TotalCounters = 35 matches the wiki's Primal Smite threshold)",
+   "wiki": "15 treats (Module:SpellData \"Transforms into Unleashed Smite once a jungle pet is fed 15 treats\"; Scorchclaw Pup gallery \"Evolve VFX (15 Treats)\")",
+   "used": "wiki",
+   "why": "the bin field is not named for Smite and its meaning is undocumented; two wiki statements agree. The minigame picks a tier directly, so this only affects the tier description"
+  },
+  {
+   "subject": "Smite: Unleashed Smite monster damage",
+   "bin": "items 1035/1039/1040 (Emberknife, Hailblade, Obsidian Edge — removed jungle items) TooltipUpgradedSmiteValue = 900; the Ultimate Spellbook copy ItemUltbookJunglerBootsActive has SmiteUpradedDamage = 900",
+   "wiki": "1000 (V26.01: \"Monster damage increased to 1000 from 900\")",
+   "used": "wiki",
+   "why": "the SummonerSmite spell bin (Shared/Spells/SummonerSmite) is not in the CommunityDragon export; the 900s sit on removed items and on a mode-only copy and match the pre-V26.01 value"
+  },
+  {
+   "subject": "Baron Nashor: health growth",
+   "bin": "CharacterRecord 16300 + 170/level; the spell BaronAttackMelee still carries DataValue HealthPerMinute = 190",
+   "wiki": "level based {{gs|16300|170|11|18}}; V26.01 \"Health changed to {{gs|16300|170|11|18}} from 11800 (+ 190 per minute from match start)\"",
+   "used": "bin",
+   "why": "the character record and the wiki agree on the level formula; HealthPerMinute is a leftover of the pre-V26.01 per-minute growth and is not applied"
+  },
+  {
+   "subject": "Mountain Drake: health",
+   "bin": "4200 + 430/level",
+   "wiki": "4168.75 + 431.25/level (infobox {{gs|{{#expr:3625*1.15}}|{{#expr:375*1.15}}|6|18}})",
+   "used": "bin",
+   "why": "the character bin is the game data; the wiki infobox is a hand-entered copy"
+  },
+  {
+   "subject": "Chemtech Drake: attack damage",
+   "bin": "47 + 0/level",
+   "wiki": "50 + 0/level (infobox 50)",
+   "used": "bin",
+   "why": "the character bin is the game data; the wiki infobox is a hand-entered copy"
+  },
+  {
+   "subject": "Elder Dragon: attack damage",
+   "bin": "150 + 0/level",
+   "wiki": "105 + 0/level (infobox 105)",
+   "used": "bin",
+   "why": "the character bin is the game data; the wiki infobox is a hand-entered copy"
+  },
+  {
+   "subject": "Elder Dragon: health regeneration",
+   "bin": "baseStaticHPRegen 0",
+   "wiki": "healthregen 250",
+   "used": "bin",
+   "why": "no regen in the character record; the minigame should not regenerate the monster"
+  },
+  {
+   "subject": "Voidgrubs: first spawn",
+   "bin": "no spawn timer in the export (camp scripts are not exported). Fixtures: the three 15.14 / 16.16 games killed their first Voidgrub at 8.27-8.69 min",
+   "wiki": "Voidgrub infobox spawntime 8:00; Baron pit page \"spawn at 6:00\"",
+   "used": "wiki",
+   "why": "two wiki pages disagree; 8:00 is the monster's own infobox and fits the fixtures"
+  }
+ ]
+}

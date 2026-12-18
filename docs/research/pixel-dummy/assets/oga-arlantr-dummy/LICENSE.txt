@@ -1,0 +1,9 @@
+Asset:    "Dummy Pixel art"
+Source:   https://opengameart.org/content/dummy-pixel-art   (file: https://opengameart.org/sites/default/files/dummy_2.png)
+Author:   ArlanTR  (https://opengameart.org/users/arlantr, https://arlantr.itch.io/)
+Posted:   2024-08-25
+Licence:  CC0 1.0 Universal (Public Domain Dedication) - as shown in the page's "License(s): CC0" field
+          https://creativecommons.org/publicdomain/zero/1.0/
+Page text: "Dummy for a plataforming game"
+Attribution: not required. Optional courtesy credit: "Training dummy based on 'Dummy Pixel art' by ArlanTR (CC0)".
+Retrieved: 2026-12-05. dummy.png = dummy_2.png (dummy_3.png on the page is pixel-identical and was not kept).

@@ -1,0 +1,28 @@
+# STEP 1 of 2 — /etc/nginx/sites-available/lol.stragas.com (plain HTTP, before the certificate exists)
+#
+#   sudo mkdir -p /var/www/lol.stragas.com && rsync -a --delete apps/web/dist/ root@host:/var/www/lol.stragas.com/
+#   sudo cp nginx.http-only.conf.example /etc/nginx/sites-available/lol.stragas.com
+#   sudo ln -s /etc/nginx/sites-available/lol.stragas.com /etc/nginx/sites-enabled/lol.stragas.com
+#   sudo nginx -t && sudo systemctl reload nginx
+#   sudo certbot --nginx -d lol.stragas.com --redirect        # obtains the certificate against THIS block
+#
+# Then replace the file with nginx.conf.example (step 2), `nginx -t`, reload.
+# Only this vhost is touched; no other site's files are edited.
+
+server {
+    listen 80;
+    listen [::]:80;
+    server_name lol.stragas.com;
+
+    root /var/www/lol.stragas.com;
+    index index.html;
+
+    # Old addresses (2026-12 redesign): permanent redirects with their query string. The app redirects them
+    # too (and /dummy, /champions/<id>/damage), but a 301 tells search engines. The browser keeps the #hash.
+    location = /build       { return 301 /$is_args$args; }
+    location = /methodology { return 301 /guide$is_args$args; }
+
+    location / {
+        try_files $uri $uri.html /index.html;
+    }
+}

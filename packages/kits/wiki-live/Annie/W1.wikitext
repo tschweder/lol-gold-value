@@ -1,0 +1,25 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Incinerate|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Annie
+|skill        = W
+|icon         = Incinerate.png
+|description  = {{sbc|Active:}} '''Annie''' releases fire in a cone in the target direction, dealing {{as|magic damage}} to enemies hit.
+|leveling     = {{st|Magic Damage|{{ap|70 to 230}} {{as|(+ 80% AP)}}}}
+|effect radius= {{tip|er|icononly = true}} 600
+|angle        = {{tip|er|icononly = true}} {{fd|49.52}}{{degree}}
+|cooldown     = 7
+|cost         = {{ap|70 to 90}}
+|costtype     = Mana
+|cast time    = {{fd|0.25}}
+|queue time   = {{fd|0.5}}
+|targeting    = Direction
+|damagetype   = Magic
+|spelleffects = spellaoe
+|affects      = Enemies
+|projectile   = False
+|spellshield  = True
+|notes        =
+* ''Incinerate'' can hit targets behind '''Annie''', provided their radius intersects with the cone hitbox.
+{{Effect at cast time end}}
+<!-- Blurb -->
+|blurb        = {{sbc|Active:}} {{ci|Annie}} casts a blazing cone of fire, dealing {{as|magic damage}} to enemies hit.
+}}

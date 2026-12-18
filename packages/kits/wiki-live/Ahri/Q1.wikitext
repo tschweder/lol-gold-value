@@ -1,0 +1,48 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Orb of Deception|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Ahri
+|skill        = Q
+|icon         = Orb of Deception.png
+|description  = {{sbc|Active:}} '''Ahri''' sends her orb in the target direction that deals {{as|magic damage}} to enemies it passes through. Upon reaching maximum range, it returns to her to deal the same amount in {{sti|{{as|true damage}}}} to enemies it passes through.
+|leveling     = {{st|Damage Per Pass|{{ap|35 to 135}} {{as|(+ 50% AP)}}|Total Mixed Damage|{{ap|35*2 to 135*2}} {{as|(+ {{ap|50*2}}% AP)}}}}
+|description2 = ''Enemies can be hit only once per pass.''
+|range        = {{tip|cr|icononly = true}} {{tt|900|Without return point aoe}}
+|width        = {{tip|er|icononly = true}} 200
+|effect radius= {{tip|cr|icononly = true}} {{tt|100|Circle check at return point}}
+|speed        = {{dv|{{tt|1550|Outgoing missile}}|{{tt|60 - 2600|Returning missile, acceleration 1900}}}}
+|cast time    = {{fd|0.25}}
+|cooldown     = 7
+|cost         = {{ap|55 to 95}}
+|costtype     = mana
+|targeting    = Direction
+|affects      = Enemies
+|damagetype   = Magic True
+|spellshield  = Special
+|spelleffects = Area of effect
+|projectile   = True
+|notes        = 
+* ''Orb of Deception'' will hit additional units around the return point in a small circle when the orb turns around.
+** This applies both to the initial and return missile's respective areas of effect (though the initial missile only registers a hit around the return point if the unit was not hit by it already, since it can only register once per pass).
+* If '''Ahri''' dies while the orb is out, the orb will visually disappear but continue to deal damage and return to '''Ahri'''.{{bug}}<!-- Was this fixed with 13.19? note was added long before that -->
+{{Effect at cast time end}}
+|damage       = true
+|damageextra  = 
+* This ability's damage is calculated dynamically each frame based on the caster's current stats.
+|damagedetails=
+{{Infobox damage
+|dtitle      = Ahri - Orb of Deception: Outgoing Missile
+|dtype       = m
+|dtags       = ability,area
+|dproperties = 
+|dnotes      = 
+}}
+{{Infobox damage
+|dtitle      = Ahri - Orb of Deception: Incoming Missile
+|dtype       = t
+|dtags       = ability,area
+|dproperties = 
+|dnotes      = 
+}}
+
+<!--Blurb-->
+|blurb        = {{sbc|Active:}} {{ci|Ahri}} sends out her orb, dealing {{as|magic damage}} to enemies it passes through. After a point, the orb travels back to her, dealing the same amount in {{as|true damage}} to enemies it passes through.
+}}

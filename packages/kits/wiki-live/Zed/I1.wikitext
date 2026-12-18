@@ -1,0 +1,24 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Contempt for the Weak|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Zed
+|skill        = I
+|icon         = Contempt for the Weak.png
+|blurb        = {{sbc|Innate:}} {{cis|Zed}} basic attacks against targets {{as|below half health}} will deal {{as|'''bonus''' magic damage}} equal to a portion of {{as|their '''maximum''' health}}.
+|blurb2      = This effect cannot recur on the same {{tip|champion}} for a period.
+|description  = {{sbc|Innate:}} '''Zed's''' {{tip|basic attacks}} {{tip|on-hit}} against targets {{as|below 50% '''maximum''' health}} are empowered to deal {{as|{{pp|key=%|5 to 10 for 3|1;7;17}} of the target's '''maximum''' health}} as {{as|'''bonus''' magic damage}}.
+|description2 = Against {{tip|monsters}}, ''Contempt for the Weak'' deals 75% damage, and is capped at 175 against epic monsters.
+|description3 = ''Contempt for the Weak'' cannot occur on the same {{tip|champion}} more than once every few seconds.
+|ontargetcdstatic= 10
+|targeting    = Passive
+|affects      = Enemies
+|damagetype   = magic
+|spelleffects = proc
+|spellshield  = False
+|parry        = special
+|onhiteffects = Special
+|notes        = 
+* The enhanced attack applies other {{tip|on-hit}} effects and can {{tip|critical strike|critically strike}} as normal (the bonus damage cannot).
+* ''Contempt for the Weak'' is not consumed when {{tip|dodged}} or {{tip|blind|missed}}, but it is consumed when {{tip|blocked}}.
+* ''Contempt for the Weak'' considers the target's health upon landing the attack, not when it's declared.
+** If the target falls below the threshold while '''Zed''' is winding up the attack, ''Contempt for the Weak'' applies, and vice versa.
+* The empowered attack will not trigger against {{tip|structures}}.
+}}

@@ -1,0 +1,9611 @@
+{
+ "note": "Written by src/generate.ts: wiki keywords and bin tags per ability (P = passive); decidedByHand = src/cc-overrides.ts. wikiOnly = a dash or self-shield the wiki states and the bin does not tag (accepted after reading each sentence).",
+ "wikiOnly": [
+  "Ambessa.P",
+  "Aphelios.P",
+  "Aurora.E",
+  "Aurora.R",
+  "Belveth.R",
+  "Blitzcrank.P",
+  "Camille.P",
+  "Evelynn.E",
+  "Graves.R",
+  "Hecarim.E",
+  "Hwei.W",
+  "Illaoi.W",
+  "Ivern.Q",
+  "JarvanIV.Q",
+  "Kalista.P",
+  "Kled.P",
+  "LeeSin.Q",
+  "Malphite.P",
+  "Nidalee.W",
+  "Nocturne.R",
+  "Ornn.R",
+  "Poppy.P",
+  "Pyke.R",
+  "Rakan.P",
+  "RekSai.E",
+  "Rengar.P",
+  "Shaco.R",
+  "Shen.P",
+  "Sion.R",
+  "Sona.W",
+  "Taliyah.R",
+  "Talon.Q",
+  "Thresh.Q",
+  "TwistedFate.R",
+  "Vi.P",
+  "Viego.P",
+  "Warwick.Q",
+  "Yasuo.P",
+  "Yone.Q",
+  "Yunara.E",
+  "Ziggs.W"
+ ],
+ "abilities": {
+  "Aatrox.Q": {
+   "wikiCc": [
+    "knockup"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Aatrox.W": {
+   "wikiCc": [
+    "slow",
+    "pull"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Aatrox.E": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Aatrox.R": {
+   "wikiCc": [
+    "fear",
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "fear and slow hit minions and monsters only"
+  },
+  "Aatrox.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Ahri.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Ahri.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Ahri.E": {
+   "wikiCc": [
+    "charm",
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Ahri.R": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Ahri.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Akali.Q": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Akali.W": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "dashing is the condition that keeps her visible"
+  },
+  "Akali.E": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Akali.R": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Akali.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Akshan.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Akshan.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Akshan.E": {
+   "wikiCc": [
+    "ground"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Akshan.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Akshan.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "the third hit on a champion grants Akshan a shield (wiki)"
+  },
+  "Alistar.Q": {
+   "wikiCc": [
+    "stun",
+    "knockup"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Alistar.W": {
+   "wikiCc": [
+    "knockback",
+    "stun"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Alistar.E": {
+   "wikiCc": [
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Alistar.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "damage reduction; the kit models it as an equivalent shield part, but it is not a shield"
+  },
+  "Alistar.P": {
+   "wikiCc": [
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "stun is the condition for a Triumph stack, not an effect of the passive"
+  },
+  "Ambessa.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Ambessa.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": true
+  },
+  "Ambessa.E": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Ambessa.R": {
+   "wikiCc": [
+    "suppression",
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": true,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Ambessa.P": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Amumu.Q": {
+   "wikiCc": [
+    "stun"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Amumu.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Amumu.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Amumu.R": {
+   "wikiCc": [
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Amumu.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Anivia.Q": {
+   "wikiCc": [
+    "slow",
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Anivia.W": {
+   "wikiCc": [
+    "knockback"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "the wall knocks units away from it (wiki); the bin has no immobilizing tag"
+  },
+  "Anivia.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Anivia.R": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Anivia.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Annie.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Annie.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Annie.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": true
+  },
+  "Annie.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Annie.P": {
+   "wikiCc": [
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Aphelios.Q": {
+   "wikiCc": [
+    "slow",
+    "root"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Aphelios.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Aphelios.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Aphelios.R": {
+   "wikiCc": [
+    "slow",
+    "root"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "Gravitum empowers Binding Eclipse to root after the slow (wiki)"
+  },
+  "Aphelios.P": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Ashe.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Ashe.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Ashe.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Ashe.R": {
+   "wikiCc": [
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Ashe.P": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "AurelionSol.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "AurelionSol.W": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "AurelionSol.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "AurelionSol.R": {
+   "wikiCc": [
+    "stun",
+    "knockup",
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "Falling Star stuns, The Skies Descend knocks up and its shockwave slows (wiki); the bin root spell has no tag"
+  },
+  "AurelionSol.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Aurora.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Aurora.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "bin dash tag (player-selected direction)"
+  },
+  "Aurora.E": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Aurora.R": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Aurora.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Azir.Q": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Azir.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Azir.E": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": true
+  },
+  "Azir.R": {
+   "wikiCc": [
+    "knockback"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Azir.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Bard.Q": {
+   "wikiCc": [
+    "slow",
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Bard.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Bard.E": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "Magical Journey is a portal (travel through terrain), not a dash"
+  },
+  "Bard.R": {
+   "wikiCc": [
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Bard.P": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Belveth.Q": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Belveth.W": {
+   "wikiCc": [
+    "knockup",
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Belveth.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Belveth.R": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Belveth.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Blitzcrank.Q": {
+   "wikiCc": [
+    "stun",
+    "pull"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Blitzcrank.W": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Blitzcrank.E": {
+   "wikiCc": [
+    "knockup"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Blitzcrank.R": {
+   "wikiCc": [
+    "silence"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "destroys enemy shields"
+  },
+  "Blitzcrank.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Brand.Q": {
+   "wikiCc": [
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Brand.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Brand.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Brand.R": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Brand.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Braum.Q": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Braum.W": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Braum.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Braum.R": {
+   "wikiCc": [
+    "knockup",
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Braum.P": {
+   "wikiCc": [
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Briar.Q": {
+   "wikiCc": [
+    "stun"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Briar.W": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Briar.E": {
+   "wikiCc": [
+    "slow",
+    "knockback",
+    "knockup",
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Briar.R": {
+   "wikiCc": [
+    "silence",
+    "fear",
+    "slow"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Briar.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Caitlyn.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Caitlyn.W": {
+   "wikiCc": [
+    "root"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Caitlyn.E": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Caitlyn.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Caitlyn.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Camille.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Camille.W": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Camille.E": {
+   "wikiCc": [
+    "knockback",
+    "stun"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Camille.R": {
+   "wikiCc": [
+    "silence",
+    "knockback"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Camille.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Cassiopeia.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Cassiopeia.W": {
+   "wikiCc": [
+    "ground",
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Cassiopeia.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Cassiopeia.R": {
+   "wikiCc": [
+    "slow",
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Cassiopeia.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Chogath.Q": {
+   "wikiCc": [
+    "knockup",
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Chogath.W": {
+   "wikiCc": [
+    "silence"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Chogath.E": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Chogath.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Chogath.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Corki.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Corki.W": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Corki.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Corki.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Corki.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Darius.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Darius.W": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Darius.E": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "pulls enemies hit, then slows (wiki); the bin tags it immobilizing"
+  },
+  "Darius.R": {
+   "wikiCc": [
+    "fear",
+    "slow"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "fear and slow on minions and monsters only"
+  },
+  "Darius.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Diana.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Diana.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": true
+  },
+  "Diana.E": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Diana.R": {
+   "wikiCc": [
+    "pull",
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "pulls all nearby enemies, then slows (wiki)"
+  },
+  "Diana.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "DrMundo.Q": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "DrMundo.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "DrMundo.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "DrMundo.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "DrMundo.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Draven.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Draven.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Draven.E": {
+   "wikiCc": [
+    "knockback",
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Draven.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Draven.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Ekko.Q": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Ekko.W": {
+   "wikiCc": [
+    "slow",
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": true
+  },
+  "Ekko.E": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": true,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Ekko.R": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": true,
+   "binShield": false
+  },
+  "Ekko.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Elise.Q": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "the spiderlings dash, not Elise"
+  },
+  "Elise.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Elise.E": {
+   "wikiCc": [
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": true,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "Rappel: ascends untargetable and descends on a target (wiki \"blink\")"
+  },
+  "Elise.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Elise.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Evelynn.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Evelynn.W": {
+   "wikiCc": [
+    "slow",
+    "charm"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Evelynn.E": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Evelynn.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": true,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": true,
+   "binShield": false
+  },
+  "Evelynn.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Ezreal.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Ezreal.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Ezreal.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": true,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": true,
+   "binShield": false
+  },
+  "Ezreal.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Ezreal.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Fiddlesticks.Q": {
+   "wikiCc": [
+    "fear",
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Fiddlesticks.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Fiddlesticks.E": {
+   "wikiCc": [
+    "slow",
+    "silence"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Fiddlesticks.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": true,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": true,
+   "binShield": false
+  },
+  "Fiddlesticks.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Fiora.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "Lunge dashes in the target direction (wiki; bin dash tag)"
+  },
+  "Fiora.W": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "slows, or stuns when it parries an immobilizing effect (wiki); the bin tags it immobilizing"
+  },
+  "Fiora.E": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Fiora.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Fiora.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Fizz.Q": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Fizz.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Fizz.E": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Fizz.R": {
+   "wikiCc": [
+    "knockback",
+    "slow",
+    "knockup"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Fizz.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Galio.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Galio.W": {
+   "wikiCc": [
+    "slow",
+    "taunt"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": true
+  },
+  "Galio.E": {
+   "wikiCc": [
+    "knockup"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Galio.R": {
+   "wikiCc": [
+    "knockback"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": true,
+   "decidedByHand": "bin shield tag, but the wiki gives the protection to the target ally only"
+  },
+  "Galio.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Gangplank.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Gangplank.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Gangplank.E": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Gangplank.R": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Gangplank.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Garen.Q": {
+   "wikiCc": [
+    "slow",
+    "silence"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "the lunge is part of the empowered attack"
+  },
+  "Garen.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": true
+  },
+  "Garen.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Garen.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Garen.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Gnar.Q": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Gnar.W": {
+   "wikiCc": [
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Gnar.E": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Gnar.R": {
+   "wikiCc": [
+    "knockback",
+    "slow",
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Gnar.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Gragas.Q": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Gragas.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Gragas.E": {
+   "wikiCc": [
+    "knockback",
+    "stun"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Gragas.R": {
+   "wikiCc": [
+    "knockback"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Gragas.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Graves.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Graves.W": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Graves.E": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Graves.R": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Graves.P": {
+   "wikiCc": [
+    "knockback"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "the knockback hits non-champion units only"
+  },
+  "Gwen.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Gwen.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Gwen.E": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Gwen.R": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Gwen.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Hecarim.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Hecarim.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Hecarim.E": {
+   "wikiCc": [
+    "knockback",
+    "stun"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Hecarim.R": {
+   "wikiCc": [
+    "fear",
+    "slow"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Hecarim.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Heimerdinger.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Heimerdinger.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Heimerdinger.E": {
+   "wikiCc": [
+    "slow",
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Heimerdinger.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Heimerdinger.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Hwei.Q": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Hwei.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Hwei.E": {
+   "wikiCc": [
+    "fear",
+    "slow",
+    "root",
+    "pull"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "Grim Visage fears and slows, Gaze of the Abyss roots, Crushing Maw pulls and slows (wiki)"
+  },
+  "Hwei.R": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Hwei.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Illaoi.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Illaoi.W": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Illaoi.E": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Illaoi.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Illaoi.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Irelia.Q": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Irelia.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Irelia.E": {
+   "wikiCc": [
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Irelia.R": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Irelia.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Ivern.Q": {
+   "wikiCc": [
+    "root"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Ivern.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Ivern.E": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": true
+  },
+  "Ivern.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "Daisy's third attack on a champion sends a shockwave that stuns and knocks up (wiki 'Daisy Smash', bin immobilizing tag)"
+  },
+  "Ivern.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Janna.Q": {
+   "wikiCc": [
+    "knockup"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Janna.W": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Janna.E": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": true
+  },
+  "Janna.R": {
+   "wikiCc": [
+    "knockback"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Janna.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "JarvanIV.Q": {
+   "wikiCc": [
+    "knockup"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "JarvanIV.W": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": true
+  },
+  "JarvanIV.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "JarvanIV.R": {
+   "wikiCc": [
+    "knockback"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "the impact knocks enemies aside out of / into the arena (wiki)"
+  },
+  "JarvanIV.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Jax.Q": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Jax.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Jax.E": {
+   "wikiCc": [
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Jax.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Jax.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Jayce.Q": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Jayce.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Jayce.E": {
+   "wikiCc": [
+    "root",
+    "knockback"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Jayce.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Jayce.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Jhin.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Jhin.W": {
+   "wikiCc": [
+    "root"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Jhin.E": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Jhin.R": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Jhin.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Jinx.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Jinx.W": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Jinx.E": {
+   "wikiCc": [
+    "root"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Jinx.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Jinx.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "KSante.Q": {
+   "wikiCc": [
+    "slow",
+    "pull",
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "KSante.W": {
+   "wikiCc": [
+    "stun",
+    "knockback"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "KSante.E": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": true
+  },
+  "KSante.R": {
+   "wikiCc": [
+    "root",
+    "pull",
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": true,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "KSante.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Kaisa.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Kaisa.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Kaisa.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Kaisa.R": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": true
+  },
+  "Kaisa.P": {
+   "wikiCc": [
+    "polymorph"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "immobilizing effects are the condition for a Plasma stack"
+  },
+  "Kalista.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Kalista.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Kalista.E": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Kalista.R": {
+   "wikiCc": [
+    "knockback",
+    "silence"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "the Oathsworn knocks back enemies on landing (wiki); the dash and the silence belong to the ally"
+  },
+  "Kalista.P": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Karma.Q": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Karma.W": {
+   "wikiCc": [
+    "root"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Karma.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": true
+  },
+  "Karma.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Karma.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Karthus.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Karthus.W": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Karthus.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Karthus.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Karthus.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Kassadin.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": true
+  },
+  "Kassadin.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Kassadin.E": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Kassadin.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": true,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": true,
+   "binShield": false
+  },
+  "Kassadin.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Katarina.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Katarina.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Katarina.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": true,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": true,
+   "binShield": false
+  },
+  "Katarina.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Katarina.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Kayle.Q": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Kayle.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Kayle.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Kayle.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Kayle.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Kayn.Q": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Kayn.W": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "slows; in Darkin Slayer form it knocks up enemies hit (wiki); conditional, counted"
+  },
+  "Kayn.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "walks through terrain (bin movement tag), not a dash"
+  },
+  "Kayn.R": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Kayn.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Kennen.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Kennen.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Kennen.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Kennen.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Kennen.P": {
+   "wikiCc": [
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Khazix.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Khazix.W": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Khazix.E": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Khazix.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Khazix.P": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Kindred.Q": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Kindred.W": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "Wolf dashes, not Kindred"
+  },
+  "Kindred.E": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Kindred.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Kindred.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Kled.Q": {
+   "wikiCc": [
+    "pull",
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Kled.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Kled.E": {
+   "wikiCc": [
+    "pull"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "the pull hits minions, pets and monsters only"
+  },
+  "Kled.R": {
+   "wikiCc": [
+    "knockback"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": true
+  },
+  "Kled.P": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "KogMaw.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "KogMaw.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "KogMaw.E": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "KogMaw.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "KogMaw.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Leblanc.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Leblanc.W": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": true,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Leblanc.E": {
+   "wikiCc": [
+    "root"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Leblanc.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "Mimic: Ethereal Chains roots (the description refers to the mimicked abilities; bin immobilizing tag)"
+  },
+  "Leblanc.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "LeeSin.Q": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "LeeSin.W": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": true
+  },
+  "LeeSin.E": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "LeeSin.R": {
+   "wikiCc": [
+    "root",
+    "knockback",
+    "knockup"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "LeeSin.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Leona.Q": {
+   "wikiCc": [
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Leona.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Leona.E": {
+   "wikiCc": [
+    "root"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Leona.R": {
+   "wikiCc": [
+    "slow",
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Leona.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Lillia.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Lillia.W": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Lillia.E": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Lillia.R": {
+   "wikiCc": [
+    "sleep",
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Lillia.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Lissandra.Q": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Lissandra.W": {
+   "wikiCc": [
+    "root"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Lissandra.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": true,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": true,
+   "binShield": false
+  },
+  "Lissandra.R": {
+   "wikiCc": [
+    "stun",
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Lissandra.P": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Locke.Q": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Locke.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Locke.E": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": true,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": true,
+   "binShield": false
+  },
+  "Locke.R": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Locke.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Lucian.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Lucian.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Lucian.E": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Lucian.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Lucian.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Lulu.Q": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Lulu.W": {
+   "wikiCc": [
+    "polymorph"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Lulu.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": true,
+   "decidedByHand": "shields the target champion; Lulu can target herself"
+  },
+  "Lulu.R": {
+   "wikiCc": [
+    "knockup",
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Lulu.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Lux.Q": {
+   "wikiCc": [
+    "root"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Lux.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": true,
+   "decidedByHand": "\"Lux gains the shield upon throwing and upon retrieving the wand\" (wiki)"
+  },
+  "Lux.E": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Lux.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Lux.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Malphite.Q": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Malphite.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Malphite.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Malphite.R": {
+   "wikiCc": [
+    "knockup"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Malphite.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Malzahar.Q": {
+   "wikiCc": [
+    "silence"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Malzahar.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Malzahar.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Malzahar.R": {
+   "wikiCc": [
+    "suppression"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Malzahar.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Maokai.Q": {
+   "wikiCc": [
+    "slow",
+    "stun",
+    "knockback"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Maokai.W": {
+   "wikiCc": [
+    "root"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Maokai.E": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Maokai.R": {
+   "wikiCc": [
+    "root"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Maokai.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "MasterYi.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": true,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": true,
+   "binShield": false
+  },
+  "MasterYi.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "MasterYi.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "MasterYi.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "MasterYi.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Mel.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Mel.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": true
+  },
+  "Mel.E": {
+   "wikiCc": [
+    "root",
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Mel.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Mel.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "the shields named are the target's"
+  },
+  "Milio.Q": {
+   "wikiCc": [
+    "knockback",
+    "stun",
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Milio.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Milio.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": true
+  },
+  "Milio.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Milio.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "MissFortune.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "MissFortune.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "MissFortune.E": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "MissFortune.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "MissFortune.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "MonkeyKing.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "MonkeyKing.W": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "MonkeyKing.E": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "MonkeyKing.R": {
+   "wikiCc": [
+    "knockup"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "MonkeyKing.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Mordekaiser.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Mordekaiser.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": true
+  },
+  "Mordekaiser.E": {
+   "wikiCc": [
+    "pull"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Mordekaiser.R": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Mordekaiser.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Morgana.Q": {
+   "wikiCc": [
+    "root"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Morgana.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Morgana.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": true
+  },
+  "Morgana.R": {
+   "wikiCc": [
+    "slow",
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Morgana.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Naafiri.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Naafiri.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": true,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "Hounds' Pursuit dashes to the champion"
+  },
+  "Naafiri.E": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": true,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Naafiri.R": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": true
+  },
+  "Naafiri.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Nami.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "Aqua Prison suspends enemies hit (wiki \"suspending\", an airborne effect; bin immobilizing tag)"
+  },
+  "Nami.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Nami.E": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Nami.R": {
+   "wikiCc": [
+    "knockup",
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Nami.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Nasus.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Nasus.W": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Nasus.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Nasus.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Nasus.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Nautilus.Q": {
+   "wikiCc": [
+    "stun"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Nautilus.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": true
+  },
+  "Nautilus.E": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Nautilus.R": {
+   "wikiCc": [
+    "knockup",
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Nautilus.P": {
+   "wikiCc": [
+    "root"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Neeko.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Neeko.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Neeko.E": {
+   "wikiCc": [
+    "root"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Neeko.R": {
+   "wikiCc": [
+    "knockup",
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Neeko.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Nidalee.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Nidalee.W": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Nidalee.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Nidalee.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Nidalee.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Nilah.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": true
+  },
+  "Nilah.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Nilah.E": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Nilah.R": {
+   "wikiCc": [
+    "pull",
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": true
+  },
+  "Nilah.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Nocturne.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Nocturne.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Nocturne.E": {
+   "wikiCc": [
+    "fear"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Nocturne.R": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Nocturne.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Nunu.Q": {
+   "wikiCc": [
+    "stun",
+    "pull"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "stun and pull only when devouring a minion or monster"
+  },
+  "Nunu.W": {
+   "wikiCc": [
+    "knockup",
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Nunu.E": {
+   "wikiCc": [
+    "slow",
+    "root"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Nunu.R": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": true
+  },
+  "Nunu.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Olaf.Q": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Olaf.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": true
+  },
+  "Olaf.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Olaf.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Olaf.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Orianna.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Orianna.W": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Orianna.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": true
+  },
+  "Orianna.R": {
+   "wikiCc": [
+    "stun",
+    "pull"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Orianna.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Ornn.Q": {
+   "wikiCc": [
+    "slow",
+    "knockback"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "the pillar knocks enemies aside (wiki); the bin root spell has no tag"
+  },
+  "Ornn.W": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "marches forward with displacement immunity (a forced movement over 0.75 s)"
+  },
+  "Ornn.E": {
+   "wikiCc": [
+    "knockup",
+    "stun"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Ornn.R": {
+   "wikiCc": [
+    "slow",
+    "knockup",
+    "stun"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Ornn.P": {
+   "wikiCc": [
+    "knockback"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "basic attacks against Brittle enemies knock them back (wiki)"
+  },
+  "Pantheon.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Pantheon.W": {
+   "wikiCc": [
+    "stun"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Pantheon.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Pantheon.R": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": true,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": true,
+   "binShield": false
+  },
+  "Pantheon.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Poppy.Q": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Poppy.W": {
+   "wikiCc": [
+    "knockup",
+    "ground",
+    "slow"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "stops enemy dashes"
+  },
+  "Poppy.E": {
+   "wikiCc": [
+    "stun"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Poppy.R": {
+   "wikiCc": [
+    "knockback",
+    "knockup"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Poppy.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Pyke.Q": {
+   "wikiCc": [
+    "pull",
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Pyke.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Pyke.E": {
+   "wikiCc": [
+    "stun"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Pyke.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": true,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Pyke.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Qiyana.Q": {
+   "wikiCc": [
+    "root",
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Qiyana.W": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Qiyana.E": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Qiyana.R": {
+   "wikiCc": [
+    "knockback",
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Qiyana.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Quinn.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Quinn.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Quinn.E": {
+   "wikiCc": [
+    "knockback",
+    "slow"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Quinn.R": {
+   "wikiCc": [
+    "ground"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Quinn.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Rakan.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Rakan.W": {
+   "wikiCc": [
+    "knockup"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Rakan.E": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": true
+  },
+  "Rakan.R": {
+   "wikiCc": [
+    "charm",
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Rakan.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Rammus.Q": {
+   "wikiCc": [
+    "knockback",
+    "stun",
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Rammus.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Rammus.E": {
+   "wikiCc": [
+    "taunt"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Rammus.R": {
+   "wikiCc": [
+    "slow",
+    "knockup"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Rammus.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "RekSai.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "RekSai.W": {
+   "wikiCc": [
+    "knockup",
+    "knockback"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "RekSai.E": {
+   "wikiCc": [
+    "ground"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "RekSai.R": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": true,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "RekSai.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Rell.Q": {
+   "wikiCc": [
+    "stun"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "a 100-unit lunge of the thrust; the shields named are enemy shields it destroys"
+  },
+  "Rell.W": {
+   "wikiCc": [
+    "stun",
+    "knockup"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": true,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": true
+  },
+  "Rell.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Rell.R": {
+   "wikiCc": [
+    "pull"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Rell.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Renata.Q": {
+   "wikiCc": [
+    "root",
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Renata.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Renata.E": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": true
+  },
+  "Renata.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "Hostile Takeover berserks enemy champions (forced attacks): berserk is not in the vocabulary, taunt (forced action) is the closest; bin immobilizing tag"
+  },
+  "Renata.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Renekton.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Renekton.W": {
+   "wikiCc": [
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "destroys enemy shields"
+  },
+  "Renekton.E": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Renekton.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Renekton.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Rengar.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Rengar.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Rengar.E": {
+   "wikiCc": [
+    "slow",
+    "root"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Rengar.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "ends with his leap onto the target (bin dash tag)"
+  },
+  "Rengar.P": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Riven.Q": {
+   "wikiCc": [
+    "knockback"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Riven.W": {
+   "wikiCc": [
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Riven.E": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": true
+  },
+  "Riven.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Riven.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Rumble.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Rumble.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": true
+  },
+  "Rumble.E": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Rumble.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Rumble.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Ryze.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Ryze.W": {
+   "wikiCc": [
+    "slow",
+    "root"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Ryze.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Ryze.R": {
+   "wikiCc": [
+    "root",
+    "silence"
+   ],
+   "wikiDash": false,
+   "wikiBlink": true,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": true,
+   "binShield": false,
+   "decidedByHand": "the root and silence apply to Ryze and his allies at the destination"
+  },
+  "Ryze.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Samira.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Samira.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Samira.E": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Samira.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Samira.P": {
+   "wikiCc": [
+    "knockup"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "the knock-up only applies to targets that are already airborne (or monsters): an ally or another ability must displace them first"
+  },
+  "Sejuani.Q": {
+   "wikiCc": [
+    "knockup"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Sejuani.W": {
+   "wikiCc": [
+    "knockback",
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "the knockback hits minions and monsters only"
+  },
+  "Sejuani.E": {
+   "wikiCc": [
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Sejuani.R": {
+   "wikiCc": [
+    "stun",
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Sejuani.P": {
+   "wikiCc": [
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "stuns are the condition for Frozen"
+  },
+  "Senna.Q": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Senna.W": {
+   "wikiCc": [
+    "root"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Senna.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Senna.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": true
+  },
+  "Senna.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Seraphine.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Seraphine.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": true
+  },
+  "Seraphine.E": {
+   "wikiCc": [
+    "slow",
+    "root",
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Seraphine.R": {
+   "wikiCc": [
+    "charm",
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Seraphine.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Sett.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Sett.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": true
+  },
+  "Sett.E": {
+   "wikiCc": [
+    "pull",
+    "slow",
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Sett.R": {
+   "wikiCc": [
+    "suppression",
+    "slow"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Sett.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Shaco.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": true,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": true,
+   "binShield": false
+  },
+  "Shaco.W": {
+   "wikiCc": [
+    "fear",
+    "root"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Shaco.E": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Shaco.R": {
+   "wikiCc": [
+    "fear",
+    "root"
+   ],
+   "wikiDash": false,
+   "wikiBlink": true,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Shaco.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Shen.Q": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Shen.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Shen.E": {
+   "wikiCc": [
+    "taunt"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Shen.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": true,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": true,
+   "binShield": true
+  },
+  "Shen.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Shyvana.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Shyvana.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": true
+  },
+  "Shyvana.E": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Shyvana.R": {
+   "wikiCc": [
+    "fear",
+    "slow"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "flies to the location, fearing and slowing enemies hit (wiki)"
+  },
+  "Shyvana.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Singed.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Singed.W": {
+   "wikiCc": [
+    "ground",
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Singed.E": {
+   "wikiCc": [
+    "root"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Singed.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Singed.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Sion.Q": {
+   "wikiCc": [
+    "knockup",
+    "stun",
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Sion.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": true
+  },
+  "Sion.E": {
+   "wikiCc": [
+    "slow",
+    "stun",
+    "knockback"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "stun and knockback only when the target is a minion or monster (it can collide with champions, who are slowed)"
+  },
+  "Sion.R": {
+   "wikiCc": [
+    "stun",
+    "slow",
+    "pull"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Sion.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Sivir.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Sivir.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Sivir.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Sivir.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Sivir.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Skarner.Q": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Skarner.W": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": true
+  },
+  "Skarner.E": {
+   "wikiCc": [
+    "suppression",
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "charges forward for up to 2.75 s ignoring terrain (a forced movement), grabs and suppresses, stuns on wall impact (wiki)"
+  },
+  "Skarner.R": {
+   "wikiCc": [
+    "suppression"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Skarner.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Smolder.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Smolder.W": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Smolder.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Smolder.R": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Smolder.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Sona.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Sona.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Sona.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Sona.R": {
+   "wikiCc": [
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Sona.P": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Soraka.Q": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Soraka.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Soraka.E": {
+   "wikiCc": [
+    "silence",
+    "root"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Soraka.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Soraka.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Swain.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Swain.W": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Swain.E": {
+   "wikiCc": [
+    "root",
+    "pull",
+    "knockback"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Swain.R": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Swain.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Sylas.Q": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Sylas.W": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Sylas.E": {
+   "wikiCc": [
+    "stun",
+    "knockup"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Sylas.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Sylas.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Syndra.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Syndra.W": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Syndra.E": {
+   "wikiCc": [
+    "knockback",
+    "stun",
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Syndra.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Syndra.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "TahmKench.Q": {
+   "wikiCc": [
+    "slow",
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "TahmKench.W": {
+   "wikiCc": [
+    "knockup",
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": true,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "TahmKench.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": true
+  },
+  "TahmKench.R": {
+   "wikiCc": [
+    "suppression",
+    "ground",
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": true
+  },
+  "TahmKench.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Taliyah.Q": {
+   "wikiCc": [
+    "slow",
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "the empowered boulder slows; the stun hits monsters only"
+  },
+  "Taliyah.W": {
+   "wikiCc": [
+    "knockback"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Taliyah.E": {
+   "wikiCc": [
+    "slow",
+    "knockback",
+    "stun"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "enemies that dash over the stones are stunned (a condition)"
+  },
+  "Taliyah.R": {
+   "wikiCc": [
+    "knockback"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Taliyah.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Talon.Q": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Talon.W": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Talon.E": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Talon.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Talon.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Taric.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Taric.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": true,
+   "decidedByHand": "\"Taric grants himself and the target allied champion a shield\" (wiki)"
+  },
+  "Taric.E": {
+   "wikiCc": [
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Taric.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Taric.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Teemo.Q": {
+   "wikiCc": [
+    "blind"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Teemo.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Teemo.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Teemo.R": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Teemo.P": {
+   "wikiCc": [
+    "knockup"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "knock-up is the condition that breaks his stealth"
+  },
+  "Thresh.Q": {
+   "wikiCc": [
+    "stun",
+    "slow"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Thresh.W": {
+   "wikiCc": [
+    "ground"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": true,
+   "decidedByHand": "\"Thresh and the first allied champion to come near the lantern are granted a shield\" (wiki); the dash is the ally's"
+  },
+  "Thresh.E": {
+   "wikiCc": [
+    "knockback",
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Thresh.R": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Thresh.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Tristana.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Tristana.W": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Tristana.E": {
+   "wikiCc": [
+    "knockback"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "the knockback is Buster Shot (R) delaying the detonation"
+  },
+  "Tristana.R": {
+   "wikiCc": [
+    "knockback",
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Tristana.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Trundle.Q": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Trundle.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Trundle.E": {
+   "wikiCc": [
+    "knockback",
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Trundle.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Trundle.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Tryndamere.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Tryndamere.W": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Tryndamere.E": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Tryndamere.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Tryndamere.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "TwistedFate.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "TwistedFate.W": {
+   "wikiCc": [
+    "slow",
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "TwistedFate.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "TwistedFate.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": true,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "TwistedFate.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Twitch.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Twitch.W": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Twitch.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Twitch.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Twitch.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Udyr.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Udyr.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": true
+  },
+  "Udyr.E": {
+   "wikiCc": [
+    "stun"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "the pounce is part of the empowered attack"
+  },
+  "Udyr.R": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Udyr.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Urgot.Q": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Urgot.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Urgot.E": {
+   "wikiCc": [
+    "knockback",
+    "stun"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": true,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": true
+  },
+  "Urgot.R": {
+   "wikiCc": [
+    "slow",
+    "suppression",
+    "fear"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Urgot.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Varus.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Varus.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Varus.E": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Varus.R": {
+   "wikiCc": [
+    "root"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Varus.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Vayne.Q": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Vayne.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Vayne.E": {
+   "wikiCc": [
+    "knockback",
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Vayne.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Vayne.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Veigar.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Veigar.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Veigar.E": {
+   "wikiCc": [
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Veigar.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Veigar.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Velkoz.Q": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Velkoz.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Velkoz.E": {
+   "wikiCc": [
+    "knockup",
+    "stun",
+    "knockback"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Velkoz.R": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Velkoz.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Vex.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Vex.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": true
+  },
+  "Vex.E": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Vex.R": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Vex.P": {
+   "wikiCc": [
+    "fear",
+    "slow"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "enemy dashes are the condition for Gloom"
+  },
+  "Vi.Q": {
+   "wikiCc": [
+    "pull",
+    "knockback"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Vi.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Vi.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Vi.R": {
+   "wikiCc": [
+    "knockup",
+    "knockback",
+    "stun"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Vi.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Viego.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Viego.W": {
+   "wikiCc": [
+    "stun"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Viego.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Viego.R": {
+   "wikiCc": [
+    "slow",
+    "knockback"
+   ],
+   "wikiDash": false,
+   "wikiBlink": true,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": true,
+   "binShield": false
+  },
+  "Viego.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": true,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Viktor.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": true
+  },
+  "Viktor.W": {
+   "wikiCc": [
+    "slow",
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Viktor.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Viktor.R": {
+   "wikiCc": [
+    "silence"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Viktor.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Vladimir.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Vladimir.W": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Vladimir.E": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Vladimir.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Vladimir.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Volibear.Q": {
+   "wikiCc": [
+    "stun"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "move speed and a stun, no dash"
+  },
+  "Volibear.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Volibear.E": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": true
+  },
+  "Volibear.R": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Volibear.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Warwick.Q": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Warwick.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Warwick.E": {
+   "wikiCc": [
+    "fear",
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Warwick.R": {
+   "wikiCc": [
+    "suppression"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Warwick.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Xayah.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Xayah.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Xayah.E": {
+   "wikiCc": [
+    "root"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Xayah.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Xayah.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Xerath.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Xerath.W": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Xerath.E": {
+   "wikiCc": [
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Xerath.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Xerath.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "XinZhao.Q": {
+   "wikiCc": [
+    "knockup"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "XinZhao.W": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "XinZhao.E": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "XinZhao.R": {
+   "wikiCc": [
+    "knockback",
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "XinZhao.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Yasuo.Q": {
+   "wikiCc": [
+    "knockup"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Yasuo.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Yasuo.E": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Yasuo.R": {
+   "wikiCc": [
+    "knockup"
+   ],
+   "wikiDash": false,
+   "wikiBlink": true,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Yasuo.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Yone.Q": {
+   "wikiCc": [
+    "knockup"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Yone.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": true
+  },
+  "Yone.E": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Yone.R": {
+   "wikiCc": [
+    "stun",
+    "pull",
+    "knockup"
+   ],
+   "wikiDash": false,
+   "wikiBlink": true,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Yone.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Yorick.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Yorick.W": {
+   "wikiCc": [
+    "knockback"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "the walls knock enemies aside, pulling them inside or pushing them away (wiki)"
+  },
+  "Yorick.E": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "the Mist Walkers leap, not Yorick"
+  },
+  "Yorick.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Yorick.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Yunara.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Yunara.W": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Yunara.E": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Yunara.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Yunara.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Yuumi.Q": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Yuumi.W": {
+   "wikiCc": [
+    "ground"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Yuumi.E": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": true,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": true
+  },
+  "Yuumi.R": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": true,
+   "decidedByHand": "the waves slow and root after repeated hits (wiki \"rooted\"); the keyword sits in a \"after\" clause the filter skips"
+  },
+  "Yuumi.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Zaahen.Q": {
+   "wikiCc": [
+    "knockup"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false,
+   "decidedByHand": "the recast attack knocks up the target (wiki)"
+  },
+  "Zaahen.W": {
+   "wikiCc": [
+    "stun",
+    "pull"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Zaahen.E": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Zaahen.R": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Zaahen.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Zac.Q": {
+   "wikiCc": [
+    "slow",
+    "root",
+    "knockup",
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Zac.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Zac.E": {
+   "wikiCc": [
+    "knockup",
+    "stun"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Zac.R": {
+   "wikiCc": [
+    "knockback",
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Zac.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Zed.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Zed.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": true,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Zed.E": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Zed.R": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": true,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": true,
+   "binShield": false
+  },
+  "Zed.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Zeri.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Zeri.W": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Zeri.E": {
+   "wikiCc": [],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Zeri.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Zeri.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Ziggs.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Ziggs.W": {
+   "wikiCc": [
+    "knockback"
+   ],
+   "wikiDash": true,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Ziggs.E": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Ziggs.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Ziggs.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Zilean.Q": {
+   "wikiCc": [
+    "stun"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Zilean.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Zilean.E": {
+   "wikiCc": [
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Zilean.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Zilean.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Zoe.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Zoe.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Zoe.E": {
+   "wikiCc": [
+    "sleep",
+    "slow"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Zoe.R": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": true,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": true,
+   "binBlink": true,
+   "binShield": false
+  },
+  "Zoe.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Zyra.Q": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Zyra.W": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Zyra.E": {
+   "wikiCc": [
+    "root"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Zyra.R": {
+   "wikiCc": [
+    "knockup"
+   ],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": true,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  },
+  "Zyra.P": {
+   "wikiCc": [],
+   "wikiDash": false,
+   "wikiBlink": false,
+   "wikiShieldSelf": false,
+   "binImmobilize": false,
+   "binDash": false,
+   "binBlink": false,
+   "binShield": false
+  }
+ }
+}

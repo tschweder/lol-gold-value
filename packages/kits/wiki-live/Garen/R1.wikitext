@@ -1,0 +1,31 @@
+<!-- Damage values are defined as parameters.
+-->{{#vardefine:b1|125}}<!-- Rank 1 base damage
+-->{{#vardefine:b3|275}}<!-- Rank 3 base damage
+-->{{#vardefine:h1|25}}<!-- Rank 1 health damage as a PERCENTAGE
+-->{{#vardefine:h3|35}}<!-- Rank 3 health damage as a PERCENTAGE
+-->{{{{{1<noinclude>|Ability data</noinclude>}}}|Demacian Justice|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Garen
+|skill        = R
+|blurb        = {{sbc|Active:}} {{ci|Garen}} strikes a lethal blow to an enemy champion that deals {{as|true damage}} based on the {{as|target's '''missing''' health}}.
+|icon         = Demacian Justice.png
+|description  = {{sbc|Active:}} '''Garen''' calls upon the might of ''Demacia'' onto the target enemy {{tip|champion}}, dealing them {{sti|{{as|true damage}}}} as well as {{tip|true sight|revealing}} them for 1 second at the start of the cast time.
+|leveling     = {{st|True Damage|{{ap|{{#var:b1}} to {{#var:b3}}}} {{as|(+ {{ap|{{#var:h1}} to {{#var:h3}}}}% of target's '''missing''' health)}}}}
+|cooldown     = {{ap|120 to 80}}
+|target range = {{tip|cr|icononly = true}} 400
+|targeting    = Unit
+|cast time = {{fd|0.435}}
+|affects      = Enemies
+|damagetype   = True
+|spellshield  = True
+|spelleffects = spell
+|projectile   = 
+|callforhelp  = True
+|grounded     = 
+|knockdown    = 
+|notes        = 
+* The target will die if they're at least under {{as|{{ap|({{#var:h1}} to {{#var:h3}})/(1+({{#var:h1}} to {{#var:h3}})/100)|round=2}}% '''maximum''' health}} + {{as|{{ap|({{#var:b1}} to {{#var:b3}})/(1+({{#var:h1}} to {{#var:h3}})/100)|round=2}} '''flat''' health}} on top of that. This does not count effects that mitigate {{as|{{sti|true damage}}}}, such as {{tip|shield|shields}}.
+* If '''Garen''' dies during ''Demacian Justice's'' cast time, it will visually appear as on cooldown and he won't be able to cast it until the cooldown has elapsed.{{bug}}
+** This is fixed by clicking ''Demacian Justice's'' icon on the UI at the bottom of the screen.
+{{Unit-targeted cancel conditions}}
+|flavorsound  = {{sm2|Garen Original R 0.ogg}} ''"For the cause!"''
+}}

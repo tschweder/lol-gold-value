@@ -1,0 +1,2910 @@
+{
+  "meta": {
+    "generatedBy": "scripts/recon/build-stat-keys.mjs",
+    "generatedAt": "2026-12-04T15:52:24.736Z",
+    "note": "statBlockKeys: stats an item grants unconditionally (bin stat fields + tooltip stat rows). reliability = number of SR items for which the source reports the same value as the bin / number of SR items that have the stat. pseudoStats: stat-like quantities that only exist inside passive/active text; their numbers come from bin named data values.",
+    "srItems": 216,
+    "distinctStatBlockKeys": 25,
+    "distinctPseudoStats": 35,
+    "wikiStatKeysSeenAnywhere": [
+      "ad",
+      "ah",
+      "ap",
+      "armor",
+      "armpen",
+      "as",
+      "crit",
+      "critdamage",
+      "gp10",
+      "hp",
+      "hp5",
+      "hp5flat",
+      "hsp",
+      "lethality",
+      "lifesteal",
+      "mana",
+      "mp5",
+      "mpen",
+      "mpenflat",
+      "mr",
+      "ms",
+      "msflat",
+      "omnivamp",
+      "spec",
+      "tenacity"
+    ],
+    "merakiStatKeysSeenAnywhere": [
+      "abilityHaste",
+      "abilityPower",
+      "armor",
+      "armorPenetration",
+      "attackDamage",
+      "attackSpeed",
+      "cooldownReduction",
+      "criticalStrikeChance",
+      "criticalStrikeDamage",
+      "goldPer10",
+      "healAndShieldPower",
+      "health",
+      "healthRegen",
+      "lethality",
+      "lifesteal",
+      "magicPenetration",
+      "magicResistance",
+      "mana",
+      "manaRegen",
+      "movespeed",
+      "omnivamp",
+      "tenacity"
+    ],
+    "ddragonStatsObjectKeysSeenOnSrItems": [
+      "FlatArmorMod",
+      "FlatCritChanceMod",
+      "FlatHPPoolMod",
+      "FlatHPRegenMod",
+      "FlatMPPoolMod",
+      "FlatMagicDamageMod",
+      "FlatMovementSpeedMod",
+      "FlatPhysicalDamageMod",
+      "FlatSpellBlockMod",
+      "PercentAttackSpeedMod",
+      "PercentLifeStealMod",
+      "PercentMovementSpeedMod"
+    ]
+  },
+  "statBlockKeys": [
+    {
+      "key": "health",
+      "itemCount": 71,
+      "exampleItems": [
+        "Giant's Belt (350)",
+        "Ruby Crystal (150)",
+        "Doran's Shield (110)",
+        "Doran's Blade (80)"
+      ],
+      "inStatBlock": 71,
+      "onlyInPassiveText": 0,
+      "sources": {
+        "bin": 71,
+        "ddragonStatsObject": 71,
+        "ddragonDescription": 71,
+        "cdragonDescription": 71,
+        "meraki": 67,
+        "merakiItemsCovered": 70,
+        "wiki": 71,
+        "wikiItemsCovered": 71
+      },
+      "binField": [
+        "mFlatHPPoolMod"
+      ],
+      "tooltipLabel": [
+        "Health"
+      ],
+      "ddragonStatsObjectKey": [
+        "FlatHPPoolMod"
+      ],
+      "merakiKey": [
+        "health.flat"
+      ],
+      "wikiKey": [
+        "hp"
+      ],
+      "reliability": {
+        "bin": "authoritative",
+        "ddragonStatsObject": "71/71",
+        "ddragonDescription": "71/71",
+        "cdragonDescription": "71/71",
+        "meraki": "67/71 (item present in Meraki for 70)",
+        "wiki": "71/71 (item present in wiki for 71)"
+      }
+    },
+    {
+      "key": "abilityHaste",
+      "itemCount": 67,
+      "exampleItems": [
+        "The Brutalizer (10)",
+        "Glowing Mote (5)",
+        "Shurelya's Battlesong (15)",
+        "Unending Despair (15)"
+      ],
+      "inStatBlock": 67,
+      "onlyInPassiveText": 0,
+      "sources": {
+        "bin": 67,
+        "ddragonStatsObject": 0,
+        "ddragonDescription": 67,
+        "cdragonDescription": 67,
+        "meraki": 64,
+        "merakiItemsCovered": 67,
+        "wiki": 67,
+        "wikiItemsCovered": 67
+      },
+      "binField": [
+        "mAbilityHasteMod"
+      ],
+      "tooltipLabel": [
+        "Ability Haste"
+      ],
+      "ddragonStatsObjectKey": null,
+      "merakiKey": [
+        "abilityHaste.flat"
+      ],
+      "wikiKey": [
+        "ah"
+      ],
+      "reliability": {
+        "bin": "authoritative",
+        "ddragonStatsObject": "0/67",
+        "ddragonDescription": "67/67",
+        "cdragonDescription": "67/67",
+        "meraki": "64/67 (item present in Meraki for 67)",
+        "wiki": "67/67 (item present in wiki for 67)"
+      }
+    },
+    {
+      "key": "attackDamage",
+      "itemCount": 65,
+      "exampleItems": [
+        "Long Sword (10)",
+        "Pickaxe (25)",
+        "B. F. Sword (40)",
+        "Vampiric Scepter (15)"
+      ],
+      "inStatBlock": 65,
+      "onlyInPassiveText": 0,
+      "sources": {
+        "bin": 65,
+        "ddragonStatsObject": 65,
+        "ddragonDescription": 65,
+        "cdragonDescription": 65,
+        "meraki": 58,
+        "merakiItemsCovered": 63,
+        "wiki": 65,
+        "wikiItemsCovered": 65
+      },
+      "binField": [
+        "mFlatPhysicalDamageMod"
+      ],
+      "tooltipLabel": [
+        "Attack Damage"
+      ],
+      "ddragonStatsObjectKey": [
+        "FlatPhysicalDamageMod"
+      ],
+      "merakiKey": [
+        "attackDamage.flat"
+      ],
+      "wikiKey": [
+        "ad"
+      ],
+      "reliability": {
+        "bin": "authoritative",
+        "ddragonStatsObject": "65/65",
+        "ddragonDescription": "65/65",
+        "cdragonDescription": "65/65",
+        "meraki": "58/65 (item present in Meraki for 63)",
+        "wiki": "65/65 (item present in wiki for 65)"
+      }
+    },
+    {
+      "key": "abilityPower",
+      "itemCount": 54,
+      "exampleItems": [
+        "Blasting Wand (45)",
+        "Amplifying Tome (20)",
+        "Doran's Ring (18)",
+        "Needlessly Large Rod (65)"
+      ],
+      "inStatBlock": 54,
+      "onlyInPassiveText": 0,
+      "sources": {
+        "bin": 54,
+        "ddragonStatsObject": 54,
+        "ddragonDescription": 54,
+        "cdragonDescription": 54,
+        "meraki": 51,
+        "merakiItemsCovered": 54,
+        "wiki": 54,
+        "wikiItemsCovered": 54
+      },
+      "binField": [
+        "mFlatMagicDamageMod"
+      ],
+      "tooltipLabel": [
+        "Ability Power"
+      ],
+      "ddragonStatsObjectKey": [
+        "FlatMagicDamageMod"
+      ],
+      "merakiKey": [
+        "abilityPower.flat"
+      ],
+      "wikiKey": [
+        "ap"
+      ],
+      "reliability": {
+        "bin": "authoritative",
+        "ddragonStatsObject": "54/54",
+        "ddragonDescription": "54/54",
+        "cdragonDescription": "54/54",
+        "meraki": "51/54 (item present in Meraki for 54)",
+        "wiki": "54/54 (item present in wiki for 54)"
+      }
+    },
+    {
+      "key": "armor",
+      "itemCount": 26,
+      "exampleItems": [
+        "Cloth Armor (15)",
+        "Chain Vest (40)",
+        "Doran's Helm (8)",
+        "Steel Sigil (30)"
+      ],
+      "inStatBlock": 26,
+      "onlyInPassiveText": 0,
+      "sources": {
+        "bin": 26,
+        "ddragonStatsObject": 26,
+        "ddragonDescription": 26,
+        "cdragonDescription": 26,
+        "meraki": 24,
+        "merakiItemsCovered": 25,
+        "wiki": 26,
+        "wikiItemsCovered": 26
+      },
+      "binField": [
+        "mFlatArmorMod"
+      ],
+      "tooltipLabel": [
+        "Armor"
+      ],
+      "ddragonStatsObjectKey": [
+        "FlatArmorMod"
+      ],
+      "merakiKey": [
+        "armor.flat"
+      ],
+      "wikiKey": [
+        "armor"
+      ],
+      "reliability": {
+        "bin": "authoritative",
+        "ddragonStatsObject": "26/26",
+        "ddragonDescription": "26/26",
+        "cdragonDescription": "26/26",
+        "meraki": "24/26 (item present in Meraki for 25)",
+        "wiki": "26/26 (item present in wiki for 26)"
+      }
+    },
+    {
+      "key": "attackSpeedPercent",
+      "itemCount": 26,
+      "exampleItems": [
+        "Dagger (10)",
+        "Recurve Bow (15)",
+        "Doran's Bow (15)",
+        "Dusk and Dawn (20)"
+      ],
+      "inStatBlock": 26,
+      "onlyInPassiveText": 0,
+      "sources": {
+        "bin": 26,
+        "ddragonStatsObject": 26,
+        "ddragonDescription": 26,
+        "cdragonDescription": 26,
+        "meraki": 20,
+        "merakiItemsCovered": 24,
+        "wiki": 26,
+        "wikiItemsCovered": 26
+      },
+      "binField": [
+        "mPercentAttackSpeedMod"
+      ],
+      "tooltipLabel": [
+        "Attack Speed"
+      ],
+      "ddragonStatsObjectKey": [
+        "PercentAttackSpeedMod"
+      ],
+      "merakiKey": [
+        "attackSpeed.flat",
+        "attackSpeed.percent"
+      ],
+      "wikiKey": [
+        "as"
+      ],
+      "reliability": {
+        "bin": "authoritative",
+        "ddragonStatsObject": "26/26",
+        "ddragonDescription": "26/26",
+        "cdragonDescription": "26/26",
+        "meraki": "20/26 (item present in Meraki for 24)",
+        "wiki": "26/26 (item present in wiki for 26)"
+      }
+    },
+    {
+      "key": "baseManaRegenPercent",
+      "itemCount": 22,
+      "exampleItems": [
+        "Faerie Charm (50)",
+        "Shurelya's Battlesong (125)",
+        "Whispering Circlet (75)",
+        "Diadem of Songs (100)"
+      ],
+      "inStatBlock": 22,
+      "onlyInPassiveText": 0,
+      "sources": {
+        "bin": 22,
+        "ddragonStatsObject": 0,
+        "ddragonDescription": 21,
+        "cdragonDescription": 21,
+        "meraki": 21,
+        "merakiItemsCovered": 22,
+        "wiki": 22,
+        "wikiItemsCovered": 22
+      },
+      "binField": [
+        "percentBaseMPRegenMod",
+        "mPercentBaseMPRegenMod"
+      ],
+      "tooltipLabel": [
+        "Base Mana Regen"
+      ],
+      "ddragonStatsObjectKey": null,
+      "merakiKey": [
+        "manaRegen.percent"
+      ],
+      "wikiKey": [
+        "mp5"
+      ],
+      "reliability": {
+        "bin": "authoritative",
+        "ddragonStatsObject": "0/22",
+        "ddragonDescription": "21/22",
+        "cdragonDescription": "21/22",
+        "meraki": "21/22 (item present in Meraki for 22)",
+        "wiki": "22/22 (item present in wiki for 22)"
+      }
+    },
+    {
+      "key": "magicResist",
+      "itemCount": 22,
+      "exampleItems": [
+        "Null-Magic Mantle (20)",
+        "Negatron Cloak (45)",
+        "Doran's Helm (8)",
+        "Kaenic Rookern (80)"
+      ],
+      "inStatBlock": 22,
+      "onlyInPassiveText": 0,
+      "sources": {
+        "bin": 22,
+        "ddragonStatsObject": 22,
+        "ddragonDescription": 22,
+        "cdragonDescription": 22,
+        "meraki": 19,
+        "merakiItemsCovered": 21,
+        "wiki": 22,
+        "wikiItemsCovered": 22
+      },
+      "binField": [
+        "mFlatSpellBlockMod"
+      ],
+      "tooltipLabel": [
+        "Magic Resist"
+      ],
+      "ddragonStatsObjectKey": [
+        "FlatSpellBlockMod"
+      ],
+      "merakiKey": [
+        "magicResistance.flat"
+      ],
+      "wikiKey": [
+        "mr"
+      ],
+      "reliability": {
+        "bin": "authoritative",
+        "ddragonStatsObject": "22/22",
+        "ddragonDescription": "22/22",
+        "cdragonDescription": "22/22",
+        "meraki": "19/22 (item present in Meraki for 21)",
+        "wiki": "22/22 (item present in wiki for 22)"
+      }
+    },
+    {
+      "key": "moveSpeedPercent",
+      "itemCount": 20,
+      "exampleItems": [
+        "Shurelya's Battlesong (4)",
+        "Fiendhunter Bolts (4)",
+        "Phantom Dancer (10)",
+        "Winged Moonplate (4)"
+      ],
+      "inStatBlock": 20,
+      "onlyInPassiveText": 0,
+      "sources": {
+        "bin": 20,
+        "ddragonStatsObject": 20,
+        "ddragonDescription": 20,
+        "cdragonDescription": 20,
+        "meraki": 18,
+        "merakiItemsCovered": 20,
+        "wiki": 20,
+        "wikiItemsCovered": 20
+      },
+      "binField": [
+        "mPercentMovementSpeedMod"
+      ],
+      "tooltipLabel": [
+        "Move Speed (%)"
+      ],
+      "ddragonStatsObjectKey": [
+        "PercentMovementSpeedMod"
+      ],
+      "merakiKey": [
+        "movespeed.percent"
+      ],
+      "wikiKey": [
+        "ms"
+      ],
+      "reliability": {
+        "bin": "authoritative",
+        "ddragonStatsObject": "20/20",
+        "ddragonDescription": "20/20",
+        "cdragonDescription": "20/20",
+        "meraki": "18/20 (item present in Meraki for 20)",
+        "wiki": "20/20 (item present in wiki for 20)"
+      }
+    },
+    {
+      "key": "mana",
+      "itemCount": 19,
+      "exampleItems": [
+        "Sapphire Crystal (300)",
+        "Blackfire Torch (600)",
+        "Actualizer (300)",
+        "Whispering Circlet (300)"
+      ],
+      "inStatBlock": 19,
+      "onlyInPassiveText": 0,
+      "sources": {
+        "bin": 19,
+        "ddragonStatsObject": 19,
+        "ddragonDescription": 19,
+        "cdragonDescription": 19,
+        "meraki": 19,
+        "merakiItemsCovered": 19,
+        "wiki": 19,
+        "wikiItemsCovered": 19
+      },
+      "binField": [
+        "flatMPPoolMod",
+        "mFlatMPPoolMod"
+      ],
+      "tooltipLabel": [
+        "Mana"
+      ],
+      "ddragonStatsObjectKey": [
+        "FlatMPPoolMod"
+      ],
+      "merakiKey": [
+        "mana.flat"
+      ],
+      "wikiKey": [
+        "mana"
+      ],
+      "reliability": {
+        "bin": "authoritative",
+        "ddragonStatsObject": "19/19",
+        "ddragonDescription": "19/19",
+        "cdragonDescription": "19/19",
+        "meraki": "19/19 (item present in Meraki for 19)",
+        "wiki": "19/19 (item present in wiki for 19)"
+      }
+    },
+    {
+      "key": "baseHealthRegenPercent",
+      "itemCount": 17,
+      "exampleItems": [
+        "Rejuvenation Bead (100)",
+        "Kaenic Rookern (100)",
+        "Spirit Visage (100)",
+        "Warmog's Armor (100)"
+      ],
+      "inStatBlock": 17,
+      "onlyInPassiveText": 0,
+      "sources": {
+        "bin": 17,
+        "ddragonStatsObject": 0,
+        "ddragonDescription": 16,
+        "cdragonDescription": 16,
+        "meraki": 15,
+        "merakiItemsCovered": 17,
+        "wiki": 17,
+        "wikiItemsCovered": 17
+      },
+      "binField": [
+        "mPercentBaseHPRegenMod"
+      ],
+      "tooltipLabel": [
+        "Base Health Regen"
+      ],
+      "ddragonStatsObjectKey": null,
+      "merakiKey": [
+        "healthRegen.percent"
+      ],
+      "wikiKey": [
+        "hp5"
+      ],
+      "reliability": {
+        "bin": "authoritative",
+        "ddragonStatsObject": "0/17",
+        "ddragonDescription": "16/17",
+        "cdragonDescription": "16/17",
+        "meraki": "15/17 (item present in Meraki for 17)",
+        "wiki": "17/17 (item present in wiki for 17)"
+      }
+    },
+    {
+      "key": "critChancePercent",
+      "itemCount": 17,
+      "exampleItems": [
+        "Cloak of Agility (15)",
+        "Fiendhunter Bolts (25)",
+        "Hexoptics C44 (25)",
+        "Infinity Edge (25)"
+      ],
+      "inStatBlock": 17,
+      "onlyInPassiveText": 0,
+      "sources": {
+        "bin": 17,
+        "ddragonStatsObject": 16,
+        "ddragonDescription": 17,
+        "cdragonDescription": 17,
+        "meraki": 15,
+        "merakiItemsCovered": 16,
+        "wiki": 17,
+        "wikiItemsCovered": 17
+      },
+      "binField": [
+        "mFlatCritChanceMod"
+      ],
+      "tooltipLabel": [
+        "Critical Strike Chance"
+      ],
+      "ddragonStatsObjectKey": [
+        "FlatCritChanceMod"
+      ],
+      "merakiKey": [
+        "criticalStrikeChance.percent",
+        "criticalStrikeChance.flat"
+      ],
+      "wikiKey": [
+        "crit"
+      ],
+      "reliability": {
+        "bin": "authoritative",
+        "ddragonStatsObject": "16/17",
+        "ddragonDescription": "17/17",
+        "cdragonDescription": "17/17",
+        "meraki": "15/17 (item present in Meraki for 16)",
+        "wiki": "17/17 (item present in wiki for 17)"
+      }
+    },
+    {
+      "key": "moveSpeedFlat",
+      "itemCount": 15,
+      "exampleItems": [
+        "Boots (25)",
+        "Berserker's Greaves (45)",
+        "Gluttonous Greaves (45)",
+        "Boots of Swiftness (55)"
+      ],
+      "inStatBlock": 15,
+      "onlyInPassiveText": 0,
+      "sources": {
+        "bin": 15,
+        "ddragonStatsObject": 15,
+        "ddragonDescription": 15,
+        "cdragonDescription": 15,
+        "meraki": 12,
+        "merakiItemsCovered": 13,
+        "wiki": 15,
+        "wikiItemsCovered": 15
+      },
+      "binField": [
+        "mFlatMovementSpeedMod"
+      ],
+      "tooltipLabel": [
+        "Move Speed"
+      ],
+      "ddragonStatsObjectKey": [
+        "FlatMovementSpeedMod"
+      ],
+      "merakiKey": [
+        "movespeed.flat"
+      ],
+      "wikiKey": [
+        "msflat"
+      ],
+      "reliability": {
+        "bin": "authoritative",
+        "ddragonStatsObject": "15/15",
+        "ddragonDescription": "15/15",
+        "cdragonDescription": "15/15",
+        "meraki": "12/15 (item present in Meraki for 13)",
+        "wiki": "15/15 (item present in wiki for 15)"
+      }
+    },
+    {
+      "key": "lethality",
+      "itemCount": 12,
+      "exampleItems": [
+        "The Brutalizer (5)",
+        "Bastionbreaker (18)",
+        "Serrated Dirk (10)",
+        "Youmuu's Ghostblade (18)"
+      ],
+      "inStatBlock": 12,
+      "onlyInPassiveText": 0,
+      "sources": {
+        "bin": 12,
+        "ddragonStatsObject": 0,
+        "ddragonDescription": 12,
+        "cdragonDescription": 12,
+        "meraki": 10,
+        "merakiItemsCovered": 12,
+        "wiki": 12,
+        "wikiItemsCovered": 12
+      },
+      "binField": [
+        "PhysicalLethality"
+      ],
+      "tooltipLabel": [
+        "Lethality"
+      ],
+      "ddragonStatsObjectKey": null,
+      "merakiKey": [
+        "lethality.flat"
+      ],
+      "wikiKey": [
+        "lethality"
+      ],
+      "reliability": {
+        "bin": "authoritative",
+        "ddragonStatsObject": "0/12",
+        "ddragonDescription": "12/12",
+        "cdragonDescription": "12/12",
+        "meraki": "10/12 (item present in Meraki for 12)",
+        "wiki": "12/12 (item present in wiki for 12)"
+      }
+    },
+    {
+      "key": "healShieldPowerPercent",
+      "itemCount": 8,
+      "exampleItems": [
+        "Whispering Circlet (8)",
+        "Diadem of Songs (8)",
+        "Redemption (10)",
+        "Forbidden Idol (8)"
+      ],
+      "inStatBlock": 8,
+      "onlyInPassiveText": 0,
+      "sources": {
+        "bin": 8,
+        "ddragonStatsObject": 0,
+        "ddragonDescription": 8,
+        "cdragonDescription": 8,
+        "meraki": 8,
+        "merakiItemsCovered": 8,
+        "wiki": 8,
+        "wikiItemsCovered": 8
+      },
+      "binField": [
+        "mPercentHealingAmountMod"
+      ],
+      "tooltipLabel": [
+        "Heal and Shield Power"
+      ],
+      "ddragonStatsObjectKey": null,
+      "merakiKey": [
+        "healAndShieldPower.flat",
+        "healAndShieldPower.percent"
+      ],
+      "wikiKey": [
+        "hsp"
+      ],
+      "reliability": {
+        "bin": "authoritative",
+        "ddragonStatsObject": "0/8",
+        "ddragonDescription": "8/8",
+        "cdragonDescription": "8/8",
+        "meraki": "8/8 (item present in Meraki for 8)",
+        "wiki": "8/8 (item present in wiki for 8)"
+      }
+    },
+    {
+      "key": "goldPer10",
+      "itemCount": 8,
+      "exampleItems": [
+        "World Atlas (3)",
+        "Runic Compass (5)",
+        "Bounty of Worlds (5)",
+        "Celestial Opposition (9)"
+      ],
+      "inStatBlock": 8,
+      "onlyInPassiveText": 0,
+      "sources": {
+        "bin": 8,
+        "ddragonStatsObject": 0,
+        "ddragonDescription": 7,
+        "cdragonDescription": 7,
+        "meraki": 8,
+        "merakiItemsCovered": 8,
+        "wiki": 8,
+        "wikiItemsCovered": 8
+      },
+      "binField": [
+        "mEffectAmount[0] / mDataValues.GP10 (shown via tooltip row \"Gold Per 10 Seconds\")"
+      ],
+      "tooltipLabel": [
+        "Gold Per 10 Seconds"
+      ],
+      "ddragonStatsObjectKey": null,
+      "merakiKey": [
+        "goldPer10.flat"
+      ],
+      "wikiKey": [
+        "gp10"
+      ],
+      "reliability": {
+        "bin": "authoritative",
+        "ddragonStatsObject": "0/8",
+        "ddragonDescription": "7/8",
+        "cdragonDescription": "7/8",
+        "meraki": "8/8 (item present in Meraki for 8)",
+        "wiki": "8/8 (item present in wiki for 8)"
+      }
+    },
+    {
+      "key": "lifeStealPercent",
+      "itemCount": 6,
+      "exampleItems": [
+        "Vampiric Scepter (7)",
+        "Bloodthirster (15)",
+        "Ravenous Hydra (12)",
+        "Mercurial Scimitar (10)"
+      ],
+      "inStatBlock": 6,
+      "onlyInPassiveText": 0,
+      "sources": {
+        "bin": 6,
+        "ddragonStatsObject": 6,
+        "ddragonDescription": 6,
+        "cdragonDescription": 6,
+        "meraki": 5,
+        "merakiItemsCovered": 6,
+        "wiki": 6,
+        "wikiItemsCovered": 6
+      },
+      "binField": [
+        "mPercentLifeStealMod"
+      ],
+      "tooltipLabel": [
+        "Life Steal"
+      ],
+      "ddragonStatsObjectKey": [
+        "PercentLifeStealMod"
+      ],
+      "merakiKey": [
+        "lifesteal.percent",
+        "lifesteal.flat"
+      ],
+      "wikiKey": [
+        "lifesteal"
+      ],
+      "reliability": {
+        "bin": "authoritative",
+        "ddragonStatsObject": "6/6",
+        "ddragonDescription": "6/6",
+        "cdragonDescription": "6/6",
+        "meraki": "5/6 (item present in Meraki for 6)",
+        "wiki": "6/6 (item present in wiki for 6)"
+      }
+    },
+    {
+      "key": "omnivampPercent",
+      "itemCount": 6,
+      "exampleItems": [
+        "Doran's Blade (2.5)",
+        "Doran's Bow (1.5)",
+        "Endless Hunger (5)",
+        "Gluttonous Greaves (4)"
+      ],
+      "inStatBlock": 6,
+      "onlyInPassiveText": 0,
+      "sources": {
+        "bin": 6,
+        "ddragonStatsObject": 0,
+        "ddragonDescription": 6,
+        "cdragonDescription": 6,
+        "meraki": 3,
+        "merakiItemsCovered": 3,
+        "wiki": 6,
+        "wikiItemsCovered": 6
+      },
+      "binField": [
+        "PercentOmnivampMod"
+      ],
+      "tooltipLabel": [
+        "Omnivamp"
+      ],
+      "ddragonStatsObjectKey": null,
+      "merakiKey": [
+        "omnivamp.percent",
+        "omnivamp.flat"
+      ],
+      "wikiKey": [
+        "omnivamp"
+      ],
+      "reliability": {
+        "bin": "authoritative",
+        "ddragonStatsObject": "0/6",
+        "ddragonDescription": "6/6",
+        "cdragonDescription": "6/6",
+        "meraki": "3/6 (item present in Meraki for 3)",
+        "wiki": "6/6 (item present in wiki for 6)"
+      }
+    },
+    {
+      "key": "tenacityPercent",
+      "itemCount": 5,
+      "exampleItems": [
+        "Endless Hunger (20)",
+        "Sterak's Gage (20)",
+        "Wit's End (20)",
+        "Mercury's Treads (30)"
+      ],
+      "inStatBlock": 5,
+      "onlyInPassiveText": 0,
+      "sources": {
+        "bin": 5,
+        "ddragonStatsObject": 0,
+        "ddragonDescription": 5,
+        "cdragonDescription": 5,
+        "meraki": 5,
+        "merakiItemsCovered": 5,
+        "wiki": 5,
+        "wikiItemsCovered": 5
+      },
+      "binField": [
+        "mPercentTenacityItemMod"
+      ],
+      "tooltipLabel": [
+        "Tenacity"
+      ],
+      "ddragonStatsObjectKey": null,
+      "merakiKey": [
+        "tenacity.flat",
+        "tenacity.percent"
+      ],
+      "wikiKey": [
+        "tenacity"
+      ],
+      "reliability": {
+        "bin": "authoritative",
+        "ddragonStatsObject": "0/5",
+        "ddragonDescription": "5/5",
+        "cdragonDescription": "5/5",
+        "meraki": "5/5 (item present in Meraki for 5)",
+        "wiki": "5/5 (item present in wiki for 5)"
+      }
+    },
+    {
+      "key": "magicPenFlat",
+      "itemCount": 4,
+      "exampleItems": [
+        "Sorcerer's Shoes (12)",
+        "Spellslinger's Shoes (20)",
+        "Shadowflame (15)",
+        "Stormsurge (15)"
+      ],
+      "inStatBlock": 4,
+      "onlyInPassiveText": 0,
+      "sources": {
+        "bin": 4,
+        "ddragonStatsObject": 0,
+        "ddragonDescription": 4,
+        "cdragonDescription": 4,
+        "meraki": 3,
+        "merakiItemsCovered": 4,
+        "wiki": 4,
+        "wikiItemsCovered": 4
+      },
+      "binField": [
+        "mFlatMagicPenetrationMod"
+      ],
+      "tooltipLabel": [
+        "Magic Penetration"
+      ],
+      "ddragonStatsObjectKey": null,
+      "merakiKey": [
+        "magicPenetration.flat"
+      ],
+      "wikiKey": [
+        "mpenflat"
+      ],
+      "reliability": {
+        "bin": "authoritative",
+        "ddragonStatsObject": "0/4",
+        "ddragonDescription": "4/4",
+        "cdragonDescription": "4/4",
+        "meraki": "3/4 (item present in Meraki for 4)",
+        "wiki": "4/4 (item present in wiki for 4)"
+      }
+    },
+    {
+      "key": "armorPenPercent",
+      "itemCount": 4,
+      "exampleItems": [
+        "Mortal Reminder (30)",
+        "Last Whisper (18)",
+        "Lord Dominik's Regards (35)",
+        "Serylda's Grudge (35)"
+      ],
+      "inStatBlock": 4,
+      "onlyInPassiveText": 0,
+      "sources": {
+        "bin": 4,
+        "ddragonStatsObject": 0,
+        "ddragonDescription": 4,
+        "cdragonDescription": 4,
+        "meraki": 4,
+        "merakiItemsCovered": 4,
+        "wiki": 4,
+        "wikiItemsCovered": 4
+      },
+      "binField": [
+        "mPercentArmorPenetrationMod"
+      ],
+      "tooltipLabel": [
+        "Armor Penetration (%)"
+      ],
+      "ddragonStatsObjectKey": null,
+      "merakiKey": [
+        "armorPenetration.percent"
+      ],
+      "wikiKey": [
+        "armpen"
+      ],
+      "reliability": {
+        "bin": "authoritative",
+        "ddragonStatsObject": "0/4",
+        "ddragonDescription": "4/4",
+        "cdragonDescription": "4/4",
+        "meraki": "4/4 (item present in Meraki for 4)",
+        "wiki": "4/4 (item present in wiki for 4)"
+      }
+    },
+    {
+      "key": "magicPenPercent",
+      "itemCount": 4,
+      "exampleItems": [
+        "Void Staff (40)",
+        "Cryptbloom (30)",
+        "Spellslinger's Shoes (8)",
+        "Blighting Jewel (13)"
+      ],
+      "inStatBlock": 4,
+      "onlyInPassiveText": 0,
+      "sources": {
+        "bin": 4,
+        "ddragonStatsObject": 0,
+        "ddragonDescription": 4,
+        "cdragonDescription": 4,
+        "meraki": 4,
+        "merakiItemsCovered": 4,
+        "wiki": 4,
+        "wikiItemsCovered": 4
+      },
+      "binField": [
+        "mPercentMagicPenetrationMod"
+      ],
+      "tooltipLabel": [
+        "Magic Penetration (%)"
+      ],
+      "ddragonStatsObjectKey": null,
+      "merakiKey": [
+        "magicPenetration.percent"
+      ],
+      "wikiKey": [
+        "mpen"
+      ],
+      "reliability": {
+        "bin": "authoritative",
+        "ddragonStatsObject": "0/4",
+        "ddragonDescription": "4/4",
+        "cdragonDescription": "4/4",
+        "meraki": "4/4 (item present in Meraki for 4)",
+        "wiki": "4/4 (item present in wiki for 4)"
+      }
+    },
+    {
+      "key": "slowResistPercent",
+      "itemCount": 3,
+      "exampleItems": [
+        "Boots of Swiftness (25)",
+        "Swiftmarch (25)",
+        "Dead Man's Plate (15)"
+      ],
+      "inStatBlock": 0,
+      "onlyInPassiveText": 3,
+      "sources": {
+        "bin": 3,
+        "ddragonStatsObject": 0,
+        "ddragonDescription": 0,
+        "cdragonDescription": 0,
+        "meraki": 0,
+        "merakiItemsCovered": 3,
+        "wiki": 0,
+        "wikiItemsCovered": 3
+      },
+      "binField": [
+        "mPercentSlowResistMod"
+      ],
+      "tooltipLabel": null,
+      "ddragonStatsObjectKey": null,
+      "merakiKey": [],
+      "wikiKey": [],
+      "reliability": {
+        "bin": "authoritative",
+        "ddragonStatsObject": "0/3",
+        "ddragonDescription": "0/3",
+        "cdragonDescription": "0/3",
+        "meraki": "0/3 (item present in Meraki for 3)",
+        "wiki": "0/3 (item present in wiki for 3)"
+      }
+    },
+    {
+      "key": "healthRegenFlatPerSecond",
+      "itemCount": 1,
+      "exampleItems": [
+        "Doran's Shield (0.8)"
+      ],
+      "inStatBlock": 0,
+      "onlyInPassiveText": 1,
+      "sources": {
+        "bin": 1,
+        "ddragonStatsObject": 1,
+        "ddragonDescription": 0,
+        "cdragonDescription": 0,
+        "meraki": 0,
+        "merakiItemsCovered": 1,
+        "wiki": 1,
+        "wikiItemsCovered": 1
+      },
+      "binField": [
+        "mFlatHPRegenMod"
+      ],
+      "tooltipLabel": null,
+      "ddragonStatsObjectKey": [
+        "FlatHPRegenMod"
+      ],
+      "merakiKey": [],
+      "wikiKey": [
+        "hp5flat"
+      ],
+      "reliability": {
+        "bin": "authoritative",
+        "ddragonStatsObject": "1/1",
+        "ddragonDescription": "0/1",
+        "cdragonDescription": "0/1",
+        "meraki": "0/1 (item present in Meraki for 1)",
+        "wiki": "1/1 (item present in wiki for 1)"
+      }
+    },
+    {
+      "key": "critDamagePercent",
+      "itemCount": 1,
+      "exampleItems": [
+        "Infinity Edge (30)"
+      ],
+      "inStatBlock": 1,
+      "onlyInPassiveText": 0,
+      "sources": {
+        "bin": 1,
+        "ddragonStatsObject": 0,
+        "ddragonDescription": 1,
+        "cdragonDescription": 1,
+        "meraki": 1,
+        "merakiItemsCovered": 1,
+        "wiki": 1,
+        "wikiItemsCovered": 1
+      },
+      "binField": [
+        "mFlatCritDamageMod"
+      ],
+      "tooltipLabel": [
+        "Critical Strike Damage"
+      ],
+      "ddragonStatsObjectKey": null,
+      "merakiKey": [
+        "criticalStrikeDamage.percent",
+        "criticalStrikeDamage.flat"
+      ],
+      "wikiKey": [
+        "critdamage"
+      ],
+      "reliability": {
+        "bin": "authoritative",
+        "ddragonStatsObject": "0/1",
+        "ddragonDescription": "1/1",
+        "cdragonDescription": "1/1",
+        "meraki": "1/1 (item present in Meraki for 1)",
+        "wiki": "1/1 (item present in wiki for 1)"
+      }
+    }
+  ],
+  "pseudoStats": [
+    {
+      "key": "ultimateHaste",
+      "label": "Ultimate Ability Haste",
+      "passiveCount": 4,
+      "itemCount": 4,
+      "occurrences": [
+        {
+          "itemId": 2512,
+          "item": "Fiendhunter Bolts",
+          "passive": "Night Vigil",
+          "constants": [
+            "UltimateHaste"
+          ]
+        },
+        {
+          "itemId": 3050,
+          "item": "Zeke's Convergence",
+          "passive": "Cryocombustion",
+          "constants": [
+            "UltimateHaste"
+          ]
+        },
+        {
+          "itemId": 3073,
+          "item": "Experimental Hexplate",
+          "passive": "Hexcharged",
+          "constants": [
+            "UltimateHaste"
+          ]
+        },
+        {
+          "itemId": 3118,
+          "item": "Malignance",
+          "passive": "Scorn",
+          "constants": [
+            "UltimateHaste"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ultimateCooldownRefundPercent",
+      "label": "Ultimate cooldown refund",
+      "passiveCount": 1,
+      "itemCount": 1,
+      "occurrences": [
+        {
+          "itemId": 6696,
+          "item": "Axiom Arc",
+          "passive": "Flux",
+          "constants": [
+            "ResetWindow",
+            "UltimateRefund"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "summonerSpellHaste",
+      "label": "Summoner Spell Haste",
+      "passiveCount": 2,
+      "itemCount": 2,
+      "occurrences": [
+        {
+          "itemId": 3158,
+          "item": "Ionian Boots of Lucidity",
+          "passive": "Ionian Insight",
+          "constants": [
+            "SummonerHaste"
+          ]
+        },
+        {
+          "itemId": 3171,
+          "item": "Crimson Lucidity",
+          "passive": "Ionian Insight",
+          "constants": [
+            "SummonerHaste"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "basicAbilityHaste",
+      "label": "Basic Ability Haste",
+      "passiveCount": 1,
+      "itemCount": 1,
+      "occurrences": [
+        {
+          "itemId": 3161,
+          "item": "Spear of Shojin",
+          "passive": "Dragonforce",
+          "constants": [
+            "AHBase"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "basicAbilityCooldownModifier",
+      "label": "Basic ability cooldown refund / faster progress",
+      "passiveCount": 2,
+      "itemCount": 2,
+      "occurrences": [
+        {
+          "itemId": 2522,
+          "item": "Actualizer",
+          "passive": "Mana Made Real",
+          "constants": [
+            "Cooldown",
+            "Duration",
+            "ManaCostIncrease",
+            "ManaCalc",
+            "CooldownTick"
+          ]
+        },
+        {
+          "itemId": 6675,
+          "item": "Navori Flickerblade",
+          "passive": "Transcendence",
+          "constants": [
+            "CDRAmount"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "abilityHaste (conditional/derived)",
+      "label": "Ability Haste granted by a passive",
+      "passiveCount": 3,
+      "itemCount": 3,
+      "occurrences": [
+        {
+          "itemId": 2517,
+          "item": "Endless Hunger",
+          "passive": "Famine",
+          "constants": [
+            "HasteFromAD"
+          ]
+        },
+        {
+          "itemId": 4005,
+          "item": "Imperial Mandate",
+          "passive": "Control",
+          "constants": [
+            "ImmobilizingAbilityAH"
+          ]
+        },
+        {
+          "itemId": 6616,
+          "item": "Staff of Flowing Water",
+          "passive": "Rapids",
+          "constants": [
+            "APMod",
+            "AHMod",
+            "BuffDuration"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "slowResistPercent",
+      "label": "Slow resist",
+      "passiveCount": 3,
+      "itemCount": 3,
+      "occurrences": [
+        {
+          "itemId": 3009,
+          "item": "Boots of Swiftness",
+          "passive": "Fleetfooted",
+          "constants": [
+            "SlowResistTooltip"
+          ]
+        },
+        {
+          "itemId": 3170,
+          "item": "Swiftmarch",
+          "passive": "Fleetfooted",
+          "constants": [
+            "SlowResistTooltip"
+          ]
+        },
+        {
+          "itemId": 3742,
+          "item": "Dead Man's Plate",
+          "passive": "Unsinkable",
+          "constants": [
+            "SlowResistTooltip"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tenacityPercent",
+      "label": "Tenacity",
+      "passiveCount": 2,
+      "itemCount": 2,
+      "occurrences": [
+        {
+          "itemId": 2138,
+          "item": "Elixir of Iron",
+          "passive": "Consume",
+          "constants": [
+            "Effect1Amount",
+            "Effect2Amount",
+            "Effect3Amount",
+            "Effect4Amount"
+          ]
+        },
+        {
+          "itemId": 2525,
+          "item": "Protoplasm Harness",
+          "passive": "Lifeline",
+          "constants": [
+            "Cooldown",
+            "LowHealthThreshold",
+            "MaxHealthGain",
+            "Duration",
+            "TotalHealthRegen",
+            "SizeIncrease",
+            "MSAmount",
+            "TenacityAmount"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "omnivampPercent",
+      "label": "Omnivamp",
+      "passiveCount": 5,
+      "itemCount": 5,
+      "occurrences": [
+        {
+          "itemId": 2517,
+          "item": "Endless Hunger",
+          "passive": "Feast",
+          "constants": [
+            "TakedownWindow",
+            "OmnivampOnTakedown",
+            "OmnivampDuration"
+          ]
+        },
+        {
+          "itemId": 3008,
+          "item": "Gluttonous Greaves",
+          "passive": "Slay",
+          "constants": [
+            "OmnivampOnTakedown",
+            "MaxStacks"
+          ]
+        },
+        {
+          "itemId": 3156,
+          "item": "Maw of Malmortius",
+          "passive": "Lifeline",
+          "constants": [
+            "Cooldown",
+            "LowHealthThreshold",
+            "MeleeItemCalcValue",
+            "RangedItemCalcValue",
+            "ShieldDuration",
+            "BuffVamp"
+          ]
+        },
+        {
+          "itemId": 3168,
+          "item": "Immortal Path",
+          "passive": "Slay",
+          "constants": [
+            "OmnivampOnTakedown",
+            "MaxStacks"
+          ]
+        },
+        {
+          "itemId": 4633,
+          "item": "Riftmaker",
+          "passive": "Void Corruption",
+          "constants": [
+            "EternityDamageIncreasePerSecond",
+            "EternityDamageIncreaseMax",
+            "MeleeItemCalcValue",
+            "RangedItemCalcValue"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "physicalVampPercent",
+      "label": "Physical Vamp",
+      "passiveCount": 1,
+      "itemCount": 1,
+      "occurrences": [
+        {
+          "itemId": 2140,
+          "item": "Elixir of Wrath",
+          "passive": "Consume",
+          "constants": [
+            "Effect2Amount",
+            "Effect3Amount",
+            "Effect4Amount"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "adaptiveForce",
+      "label": "Adaptive Force",
+      "passiveCount": 1,
+      "itemCount": 1,
+      "occurrences": [
+        {
+          "itemId": 3170,
+          "item": "Swiftmarch",
+          "passive": "Noxian Fervor",
+          "constants": [
+            "MSAdaptiveRatio"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "attackRange",
+      "label": "Attack range",
+      "passiveCount": 2,
+      "itemCount": 2,
+      "occurrences": [
+        {
+          "itemId": 2523,
+          "item": "Hexoptics C44",
+          "passive": "Arcane Aim",
+          "constants": [
+            "TakedownWindow",
+            "ExtraRange",
+            "Duration"
+          ]
+        },
+        {
+          "itemId": 3094,
+          "item": "Rapid Firecannon",
+          "passive": "Sharpshooter",
+          "constants": [
+            "BonusDamage",
+            "RangePercentIncrease"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "critChancePercent",
+      "label": "Critical Strike Chance",
+      "passiveCount": 1,
+      "itemCount": 1,
+      "occurrences": [
+        {
+          "itemId": 3032,
+          "item": "Yun Tal Wildarrows",
+          "passive": "Practice Makes Lethal",
+          "constants": [
+            "CritPerStackCalc",
+            "CritMax"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "critDamageModifier",
+      "label": "Critical strike damage modifiers",
+      "passiveCount": 3,
+      "itemCount": 3,
+      "occurrences": [
+        {
+          "itemId": 2512,
+          "item": "Fiendhunter Bolts",
+          "passive": "Opening Barrage",
+          "constants": [
+            "Cooldown",
+            "NumberOfAttacks",
+            "Duration",
+            "BonusAS",
+            "CritModifier",
+            "BonusTrueDamage"
+          ]
+        },
+        {
+          "itemId": 4645,
+          "item": "Shadowflame",
+          "passive": "Cinderbloom",
+          "constants": [
+            "HealthThreshold",
+            "SpellItemDamageAmp"
+          ]
+        },
+        {
+          "itemId": 6610,
+          "item": "Sundered Sky",
+          "passive": "Lightshield Strike",
+          "constants": [
+            "Cooldown",
+            "CritModifier",
+            "HealADSplit",
+            "MissingHealthHeal"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "armorPenPercent",
+      "label": "% Armor Penetration",
+      "passiveCount": 1,
+      "itemCount": 1,
+      "occurrences": [
+        {
+          "itemId": 3302,
+          "item": "Terminus",
+          "passive": "Juxtaposition",
+          "constants": [
+            "ARMRPerHitScaling",
+            "ARMRMaxScaling",
+            "BuffDuration",
+            "PenPerHit",
+            "PenMax",
+            "BuffDuration"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "magicPenPercent",
+      "label": "% Magic Penetration",
+      "passiveCount": 1,
+      "itemCount": 1,
+      "occurrences": [
+        {
+          "itemId": 3302,
+          "item": "Terminus",
+          "passive": "Juxtaposition",
+          "constants": [
+            "ARMRPerHitScaling",
+            "ARMRMaxScaling",
+            "BuffDuration",
+            "PenPerHit",
+            "PenMax",
+            "BuffDuration"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "armorShredPercent",
+      "label": "Armor reduction on target",
+      "passiveCount": 1,
+      "itemCount": 1,
+      "occurrences": [
+        {
+          "itemId": 3071,
+          "item": "Black Cleaver",
+          "passive": "Carve",
+          "constants": [
+            "ShredPerStack",
+            "DebuffDuration",
+            "MaxStacks"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "magicResistShred",
+      "label": "Magic resist reduction on target",
+      "passiveCount": 2,
+      "itemCount": 2,
+      "occurrences": [
+        {
+          "itemId": 3118,
+          "item": "Malignance",
+          "passive": "Hatefog",
+          "constants": [
+            "GroundDuration",
+            "GroundBurnDamagePerTickTooltipOnly",
+            "MagicResistanceShred"
+          ]
+        },
+        {
+          "itemId": 8010,
+          "item": "Bloodletter's Curse",
+          "passive": "Vile Decay",
+          "constants": [
+            "ShredPerStack",
+            "DebuffDuration",
+            "MaxStacks"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lethality",
+      "label": "Lethality (granted or used as a ratio source)",
+      "passiveCount": 1,
+      "itemCount": 1,
+      "occurrences": [
+        {
+          "itemId": 6699,
+          "item": "Voltaic Cyclosword",
+          "passive": "Firmament",
+          "constants": [
+            "PercentHPMeleeRangedSplit",
+            "LethalityBonusModMeleeRangedSplit",
+            "LethalityBonusDuration"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "healShieldPowerPercent",
+      "label": "Heal and Shield Power",
+      "passiveCount": 3,
+      "itemCount": 3,
+      "occurrences": [
+        {
+          "itemId": 2526,
+          "item": "Whispering Circlet",
+          "passive": "Harmony",
+          "constants": [
+            "BonusHSPCalc"
+          ]
+        },
+        {
+          "itemId": 2530,
+          "item": "Diadem of Songs",
+          "passive": "Harmony",
+          "constants": [
+            "BonusHSPCalc"
+          ]
+        },
+        {
+          "itemId": 6621,
+          "item": "Dawncore",
+          "passive": "First Light",
+          "constants": [
+            "HSPowerPerManaRegen",
+            "APPerManaRegen"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "healShieldReceivedPercent",
+      "label": "Healing/shielding received",
+      "passiveCount": 2,
+      "itemCount": 2,
+      "occurrences": [
+        {
+          "itemId": 3065,
+          "item": "Spirit Visage",
+          "passive": "Boundless Vitality",
+          "constants": [
+            "HealingIncrease"
+          ]
+        },
+        {
+          "itemId": 3168,
+          "item": "Immortal Path",
+          "passive": "Now and Forever",
+          "constants": [
+            "DamageMod",
+            "HealingMod"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "moveSpeed",
+      "label": "Move Speed (flat or %)",
+      "passiveCount": 21,
+      "itemCount": 20,
+      "occurrences": [
+        {
+          "itemId": 1102,
+          "item": "Gustwalker Hatchling",
+          "passive": "Jungle Companions",
+          "constants": []
+        },
+        {
+          "itemId": 2065,
+          "item": "Shurelya's Battlesong",
+          "passive": "Inspiring Speech",
+          "constants": [
+            "Cooldown",
+            "ActiveMoveSpeed",
+            "BuffDuration"
+          ]
+        },
+        {
+          "itemId": 2138,
+          "item": "Elixir of Iron",
+          "passive": "Consume",
+          "constants": [
+            "Effect1Amount",
+            "Effect2Amount",
+            "Effect3Amount",
+            "Effect4Amount"
+          ]
+        },
+        {
+          "itemId": 2524,
+          "item": "Bandlepipes",
+          "passive": "Fanfare",
+          "constants": [
+            "BuffDuration",
+            "MoveSpeed",
+            "AuraAttackSpeed"
+          ]
+        },
+        {
+          "itemId": 2525,
+          "item": "Protoplasm Harness",
+          "passive": "Lifeline",
+          "constants": [
+            "Cooldown",
+            "LowHealthThreshold",
+            "MaxHealthGain",
+            "Duration",
+            "TotalHealthRegen",
+            "SizeIncrease",
+            "MSAmount",
+            "TenacityAmount"
+          ]
+        },
+        {
+          "itemId": 3041,
+          "item": "Mejai's Soulstealer",
+          "passive": "Glory",
+          "constants": [
+            "MaxGloryStacks",
+            "GloryLossOnDeath",
+            "APPerGlory",
+            "MoveSpeedMod",
+            "GloryThreshold"
+          ]
+        },
+        {
+          "itemId": 3044,
+          "item": "Phage",
+          "passive": "Rage",
+          "constants": [
+            "MSBonusSplit",
+            "MoveSpeedDuration"
+          ]
+        },
+        {
+          "itemId": 3071,
+          "item": "Black Cleaver",
+          "passive": "Fervor",
+          "constants": [
+            "MSBonusSplit",
+            "MoveSpeedDuration"
+          ]
+        },
+        {
+          "itemId": 3073,
+          "item": "Experimental Hexplate",
+          "passive": "Overdrive",
+          "constants": [
+            "Cooldown",
+            "BonusAS",
+            "BonusMS",
+            "HasteDuration"
+          ]
+        },
+        {
+          "itemId": 3078,
+          "item": "Trinity Force",
+          "passive": "Quicken",
+          "constants": [
+            "MoveSpeedBonus",
+            "MSDuration"
+          ]
+        },
+        {
+          "itemId": 3095,
+          "item": "Stormrazor",
+          "passive": "Bolt",
+          "constants": [
+            "TotalProcDamage",
+            "BuffStrength",
+            "BuffDuration"
+          ]
+        },
+        {
+          "itemId": 3139,
+          "item": "Mercurial Scimitar",
+          "passive": "Quicksilver",
+          "constants": [
+            "Cooldown",
+            "MoveSpeed",
+            "MSDuration"
+          ]
+        },
+        {
+          "itemId": 3142,
+          "item": "Youmuu's Ghostblade",
+          "passive": "Haunt",
+          "constants": [
+            "OOCMS"
+          ]
+        },
+        {
+          "itemId": 3142,
+          "item": "Youmuu's Ghostblade",
+          "passive": "Wraith Step",
+          "constants": [
+            "Cooldown",
+            "MeleeItemCalcValueB",
+            "RangedItemCalcValueB",
+            "Duration"
+          ]
+        },
+        {
+          "itemId": 3170,
+          "item": "Swiftmarch",
+          "passive": "Noxian Fervor",
+          "constants": [
+            "MSAdaptiveRatio"
+          ]
+        },
+        {
+          "itemId": 3171,
+          "item": "Crimson Lucidity",
+          "passive": "Noxian Haste",
+          "constants": [
+            "MSAmount",
+            "Duration"
+          ]
+        },
+        {
+          "itemId": 3742,
+          "item": "Dead Man's Plate",
+          "passive": "Shipwrecker",
+          "constants": [
+            "MaxMovementSpeed",
+            "MaxDamageCalc"
+          ]
+        },
+        {
+          "itemId": 3876,
+          "item": "Solstice Sleigh",
+          "passive": "Going Sledding",
+          "constants": [
+            "Cooldown",
+            "BonusHealthBuff",
+            "MoveSpeedBuff",
+            "BuffDuration"
+          ]
+        },
+        {
+          "itemId": 4401,
+          "item": "Force of Nature",
+          "passive": "Steadfast",
+          "constants": [
+            "BonusMagicResist",
+            "MoveSpeed",
+            "MaxStacks"
+          ]
+        },
+        {
+          "itemId": 4629,
+          "item": "Cosmic Drive",
+          "passive": "Spelldance",
+          "constants": [
+            "MovespeedAmount",
+            "StackDuration"
+          ]
+        },
+        {
+          "itemId": 6631,
+          "item": "Stridebreaker",
+          "passive": "Breaking Shockwave",
+          "constants": [
+            "Cooldown",
+            "SlashDamage",
+            "MSSlow",
+            "ActiveMS",
+            "Duration"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "attackSpeedPercent",
+      "label": "Attack Speed",
+      "passiveCount": 8,
+      "itemCount": 8,
+      "occurrences": [
+        {
+          "itemId": 2512,
+          "item": "Fiendhunter Bolts",
+          "passive": "Opening Barrage",
+          "constants": [
+            "Cooldown",
+            "NumberOfAttacks",
+            "Duration",
+            "BonusAS",
+            "CritModifier",
+            "BonusTrueDamage"
+          ]
+        },
+        {
+          "itemId": 2524,
+          "item": "Bandlepipes",
+          "passive": "Fanfare",
+          "constants": [
+            "BuffDuration",
+            "MoveSpeed",
+            "AuraAttackSpeed"
+          ]
+        },
+        {
+          "itemId": 3032,
+          "item": "Yun Tal Wildarrows",
+          "passive": "Flurry",
+          "constants": [
+            "Cooldown",
+            "ASMod",
+            "ASDuration",
+            "AACDR",
+            "CritCDR"
+          ]
+        },
+        {
+          "itemId": 3073,
+          "item": "Experimental Hexplate",
+          "passive": "Overdrive",
+          "constants": [
+            "Cooldown",
+            "BonusAS",
+            "BonusMS",
+            "HasteDuration"
+          ]
+        },
+        {
+          "itemId": 3100,
+          "item": "Lich Bane",
+          "passive": "Spellblade",
+          "constants": [
+            "Cooldown",
+            "SpellBladeDuration",
+            "SheenASBuff",
+            "SpellbladeDamage"
+          ]
+        },
+        {
+          "itemId": 3110,
+          "item": "Frozen Heart",
+          "passive": "Winter's Caress",
+          "constants": [
+            "ASPDSlow"
+          ]
+        },
+        {
+          "itemId": 3124,
+          "item": "Guinsoo's Rageblade",
+          "passive": "Seething Strike",
+          "constants": [
+            "AttackSpeedPerStack",
+            "BuffDuration",
+            "MaxStacks"
+          ]
+        },
+        {
+          "itemId": 3504,
+          "item": "Ardent Censer",
+          "passive": "Sanctify",
+          "constants": [
+            "Duration",
+            "AttackSpeedMin",
+            "OnHitMin"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "abilityPower",
+      "label": "Ability Power",
+      "passiveCount": 11,
+      "itemCount": 11,
+      "occurrences": [
+        {
+          "itemId": 1082,
+          "item": "Dark Seal",
+          "passive": "Glory",
+          "constants": [
+            "MaxGloryStacks",
+            "GloryLossOnDeath",
+            "APPerGlory"
+          ]
+        },
+        {
+          "itemId": 2139,
+          "item": "Elixir of Sorcery",
+          "passive": "Consume",
+          "constants": [
+            "Effect2Amount",
+            "Effect6Amount",
+            "Effect4Amount",
+            "Effect3Amount",
+            "Effect5Amount"
+          ]
+        },
+        {
+          "itemId": 2503,
+          "item": "Blackfire Torch",
+          "passive": "Blackfire",
+          "constants": [
+            "APPerStack"
+          ]
+        },
+        {
+          "itemId": 3003,
+          "item": "Archangel's Staff",
+          "passive": "Awe",
+          "constants": [
+            "APFromMana"
+          ]
+        },
+        {
+          "itemId": 3040,
+          "item": "Seraph's Embrace",
+          "passive": "Awe",
+          "constants": [
+            "BonusAPCalc"
+          ]
+        },
+        {
+          "itemId": 3041,
+          "item": "Mejai's Soulstealer",
+          "passive": "Glory",
+          "constants": [
+            "MaxGloryStacks",
+            "GloryLossOnDeath",
+            "APPerGlory",
+            "MoveSpeedMod",
+            "GloryThreshold"
+          ]
+        },
+        {
+          "itemId": 3089,
+          "item": "Rabadon's Deathcap",
+          "passive": "Magical Opus",
+          "constants": [
+            "APAmp"
+          ]
+        },
+        {
+          "itemId": 4633,
+          "item": "Riftmaker",
+          "passive": "Void Infusion",
+          "constants": [
+            "HealthToAPConversionPercent"
+          ]
+        },
+        {
+          "itemId": 6616,
+          "item": "Staff of Flowing Water",
+          "passive": "Rapids",
+          "constants": [
+            "APMod",
+            "AHMod",
+            "BuffDuration"
+          ]
+        },
+        {
+          "itemId": 6621,
+          "item": "Dawncore",
+          "passive": "First Light",
+          "constants": [
+            "HSPowerPerManaRegen",
+            "APPerManaRegen"
+          ]
+        },
+        {
+          "itemId": 6657,
+          "item": "Rod of Ages",
+          "passive": "Timeless",
+          "constants": [
+            "HealthPerStack",
+            "ManaPerStack",
+            "APPerStack",
+            "SecondsPerStack",
+            "MaxStacks"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "attackDamage",
+      "label": "Attack Damage",
+      "passiveCount": 7,
+      "itemCount": 6,
+      "occurrences": [
+        {
+          "itemId": 2140,
+          "item": "Elixir of Wrath",
+          "passive": "Consume",
+          "constants": [
+            "Effect2Amount",
+            "Effect3Amount",
+            "Effect4Amount"
+          ]
+        },
+        {
+          "itemId": 2501,
+          "item": "Overlord's Bloodmail",
+          "passive": "Tyranny",
+          "constants": [
+            "HPToADPercentage"
+          ]
+        },
+        {
+          "itemId": 2501,
+          "item": "Overlord's Bloodmail",
+          "passive": "Retribution",
+          "constants": [
+            "MissingHealthAD"
+          ]
+        },
+        {
+          "itemId": 3004,
+          "item": "Manamune",
+          "passive": "Awe",
+          "constants": [
+            "BonusADFromMana"
+          ]
+        },
+        {
+          "itemId": 3042,
+          "item": "Muramana",
+          "passive": "Awe",
+          "constants": [
+            "BonusADFromMana"
+          ]
+        },
+        {
+          "itemId": 3053,
+          "item": "Sterak's Gage",
+          "passive": "The Claws that Catch",
+          "constants": [
+            "BonusAD"
+          ]
+        },
+        {
+          "itemId": 6697,
+          "item": "Hubris",
+          "passive": "Eminence",
+          "constants": [
+            "TakedownWindow",
+            "BaseADBonus",
+            "ADPerStatue",
+            "BuffDuration"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "health",
+      "label": "Health",
+      "passiveCount": 4,
+      "itemCount": 4,
+      "occurrences": [
+        {
+          "itemId": 2138,
+          "item": "Elixir of Iron",
+          "passive": "Consume",
+          "constants": [
+            "Effect1Amount",
+            "Effect2Amount",
+            "Effect3Amount",
+            "Effect4Amount"
+          ]
+        },
+        {
+          "itemId": 2525,
+          "item": "Protoplasm Harness",
+          "passive": "Lifeline",
+          "constants": [
+            "Cooldown",
+            "LowHealthThreshold",
+            "MaxHealthGain",
+            "Duration",
+            "TotalHealthRegen",
+            "SizeIncrease",
+            "MSAmount",
+            "TenacityAmount"
+          ]
+        },
+        {
+          "itemId": 3083,
+          "item": "Warmog's Armor",
+          "passive": "Warmog's Vitality",
+          "constants": [
+            "HPAmp"
+          ]
+        },
+        {
+          "itemId": 3084,
+          "item": "Heartsteel",
+          "passive": "Colossal Consumption",
+          "constants": [
+            "Cooldown",
+            "TotalDemolishTime",
+            "BaseDamage",
+            "MaxHPRatio",
+            "DamageToMaxHealthRatio"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "mana",
+      "label": "Max Mana",
+      "passiveCount": 7,
+      "itemCount": 7,
+      "occurrences": [
+        {
+          "itemId": 2526,
+          "item": "Whispering Circlet",
+          "passive": "Manaflow",
+          "constants": [
+            "ManaChargeAmmoCD",
+            "ManaChargeMaxAmmo",
+            "ManaPerCharge",
+            "MaxMana"
+          ]
+        },
+        {
+          "itemId": 3003,
+          "item": "Archangel's Staff",
+          "passive": "Manaflow",
+          "constants": [
+            "ManaChargeAmmoCD",
+            "ManaChargeMaxAmmo",
+            "ManaPerCharge",
+            "MaxMana"
+          ]
+        },
+        {
+          "itemId": 3004,
+          "item": "Manamune",
+          "passive": "Manaflow",
+          "constants": [
+            "ManaChargeAmmoCD",
+            "ManaChargeMaxAmmo",
+            "ManaPerCharge",
+            "MaxMana"
+          ]
+        },
+        {
+          "itemId": 3026,
+          "item": "Guardian Angel",
+          "passive": "Rebirth",
+          "constants": [
+            "Cooldown",
+            "Effect1Amount",
+            "Effect4Amount",
+            "Effect2Amount"
+          ]
+        },
+        {
+          "itemId": 3070,
+          "item": "Tear of the Goddess",
+          "passive": "Manaflow",
+          "constants": [
+            "ManaChargeAmmoCD",
+            "ManaChargeMaxAmmo",
+            "ManaPerCharge",
+            "MaxMana"
+          ]
+        },
+        {
+          "itemId": 3119,
+          "item": "Winter's Approach",
+          "passive": "Manaflow",
+          "constants": [
+            "ManaChargeAmmoCD",
+            "ManaChargeMaxAmmo",
+            "ManaPerCharge",
+            "MaxMana"
+          ]
+        },
+        {
+          "itemId": 3802,
+          "item": "Lost Chapter",
+          "passive": "Enlighten",
+          "constants": [
+            "ManaRestorePercent",
+            "RestorationDuration"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "manaRegen",
+      "label": "Mana Regen",
+      "passiveCount": 2,
+      "itemCount": 2,
+      "occurrences": [
+        {
+          "itemId": 2139,
+          "item": "Elixir of Sorcery",
+          "passive": "Consume",
+          "constants": [
+            "Effect2Amount",
+            "Effect6Amount",
+            "Effect4Amount",
+            "Effect3Amount",
+            "Effect5Amount"
+          ]
+        },
+        {
+          "itemId": 6621,
+          "item": "Dawncore",
+          "passive": "First Light",
+          "constants": [
+            "HSPowerPerManaRegen",
+            "APPerManaRegen"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "armor",
+      "label": "Armor",
+      "passiveCount": 6,
+      "itemCount": 6,
+      "occurrences": [
+        {
+          "itemId": 2525,
+          "item": "Protoplasm Harness",
+          "passive": "Lifeline",
+          "constants": [
+            "Cooldown",
+            "LowHealthThreshold",
+            "MaxHealthGain",
+            "Duration",
+            "TotalHealthRegen",
+            "SizeIncrease",
+            "MSAmount",
+            "TenacityAmount"
+          ]
+        },
+        {
+          "itemId": 3071,
+          "item": "Black Cleaver",
+          "passive": "Carve",
+          "constants": [
+            "ShredPerStack",
+            "DebuffDuration",
+            "MaxStacks"
+          ]
+        },
+        {
+          "itemId": 3075,
+          "item": "Thornmail",
+          "passive": "Thorns",
+          "constants": [
+            "TotalDamage",
+            "GrievousAmount",
+            "GrievousDuration"
+          ]
+        },
+        {
+          "itemId": 3181,
+          "item": "Hullbreaker",
+          "passive": "Boarding Party",
+          "constants": [
+            "BonusMinionResists"
+          ]
+        },
+        {
+          "itemId": 3302,
+          "item": "Terminus",
+          "passive": "Juxtaposition",
+          "constants": [
+            "ARMRPerHitScaling",
+            "ARMRMaxScaling",
+            "BuffDuration",
+            "PenPerHit",
+            "PenMax",
+            "BuffDuration"
+          ]
+        },
+        {
+          "itemId": 6665,
+          "item": "Jak'Sho, The Protean",
+          "passive": "Voidborn Resilience",
+          "constants": [
+            "MaxStacks",
+            "BonusResistPercentage"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "magicResist",
+      "label": "Magic Resist",
+      "passiveCount": 6,
+      "itemCount": 6,
+      "occurrences": [
+        {
+          "itemId": 3118,
+          "item": "Malignance",
+          "passive": "Hatefog",
+          "constants": [
+            "GroundDuration",
+            "GroundBurnDamagePerTickTooltipOnly",
+            "MagicResistanceShred"
+          ]
+        },
+        {
+          "itemId": 3181,
+          "item": "Hullbreaker",
+          "passive": "Boarding Party",
+          "constants": [
+            "BonusMinionResists"
+          ]
+        },
+        {
+          "itemId": 3302,
+          "item": "Terminus",
+          "passive": "Juxtaposition",
+          "constants": [
+            "ARMRPerHitScaling",
+            "ARMRMaxScaling",
+            "BuffDuration",
+            "PenPerHit",
+            "PenMax",
+            "BuffDuration"
+          ]
+        },
+        {
+          "itemId": 4401,
+          "item": "Force of Nature",
+          "passive": "Steadfast",
+          "constants": [
+            "BonusMagicResist",
+            "MoveSpeed",
+            "MaxStacks"
+          ]
+        },
+        {
+          "itemId": 6665,
+          "item": "Jak'Sho, The Protean",
+          "passive": "Voidborn Resilience",
+          "constants": [
+            "MaxStacks",
+            "BonusResistPercentage"
+          ]
+        },
+        {
+          "itemId": 8010,
+          "item": "Bloodletter's Curse",
+          "passive": "Vile Decay",
+          "constants": [
+            "ShredPerStack",
+            "DebuffDuration",
+            "MaxStacks"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "damageAmpPercent",
+      "label": "Damage amplification",
+      "passiveCount": 11,
+      "itemCount": 11,
+      "occurrences": [
+        {
+          "itemId": 2523,
+          "item": "Hexoptics C44",
+          "passive": "Magnification",
+          "constants": [
+            "MaxDamageAmp",
+            "MaxRange"
+          ]
+        },
+        {
+          "itemId": 3036,
+          "item": "Lord Dominik's Regards",
+          "passive": "Giant Slayer",
+          "constants": [
+            "MaxBonusDamagePercent",
+            "MaxBonusHealth"
+          ]
+        },
+        {
+          "itemId": 3147,
+          "item": "Haunting Guise",
+          "passive": "Madness",
+          "constants": [
+            "DamageIncreasePerSecond",
+            "DamageIncreaseMax"
+          ]
+        },
+        {
+          "itemId": 3168,
+          "item": "Immortal Path",
+          "passive": "Now and Forever",
+          "constants": [
+            "DamageMod",
+            "HealingMod"
+          ]
+        },
+        {
+          "itemId": 3877,
+          "item": "Bloodsong",
+          "passive": "Spellblade",
+          "constants": [
+            "Cooldown",
+            "SpellbladeDamage",
+            "MeleeDamageAmp",
+            "RangedDamageAmp",
+            "DebuffDuration"
+          ]
+        },
+        {
+          "itemId": 4005,
+          "item": "Imperial Mandate",
+          "passive": "Command",
+          "constants": [
+            "DamageAmp",
+            "DamageAmpDuration"
+          ]
+        },
+        {
+          "itemId": 4628,
+          "item": "Horizon Focus",
+          "passive": "Hypershot",
+          "constants": [
+            "SnipeRange",
+            "BuffDuration",
+            "DamageAmp"
+          ]
+        },
+        {
+          "itemId": 4633,
+          "item": "Riftmaker",
+          "passive": "Void Corruption",
+          "constants": [
+            "EternityDamageIncreasePerSecond",
+            "EternityDamageIncreaseMax",
+            "MeleeItemCalcValue",
+            "RangedItemCalcValue"
+          ]
+        },
+        {
+          "itemId": 4645,
+          "item": "Shadowflame",
+          "passive": "Cinderbloom",
+          "constants": [
+            "HealthThreshold",
+            "SpellItemDamageAmp"
+          ]
+        },
+        {
+          "itemId": 6653,
+          "item": "Liandry's Torment",
+          "passive": "Suffering",
+          "constants": [
+            "DamageIncreasePerSecond",
+            "DamageIncreaseMax"
+          ]
+        },
+        {
+          "itemId": 8020,
+          "item": "Abyssal Mask",
+          "passive": "Unmake",
+          "constants": [
+            "DamageAmp"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "damageReduction",
+      "label": "Damage reduction",
+      "passiveCount": 5,
+      "itemCount": 5,
+      "occurrences": [
+        {
+          "itemId": 3047,
+          "item": "Plated Steelcaps",
+          "passive": "Plating",
+          "constants": [
+            "Effect1Amount"
+          ]
+        },
+        {
+          "itemId": 3082,
+          "item": "Warden's Mail",
+          "passive": "Rock Solid",
+          "constants": [
+            "BlockBase"
+          ]
+        },
+        {
+          "itemId": 3143,
+          "item": "Randuin's Omen",
+          "passive": "Resilience",
+          "constants": [
+            "PercentCritDamageReduction"
+          ]
+        },
+        {
+          "itemId": 3174,
+          "item": "Armored Advance",
+          "passive": "Plating",
+          "constants": [
+            "DamageReduction"
+          ]
+        },
+        {
+          "itemId": 3869,
+          "item": "Celestial Opposition",
+          "passive": "Blessing of the Mountain",
+          "constants": [
+            "Cooldown",
+            "MeleeShieldDRPercentage",
+            "RangedShieldDRPercentage",
+            "ShieldLingerAfterInitiallyPopped",
+            "SlowAmount",
+            "SlowDuration"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "grievousWoundsPercent",
+      "label": "Grievous Wounds",
+      "passiveCount": 7,
+      "itemCount": 7,
+      "occurrences": [
+        {
+          "itemId": 3033,
+          "item": "Mortal Reminder",
+          "passive": "Grievous Wounds",
+          "constants": [
+            "GrievousAmount",
+            "GrievousDuration"
+          ]
+        },
+        {
+          "itemId": 3075,
+          "item": "Thornmail",
+          "passive": "Thorns",
+          "constants": [
+            "TotalDamage",
+            "GrievousAmount",
+            "GrievousDuration"
+          ]
+        },
+        {
+          "itemId": 3076,
+          "item": "Bramble Vest",
+          "passive": "Thorns",
+          "constants": [
+            "TotalDamage",
+            "GrievousAmount",
+            "GrievousDuration"
+          ]
+        },
+        {
+          "itemId": 3123,
+          "item": "Executioner's Calling",
+          "passive": "Grievous Wounds",
+          "constants": [
+            "GrievousAmount",
+            "GrievousDuration"
+          ]
+        },
+        {
+          "itemId": 3165,
+          "item": "Morellonomicon",
+          "passive": "Grievous Wounds",
+          "constants": [
+            "GrievousAmount",
+            "GrievousDuration"
+          ]
+        },
+        {
+          "itemId": 3916,
+          "item": "Oblivion Orb",
+          "passive": "Grievous Wounds",
+          "constants": [
+            "GrievousAmount",
+            "GrievousDuration"
+          ]
+        },
+        {
+          "itemId": 6609,
+          "item": "Chempunk Chainsword",
+          "passive": "Hackshorn",
+          "constants": [
+            "GrievousAmount",
+            "GrievousDuration"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "goldGeneration",
+      "label": "Gold",
+      "passiveCount": 6,
+      "itemCount": 4,
+      "occurrences": [
+        {
+          "itemId": 1083,
+          "item": "Cull",
+          "passive": "Reap",
+          "constants": [
+            "OnHitHeal",
+            "MinionKillGold",
+            "MinionKillThreshold",
+            "CompleteGold"
+          ]
+        },
+        {
+          "itemId": 3865,
+          "item": "World Atlas",
+          "passive": "Support Quest",
+          "constants": [
+            "QuestGoldRequirement"
+          ]
+        },
+        {
+          "itemId": 3865,
+          "item": "World Atlas",
+          "passive": "Shared Riches",
+          "constants": [
+            "ChargeCooldown",
+            "MaxCharges"
+          ]
+        },
+        {
+          "itemId": 3866,
+          "item": "Runic Compass",
+          "passive": "Support Quest",
+          "constants": [
+            "QuestGoldRequirement"
+          ]
+        },
+        {
+          "itemId": 3866,
+          "item": "Runic Compass",
+          "passive": "Shared Riches",
+          "constants": [
+            "ChargeCooldown",
+            "MaxCharges"
+          ]
+        },
+        {
+          "itemId": 6676,
+          "item": "The Collector",
+          "passive": "Taxes",
+          "constants": [
+            "GoldAmount"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sizePercent",
+      "label": "Size",
+      "passiveCount": 3,
+      "itemCount": 3,
+      "occurrences": [
+        {
+          "itemId": 2138,
+          "item": "Elixir of Iron",
+          "passive": "Consume",
+          "constants": [
+            "Effect1Amount",
+            "Effect2Amount",
+            "Effect3Amount",
+            "Effect4Amount"
+          ]
+        },
+        {
+          "itemId": 2525,
+          "item": "Protoplasm Harness",
+          "passive": "Lifeline",
+          "constants": [
+            "Cooldown",
+            "LowHealthThreshold",
+            "MaxHealthGain",
+            "Duration",
+            "TotalHealthRegen",
+            "SizeIncrease",
+            "MSAmount",
+            "TenacityAmount"
+          ]
+        },
+        {
+          "itemId": 3084,
+          "item": "Heartsteel",
+          "passive": "Goliath",
+          "constants": [
+            "HealthSizeThreshold",
+            "SizeAmount",
+            "SizeCap"
+          ]
+        }
+      ]
+    }
+  ],
+  "unusualKeysBySource": {
+    "ultimateHaste": {
+      "bin": "named data value (e.g. \"UltimateHaste\") referenced by the tooltip template",
+      "ddragon": "description text only",
+      "cdragon": "description text only",
+      "meraki": "passive text only (no stats key)",
+      "wiki": "effect description text only"
+    },
+    "summonerSpellHaste": {
+      "bin": "named data value",
+      "ddragon": "description text only",
+      "cdragon": "description text only",
+      "meraki": "text only",
+      "wiki": "text only"
+    },
+    "basicAbilityHaste": {
+      "bin": "named data value",
+      "ddragon": "description text only",
+      "cdragon": "description text only",
+      "meraki": "text only",
+      "wiki": "text only"
+    },
+    "slowResistPercent": {
+      "bin": "stat field mPercentSlowResistMod (+ tooltip data value)",
+      "ddragon": "description text only",
+      "cdragon": "description text only",
+      "meraki": "text only",
+      "wiki": "text only"
+    }
+  }
+}

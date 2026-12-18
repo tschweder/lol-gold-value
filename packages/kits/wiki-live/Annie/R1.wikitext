@@ -1,0 +1,40 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Summon: Tibbers|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Annie
+|skill        = R
+|icon         = false
+|icon2        = Summon Tibbers.png
+|description  = {{sbc|Passive:}} '''Annie''' gains {{sti|{{as|magic penetration}}}}.
+|leveling     = {{st|Magic Penetration|{{ap|10 to 20 3}}%}}
+|description2 = {{sbc|Active:}} '''Annie''' summons {{ui|Tibbers}} to the target location in a burst of flame, dealing {{as|magic damage}} to enemies near him. ''Summon: Tibbers'' can be recast at any time while {{ui|Tibbers}} is alive.
+|leveling2    = {{st|Initial Magic Damage|{{ap|150 to 400}} {{as|(+ 75% AP)}}}}
+|description3 = {{ui|Tibbers}} then remains on the field as a controllable {{tip|pet}} for up to 45 seconds.
+|icon4        = Summon- Tibbers 2.png
+|description4 = {{sbc|Recast:}} '''Annie''' directs {{ui|Tibbers}} to the target location.
+|description5 = ''Summon: Tibbers' recast can be used while affected by {{tip|cast-inhibiting crowd control}}. See [[Annie#Pets|Pets]] for more details about {{ui|Tibbers}}.''
+|target range = {{tip|cr|icononly = true}} {{tt|600|Cast range}} <!-- / {{tt|X|Tibbers snap-back range}}-->
+|effect radius= {{dv|{{tip|cr|icononly = true}} {{tt|250|Summon impact radius}}|{{tip|cr|icononly = true}} {{tt|350|Tibbers' aura radius}}}}
+|cooldown     = {{ap|130 to 100}}
+|cdstart      = on-cast
+|cost         = 100
+|costtype     = Mana
+|cast time    = {{dv|{{tt|{{fd|0.25}}|Initial cast}}|{{tt|None|Recasts}}}}
+|queue time   = {{tt|{{fd|0.5}}|Initial cast}}
+|targeting    = Location
+|damagetype   = magic
+|spelleffects = special
+|affects      = Enemies / Tibbers
+|spellshield  = True
+|outofrange   = Walk in range of the target location to cast (first cast)
+|notes        = 
+* Only the initial cast counts as an ability activation for the purposes of on-cast effects such as {{tip|Spellblade}}<!-- and triggering {{ais|Force Pulse|Kassadin}} passive-->.
+** Recasting the ability does, however, count as casting an ultimate ability for the purposes of {{iis|Experimental Hexplate}} {{nie|Overdrive}} and similar effects.{{bug}}
+** {{pending for test}} What about {{ais|Force Pulse|Kassadin}}?
+* The active deals {{tip|area damage}}.
+* Tibbers will {{tip|blink}} back next to '''Annie''' if he gets too far away.
+* Recasting ''Summon: Tibbers'' does not interrupt {{sis|Recall}} channel.
+|flavorsound = {{sm2|Annie_Original_R_1.ogg}} ''"Get 'em, Tibbers!"''
+<!-- Blurb -->
+|blurb         = {{sbc|Passive:}} {{ci|Annie}} gains {{as|{{sti|magic penetration}}}}.
+|blurb2        = {{sbc|Active:}} '''Annie''' summons her bear {{ui|Tibbers}}, dealing {{as|magic damage}} to enemies in the area.
+|blurb3       = {{ui|Tibbers}} deals {{as|magic damage}} with his attacks and also burns nearby enemies. Re-cast to direct him.
+}}

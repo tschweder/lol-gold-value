@@ -1,0 +1,18 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Happy Hour|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Gragas
+|skill        = I
+|icon         = Happy Hour.png
+|blurb        = {{sbc|Innate:}} Every few seconds, {{ci|Gragas}} will {{tip|heal}} a portion of {{as|his '''maximum''' health}} upon casting an {{tip|ability}}.
+|description  = {{sbc|Innate:}} Periodically, after casting an {{tip|ability}}, '''Gragas''' {{tip|heals}} himself for {{as|{{sti|health|{{fd|5.5}}% of his '''maximum''' health}}}}.
+|static       = {{pp|12 to 6|1;6;11;16}}
+|targeting    = Passive
+|affects      = Self
+|damagetype   = 
+|spellshield  = 
+|spelleffects = 
+|projectile   = 
+|grounded     = 
+|knockdown    = 
+|notes        = 
+* No additional details.
+}}

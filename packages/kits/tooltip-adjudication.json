@@ -1,0 +1,10 @@
+{
+ "note": "Hand verdicts for scripts/tooltip-check.ts: parts whose calculator numbers have no single wiki leveling line to match, with the evidence that they are the game's numbers.",
+ "verdicts": {
+  "Annie.R[1]": { "verdict": "match-bin", "why": "Tibbers' aura is not in the wiki ability template (it is on Tibbers' own page); bin TibbersAuraDamage = auradamage 10/15/20 (+4% AP), tooltip string: 'Tibbers burns nearby enemies for {tibbersauradamage} magic damage per second' (Data Dragon leveltip 'Aura Damage')" },
+  "Zed.R[0]": { "verdict": "match-split", "why": "wiki Physical Damage = 100% AD (+ 25/40/55% of damage stored): this part is the 100% AD; the stored-damage share is the next part (flagged as modelled, it depends on the combo)" },
+  "Jinx.R[0]": { "verdict": "match-split", "why": "wiki Minimum Physical Damage = (200 to 500) x 0.1 (+ 12% bonus AD) (+ 25 to 35% of missing health): flat part here, the missing-health part is Jinx.R[2]" },
+  "Jinx.R[1]": { "verdict": "match-split", "why": "wiki Maximum Physical Damage = 200 to 500 (+ 120% bonus AD) (+ 25 to 35% of missing health): flat part here, the missing-health part is Jinx.R[2]" },
+  "Jinx.R[2]": { "verdict": "match-split", "why": "wiki: + 25 to 35% of the target's missing health on both the minimum and the maximum line (applies at every distance)" }
+ }
+}

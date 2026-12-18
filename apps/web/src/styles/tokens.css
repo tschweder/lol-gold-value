@@ -1,0 +1,73 @@
+/* Design tokens — Gold Value. Dark teal ground, warm cream text, one gold accent. */
+:root {
+  color-scheme: dark;
+
+  /* surfaces */
+  --bg: #0b2226;
+  --well: #071a1d;
+  --raise: #0f2b31;
+  --band-a: #11313a;
+  --band-b: #0d282f;
+
+  /* lines */
+  --rule: #234a52;
+  --rule-soft: rgba(35, 74, 82, 0.6);
+  --rule-strong: #6b9199;
+
+  /* text */
+  --text: #ede8da;
+  --dim: #a6bec0;
+  --faint: #7c9aa0;
+  --ink: #14181a;
+
+  /* meaning */
+  --gold: #f2c94c;            /* brand accent, cost figures, raw-stat value, focus ring */
+  --passive: #8fd3c1;         /* passive value (hatched when drawn as a bar) */
+  --over: #7fd18b;            /* above par */
+  --under: #f08a5d;           /* below par */
+  --par: rgba(237, 232, 218, 0.6);
+  --track: rgba(237, 232, 218, 0.09);
+  --veil: rgba(4, 14, 16, 0.76);
+  --hatch: repeating-linear-gradient(135deg, var(--passive) 0 3px, rgba(143, 211, 193, 0.34) 3px 6px);
+
+  /* type */
+  --font-ui: 'Archivo Variable', system-ui, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+  --fs-xs: 12px;              /* smallest text anywhere */
+  --fs-sm: 13px;
+  --fs-md: 14px;              /* body */
+  --fs-lg: 16px;
+
+  /* shape */
+  --r1: 2px;
+  --r2: 3px;
+  --r3: 4px;
+  --r4: 6px;
+  --gutter: 24px;
+  --maxw: 1440px;
+
+  /* depth — only on floating layers */
+  --shadow-pop: 0 12px 24px rgba(0, 0, 0, 0.55);
+  --shadow-panel: 0 15px 30px rgba(0, 0, 0, 0.5);
+  --shadow-modal: 0 30px 60px rgba(0, 0, 0, 0.6);
+
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --t-fast: 120ms;
+  --t-med: 200ms;
+}
+
+@media (max-width: 767px) {
+  :root { --gutter: 16px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --t-fast: 0ms; --t-med: 0ms; }
+  *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; scroll-behavior: auto !important; }
+}
+
+/* damage types (damage calculator) */
+:root {
+  --dmg-physical: #eda15f;
+  --dmg-magic: #7fb2f0;
+  --dmg-true: #ede8da;
+}

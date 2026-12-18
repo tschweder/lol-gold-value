@@ -1,0 +1,4 @@
+Original pixel art drawn in code for Gold Value (lol.stragas.com), 2026-12-05.
+Generator: docs/research/pixel-dummy/tools/make_pixel_sprites.py (+ sprites_monsters.py, sprites_fx.py, pixelkit.py).
+No third-party or Riot Games art was used or traced; the monsters and effects are generic designs.
+May be licensed under the project licence or dedicated to the public domain (CC0 1.0). No attribution required.

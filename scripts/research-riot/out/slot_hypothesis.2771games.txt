@@ -1,0 +1,50 @@
+H1 (named item entries, late kills):  {'match': 3248, 'mismatch': 28}
+   mismatch example: ('6698active', 7, 0, [0, 0, 0, 0, 0, 0, 0])
+   mismatch example: ('3077active', 8, 3748, [3742, 3084, 3748, 3065, 3009, 1033, 3364])
+   mismatch example: ('3077active', 6, 3074, [3074, 1055, 6610, 6697, 0, 0, 3363])
+   mismatch example: ('3077active', 6, 3074, [3074, 1055, 6610, 6697, 0, 0, 3363])
+   mismatch example: ('3077active', 6, 3074, [3074, 1055, 6610, 6697, 0, 0, 3363])
+
+H2 empty-name entries in item slots, late kills -> end-of-game item in that slot:
+   Zhonya's Hourglass                432  phys/magic/true=[567, 14683, 1064]
+   Kraken Slayer                     431  phys/magic/true=[27896, 4001, 5479]
+   Blackfire Torch                   413  phys/magic/true=[0, 10216, 0]
+   Hextech Rocketbelt                303  phys/magic/true=[0, 6755, 1717]
+   Hexoptics C44                     245  phys/magic/true=[15429, 0, 147]
+   Infinity Edge                     235  phys/magic/true=[15719, 103, 1256]
+   Luden's Echo                      235  phys/magic/true=[0, 6143, 0]
+   Blade of The Ruined King          209  phys/magic/true=[15536, 650, 533]
+   Refillable Potion                 199  phys/magic/true=[4124, 3192, 570]
+   0                                 184  phys/magic/true=[2059, 3379, 1608]
+   Liandry's Torment                 180  phys/magic/true=[0, 4398, 0]
+   The Collector                     175  phys/magic/true=[4734, 287, 4510]
+   Yun Tal Wildarrows                173  phys/magic/true=[13623, 0, 0]
+   Dark Seal                         169  phys/magic/true=[0, 3771, 2049]
+   Shadowflame                       166  phys/magic/true=[0, 4557, 476]
+   Trinity Force                     159  phys/magic/true=[8854, 500, 863]
+   Ionian Boots of Lucidity          156  phys/magic/true=[320, 4896, 354]
+   Guinsoo's Rageblade               141  phys/magic/true=[9391, 5127, 378]
+   Redemption                        128  phys/magic/true=[0, 2248, 0]
+   Phantom Dancer                    113  phys/magic/true=[8441, 42, 0]
+   Muramana                          113  phys/magic/true=[4145, 737, 0]
+   Mikael's Blessing                 110  phys/magic/true=[0, 2171, 0]
+   Dream Maker                       110  phys/magic/true=[0, 1994, 0]
+   Essence Reaver                    109  phys/magic/true=[2963, 964, 734]
+   Spellslinger's Shoes              106  phys/magic/true=[0, 2858, 756]
+   Rylai's Crystal Scepter           106  phys/magic/true=[0, 2575, 0]
+   Malignance                         99  phys/magic/true=[0, 2499, 0]
+   Rabadon's Deathcap                 97  phys/magic/true=[0, 2469, 524]
+   Seraph's Embrace                   97  phys/magic/true=[0, 2222, 0]
+   Youmuu's Ghostblade                96  phys/magic/true=[463, 1083, 2265]
+   Doran's Ring                       94  phys/magic/true=[0, 2309, 64]
+   Boots of Swiftness                 94  phys/magic/true=[862, 1644, 281]
+   Echoes of Helia                    93  phys/magic/true=[0, 1763, 0]
+   Shattered Armguard                 90  phys/magic/true=[0, 2484, 239]
+   Lord Dominik's Regards             84  phys/magic/true=[3326, 424, 998]
+   Imperial Mandate                   84  phys/magic/true=[0, 1634, 0]
+   Dusk and Dawn                      82  phys/magic/true=[278, 7302, 1403]
+   Plated Steelcaps                   82  phys/magic/true=[1636, 1063, 877]
+   Sundered Sky                       81  phys/magic/true=[123, 418, 3160]
+   Needlessly Large Rod               81  phys/magic/true=[0, 2005, 339]
+
+H3 'burning' vs Elder Dragon: {'no_elder_before': 51607, 'after_elder': 233}

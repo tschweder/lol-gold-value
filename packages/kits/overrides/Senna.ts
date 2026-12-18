@@ -1,0 +1,3 @@
+import type { ChampionOverride } from '../src/lib/override.ts';
+// Evidence: wiki Senna/Dawning Shadow — global beam: damage to enemies in the centre, shield to all allies (Mist-stack scaling of the shield ignored).
+export default { id: 'Senna', abilities: { W: { maxTargets: 1, notes: ['damage only to the first enemy hit (the root is the area effect)'] }, R: { trusted: true, notes: ['shield scales with Mist stacks (buff counter): base value only', 'QA (ultimate table): maxTargets 5 removed — it made the engine count the damage on 3 enemies (44% of her offense); the damage is a narrow line (area rule: 1.5 targets), the shield still reaches every ally the scenario allows'] } } } satisfies ChampionOverride;

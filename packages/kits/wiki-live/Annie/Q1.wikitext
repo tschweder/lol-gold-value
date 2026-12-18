@@ -1,0 +1,28 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Disintegrate|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Annie
+|skill        = Q
+|icon         = Disintegrate.png
+|description  = {{sbc|Active:}} '''Annie''' hurls a fireball at the target enemy that deals {{as|magic damage}}.
+|leveling     = {{st|Magic Damage|{{ap|80 to 260}} {{as|(+ 80% AP)}}}}
+|description2 = If this kills the target, ''Disintegrate's'' {{sti|cooldown}} is reduced by 50% and its {{as|{{sti|mana cost}}}} is refunded.
+|target range = {{tip|cr|icononly=true}} 625
+|cooldown     = 4
+|cost         = {{ap|60 to 80}}
+|costtype     = Mana
+|speed        = 1400
+|cast time    = {{fd|0.25}}
+|queue time   = {{fd|0.5}}
+|targeting    = Unit
+|affects      = Enemies
+|damagetype   = Magic
+|projectile   = True
+|callforhelp  = True
+|spelleffects = spell
+|spellshield  = True
+|notes  = 
+* ''Disintegrate'' will also grant the cooldown reduction and mana cost refund if the target is dead upon the missile's arrival.
+{{Unit-targeted cancel conditions}}
+<!-- Blurb -->
+|blurb        = {{sbc|Active:}} {{ci|Annie}} hurls a fireball at the target enemy that deals {{as|magic damage}}.
+|blurb2       = If this kills the target, the {{sti|cooldown}} is reduced and the {{as|{{sti|mana cost}}}} is refunded.
+}}

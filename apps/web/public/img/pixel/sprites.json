@@ -1,0 +1,1328 @@
+{
+ "version": 1,
+ "generatedBy": "docs/research/pixel-dummy/tools/make_pixel_sprites.py",
+ "licence": "Original work for Gold Value (see LICENSE.txt); no third-party art.",
+ "render": "Draw at an integer scale (3x/4x) with image-rendering: pixelated. Frame rects are [x, y, w, h] in sheet pixels. ms = suggested time per frame (0 = hold); loop = repeat.",
+ "sheets": {
+  "drakes": {
+   "file": "drakes.png",
+   "size": [
+    432,
+    392
+   ],
+   "sprites": {
+    "drake.infernal": {
+     "frameSize": [
+      72,
+      56
+     ],
+     "anchor": [
+      38,
+      53
+     ],
+     "animations": {
+      "idle": {
+       "frames": [
+        [
+         0,
+         0,
+         72,
+         56
+        ],
+        [
+         72,
+         0,
+         72,
+         56
+        ],
+        [
+         144,
+         0,
+         72,
+         56
+        ],
+        [
+         216,
+         0,
+         72,
+         56
+        ]
+       ],
+       "ms": 200,
+       "loop": true
+      },
+      "hit": {
+       "frames": [
+        [
+         288,
+         0,
+         72,
+         56
+        ]
+       ],
+       "ms": 90,
+       "loop": false
+      },
+      "slain": {
+       "frames": [
+        [
+         360,
+         0,
+         72,
+         56
+        ]
+       ],
+       "ms": 0,
+       "loop": false
+      }
+     },
+     "note": "anchor = ground point under the body; faces left"
+    },
+    "drake.ocean": {
+     "frameSize": [
+      72,
+      56
+     ],
+     "anchor": [
+      38,
+      53
+     ],
+     "animations": {
+      "idle": {
+       "frames": [
+        [
+         0,
+         56,
+         72,
+         56
+        ],
+        [
+         72,
+         56,
+         72,
+         56
+        ],
+        [
+         144,
+         56,
+         72,
+         56
+        ],
+        [
+         216,
+         56,
+         72,
+         56
+        ]
+       ],
+       "ms": 200,
+       "loop": true
+      },
+      "hit": {
+       "frames": [
+        [
+         288,
+         56,
+         72,
+         56
+        ]
+       ],
+       "ms": 90,
+       "loop": false
+      },
+      "slain": {
+       "frames": [
+        [
+         360,
+         56,
+         72,
+         56
+        ]
+       ],
+       "ms": 0,
+       "loop": false
+      }
+     },
+     "note": "anchor = ground point under the body; faces left"
+    },
+    "drake.mountain": {
+     "frameSize": [
+      72,
+      56
+     ],
+     "anchor": [
+      38,
+      53
+     ],
+     "animations": {
+      "idle": {
+       "frames": [
+        [
+         0,
+         112,
+         72,
+         56
+        ],
+        [
+         72,
+         112,
+         72,
+         56
+        ],
+        [
+         144,
+         112,
+         72,
+         56
+        ],
+        [
+         216,
+         112,
+         72,
+         56
+        ]
+       ],
+       "ms": 200,
+       "loop": true
+      },
+      "hit": {
+       "frames": [
+        [
+         288,
+         112,
+         72,
+         56
+        ]
+       ],
+       "ms": 90,
+       "loop": false
+      },
+      "slain": {
+       "frames": [
+        [
+         360,
+         112,
+         72,
+         56
+        ]
+       ],
+       "ms": 0,
+       "loop": false
+      }
+     },
+     "note": "anchor = ground point under the body; faces left"
+    },
+    "drake.cloud": {
+     "frameSize": [
+      72,
+      56
+     ],
+     "anchor": [
+      38,
+      53
+     ],
+     "animations": {
+      "idle": {
+       "frames": [
+        [
+         0,
+         168,
+         72,
+         56
+        ],
+        [
+         72,
+         168,
+         72,
+         56
+        ],
+        [
+         144,
+         168,
+         72,
+         56
+        ],
+        [
+         216,
+         168,
+         72,
+         56
+        ]
+       ],
+       "ms": 200,
+       "loop": true
+      },
+      "hit": {
+       "frames": [
+        [
+         288,
+         168,
+         72,
+         56
+        ]
+       ],
+       "ms": 90,
+       "loop": false
+      },
+      "slain": {
+       "frames": [
+        [
+         360,
+         168,
+         72,
+         56
+        ]
+       ],
+       "ms": 0,
+       "loop": false
+      }
+     },
+     "note": "anchor = ground point under the body; faces left"
+    },
+    "drake.hextech": {
+     "frameSize": [
+      72,
+      56
+     ],
+     "anchor": [
+      38,
+      53
+     ],
+     "animations": {
+      "idle": {
+       "frames": [
+        [
+         0,
+         224,
+         72,
+         56
+        ],
+        [
+         72,
+         224,
+         72,
+         56
+        ],
+        [
+         144,
+         224,
+         72,
+         56
+        ],
+        [
+         216,
+         224,
+         72,
+         56
+        ]
+       ],
+       "ms": 200,
+       "loop": true
+      },
+      "hit": {
+       "frames": [
+        [
+         288,
+         224,
+         72,
+         56
+        ]
+       ],
+       "ms": 90,
+       "loop": false
+      },
+      "slain": {
+       "frames": [
+        [
+         360,
+         224,
+         72,
+         56
+        ]
+       ],
+       "ms": 0,
+       "loop": false
+      }
+     },
+     "note": "anchor = ground point under the body; faces left"
+    },
+    "drake.chemtech": {
+     "frameSize": [
+      72,
+      56
+     ],
+     "anchor": [
+      38,
+      53
+     ],
+     "animations": {
+      "idle": {
+       "frames": [
+        [
+         0,
+         280,
+         72,
+         56
+        ],
+        [
+         72,
+         280,
+         72,
+         56
+        ],
+        [
+         144,
+         280,
+         72,
+         56
+        ],
+        [
+         216,
+         280,
+         72,
+         56
+        ]
+       ],
+       "ms": 200,
+       "loop": true
+      },
+      "hit": {
+       "frames": [
+        [
+         288,
+         280,
+         72,
+         56
+        ]
+       ],
+       "ms": 90,
+       "loop": false
+      },
+      "slain": {
+       "frames": [
+        [
+         360,
+         280,
+         72,
+         56
+        ]
+       ],
+       "ms": 0,
+       "loop": false
+      }
+     },
+     "note": "anchor = ground point under the body; faces left"
+    },
+    "drake.elder": {
+     "frameSize": [
+      72,
+      56
+     ],
+     "anchor": [
+      38,
+      53
+     ],
+     "animations": {
+      "idle": {
+       "frames": [
+        [
+         0,
+         336,
+         72,
+         56
+        ],
+        [
+         72,
+         336,
+         72,
+         56
+        ],
+        [
+         144,
+         336,
+         72,
+         56
+        ],
+        [
+         216,
+         336,
+         72,
+         56
+        ]
+       ],
+       "ms": 200,
+       "loop": true
+      },
+      "hit": {
+       "frames": [
+        [
+         288,
+         336,
+         72,
+         56
+        ]
+       ],
+       "ms": 90,
+       "loop": false
+      },
+      "slain": {
+       "frames": [
+        [
+         360,
+         336,
+         72,
+         56
+        ]
+       ],
+       "ms": 0,
+       "loop": false
+      }
+     },
+     "note": "anchor = ground point under the body; faces left"
+    }
+   }
+  },
+  "serpent": {
+   "file": "serpent.png",
+   "size": [
+    576,
+    80
+   ],
+   "sprites": {
+    "serpent": {
+     "frameSize": [
+      96,
+      80
+     ],
+     "anchor": [
+      52,
+      74
+     ],
+     "animations": {
+      "idle": {
+       "frames": [
+        [
+         0,
+         0,
+         96,
+         80
+        ],
+        [
+         96,
+         0,
+         96,
+         80
+        ],
+        [
+         192,
+         0,
+         96,
+         80
+        ],
+        [
+         288,
+         0,
+         96,
+         80
+        ]
+       ],
+       "ms": 240,
+       "loop": true
+      },
+      "hit": {
+       "frames": [
+        [
+         384,
+         0,
+         96,
+         80
+        ]
+       ],
+       "ms": 90,
+       "loop": false
+      },
+      "slain": {
+       "frames": [
+        [
+         480,
+         0,
+         96,
+         80
+        ]
+       ],
+       "ms": 0,
+       "loop": false
+      }
+     },
+     "note": "purple void serpent (Baron stand-in); anchor = centre of the pit; faces left"
+    }
+   }
+  },
+  "smite": {
+   "file": "smite.png",
+   "size": [
+    160,
+    64
+   ],
+   "sprites": {
+    "smite": {
+     "frameSize": [
+      32,
+      64
+     ],
+     "anchor": [
+      16,
+      58
+     ],
+     "animations": {
+      "strike": {
+       "frames": [
+        [
+         0,
+         0,
+         32,
+         64
+        ],
+        [
+         32,
+         0,
+         32,
+         64
+        ],
+        [
+         64,
+         0,
+         32,
+         64
+        ],
+        [
+         96,
+         0,
+         32,
+         64
+        ],
+        [
+         128,
+         0,
+         32,
+         64
+        ]
+       ],
+       "ms": 60,
+       "loop": false
+      }
+     },
+     "note": "anchor = impact point; place it on the monster centre; total ~300 ms"
+    }
+   }
+  },
+  "rune-fx": {
+   "file": "rune-fx.png",
+   "size": [
+    96,
+    160
+   ],
+   "sprites": {
+    "rune.electrocute": {
+     "frameSize": [
+      16,
+      16
+     ],
+     "anchor": [
+      8,
+      8
+     ],
+     "animations": {
+      "burst": {
+       "frames": [
+        [
+         0,
+         0,
+         16,
+         16
+        ],
+        [
+         16,
+         0,
+         16,
+         16
+        ],
+        [
+         32,
+         0,
+         16,
+         16
+        ],
+        [
+         48,
+         0,
+         16,
+         16
+        ]
+       ],
+       "ms": 70,
+       "loop": false
+      }
+     }
+    },
+    "rune.lethal-tempo-pip": {
+     "frameSize": [
+      8,
+      8
+     ],
+     "anchor": [
+      4,
+      4
+     ],
+     "animations": {
+      "empty": {
+       "frames": [
+        [
+         0,
+         16,
+         8,
+         8
+        ]
+       ],
+       "ms": 0,
+       "loop": false
+      },
+      "pop": {
+       "frames": [
+        [
+         8,
+         16,
+         8,
+         8
+        ]
+       ],
+       "ms": 0,
+       "loop": false
+      },
+      "filled": {
+       "frames": [
+        [
+         16,
+         16,
+         8,
+         8
+        ]
+       ],
+       "ms": 0,
+       "loop": false
+      },
+      "max": {
+       "frames": [
+        [
+         24,
+         16,
+         8,
+         8
+        ]
+       ],
+       "ms": 0,
+       "loop": false
+      }
+     }
+    },
+    "rune.conqueror-flame": {
+     "frameSize": [
+      16,
+      16
+     ],
+     "anchor": [
+      8,
+      8
+     ],
+     "animations": {
+      "loop": {
+       "frames": [
+        [
+         0,
+         24,
+         16,
+         16
+        ],
+        [
+         16,
+         24,
+         16,
+         16
+        ],
+        [
+         32,
+         24,
+         16,
+         16
+        ]
+       ],
+       "ms": 120,
+       "loop": true
+      }
+     }
+    },
+    "rune.conqueror-pip": {
+     "frameSize": [
+      8,
+      8
+     ],
+     "anchor": [
+      4,
+      4
+     ],
+     "animations": {
+      "empty": {
+       "frames": [
+        [
+         0,
+         40,
+         8,
+         8
+        ]
+       ],
+       "ms": 0,
+       "loop": false
+      },
+      "filled": {
+       "frames": [
+        [
+         8,
+         40,
+         8,
+         8
+        ]
+       ],
+       "ms": 0,
+       "loop": false
+      },
+      "full": {
+       "frames": [
+        [
+         16,
+         40,
+         8,
+         8
+        ]
+       ],
+       "ms": 0,
+       "loop": false
+      }
+     }
+    },
+    "rune.press-the-attack": {
+     "frameSize": [
+      16,
+      16
+     ],
+     "anchor": [
+      8,
+      8
+     ],
+     "animations": {
+      "mark1": {
+       "frames": [
+        [
+         0,
+         48,
+         16,
+         16
+        ]
+       ],
+       "ms": 0,
+       "loop": false
+      },
+      "mark2": {
+       "frames": [
+        [
+         16,
+         48,
+         16,
+         16
+        ]
+       ],
+       "ms": 0,
+       "loop": false
+      },
+      "mark3": {
+       "frames": [
+        [
+         32,
+         48,
+         16,
+         16
+        ]
+       ],
+       "ms": 0,
+       "loop": false
+      },
+      "burst": {
+       "frames": [
+        [
+         48,
+         48,
+         16,
+         16
+        ],
+        [
+         64,
+         48,
+         16,
+         16
+        ]
+       ],
+       "ms": 90,
+       "loop": false
+      }
+     }
+    },
+    "rune.first-strike-coin": {
+     "frameSize": [
+      12,
+      12
+     ],
+     "anchor": [
+      6,
+      6
+     ],
+     "animations": {
+      "spin": {
+       "frames": [
+        [
+         0,
+         64,
+         12,
+         12
+        ],
+        [
+         12,
+         64,
+         12,
+         12
+        ],
+        [
+         24,
+         64,
+         12,
+         12
+        ],
+        [
+         36,
+         64,
+         12,
+         12
+        ]
+       ],
+       "ms": 110,
+       "loop": true
+      }
+     }
+    },
+    "rune.dark-harvest-soul": {
+     "frameSize": [
+      12,
+      16
+     ],
+     "anchor": [
+      6,
+      8
+     ],
+     "animations": {
+      "float": {
+       "frames": [
+        [
+         0,
+         76,
+         12,
+         16
+        ],
+        [
+         12,
+         76,
+         12,
+         16
+        ],
+        [
+         24,
+         76,
+         12,
+         16
+        ],
+        [
+         36,
+         76,
+         12,
+         16
+        ]
+       ],
+       "ms": 140,
+       "loop": true
+      }
+     }
+    },
+    "rune.arcane-comet": {
+     "frameSize": [
+      16,
+      16
+     ],
+     "anchor": [
+      8,
+      8
+     ],
+     "animations": {
+      "fall": {
+       "frames": [
+        [
+         0,
+         92,
+         16,
+         16
+        ],
+        [
+         16,
+         92,
+         16,
+         16
+        ],
+        [
+         32,
+         92,
+         16,
+         16
+        ]
+       ],
+       "ms": 70,
+       "loop": false
+      },
+      "impact": {
+       "frames": [
+        [
+         48,
+         92,
+         16,
+         16
+        ]
+       ],
+       "ms": 140,
+       "loop": false
+      }
+     }
+    },
+    "rune.summon-aery": {
+     "frameSize": [
+      16,
+      12
+     ],
+     "anchor": [
+      8,
+      6
+     ],
+     "animations": {
+      "fly": {
+       "frames": [
+        [
+         0,
+         108,
+         16,
+         12
+        ],
+        [
+         16,
+         108,
+         16,
+         12
+        ],
+        [
+         32,
+         108,
+         16,
+         12
+        ]
+       ],
+       "ms": 100,
+       "loop": true
+      }
+     }
+    },
+    "rune.grasp-ring": {
+     "frameSize": [
+      16,
+      16
+     ],
+     "anchor": [
+      8,
+      8
+     ],
+     "animations": {
+      "charge0": {
+       "frames": [
+        [
+         0,
+         120,
+         16,
+         16
+        ]
+       ],
+       "ms": 0,
+       "loop": false
+      },
+      "charge1": {
+       "frames": [
+        [
+         16,
+         120,
+         16,
+         16
+        ]
+       ],
+       "ms": 0,
+       "loop": false
+      },
+      "charge2": {
+       "frames": [
+        [
+         32,
+         120,
+         16,
+         16
+        ]
+       ],
+       "ms": 0,
+       "loop": false
+      },
+      "charge3": {
+       "frames": [
+        [
+         48,
+         120,
+         16,
+         16
+        ]
+       ],
+       "ms": 0,
+       "loop": false
+      },
+      "charge4": {
+       "frames": [
+        [
+         64,
+         120,
+         16,
+         16
+        ]
+       ],
+       "ms": 0,
+       "loop": false
+      },
+      "ready": {
+       "frames": [
+        [
+         80,
+         120,
+         16,
+         16
+        ]
+       ],
+       "ms": 0,
+       "loop": false
+      }
+     }
+    },
+    "rune.phase-rush": {
+     "frameSize": [
+      16,
+      8
+     ],
+     "anchor": [
+      8,
+      4
+     ],
+     "animations": {
+      "streak": {
+       "frames": [
+        [
+         0,
+         136,
+         16,
+         8
+        ],
+        [
+         16,
+         136,
+         16,
+         8
+        ],
+        [
+         32,
+         136,
+         16,
+         8
+        ]
+       ],
+       "ms": 80,
+       "loop": true
+      }
+     }
+    },
+    "rune.hail-of-blades": {
+     "frameSize": [
+      16,
+      16
+     ],
+     "anchor": [
+      8,
+      8
+     ],
+     "animations": {
+      "rain": {
+       "frames": [
+        [
+         0,
+         144,
+         16,
+         16
+        ],
+        [
+         16,
+         144,
+         16,
+         16
+        ],
+        [
+         32,
+         144,
+         16,
+         16
+        ]
+       ],
+       "ms": 90,
+       "loop": true
+      }
+     }
+    }
+   }
+  },
+  "item-fx": {
+   "file": "item-fx.png",
+   "size": [
+    48,
+    44
+   ],
+   "sprites": {
+    "item.spellblade-ring": {
+     "frameSize": [
+      16,
+      16
+     ],
+     "anchor": [
+      8,
+      8
+     ],
+     "animations": {
+      "glow": {
+       "frames": [
+        [
+         0,
+         0,
+         16,
+         16
+        ],
+        [
+         16,
+         0,
+         16,
+         16
+        ],
+        [
+         32,
+         0,
+         16,
+         16
+        ]
+       ],
+       "ms": 140,
+       "loop": true
+      }
+     }
+    },
+    "item.energized-spark": {
+     "frameSize": [
+      12,
+      12
+     ],
+     "anchor": [
+      6,
+      6
+     ],
+     "animations": {
+      "spark": {
+       "frames": [
+        [
+         0,
+         16,
+         12,
+         12
+        ],
+        [
+         12,
+         16,
+         12,
+         12
+        ],
+        [
+         24,
+         16,
+         12,
+         12
+        ],
+        [
+         36,
+         16,
+         12,
+         12
+        ]
+       ],
+       "ms": 70,
+       "loop": false
+      }
+     }
+    },
+    "item.proc-flash": {
+     "frameSize": [
+      16,
+      16
+     ],
+     "anchor": [
+      8,
+      8
+     ],
+     "animations": {
+      "flash": {
+       "frames": [
+        [
+         0,
+         28,
+         16,
+         16
+        ],
+        [
+         16,
+         28,
+         16,
+         16
+        ],
+        [
+         32,
+         28,
+         16,
+         16
+        ]
+       ],
+       "ms": 70,
+       "loop": false
+      }
+     }
+    }
+   }
+  }
+ }
+}

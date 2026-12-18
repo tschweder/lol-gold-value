@@ -1,0 +1,32 @@
+{
+  "name": "gold-value-web",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "data": "node scripts/sync-data.mjs",
+    "predev": "node scripts/sync-data.mjs",
+    "dev": "vite",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "prebuild": "node scripts/sync-data.mjs",
+    "build": "tsc --noEmit -p tsconfig.json && vite build && node scripts/postbuild.mjs && node scripts/check-no-fixtures.mjs",
+    "preview": "vite preview --port 4173 --strictPort",
+    "e2e": "bash e2e/run.sh"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "^5.3.0",
+    "@fontsource/ibm-plex-mono": "^5.3.0",
+    "@fontsource/silkscreen": "^5.3.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.30.6"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^18.3.32",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  }
+}

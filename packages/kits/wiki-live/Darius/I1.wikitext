@@ -1,0 +1,31 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Hemorrhage|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Darius
+|skill        = I
+|icon         = false
+|icon2        = Hemorrhage.png
+|blurb        = {{sbc|Innate:}} {{cis|Darius}} {{tip|basic attacks}} and damaging {{tip|abilities}} apply a {{tip|stack}} of ''Hemorrhage'', stacking up to a cap. 
+|blurb2       = '''Darius''' becomes empowered with ''{{ai|Hemorrhage 2|Darius|Noxian Might}}'' for a few seconds whenever he kills an enemy with ''{{ai|Noxian Guillotine|Darius}}'' or applies maximum stacks to an enemy {{tip|champion}}.
+|blurb4       = {{sbc|Hemorrhage:}} Deal {{as|physical damage}} to the target over a few seconds. For each stack, this damage is increased.
+<br/><br/>{{sbc|Noxian Might:}} '''Darius''' gains {{as|{{sti|attack damage}}}} and always applies the maximum stacks of ''Hemorrhage''.
+|description  = {{sbc|Innate:}} '''Darius' ''' damaging {{tip|basic attacks}} and {{tip|abilities}} apply a {{tip|stack}} of ''Hemorrhage'' to enemies for 5 seconds, refreshing on subsequent applications and stacking up to 5 times.
+|description2 = {{sbc|Hemorrhage:}} For each stack, the target is dealt{{ft|{{as|{{pplevel|13 to 30}}|physical damage}} {{as|(+ 30% '''bonus''' AD)}} {{as|'''total''' physical damage}} over the duration,|{{as|{{pplevel|3.25 to 7.5}}|physical damage}} {{as|(+ {{fd|7.5}}% '''bonus''' AD)}} {{as|physical damage}} every {{fd|1.25}} seconds over the duration,}}up to a maximum of{{ft|{{as|{{pplevel|13*5 to 30*5}}|physical damage}} {{as|(+ 150% '''bonus''' AD)}} {{as|'''total''' physical damage}} over the duration.|{{as|{{pplevel|3.25*5 to 7.5*5}}|physical damage}} {{as|(+ {{fd|37.5}}% '''bonus''' AD)}} {{as|physical damage}} with each tick.}}''Hemorrhage'' deals 250% damage against {{tip|monsters}}.
+|icon3        = Hemorrhage 3.png
+|description3 = When '''Darius''' kills a champion with ''{{ai|Noxian Guillotine|Darius}}'', or applies 5 stacks on an enemy {{tip|champion}}, he becomes empowered with ''Noxian Might'' for 5 seconds.
+|icon4        = Hemorrhage 2.png
+|description4 = {{sbc|Noxian Might:}} '''Darius''' gains {{pplevel|30; then +5*x for 9; then +10*x for 3; then +25*x|formula=30 + 5 per level until level 10, then + 10 per level until level 13, then + 25 per level|color=AD}} {{sti|{{as|'''bonus''' attack damage}}}} and instantly applies 5 ''Hemorrhage'' stacks through his usual means.
+|targeting    = Passive
+|damagetype   = Physical
+|spelleffects = proc <!--used to say default, undocumented change?-->
+|spellshield  = special
+|affects      = Enemies
+|parry        = true
+|flavorsound = {{sm2|Darius_Original_PMax_0.ogg}} ''"Witness true strength."''
+|notes        = 
+* If Hemorrhage's '''total''' {{tt|post-mitigation|Damage calculated after modifiers}} damage is higher than the {{as|target's '''current''' health}}, a small area of {{tip|sight}} is granted around the target for the duration of Hemorrhage and for another 2 seconds after it ends.
+* ''Hemorrhage'' does not apply to {{tip|structures}} nor {{tip|wards}}.
+* {{iis|Guinsoo's Rageblade}} {{nie|Seething Strike}} applies ''Hemorrhage'', but other effects that trigger {{tip|on-hit}} effects do not.
+* '''Darius'''' attacks and abilities have to deal damage to apply ''Hemorrhage''.
+** ''Hemorrhage'' cannot be applied to/refreshed against {{tip|invulnerable}} targets.
+** ''Hemorrhage'' '''can''' be applied to and refreshed against {{tip|shield|shielded}} targets.
+* {{tip|Spell shield}} prevents ''Hemorrhage's'' application from abilities only.
+}}

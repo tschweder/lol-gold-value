@@ -1,0 +1,432 @@
+ReplayDTO.total	int	Total of replay files
+ReplayDTO.matchFileURLs	List[string]	Replay files URL (.rofl)
+MatchDto.metadata	MetadataDto	Match metadata.
+MatchDto.info	InfoDto	Match info.
+MetadataDto.dataVersion	string	Match data version.
+MetadataDto.matchId	string	Match id.
+MetadataDto.participants	List[string]	A list of participant PUUIDs.
+InfoDto.endOfGameResult	string	Refer to indicate if the game ended in termination.
+InfoDto.gameCreation	long	Unix timestamp for when the game is created on the game server (i.e., the loading screen).
+InfoDto.gameDuration	long	Prior to patch 11.20, this field returns the game length in milliseconds calculated from gameEndTimestamp - gameStartTimestamp. Post patch 11.20, this field returns the max timePlayed of any participant in the game in seconds, which makes the behavior of this field consistent with that of match-v4. The best way to handling the change in this field is to treat the value as milliseconds if the gameEndTimestamp field isn't in the response and to treat the value as seconds if gameEndTimestamp is in the response.
+InfoDto.gameEndTimestamp	long	Unix timestamp for when match ends on the game server. This timestamp can occasionally be significantly longer than when the match "ends". The most reliable way of determining the timestamp for the end of the match would be to add the max time played of any participant to the gameStartTimestamp. This field was added to match-v5 in patch 11.20 on Oct 5th, 2021.
+InfoDto.gameId	long	
+InfoDto.gameMode	string	Refer to the Game Constants documentation.
+InfoDto.gameName	string	
+InfoDto.gameStartTimestamp	long	Unix timestamp for when match starts on the game server.
+InfoDto.gameType	string	
+InfoDto.gameVersion	string	The first two parts can be used to determine the patch a game was played on.
+InfoDto.mapId	int	Refer to the Game Constants documentation.
+InfoDto.participants	List[ParticipantDto]	
+InfoDto.platformId	string	Platform where the match was played.
+InfoDto.queueId	int	Refer to the Game Constants documentation.
+InfoDto.teams	List[TeamDto]	
+InfoDto.tournamentCode	string	Tournament code used to generate the match. This field was added to match-v5 in patch 11.13 on June 23rd, 2021.
+ParticipantDto.allInPings	int	Yellow crossed swords
+ParticipantDto.assistMePings	int	Green flag
+ParticipantDto.assists	int	
+ParticipantDto.baronKills	int	
+ParticipantDto.bountyLevel	int	
+ParticipantDto.champExperience	int	
+ParticipantDto.champLevel	int	
+ParticipantDto.championId	int	Prior to patch 11.4, on Feb 18th, 2021, this field returned invalid championIds. We recommend determining the champion based on the championName field for matches played prior to patch 11.4.
+ParticipantDto.championName	string	
+ParticipantDto.commandPings	int	Blue generic ping (ALT+click)
+ParticipantDto.championTransform	int	This field is currently only utilized for Kayn's transformations. (Legal values: 0 - None, 1 - Slayer, 2 - Assassin)
+ParticipantDto.consumablesPurchased	int	
+ParticipantDto.challenges	ChallengesDto	
+ParticipantDto.damageDealtToBuildings	int	
+ParticipantDto.damageDealtToObjectives	int	
+ParticipantDto.damageDealtToTurrets	int	
+ParticipantDto.damageSelfMitigated	int	
+ParticipantDto.deaths	int	
+ParticipantDto.detectorWardsPlaced	int	
+ParticipantDto.doubleKills	int	
+ParticipantDto.dragonKills	int	
+ParticipantDto.eligibleForProgression	boolean	
+ParticipantDto.enemyMissingPings	int	Yellow questionmark
+ParticipantDto.enemyVisionPings	int	Red eyeball
+ParticipantDto.firstBloodAssist	boolean	
+ParticipantDto.firstBloodKill	boolean	
+ParticipantDto.firstTowerAssist	boolean	
+ParticipantDto.firstTowerKill	boolean	
+ParticipantDto.gameEndedInEarlySurrender	boolean	This is an offshoot of the OneStone challenge. The code checks if a spell with the same instance ID does the final point of damage to at least 2 Champions. It doesn't matter if they're enemies, but you cannot hurt your friends.
+ParticipantDto.gameEndedInSurrender	boolean	
+ParticipantDto.holdPings	int	
+ParticipantDto.getBackPings	int	Yellow circle with horizontal line
+ParticipantDto.goldEarned	int	
+ParticipantDto.goldSpent	int	
+ParticipantDto.individualPosition	string	Both individualPosition and teamPosition are computed by the game server and are different versions of the most likely position played by a player. The individualPosition is the best guess for which position the player actually played in isolation of anything else. The teamPosition is the best guess for which position the player actually played if we add the constraint that each team must have one top player, one jungle, one middle, etc. Generally the recommendation is to use the teamPosition field over the individualPosition field.
+ParticipantDto.inhibitorKills	int	
+ParticipantDto.inhibitorTakedowns	int	
+ParticipantDto.inhibitorsLost	int	
+ParticipantDto.item0	int	
+ParticipantDto.item1	int	
+ParticipantDto.item2	int	
+ParticipantDto.item3	int	
+ParticipantDto.item4	int	
+ParticipantDto.item5	int	
+ParticipantDto.item6	int	
+ParticipantDto.itemsPurchased	int	
+ParticipantDto.killingSprees	int	
+ParticipantDto.kills	int	
+ParticipantDto.lane	string	
+ParticipantDto.largestCriticalStrike	int	
+ParticipantDto.largestKillingSpree	int	
+ParticipantDto.largestMultiKill	int	
+ParticipantDto.longestTimeSpentLiving	int	
+ParticipantDto.magicDamageDealt	int	
+ParticipantDto.magicDamageDealtToChampions	int	
+ParticipantDto.magicDamageTaken	int	
+ParticipantDto.missions	MissionsDto	
+ParticipantDto.neutralMinionsKilled	int	neutralMinionsKilled = mNeutralMinionsKilled, which is incremented on kills of kPet and kJungleMonster
+ParticipantDto.needVisionPings	int	Green ward
+ParticipantDto.nexusKills	int	
+ParticipantDto.nexusTakedowns	int	
+ParticipantDto.nexusLost	int	
+ParticipantDto.objectivesStolen	int	
+ParticipantDto.objectivesStolenAssists	int	
+ParticipantDto.onMyWayPings	int	Blue arrow pointing at ground
+ParticipantDto.participantId	int	
+ParticipantDto.playerScore0	int	
+ParticipantDto.playerScore1	int	
+ParticipantDto.playerScore2	int	
+ParticipantDto.playerScore3	int	
+ParticipantDto.playerScore4	int	
+ParticipantDto.playerScore5	int	
+ParticipantDto.playerScore6	int	
+ParticipantDto.playerScore7	int	
+ParticipantDto.playerScore8	int	
+ParticipantDto.playerScore9	int	
+ParticipantDto.playerScore10	int	
+ParticipantDto.playerScore11	int	
+ParticipantDto.pentaKills	int	
+ParticipantDto.perks	PerksDto	
+ParticipantDto.physicalDamageDealt	int	
+ParticipantDto.physicalDamageDealtToChampions	int	
+ParticipantDto.physicalDamageTaken	int	
+ParticipantDto.placement	int	
+ParticipantDto.playerAugment1	int	
+ParticipantDto.playerAugment2	int	
+ParticipantDto.playerAugment3	int	
+ParticipantDto.playerAugment4	int	
+ParticipantDto.playerSubteamId	int	
+ParticipantDto.pushPings	int	Green minion
+ParticipantDto.profileIcon	int	
+ParticipantDto.puuid	string	
+ParticipantDto.quadraKills	int	
+ParticipantDto.riotIdGameName	string	
+ParticipantDto.riotIdTagline	string	
+ParticipantDto.role	string	
+ParticipantDto.sightWardsBoughtInGame	int	
+ParticipantDto.spell1Casts	int	
+ParticipantDto.spell2Casts	int	
+ParticipantDto.spell3Casts	int	
+ParticipantDto.spell4Casts	int	
+ParticipantDto.subteamPlacement	int	
+ParticipantDto.summoner1Casts	int	
+ParticipantDto.summoner1Id	int	
+ParticipantDto.summoner2Casts	int	
+ParticipantDto.summoner2Id	int	
+ParticipantDto.summonerId	string	
+ParticipantDto.summonerLevel	int	
+ParticipantDto.summonerName	string	
+ParticipantDto.teamEarlySurrendered	boolean	
+ParticipantDto.teamId	int	
+ParticipantDto.teamPosition	string	Both individualPosition and teamPosition are computed by the game server and are different versions of the most likely position played by a player. The individualPosition is the best guess for which position the player actually played in isolation of anything else. The teamPosition is the best guess for which position the player actually played if we add the constraint that each team must have one top player, one jungle, one middle, etc. Generally the recommendation is to use the teamPosition field over the individualPosition field.
+ParticipantDto.timeCCingOthers	int	
+ParticipantDto.timePlayed	int	
+ParticipantDto.totalAllyJungleMinionsKilled	int	
+ParticipantDto.totalDamageDealt	int	
+ParticipantDto.totalDamageDealtToChampions	int	
+ParticipantDto.totalDamageShieldedOnTeammates	int	
+ParticipantDto.totalDamageTaken	int	
+ParticipantDto.totalEnemyJungleMinionsKilled	int	
+ParticipantDto.totalHeal	int	Whenever positive health is applied (which translates to all heals in the game but not things like regeneration), totalHeal is incremented by the amount of health received. This includes healing enemies, jungle monsters, yourself, etc
+ParticipantDto.totalHealsOnTeammates	int	Whenever positive health is applied (which translates to all heals in the game but not things like regeneration), totalHealsOnTeammates is incremented by the amount of health received. This is post modified, so if you heal someone missing 5 health for 100 you will get +5 totalHealsOnTeammates
+ParticipantDto.totalMinionsKilled	int	totalMillionsKilled = mMinionsKilled, which is only incremented on kills of kTeamMinion, kMeleeLaneMinion, kSuperLaneMinion, kRangedLaneMinion and kSiegeLaneMinion
+ParticipantDto.totalTimeCCDealt	int	
+ParticipantDto.totalTimeSpentDead	int	
+ParticipantDto.totalUnitsHealed	int	
+ParticipantDto.tripleKills	int	
+ParticipantDto.trueDamageDealt	int	
+ParticipantDto.trueDamageDealtToChampions	int	
+ParticipantDto.trueDamageTaken	int	
+ParticipantDto.turretKills	int	
+ParticipantDto.turretTakedowns	int	
+ParticipantDto.turretsLost	int	
+ParticipantDto.unrealKills	int	
+ParticipantDto.visionScore	int	
+ParticipantDto.visionClearedPings	int	
+ParticipantDto.visionWardsBoughtInGame	int	
+ParticipantDto.wardsKilled	int	
+ParticipantDto.wardsPlaced	int	
+ParticipantDto.win	boolean	
+ChallengesDto.12AssistStreakCount	integer	
+ChallengesDto.baronBuffGoldAdvantageOverThreshold	integer	
+ChallengesDto.controlWardTimeCoverageInRiverOrEnemyHalf	float	
+ChallengesDto.earliestBaron	integer	
+ChallengesDto.earliestDragonTakedown	integer	
+ChallengesDto.earliestElderDragon	integer	
+ChallengesDto.earlyLaningPhaseGoldExpAdvantage	integer	
+ChallengesDto.fasterSupportQuestCompletion	integer	
+ChallengesDto.fastestLegendary	integer	
+ChallengesDto.hadAfkTeammate	integer	
+ChallengesDto.highestChampionDamage	integer	
+ChallengesDto.highestCrowdControlScore	integer	
+ChallengesDto.highestWardKills	integer	
+ChallengesDto.junglerKillsEarlyJungle	integer	
+ChallengesDto.killsOnLanersEarlyJungleAsJungler	integer	
+ChallengesDto.laningPhaseGoldExpAdvantage	integer	
+ChallengesDto.legendaryCount	integer	
+ChallengesDto.maxCsAdvantageOnLaneOpponent	float	
+ChallengesDto.maxLevelLeadLaneOpponent	integer	
+ChallengesDto.mostWardsDestroyedOneSweeper	integer	
+ChallengesDto.mythicItemUsed	integer	
+ChallengesDto.playedChampSelectPosition	integer	
+ChallengesDto.soloTurretsLategame	integer	
+ChallengesDto.takedownsFirst25Minutes	integer	
+ChallengesDto.teleportTakedowns	integer	
+ChallengesDto.thirdInhibitorDestroyedTime	integer	
+ChallengesDto.threeWardsOneSweeperCount	integer	
+ChallengesDto.visionScoreAdvantageLaneOpponent	float	
+ChallengesDto.InfernalScalePickup	integer	
+ChallengesDto.fistBumpParticipation	integer	
+ChallengesDto.voidMonsterKill	integer	
+ChallengesDto.abilityUses	integer	
+ChallengesDto.acesBefore15Minutes	integer	
+ChallengesDto.alliedJungleMonsterKills	float	
+ChallengesDto.baronTakedowns	integer	
+ChallengesDto.blastConeOppositeOpponentCount	integer	
+ChallengesDto.bountyGold	integer	
+ChallengesDto.buffsStolen	integer	
+ChallengesDto.completeSupportQuestInTime	integer	
+ChallengesDto.controlWardsPlaced	integer	
+ChallengesDto.damagePerMinute	float	
+ChallengesDto.damageTakenOnTeamPercentage	float	
+ChallengesDto.dancedWithRiftHerald	integer	
+ChallengesDto.deathsByEnemyChamps	integer	
+ChallengesDto.dodgeSkillShotsSmallWindow	integer	
+ChallengesDto.doubleAces	integer	
+ChallengesDto.dragonTakedowns	integer	
+ChallengesDto.legendaryItemUsed	List[int]	
+ChallengesDto.effectiveHealAndShielding	float	
+ChallengesDto.elderDragonKillsWithOpposingSoul	integer	
+ChallengesDto.elderDragonMultikills	integer	
+ChallengesDto.enemyChampionImmobilizations	integer	
+ChallengesDto.enemyJungleMonsterKills	float	
+ChallengesDto.epicMonsterKillsNearEnemyJungler	integer	
+ChallengesDto.epicMonsterKillsWithin30SecondsOfSpawn	integer	
+ChallengesDto.epicMonsterSteals	integer	
+ChallengesDto.epicMonsterStolenWithoutSmite	integer	
+ChallengesDto.firstTurretKilled	integer	
+ChallengesDto.firstTurretKilledTime	float	
+ChallengesDto.flawlessAces	integer	
+ChallengesDto.fullTeamTakedown	integer	
+ChallengesDto.gameLength	float	
+ChallengesDto.getTakedownsInAllLanesEarlyJungleAsLaner	integer	
+ChallengesDto.goldPerMinute	float	
+ChallengesDto.hadOpenNexus	integer	
+ChallengesDto.immobilizeAndKillWithAlly	integer	
+ChallengesDto.initialBuffCount	integer	
+ChallengesDto.initialCrabCount	integer	
+ChallengesDto.jungleCsBefore10Minutes	float	
+ChallengesDto.junglerTakedownsNearDamagedEpicMonster	integer	
+ChallengesDto.kda	float	
+ChallengesDto.killAfterHiddenWithAlly	integer	
+ChallengesDto.killedChampTookFullTeamDamageSurvived	integer	
+ChallengesDto.killingSprees	integer	
+ChallengesDto.killParticipation	float	
+ChallengesDto.killsNearEnemyTurret	integer	
+ChallengesDto.killsOnOtherLanesEarlyJungleAsLaner	integer	
+ChallengesDto.killsOnRecentlyHealedByAramPack	integer	
+ChallengesDto.killsUnderOwnTurret	integer	
+ChallengesDto.killsWithHelpFromEpicMonster	integer	
+ChallengesDto.knockEnemyIntoTeamAndKill	integer	
+ChallengesDto.kTurretsDestroyedBeforePlatesFall	integer	
+ChallengesDto.landSkillShotsEarlyGame	integer	
+ChallengesDto.laneMinionsFirst10Minutes	integer	
+ChallengesDto.lostAnInhibitor	integer	
+ChallengesDto.maxKillDeficit	integer	
+ChallengesDto.mejaisFullStackInTime	integer	
+ChallengesDto.moreEnemyJungleThanOpponent	float	
+ChallengesDto.multiKillOneSpell	integer	This is an offshoot of the OneStone challenge. The code checks if a spell with the same instance ID does the final point of damage to at least 2 Champions. It doesn't matter if they're enemies, but you cannot hurt your friends.
+ChallengesDto.multikills	integer	
+ChallengesDto.multikillsAfterAggressiveFlash	integer	
+ChallengesDto.multiTurretRiftHeraldCount	integer	
+ChallengesDto.outerTurretExecutesBefore10Minutes	integer	
+ChallengesDto.outnumberedKills	integer	
+ChallengesDto.outnumberedNexusKill	integer	
+ChallengesDto.perfectDragonSoulsTaken	integer	
+ChallengesDto.perfectGame	integer	
+ChallengesDto.pickKillWithAlly	integer	
+ChallengesDto.poroExplosions	integer	
+ChallengesDto.quickCleanse	integer	
+ChallengesDto.quickFirstTurret	integer	
+ChallengesDto.quickSoloKills	integer	
+ChallengesDto.riftHeraldTakedowns	integer	
+ChallengesDto.saveAllyFromDeath	integer	
+ChallengesDto.scuttleCrabKills	integer	
+ChallengesDto.shortestTimeToAceFromFirstTakedown	float	
+ChallengesDto.skillshotsDodged	integer	
+ChallengesDto.skillshotsHit	integer	
+ChallengesDto.snowballsHit	integer	
+ChallengesDto.soloBaronKills	integer	
+ChallengesDto.SWARM_DefeatAatrox	integer	
+ChallengesDto.SWARM_DefeatBriar	integer	
+ChallengesDto.SWARM_DefeatMiniBosses	integer	
+ChallengesDto.SWARM_EvolveWeapon	integer	
+ChallengesDto.SWARM_Have3Passives	integer	
+ChallengesDto.SWARM_KillEnemy	integer	
+ChallengesDto.SWARM_PickupGold	float	
+ChallengesDto.SWARM_ReachLevel50	integer	
+ChallengesDto.SWARM_Survive15Min	integer	
+ChallengesDto.SWARM_WinWith5EvolvedWeapons	integer	
+ChallengesDto.soloKills	integer	
+ChallengesDto.stealthWardsPlaced	integer	
+ChallengesDto.survivedSingleDigitHpCount	integer	
+ChallengesDto.survivedThreeImmobilizesInFight	integer	
+ChallengesDto.takedownOnFirstTurret	integer	
+ChallengesDto.takedowns	integer	
+ChallengesDto.takedownsAfterGainingLevelAdvantage	integer	
+ChallengesDto.takedownsBeforeJungleMinionSpawn	integer	
+ChallengesDto.takedownsFirstXMinutes	integer	
+ChallengesDto.takedownsInAlcove	integer	
+ChallengesDto.takedownsInEnemyFountain	integer	
+ChallengesDto.teamBaronKills	integer	
+ChallengesDto.teamDamagePercentage	float	
+ChallengesDto.teamElderDragonKills	integer	
+ChallengesDto.teamRiftHeraldKills	integer	
+ChallengesDto.tookLargeDamageSurvived	integer	
+ChallengesDto.turretPlatesTaken	integer	
+ChallengesDto.turretsTakenWithRiftHerald	integer	Any player who damages a tower that is destroyed within 30 seconds of a Rift Herald charge will receive credit. A player who does not damage the tower will not receive credit.
+ChallengesDto.turretTakedowns	integer	
+ChallengesDto.twentyMinionsIn3SecondsCount	integer	
+ChallengesDto.twoWardsOneSweeperCount	integer	
+ChallengesDto.unseenRecalls	integer	
+ChallengesDto.visionScorePerMinute	float	
+ChallengesDto.wardsGuarded	integer	
+ChallengesDto.wardTakedowns	integer	
+ChallengesDto.wardTakedownsBefore20M	integer	
+MissionsDto.playerScore0	int	
+MissionsDto.playerScore1	int	
+MissionsDto.playerScore2	int	
+MissionsDto.playerScore3	int	
+MissionsDto.playerScore4	int	
+MissionsDto.playerScore5	int	
+MissionsDto.playerScore6	int	
+MissionsDto.playerScore7	int	
+MissionsDto.playerScore8	int	
+MissionsDto.playerScore9	int	
+MissionsDto.playerScore10	int	
+MissionsDto.playerScore11	int	
+PerksDto.statPerks	PerkStatsDto	
+PerksDto.styles	List[PerkStyleDto]	
+PerkStatsDto.defense	int	
+PerkStatsDto.flex	int	
+PerkStatsDto.offense	int	
+PerkStyleDto.description	string	
+PerkStyleDto.selections	List[PerkStyleSelectionDto]	
+PerkStyleDto.style	int	
+PerkStyleSelectionDto.perk	int	
+PerkStyleSelectionDto.var1	int	
+PerkStyleSelectionDto.var2	int	
+PerkStyleSelectionDto.var3	int	
+TeamDto.bans	List[BanDto]	
+TeamDto.objectives	ObjectivesDto	
+TeamDto.teamId	int	
+TeamDto.win	boolean	
+BanDto.championId	int	
+BanDto.pickTurn	int	
+ObjectivesDto.baron	ObjectiveDto	
+ObjectivesDto.champion	ObjectiveDto	
+ObjectivesDto.dragon	ObjectiveDto	
+ObjectivesDto.horde	ObjectiveDto	
+ObjectivesDto.inhibitor	ObjectiveDto	
+ObjectivesDto.riftHerald	ObjectiveDto	
+ObjectivesDto.tower	ObjectiveDto	
+ObjectiveDto.first	boolean	
+ObjectiveDto.kills	int	
+TimelineDto.metadata	MetadataTimeLineDto	Match metadata.
+TimelineDto.info	InfoTimeLineDto	Match info.
+MetadataTimeLineDto.dataVersion	string	Match data version.
+MetadataTimeLineDto.matchId	string	Match id.
+MetadataTimeLineDto.participants	List[string]	A list of participant PUUIDs.
+InfoTimeLineDto.endOfGameResult	string	Refer to indicate if the game ended in termination.
+InfoTimeLineDto.frameInterval	long	
+InfoTimeLineDto.gameId	long	
+InfoTimeLineDto.participants	List[ParticipantTimeLineDto]	
+InfoTimeLineDto.frames	List[FramesTimeLineDto]	
+ParticipantTimeLineDto.participantId	int	
+ParticipantTimeLineDto.puuid	string	
+FramesTimeLineDto.events	List[EventsTimeLineDto]	
+FramesTimeLineDto.participantFrames	ParticipantFramesDto	
+FramesTimeLineDto.timestamp	int	
+EventsTimeLineDto.timestamp	long	
+EventsTimeLineDto.realTimestamp	long	
+EventsTimeLineDto.type	string	
+ParticipantFramesDto.1-9	ParticipantFrameDto	Key value mapping for each participant
+ParticipantFrameDto.championStats	ChampionStatsDto	
+ParticipantFrameDto.currentGold	int	
+ParticipantFrameDto.damageStats	DamageStatsDto	
+ParticipantFrameDto.goldPerSecond	int	
+ParticipantFrameDto.jungleMinionsKilled	int	
+ParticipantFrameDto.level	int	
+ParticipantFrameDto.minionsKilled	int	
+ParticipantFrameDto.participantId	int	
+ParticipantFrameDto.position	PositionDto	
+ParticipantFrameDto.timeEnemySpentControlled	int	
+ParticipantFrameDto.totalGold	int	
+ParticipantFrameDto.xp	int	
+ChampionStatsDto.abilityHaste	int	
+ChampionStatsDto.abilityPower	int	
+ChampionStatsDto.armor	int	
+ChampionStatsDto.armorPen	int	
+ChampionStatsDto.armorPenPercent	int	
+ChampionStatsDto.attackDamage	int	
+ChampionStatsDto.attackSpeed	int	
+ChampionStatsDto.bonusArmorPenPercent	int	
+ChampionStatsDto.bonusMagicPenPercent	int	
+ChampionStatsDto.ccReduction	int	
+ChampionStatsDto.cooldownReduction	int	
+ChampionStatsDto.health	int	
+ChampionStatsDto.healthMax	int	
+ChampionStatsDto.healthRegen	int	
+ChampionStatsDto.lifesteal	int	
+ChampionStatsDto.magicPen	int	
+ChampionStatsDto.magicPenPercent	int	
+ChampionStatsDto.magicResist	int	
+ChampionStatsDto.movementSpeed	int	
+ChampionStatsDto.omnivamp	int	
+ChampionStatsDto.physicalVamp	int	
+ChampionStatsDto.power	int	
+ChampionStatsDto.powerMax	int	
+ChampionStatsDto.powerRegen	int	
+ChampionStatsDto.spellVamp	int	
+DamageStatsDto.magicDamageDone	int	
+DamageStatsDto.magicDamageDoneToChampions	int	
+DamageStatsDto.magicDamageTaken	int	
+DamageStatsDto.physicalDamageDone	int	
+DamageStatsDto.physicalDamageDoneToChampions	int	
+DamageStatsDto.physicalDamageTaken	int	
+DamageStatsDto.totalDamageDone	int	
+DamageStatsDto.totalDamageDoneToChampions	int	
+DamageStatsDto.totalDamageTaken	int	
+DamageStatsDto.trueDamageDone	int	
+DamageStatsDto.trueDamageDoneToChampions	int	
+DamageStatsDto.trueDamageTaken	int	
+PositionDto.x	int	
+PositionDto.y	int	
+
+### In riotapi-schema but NOT on the official page (observed-only):
+  ChallengesDto: ['HealFromMapSources']
+  EventsTimeLineDto: ['actualStartTime', 'afterId', 'assistingParticipantIds', 'beforeId', 'bounty', 'buildingType', 'creatorId', 'featType', 'featValue', 'gameId', 'goldGain', 'itemId', 'killStreakLength', 'killType', 'killerId', 'killerTeamId', 'laneType', 'level', 'levelUpType', 'monsterSubType', 'monsterType', 'multiKillLength', 'name', 'participantId', 'position', 'shutdownBounty', 'skillSlot', 'teamId', 'towerType', 'transformType', 'victimDamageDealt', 'victimDamageReceived', 'victimId', 'victimTeamfightDamageDealt', 'victimTeamfightDamageReceived', 'wardType', 'winningTeam']
+  whole DTO FeatDto: ['featState']
+  whole DTO FeatsDto: ['EPIC_MONSTER_KILL', 'FIRST_BLOOD', 'FIRST_TURRET']
+  InfoDto: ['gameModeMutators']
+  whole DTO MatchTimelineVictimDamage: ['basic', 'magicDamage', 'name', 'participantId', 'physicalDamage', 'spellName', 'spellSlot', 'trueDamage', 'type']
+  ObjectivesDto: ['atakhan']
+  ParticipantDto: ['PlayerBehavior', 'baitPings', 'basicPings', 'causedGameEndFromIGNBSurrender', 'championSkinId', 'damageDealtToEpicMonsters', 'dangerPings', 'gameEndedInIGNBSurrender', 'playerAugment5', 'playerAugment6', 'positionAssignedByMatchmaking', 'retreatPings', 'riotIdName', 'roleBoundItem', 'selectedRolePreferences', 'teamIGNBSurrendered', 'wasPremadeWithIGNBGameEndCauser', 'wasPremadeWithSevereTransgressor', 'wasSevereTransgressor']
+  whole DTO ParticipantPlayerBehaviorDto: ['PlayerBehavior_IsHeroInCombat']
+  TeamDto: ['feats']
+
+### On the official page but NOT in riotapi-schema:

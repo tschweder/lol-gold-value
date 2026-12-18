@@ -1,0 +1,816 @@
+{
+ "Ahri": {
+  "wikiName": "Ahri",
+  "files": [
+   {
+    "slot": "I",
+    "ability": "Essence Theft",
+    "file": "Ahri/I1.wikitext",
+    "title": "Template:Data Ahri/Essence Theft"
+   },
+   {
+    "slot": "Q",
+    "ability": "Orb of Deception",
+    "file": "Ahri/Q1.wikitext",
+    "title": "Template:Data Ahri/Orb of Deception"
+   },
+   {
+    "slot": "W",
+    "ability": "Fox-Fire",
+    "file": "Ahri/W1.wikitext",
+    "title": "Template:Data Ahri/Fox-Fire"
+   },
+   {
+    "slot": "E",
+    "ability": "Charm",
+    "file": "Ahri/E1.wikitext",
+    "title": "Template:Data Ahri/Charm"
+   },
+   {
+    "slot": "R",
+    "ability": "Spirit Rush",
+    "file": "Ahri/R1.wikitext",
+    "title": "Template:Data Ahri/Spirit Rush"
+   }
+  ]
+ },
+ "Akali": {
+  "wikiName": "Akali",
+  "files": [
+   {
+    "slot": "I",
+    "ability": "Assassin's Mark",
+    "file": "Akali/I1.wikitext",
+    "title": "Template:Data Akali/Assassin's Mark"
+   },
+   {
+    "slot": "Q",
+    "ability": "Five Point Strike",
+    "file": "Akali/Q1.wikitext",
+    "title": "Template:Data Akali/Five Point Strike"
+   },
+   {
+    "slot": "Q",
+    "ability": "Five Point Strike 2",
+    "file": "Akali/Q2.wikitext",
+    "title": "Template:Data Akali/Five Point Strike 2"
+   },
+   {
+    "slot": "W",
+    "ability": "Twilight Shroud",
+    "file": "Akali/W1.wikitext",
+    "title": "Template:Data Akali/Twilight Shroud"
+   },
+   {
+    "slot": "E",
+    "ability": "Shuriken Flip",
+    "file": "Akali/E1.wikitext",
+    "title": "Template:Data Akali/Shuriken Flip"
+   },
+   {
+    "slot": "E",
+    "ability": "Shuriken Flip 2",
+    "file": "Akali/E2.wikitext",
+    "title": "Template:Data Akali/Shuriken Flip 2"
+   },
+   {
+    "slot": "R",
+    "ability": "Perfect Execution",
+    "file": "Akali/R1.wikitext",
+    "title": "Template:Data Akali/Perfect Execution"
+   },
+   {
+    "slot": "R",
+    "ability": "Perfect Execution 2",
+    "file": "Akali/R2.wikitext",
+    "title": "Template:Data Akali/Perfect Execution 2"
+   }
+  ]
+ },
+ "Annie": {
+  "wikiName": "Annie",
+  "files": [
+   {
+    "slot": "I",
+    "ability": "Pyromania",
+    "file": "Annie/I1.wikitext",
+    "title": "Template:Data Annie/Pyromania"
+   },
+   {
+    "slot": "Q",
+    "ability": "Disintegrate",
+    "file": "Annie/Q1.wikitext",
+    "title": "Template:Data Annie/Disintegrate"
+   },
+   {
+    "slot": "W",
+    "ability": "Incinerate",
+    "file": "Annie/W1.wikitext",
+    "title": "Template:Data Annie/Incinerate"
+   },
+   {
+    "slot": "E",
+    "ability": "Molten Shield",
+    "file": "Annie/E1.wikitext",
+    "title": "Template:Data Annie/Molten Shield"
+   },
+   {
+    "slot": "R",
+    "ability": "Summon: Tibbers",
+    "file": "Annie/R1.wikitext",
+    "title": "Template:Data Annie/Summon: Tibbers"
+   },
+   {
+    "slot": "R",
+    "ability": "Summon: Tibbers 2",
+    "file": "Annie/R2.wikitext",
+    "title": "Template:Data Annie/Summon: Tibbers 2"
+   }
+  ]
+ },
+ "Brand": {
+  "wikiName": "Brand",
+  "files": [
+   {
+    "slot": "I",
+    "ability": "Blaze",
+    "file": "Brand/I1.wikitext",
+    "title": "Template:Data Brand/Blaze"
+   },
+   {
+    "slot": "I",
+    "ability": "Blaze 2",
+    "file": "Brand/I2.wikitext",
+    "title": "Template:Data Brand/Blaze 2"
+   },
+   {
+    "slot": "Q",
+    "ability": "Sear",
+    "file": "Brand/Q1.wikitext",
+    "title": "Template:Data Brand/Sear"
+   },
+   {
+    "slot": "W",
+    "ability": "Pillar of Flame",
+    "file": "Brand/W1.wikitext",
+    "title": "Template:Data Brand/Pillar of Flame"
+   },
+   {
+    "slot": "E",
+    "ability": "Conflagration",
+    "file": "Brand/E1.wikitext",
+    "title": "Template:Data Brand/Conflagration"
+   },
+   {
+    "slot": "R",
+    "ability": "Pyroclasm",
+    "file": "Brand/R1.wikitext",
+    "title": "Template:Data Brand/Pyroclasm"
+   }
+  ]
+ },
+ "Darius": {
+  "wikiName": "Darius",
+  "files": [
+   {
+    "slot": "I",
+    "ability": "Hemorrhage",
+    "file": "Darius/I1.wikitext",
+    "title": "Template:Data Darius/Hemorrhage"
+   },
+   {
+    "slot": "Q",
+    "ability": "Decimate",
+    "file": "Darius/Q1.wikitext",
+    "title": "Template:Data Darius/Decimate"
+   },
+   {
+    "slot": "W",
+    "ability": "Crippling Strike",
+    "file": "Darius/W1.wikitext",
+    "title": "Template:Data Darius/Crippling Strike"
+   },
+   {
+    "slot": "E",
+    "ability": "Apprehend",
+    "file": "Darius/E1.wikitext",
+    "title": "Template:Data Darius/Apprehend"
+   },
+   {
+    "slot": "R",
+    "ability": "Noxian Guillotine",
+    "file": "Darius/R1.wikitext",
+    "title": "Template:Data Darius/Noxian Guillotine"
+   }
+  ]
+ },
+ "Ezreal": {
+  "wikiName": "Ezreal",
+  "files": [
+   {
+    "slot": "I",
+    "ability": "Rising Spell Force",
+    "file": "Ezreal/I1.wikitext",
+    "title": "Template:Data Ezreal/Rising Spell Force"
+   },
+   {
+    "slot": "Q",
+    "ability": "Mystic Shot",
+    "file": "Ezreal/Q1.wikitext",
+    "title": "Template:Data Ezreal/Mystic Shot"
+   },
+   {
+    "slot": "W",
+    "ability": "Essence Flux",
+    "file": "Ezreal/W1.wikitext",
+    "title": "Template:Data Ezreal/Essence Flux"
+   },
+   {
+    "slot": "E",
+    "ability": "Arcane Shift",
+    "file": "Ezreal/E1.wikitext",
+    "title": "Template:Data Ezreal/Arcane Shift"
+   },
+   {
+    "slot": "R",
+    "ability": "Trueshot Barrage",
+    "file": "Ezreal/R1.wikitext",
+    "title": "Template:Data Ezreal/Trueshot Barrage"
+   }
+  ]
+ },
+ "Garen": {
+  "wikiName": "Garen",
+  "files": [
+   {
+    "slot": "I",
+    "ability": "Perseverance",
+    "file": "Garen/I1.wikitext",
+    "title": "Template:Data Garen/Perseverance"
+   },
+   {
+    "slot": "Q",
+    "ability": "Decisive Strike",
+    "file": "Garen/Q1.wikitext",
+    "title": "Template:Data Garen/Decisive Strike"
+   },
+   {
+    "slot": "W",
+    "ability": "Courage",
+    "file": "Garen/W1.wikitext",
+    "title": "Template:Data Garen/Courage"
+   },
+   {
+    "slot": "E",
+    "ability": "Judgment",
+    "file": "Garen/E1.wikitext",
+    "title": "Template:Data Garen/Judgment"
+   },
+   {
+    "slot": "E",
+    "ability": "Judgment 2",
+    "file": "Garen/E2.wikitext",
+    "title": "Template:Data Garen/Judgment 2"
+   },
+   {
+    "slot": "R",
+    "ability": "Demacian Justice",
+    "file": "Garen/R1.wikitext",
+    "title": "Template:Data Garen/Demacian Justice"
+   }
+  ]
+ },
+ "Gragas": {
+  "wikiName": "Gragas",
+  "files": [
+   {
+    "slot": "I",
+    "ability": "Happy Hour",
+    "file": "Gragas/I1.wikitext",
+    "title": "Template:Data Gragas/Happy Hour"
+   },
+   {
+    "slot": "Q",
+    "ability": "Barrel Roll",
+    "file": "Gragas/Q1.wikitext",
+    "title": "Template:Data Gragas/Barrel Roll"
+   },
+   {
+    "slot": "Q",
+    "ability": "Barrel Roll 2",
+    "file": "Gragas/Q2.wikitext",
+    "title": "Template:Data Gragas/Barrel Roll 2"
+   },
+   {
+    "slot": "W",
+    "ability": "Drunken Rage",
+    "file": "Gragas/W1.wikitext",
+    "title": "Template:Data Gragas/Drunken Rage"
+   },
+   {
+    "slot": "W",
+    "ability": "Drunken Rage 2",
+    "file": "Gragas/W2.wikitext",
+    "title": "Template:Data Gragas/Drunken Rage 2"
+   },
+   {
+    "slot": "E",
+    "ability": "Body Slam",
+    "file": "Gragas/E1.wikitext",
+    "title": "Template:Data Gragas/Body Slam"
+   },
+   {
+    "slot": "R",
+    "ability": "Explosive Cask",
+    "file": "Gragas/R1.wikitext",
+    "title": "Template:Data Gragas/Explosive Cask"
+   }
+  ]
+ },
+ "Jinx": {
+  "wikiName": "Jinx",
+  "files": [
+   {
+    "slot": "I",
+    "ability": "Get Excited!",
+    "file": "Jinx/I1.wikitext",
+    "title": "Template:Data Jinx/Get Excited!"
+   },
+   {
+    "slot": "Q",
+    "ability": "Switcheroo!",
+    "file": "Jinx/Q1.wikitext",
+    "title": "Template:Data Jinx/Switcheroo!"
+   },
+   {
+    "slot": "Q",
+    "ability": "Pow-Pow",
+    "file": "Jinx/Q2.wikitext",
+    "title": "Template:Data Jinx/Pow-Pow"
+   },
+   {
+    "slot": "Q",
+    "ability": "Rev'd up",
+    "file": "Jinx/Q3.wikitext",
+    "title": "Template:Data Jinx/Rev'd up"
+   },
+   {
+    "slot": "Q",
+    "ability": "Fishbones",
+    "file": "Jinx/Q4.wikitext",
+    "title": "Template:Data Jinx/Fishbones"
+   },
+   {
+    "slot": "W",
+    "ability": "Zap!",
+    "file": "Jinx/W1.wikitext",
+    "title": "Template:Data Jinx/Zap!"
+   },
+   {
+    "slot": "E",
+    "ability": "Flame Chompers!",
+    "file": "Jinx/E1.wikitext",
+    "title": "Template:Data Jinx/Flame Chompers!"
+   },
+   {
+    "slot": "E",
+    "ability": "Flame Chompers! 2",
+    "file": "Jinx/E2.wikitext",
+    "title": "Template:Data Jinx/Flame Chompers! 2"
+   },
+   {
+    "slot": "R",
+    "ability": "Super Mega Death Rocket!",
+    "file": "Jinx/R1.wikitext",
+    "title": "Template:Data Jinx/Super Mega Death Rocket!"
+   }
+  ]
+ },
+ "Karthus": {
+  "wikiName": "Karthus",
+  "files": [
+   {
+    "slot": "I",
+    "ability": "Death Defied",
+    "file": "Karthus/I1.wikitext",
+    "title": "Template:Data Karthus/Death Defied"
+   },
+   {
+    "slot": "Q",
+    "ability": "Lay Waste",
+    "file": "Karthus/Q1.wikitext",
+    "title": "Template:Data Karthus/Lay Waste"
+   },
+   {
+    "slot": "W",
+    "ability": "Wall of Pain",
+    "file": "Karthus/W1.wikitext",
+    "title": "Template:Data Karthus/Wall of Pain"
+   },
+   {
+    "slot": "E",
+    "ability": "Defile",
+    "file": "Karthus/E1.wikitext",
+    "title": "Template:Data Karthus/Defile"
+   },
+   {
+    "slot": "R",
+    "ability": "Requiem",
+    "file": "Karthus/R1.wikitext",
+    "title": "Template:Data Karthus/Requiem"
+   }
+  ]
+ },
+ "Kayle": {
+  "wikiName": "Kayle",
+  "files": [
+   {
+    "slot": "I",
+    "ability": "Divine Ascent",
+    "file": "Kayle/I1.wikitext",
+    "title": "Template:Data Kayle/Divine Ascent"
+   },
+   {
+    "slot": "I",
+    "ability": "Divine Ascent 2",
+    "file": "Kayle/I2.wikitext",
+    "title": "Template:Data Kayle/Divine Ascent 2"
+   },
+   {
+    "slot": "Q",
+    "ability": "Radiant Blast",
+    "file": "Kayle/Q1.wikitext",
+    "title": "Template:Data Kayle/Radiant Blast"
+   },
+   {
+    "slot": "W",
+    "ability": "Celestial Blessing",
+    "file": "Kayle/W1.wikitext",
+    "title": "Template:Data Kayle/Celestial Blessing"
+   },
+   {
+    "slot": "E",
+    "ability": "Starfire Spellblade",
+    "file": "Kayle/E1.wikitext",
+    "title": "Template:Data Kayle/Starfire Spellblade"
+   },
+   {
+    "slot": "R",
+    "ability": "Divine Judgment",
+    "file": "Kayle/R1.wikitext",
+    "title": "Template:Data Kayle/Divine Judgment"
+   }
+  ]
+ },
+ "Lux": {
+  "wikiName": "Lux",
+  "files": [
+   {
+    "slot": "I",
+    "ability": "Illumination",
+    "file": "Lux/I1.wikitext",
+    "title": "Template:Data Lux/Illumination"
+   },
+   {
+    "slot": "Q",
+    "ability": "Light Binding",
+    "file": "Lux/Q1.wikitext",
+    "title": "Template:Data Lux/Light Binding"
+   },
+   {
+    "slot": "W",
+    "ability": "Prismatic Barrier",
+    "file": "Lux/W1.wikitext",
+    "title": "Template:Data Lux/Prismatic Barrier"
+   },
+   {
+    "slot": "E",
+    "ability": "Lucent Singularity",
+    "file": "Lux/E1.wikitext",
+    "title": "Template:Data Lux/Lucent Singularity"
+   },
+   {
+    "slot": "R",
+    "ability": "Final Spark",
+    "file": "Lux/R1.wikitext",
+    "title": "Template:Data Lux/Final Spark"
+   }
+  ]
+ },
+ "Malphite": {
+  "wikiName": "Malphite",
+  "files": [
+   {
+    "slot": "I",
+    "ability": "Granite Shield",
+    "file": "Malphite/I1.wikitext",
+    "title": "Template:Data Malphite/Granite Shield"
+   },
+   {
+    "slot": "Q",
+    "ability": "Seismic Shard",
+    "file": "Malphite/Q1.wikitext",
+    "title": "Template:Data Malphite/Seismic Shard"
+   },
+   {
+    "slot": "W",
+    "ability": "Thunderclap",
+    "file": "Malphite/W1.wikitext",
+    "title": "Template:Data Malphite/Thunderclap"
+   },
+   {
+    "slot": "E",
+    "ability": "Ground Slam",
+    "file": "Malphite/E1.wikitext",
+    "title": "Template:Data Malphite/Ground Slam"
+   },
+   {
+    "slot": "R",
+    "ability": "Unstoppable Force",
+    "file": "Malphite/R1.wikitext",
+    "title": "Template:Data Malphite/Unstoppable Force"
+   }
+  ]
+ },
+ "Nami": {
+  "wikiName": "Nami",
+  "files": [
+   {
+    "slot": "I",
+    "ability": "Surging Tides",
+    "file": "Nami/I1.wikitext",
+    "title": "Template:Data Nami/Surging Tides"
+   },
+   {
+    "slot": "Q",
+    "ability": "Aqua Prison",
+    "file": "Nami/Q1.wikitext",
+    "title": "Template:Data Nami/Aqua Prison"
+   },
+   {
+    "slot": "W",
+    "ability": "Ebb and Flow",
+    "file": "Nami/W1.wikitext",
+    "title": "Template:Data Nami/Ebb and Flow"
+   },
+   {
+    "slot": "E",
+    "ability": "Tidecaller's Blessing",
+    "file": "Nami/E1.wikitext",
+    "title": "Template:Data Nami/Tidecaller's Blessing"
+   },
+   {
+    "slot": "R",
+    "ability": "Tidal Wave",
+    "file": "Nami/R1.wikitext",
+    "title": "Template:Data Nami/Tidal Wave"
+   }
+  ]
+ },
+ "Riven": {
+  "wikiName": "Riven",
+  "files": [
+   {
+    "slot": "I",
+    "ability": "Runic Blade",
+    "file": "Riven/I1.wikitext",
+    "title": "Template:Data Riven/Runic Blade"
+   },
+   {
+    "slot": "Q",
+    "ability": "Broken Wings",
+    "file": "Riven/Q1.wikitext",
+    "title": "Template:Data Riven/Broken Wings"
+   },
+   {
+    "slot": "W",
+    "ability": "Ki Burst",
+    "file": "Riven/W1.wikitext",
+    "title": "Template:Data Riven/Ki Burst"
+   },
+   {
+    "slot": "E",
+    "ability": "Valor",
+    "file": "Riven/E1.wikitext",
+    "title": "Template:Data Riven/Valor"
+   },
+   {
+    "slot": "R",
+    "ability": "Blade of the Exile",
+    "file": "Riven/R1.wikitext",
+    "title": "Template:Data Riven/Blade of the Exile"
+   },
+   {
+    "slot": "R",
+    "ability": "Wind Slash",
+    "file": "Riven/R2.wikitext",
+    "title": "Template:Data Riven/Wind Slash"
+   }
+  ]
+ },
+ "Syndra": {
+  "wikiName": "Syndra",
+  "files": [
+   {
+    "slot": "I",
+    "ability": "Transcendent",
+    "file": "Syndra/I1.wikitext",
+    "title": "Template:Data Syndra/Transcendent"
+   },
+   {
+    "slot": "Q",
+    "ability": "Dark Sphere",
+    "file": "Syndra/Q1.wikitext",
+    "title": "Template:Data Syndra/Dark Sphere"
+   },
+   {
+    "slot": "W",
+    "ability": "Force of Will",
+    "file": "Syndra/W1.wikitext",
+    "title": "Template:Data Syndra/Force of Will"
+   },
+   {
+    "slot": "W",
+    "ability": "Force of Will 2",
+    "file": "Syndra/W2.wikitext",
+    "title": "Template:Data Syndra/Force of Will 2"
+   },
+   {
+    "slot": "E",
+    "ability": "Scatter the Weak",
+    "file": "Syndra/E1.wikitext",
+    "title": "Template:Data Syndra/Scatter the Weak"
+   },
+   {
+    "slot": "R",
+    "ability": "Unleashed Power",
+    "file": "Syndra/R1.wikitext",
+    "title": "Template:Data Syndra/Unleashed Power"
+   }
+  ]
+ },
+ "Veigar": {
+  "wikiName": "Veigar",
+  "files": [
+   {
+    "slot": "I",
+    "ability": "Phenomenal Evil Power",
+    "file": "Veigar/I1.wikitext",
+    "title": "Template:Data Veigar/Phenomenal Evil Power"
+   },
+   {
+    "slot": "Q",
+    "ability": "Baleful Strike",
+    "file": "Veigar/Q1.wikitext",
+    "title": "Template:Data Veigar/Baleful Strike"
+   },
+   {
+    "slot": "W",
+    "ability": "Dark Matter",
+    "file": "Veigar/W1.wikitext",
+    "title": "Template:Data Veigar/Dark Matter"
+   },
+   {
+    "slot": "E",
+    "ability": "Event Horizon",
+    "file": "Veigar/E1.wikitext",
+    "title": "Template:Data Veigar/Event Horizon"
+   },
+   {
+    "slot": "R",
+    "ability": "Primordial Burst",
+    "file": "Veigar/R1.wikitext",
+    "title": "Template:Data Veigar/Primordial Burst"
+   }
+  ]
+ },
+ "Vi": {
+  "wikiName": "Vi",
+  "files": [
+   {
+    "slot": "I",
+    "ability": "Blast Shield",
+    "file": "Vi/I1.wikitext",
+    "title": "Template:Data Vi/Blast Shield"
+   },
+   {
+    "slot": "Q",
+    "ability": "Vault Breaker",
+    "file": "Vi/Q1.wikitext",
+    "title": "Template:Data Vi/Vault Breaker"
+   },
+   {
+    "slot": "W",
+    "ability": "Denting Blows",
+    "file": "Vi/W1.wikitext",
+    "title": "Template:Data Vi/Denting Blows"
+   },
+   {
+    "slot": "W",
+    "ability": "Denting Blows 2",
+    "file": "Vi/W2.wikitext",
+    "title": "Template:Data Vi/Denting Blows 2"
+   },
+   {
+    "slot": "E",
+    "ability": "Relentless Force",
+    "file": "Vi/E1.wikitext",
+    "title": "Template:Data Vi/Relentless Force"
+   },
+   {
+    "slot": "E",
+    "ability": "Relentless Force 2",
+    "file": "Vi/E2.wikitext",
+    "title": "Template:Data Vi/Relentless Force 2"
+   },
+   {
+    "slot": "R",
+    "ability": "Cease and Desist",
+    "file": "Vi/R1.wikitext",
+    "title": "Template:Data Vi/Cease and Desist"
+   }
+  ]
+ },
+ "Xerath": {
+  "wikiName": "Xerath",
+  "files": [
+   {
+    "slot": "I",
+    "ability": "Mana Surge",
+    "file": "Xerath/I1.wikitext",
+    "title": "Template:Data Xerath/Mana Surge"
+   },
+   {
+    "slot": "Q",
+    "ability": "Arcanopulse",
+    "file": "Xerath/Q1.wikitext",
+    "title": "Template:Data Xerath/Arcanopulse"
+   },
+   {
+    "slot": "W",
+    "ability": "Eye of Destruction",
+    "file": "Xerath/W1.wikitext",
+    "title": "Template:Data Xerath/Eye of Destruction"
+   },
+   {
+    "slot": "E",
+    "ability": "Shocking Orb",
+    "file": "Xerath/E1.wikitext",
+    "title": "Template:Data Xerath/Shocking Orb"
+   },
+   {
+    "slot": "R",
+    "ability": "Rite of the Arcane",
+    "file": "Xerath/R1.wikitext",
+    "title": "Template:Data Xerath/Rite of the Arcane"
+   }
+  ]
+ },
+ "Zed": {
+  "wikiName": "Zed",
+  "files": [
+   {
+    "slot": "I",
+    "ability": "Contempt for the Weak",
+    "file": "Zed/I1.wikitext",
+    "title": "Template:Data Zed/Contempt for the Weak"
+   },
+   {
+    "slot": "Q",
+    "ability": "Razor Shuriken",
+    "file": "Zed/Q1.wikitext",
+    "title": "Template:Data Zed/Razor Shuriken"
+   },
+   {
+    "slot": "W",
+    "ability": "Living Shadow",
+    "file": "Zed/W1.wikitext",
+    "title": "Template:Data Zed/Living Shadow"
+   },
+   {
+    "slot": "W",
+    "ability": "Living Shadow 2",
+    "file": "Zed/W2.wikitext",
+    "title": "Template:Data Zed/Living Shadow 2"
+   },
+   {
+    "slot": "E",
+    "ability": "Shadow Slash",
+    "file": "Zed/E1.wikitext",
+    "title": "Template:Data Zed/Shadow Slash"
+   },
+   {
+    "slot": "R",
+    "ability": "Death Mark",
+    "file": "Zed/R1.wikitext",
+    "title": "Template:Data Zed/Death Mark"
+   },
+   {
+    "slot": "R",
+    "ability": "Death Mark 2",
+    "file": "Zed/R2.wikitext",
+    "title": "Template:Data Zed/Death Mark 2"
+   }
+  ]
+ }
+}

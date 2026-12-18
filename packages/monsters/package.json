@@ -1,0 +1,18 @@
+{
+  "name": "@lolgv/monsters",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Smite (all tiers) and the smiteable epic monsters of Summoner's Rift for the Smite minigame, patch 16.23.1",
+  "main": "src/types.ts",
+  "exports": { ".": "./src/types.ts" },
+  "scripts": {
+    "fetch:raw": "node scripts/fetch-raw.ts",
+    "fetch:icons": "node scripts/fetch-icons.ts",
+    "wiki:fetch": "node scripts/fetch-wiki.ts",
+    "generate": "node src/generate.ts",
+    "validate": "node scripts/validate.ts",
+    "all": "node src/generate.ts && node scripts/validate.ts"
+  },
+  "engines": { "node": ">=24" }
+}

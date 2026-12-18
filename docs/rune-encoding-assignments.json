@@ -1,0 +1,353 @@
+{
+ "precision-domination": [
+  {
+   "id": 8005,
+   "name": "Press the Attack",
+   "row": 0
+  },
+  {
+   "id": 8008,
+   "name": "Lethal Tempo",
+   "row": 0
+  },
+  {
+   "id": 8021,
+   "name": "Fleet Footwork",
+   "row": 0
+  },
+  {
+   "id": 8010,
+   "name": "Conqueror",
+   "row": 0
+  },
+  {
+   "id": 9101,
+   "name": "Absorb Life",
+   "row": 1
+  },
+  {
+   "id": 9111,
+   "name": "Triumph",
+   "row": 1
+  },
+  {
+   "id": 8009,
+   "name": "Presence of Mind",
+   "row": 1
+  },
+  {
+   "id": 9104,
+   "name": "Legend: Alacrity",
+   "row": 2
+  },
+  {
+   "id": 9105,
+   "name": "Legend: Haste",
+   "row": 2
+  },
+  {
+   "id": 9103,
+   "name": "Legend: Bloodline",
+   "row": 2
+  },
+  {
+   "id": 8014,
+   "name": "Coup de Grace",
+   "row": 3
+  },
+  {
+   "id": 8017,
+   "name": "Cut Down",
+   "row": 3
+  },
+  {
+   "id": 8299,
+   "name": "Last Stand",
+   "row": 3
+  },
+  {
+   "id": 8112,
+   "name": "Electrocute",
+   "row": 0
+  },
+  {
+   "id": 8128,
+   "name": "Dark Harvest",
+   "row": 0
+  },
+  {
+   "id": 9923,
+   "name": "Hail of Blades",
+   "row": 0
+  },
+  {
+   "id": 8126,
+   "name": "Cheap Shot",
+   "row": 1
+  },
+  {
+   "id": 8139,
+   "name": "Taste of Blood",
+   "row": 1
+  },
+  {
+   "id": 8143,
+   "name": "Sudden Impact",
+   "row": 1
+  },
+  {
+   "id": 8137,
+   "name": "Sixth Sense",
+   "row": 2
+  },
+  {
+   "id": 8140,
+   "name": "Grisly Mementos",
+   "row": 2
+  },
+  {
+   "id": 8141,
+   "name": "Deep Ward",
+   "row": 2
+  },
+  {
+   "id": 8135,
+   "name": "Treasure Hunter",
+   "row": 3
+  },
+  {
+   "id": 8105,
+   "name": "Relentless Hunter",
+   "row": 3
+  },
+  {
+   "id": 8106,
+   "name": "Ultimate Hunter",
+   "row": 3
+  }
+ ],
+ "sorcery-inspiration": [
+  {
+   "id": 8214,
+   "name": "Summon Aery",
+   "row": 0
+  },
+  {
+   "id": 8229,
+   "name": "Arcane Comet",
+   "row": 0
+  },
+  {
+   "id": 8230,
+   "name": "Stormraider's Surge",
+   "row": 0
+  },
+  {
+   "id": 8992,
+   "name": "Deathfire Touch",
+   "row": 0
+  },
+  {
+   "id": 8224,
+   "name": "Axiom Arcanist",
+   "row": 1
+  },
+  {
+   "id": 8226,
+   "name": "Manaflow Band",
+   "row": 1
+  },
+  {
+   "id": 8275,
+   "name": "Nimbus Cloak",
+   "row": 1
+  },
+  {
+   "id": 8210,
+   "name": "Transcendence",
+   "row": 2
+  },
+  {
+   "id": 8234,
+   "name": "Celerity",
+   "row": 2
+  },
+  {
+   "id": 8233,
+   "name": "Absolute Focus",
+   "row": 2
+  },
+  {
+   "id": 8237,
+   "name": "Scorch",
+   "row": 3
+  },
+  {
+   "id": 8232,
+   "name": "Waterwalking",
+   "row": 3
+  },
+  {
+   "id": 8236,
+   "name": "Gathering Storm",
+   "row": 3
+  },
+  {
+   "id": 8351,
+   "name": "Glacial Augment",
+   "row": 0
+  },
+  {
+   "id": 8360,
+   "name": "Unsealed Spellbook",
+   "row": 0
+  },
+  {
+   "id": 8369,
+   "name": "First Strike",
+   "row": 0
+  },
+  {
+   "id": 8306,
+   "name": "Hextech Flashtraption",
+   "row": 1
+  },
+  {
+   "id": 8304,
+   "name": "Magical Footwear",
+   "row": 1
+  },
+  {
+   "id": 8321,
+   "name": "Cash Back",
+   "row": 1
+  },
+  {
+   "id": 8313,
+   "name": "Triple Tonic",
+   "row": 2
+  },
+  {
+   "id": 8352,
+   "name": "Time Warp Tonic",
+   "row": 2
+  },
+  {
+   "id": 8345,
+   "name": "Biscuit Delivery",
+   "row": 2
+  },
+  {
+   "id": 8347,
+   "name": "Cosmic Insight",
+   "row": 3
+  },
+  {
+   "id": 8410,
+   "name": "Approach Velocity",
+   "row": 3
+  },
+  {
+   "id": 8316,
+   "name": "Jack Of All Trades",
+   "row": 3
+  }
+ ],
+ "resolve-shards": [
+  {
+   "id": 8437,
+   "name": "Grasp of the Undying",
+   "row": 0
+  },
+  {
+   "id": 8439,
+   "name": "Aftershock",
+   "row": 0
+  },
+  {
+   "id": 8465,
+   "name": "Guardian",
+   "row": 0
+  },
+  {
+   "id": 8446,
+   "name": "Demolish",
+   "row": 1
+  },
+  {
+   "id": 8463,
+   "name": "Font of Life",
+   "row": 1
+  },
+  {
+   "id": 8401,
+   "name": "Shield Bash",
+   "row": 1
+  },
+  {
+   "id": 8429,
+   "name": "Conditioning",
+   "row": 2
+  },
+  {
+   "id": 8444,
+   "name": "Second Wind",
+   "row": 2
+  },
+  {
+   "id": 8473,
+   "name": "Bone Plating",
+   "row": 2
+  },
+  {
+   "id": 8451,
+   "name": "Overgrowth",
+   "row": 3
+  },
+  {
+   "id": 8453,
+   "name": "Revitalize",
+   "row": 3
+  },
+  {
+   "id": 8242,
+   "name": "Unflinching",
+   "row": 3
+  },
+  {
+   "id": 5008,
+   "name": "Adaptive Force",
+   "row": 0
+  },
+  {
+   "id": 5005,
+   "name": "Attack Speed",
+   "row": 0
+  },
+  {
+   "id": 5007,
+   "name": "Ability Haste",
+   "row": 0
+  },
+  {
+   "id": 5010,
+   "name": "Move Speed",
+   "row": 1
+  },
+  {
+   "id": 5001,
+   "name": "Health Scaling",
+   "row": 1
+  },
+  {
+   "id": 5011,
+   "name": "Health",
+   "row": 2
+  },
+  {
+   "id": 5013,
+   "name": "Tenacity and Slow Resist",
+   "row": 2
+  }
+ ]
+}

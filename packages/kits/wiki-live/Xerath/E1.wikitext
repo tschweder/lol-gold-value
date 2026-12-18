@@ -1,0 +1,23 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Shocking Orb|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Xerath
+|skill        = E
+|icon         = Shocking Orb.png
+|blurb        = {{sbc|Active:}} {{ci|Xerath}} fires an orb of energy in the target direction that deals {{as|magic damage}} to the first enemy hit, {{tip|stun|stunning}} them based on travel distance.
+|description  = {{sbc|Active:}} '''Xerath''' fires an orb of energy in the target direction that deals {{as|magic damage}} to the first enemy hit and {{tip|stuns}} them for {{pp|type=orb travel distance|0.75 to 2.25 for 11|0 to 1050|formula=0.75+(0.15 per 105 units). ''This is capped at 1050 units traveled.''}} seconds.
+|leveling     = {{st|Magic Damage|{{ap|70 to 190}} {{as|(+ 45% AP)}}}}
+|range        = {{tip|cr|icononly = true}} 1125
+|width        = {{tip|er|icononly = true}} 120
+|speed        = 1400
+|cooldown     = {{ap|13 to 11}}
+|cost         = {{ap|60 to 80}}
+|cast time    = {{fd|0.25}}
+|costtype     = mana
+|targeting    = Direction
+|affects = Enemies
+|damagetype   = Magic
+|projectile   = True
+|spelleffects = Single target
+|spellshield  = True
+|notes        = 
+{{Effect at cast time end}}
+}}

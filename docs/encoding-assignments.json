@@ -1,0 +1,894 @@
+{
+ "ad-a": [
+  {
+   "id": 1043,
+   "name": "Recurve Bow",
+   "cls": "epic",
+   "passives": 1
+  },
+  {
+   "id": 2517,
+   "name": "Endless Hunger",
+   "cls": "legendary",
+   "passives": 2
+  },
+  {
+   "id": 2523,
+   "name": "Hexoptics C44",
+   "cls": "legendary",
+   "passives": 2
+  },
+  {
+   "id": 3026,
+   "name": "Guardian Angel",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 3033,
+   "name": "Mortal Reminder",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 3042,
+   "name": "Muramana",
+   "cls": "legendary",
+   "passives": 2
+  },
+  {
+   "id": 3072,
+   "name": "Bloodthirster",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 3074,
+   "name": "Ravenous Hydra",
+   "cls": "legendary",
+   "passives": 2
+  },
+  {
+   "id": 3085,
+   "name": "Runaan's Hurricane",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 3094,
+   "name": "Rapid Firecannon",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 3123,
+   "name": "Executioner's Calling",
+   "cls": "epic",
+   "passives": 1
+  },
+  {
+   "id": 3139,
+   "name": "Mercurial Scimitar",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 3144,
+   "name": "Scout's Slingshot",
+   "cls": "epic",
+   "passives": 1
+  },
+  {
+   "id": 3155,
+   "name": "Hexdrinker",
+   "cls": "epic",
+   "passives": 1
+  },
+  {
+   "id": 3161,
+   "name": "Spear of Shojin",
+   "cls": "legendary",
+   "passives": 2
+  },
+  {
+   "id": 3181,
+   "name": "Hullbreaker",
+   "cls": "legendary",
+   "passives": 2
+  },
+  {
+   "id": 3508,
+   "name": "Essence Reaver",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 6333,
+   "name": "Death's Dance",
+   "cls": "legendary",
+   "passives": 2
+  },
+  {
+   "id": 6610,
+   "name": "Sundered Sky",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 6673,
+   "name": "Immortal Shieldbow",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 6676,
+   "name": "The Collector",
+   "cls": "legendary",
+   "passives": 2
+  },
+  {
+   "id": 6694,
+   "name": "Serylda's Grudge",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 6697,
+   "name": "Hubris",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 6699,
+   "name": "Voltaic Cyclosword",
+   "cls": "legendary",
+   "passives": 2
+  }
+ ],
+ "ad-b": [
+  {
+   "id": 2512,
+   "name": "Fiendhunter Bolts",
+   "cls": "legendary",
+   "passives": 2
+  },
+  {
+   "id": 2520,
+   "name": "Bastionbreaker",
+   "cls": "legendary",
+   "passives": 2
+  },
+  {
+   "id": 3004,
+   "name": "Manamune",
+   "cls": "legendary",
+   "passives": 2
+  },
+  {
+   "id": 3032,
+   "name": "Yun Tal Wildarrows",
+   "cls": "legendary",
+   "passives": 2
+  },
+  {
+   "id": 3036,
+   "name": "Lord Dominik's Regards",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 3046,
+   "name": "Phantom Dancer",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 3073,
+   "name": "Experimental Hexplate",
+   "cls": "legendary",
+   "passives": 2
+  },
+  {
+   "id": 3077,
+   "name": "Tiamat",
+   "cls": "epic",
+   "passives": 2
+  },
+  {
+   "id": 3091,
+   "name": "Wit's End",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 3095,
+   "name": "Stormrazor",
+   "cls": "legendary",
+   "passives": 2
+  },
+  {
+   "id": 3124,
+   "name": "Guinsoo's Rageblade",
+   "cls": "legendary",
+   "passives": 2
+  },
+  {
+   "id": 3142,
+   "name": "Youmuu's Ghostblade",
+   "cls": "legendary",
+   "passives": 2
+  },
+  {
+   "id": 3153,
+   "name": "Blade of The Ruined King",
+   "cls": "legendary",
+   "passives": 2
+  },
+  {
+   "id": 3156,
+   "name": "Maw of Malmortius",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 3179,
+   "name": "Umbral Glaive",
+   "cls": "legendary",
+   "passives": 2
+  },
+  {
+   "id": 3302,
+   "name": "Terminus",
+   "cls": "legendary",
+   "passives": 2
+  },
+  {
+   "id": 3814,
+   "name": "Edge of Night",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 6609,
+   "name": "Chempunk Chainsword",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 6631,
+   "name": "Stridebreaker",
+   "cls": "legendary",
+   "passives": 2
+  },
+  {
+   "id": 6675,
+   "name": "Navori Flickerblade",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 6692,
+   "name": "Eclipse",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 6695,
+   "name": "Serpent's Fang",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 6698,
+   "name": "Profane Hydra",
+   "cls": "legendary",
+   "passives": 2
+  }
+ ],
+ "ap": [
+  {
+   "id": 2065,
+   "name": "Shurelya's Battlesong",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 2420,
+   "name": "Seeker's Armguard",
+   "cls": "epic",
+   "passives": 1
+  },
+  {
+   "id": 2421,
+   "name": "Shattered Armguard",
+   "cls": "epic",
+   "passives": 1
+  },
+  {
+   "id": 2503,
+   "name": "Blackfire Torch",
+   "cls": "legendary",
+   "passives": 2
+  },
+  {
+   "id": 2508,
+   "name": "Fated Ashes",
+   "cls": "epic",
+   "passives": 1
+  },
+  {
+   "id": 2510,
+   "name": "Dusk and Dawn",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 2522,
+   "name": "Actualizer",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 3003,
+   "name": "Archangel's Staff",
+   "cls": "legendary",
+   "passives": 2
+  },
+  {
+   "id": 3040,
+   "name": "Seraph's Embrace",
+   "cls": "legendary",
+   "passives": 2
+  },
+  {
+   "id": 3100,
+   "name": "Lich Bane",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 3102,
+   "name": "Banshee's Veil",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 3115,
+   "name": "Nashor's Tooth",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 3116,
+   "name": "Rylai's Crystal Scepter",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 3137,
+   "name": "Cryptbloom",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 3145,
+   "name": "Hextech Alternator",
+   "cls": "epic",
+   "passives": 1
+  },
+  {
+   "id": 3146,
+   "name": "Hextech Gunblade",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 3147,
+   "name": "Haunting Guise",
+   "cls": "epic",
+   "passives": 1
+  },
+  {
+   "id": 3152,
+   "name": "Hextech Rocketbelt",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 3165,
+   "name": "Morellonomicon",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 3802,
+   "name": "Lost Chapter",
+   "cls": "epic",
+   "passives": 1
+  },
+  {
+   "id": 3916,
+   "name": "Oblivion Orb",
+   "cls": "epic",
+   "passives": 1
+  },
+  {
+   "id": 4005,
+   "name": "Imperial Mandate",
+   "cls": "legendary",
+   "passives": 2
+  },
+  {
+   "id": 4628,
+   "name": "Horizon Focus",
+   "cls": "legendary",
+   "passives": 2
+  },
+  {
+   "id": 4629,
+   "name": "Cosmic Drive",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 4632,
+   "name": "Verdant Barrier",
+   "cls": "epic",
+   "passives": 1
+  },
+  {
+   "id": 4633,
+   "name": "Riftmaker",
+   "cls": "legendary",
+   "passives": 2
+  },
+  {
+   "id": 4645,
+   "name": "Shadowflame",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 4646,
+   "name": "Stormsurge",
+   "cls": "legendary",
+   "passives": 2
+  },
+  {
+   "id": 6620,
+   "name": "Echoes of Helia",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 6655,
+   "name": "Luden's Echo",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 6657,
+   "name": "Rod of Ages",
+   "cls": "legendary",
+   "passives": 2
+  },
+  {
+   "id": 8010,
+   "name": "Bloodletter's Curse",
+   "cls": "legendary",
+   "passives": 1
+  }
+ ],
+ "tank": [
+  {
+   "id": 2501,
+   "name": "Overlord's Bloodmail",
+   "cls": "legendary",
+   "passives": 2
+  },
+  {
+   "id": 2502,
+   "name": "Unending Despair",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 2504,
+   "name": "Kaenic Rookern",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 2524,
+   "name": "Bandlepipes",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 2525,
+   "name": "Protoplasm Harness",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 3044,
+   "name": "Phage",
+   "cls": "epic",
+   "passives": 1
+  },
+  {
+   "id": 3050,
+   "name": "Zeke's Convergence",
+   "cls": "legendary",
+   "passives": 2
+  },
+  {
+   "id": 3065,
+   "name": "Spirit Visage",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 3075,
+   "name": "Thornmail",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 3076,
+   "name": "Bramble Vest",
+   "cls": "epic",
+   "passives": 1
+  },
+  {
+   "id": 3082,
+   "name": "Warden's Mail",
+   "cls": "epic",
+   "passives": 1
+  },
+  {
+   "id": 3083,
+   "name": "Warmog's Armor",
+   "cls": "legendary",
+   "passives": 2
+  },
+  {
+   "id": 3084,
+   "name": "Heartsteel",
+   "cls": "legendary",
+   "passives": 2
+  },
+  {
+   "id": 3109,
+   "name": "Knight's Vow",
+   "cls": "legendary",
+   "passives": 2
+  },
+  {
+   "id": 3110,
+   "name": "Frozen Heart",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 3119,
+   "name": "Winter's Approach",
+   "cls": "legendary",
+   "passives": 2
+  },
+  {
+   "id": 3121,
+   "name": "Fimbulwinter",
+   "cls": "legendary",
+   "passives": 2
+  },
+  {
+   "id": 3140,
+   "name": "Quicksilver Sash",
+   "cls": "epic",
+   "passives": 1
+  },
+  {
+   "id": 3143,
+   "name": "Randuin's Omen",
+   "cls": "legendary",
+   "passives": 2
+  },
+  {
+   "id": 3190,
+   "name": "Locket of the Iron Solari",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 3742,
+   "name": "Dead Man's Plate",
+   "cls": "legendary",
+   "passives": 2
+  },
+  {
+   "id": 3748,
+   "name": "Titanic Hydra",
+   "cls": "legendary",
+   "passives": 2
+  },
+  {
+   "id": 3803,
+   "name": "Catalyst of Aeons",
+   "cls": "epic",
+   "passives": 1
+  },
+  {
+   "id": 4401,
+   "name": "Force of Nature",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 6617,
+   "name": "Moonstone Renewer",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 6660,
+   "name": "Bami's Cinder",
+   "cls": "epic",
+   "passives": 1
+  },
+  {
+   "id": 6662,
+   "name": "Iceborn Gauntlet",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 6664,
+   "name": "Hollow Radiance",
+   "cls": "legendary",
+   "passives": 2
+  },
+  {
+   "id": 6665,
+   "name": "Jak'Sho, The Protean",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 8020,
+   "name": "Abyssal Mask",
+   "cls": "legendary",
+   "passives": 1
+  }
+ ],
+ "misc": [
+  {
+   "id": 1082,
+   "name": "Dark Seal",
+   "cls": "starter",
+   "passives": 1
+  },
+  {
+   "id": 1101,
+   "name": "Scorchclaw Pup",
+   "cls": "starter",
+   "passives": 1
+  },
+  {
+   "id": 1102,
+   "name": "Gustwalker Hatchling",
+   "cls": "starter",
+   "passives": 1
+  },
+  {
+   "id": 1103,
+   "name": "Mosstomper Seedling",
+   "cls": "starter",
+   "passives": 1
+  },
+  {
+   "id": 1120,
+   "name": "Doran's Helm",
+   "cls": "starter",
+   "passives": 1
+  },
+  {
+   "id": 2003,
+   "name": "Health Potion",
+   "cls": "consumable",
+   "passives": 1
+  },
+  {
+   "id": 2031,
+   "name": "Refillable Potion",
+   "cls": "consumable",
+   "passives": 1
+  },
+  {
+   "id": 2055,
+   "name": "Control Ward",
+   "cls": "consumable",
+   "passives": 1
+  },
+  {
+   "id": 2138,
+   "name": "Elixir of Iron",
+   "cls": "consumable",
+   "passives": 1
+  },
+  {
+   "id": 2139,
+   "name": "Elixir of Sorcery",
+   "cls": "consumable",
+   "passives": 1
+  },
+  {
+   "id": 2140,
+   "name": "Elixir of Wrath",
+   "cls": "consumable",
+   "passives": 1
+  },
+  {
+   "id": 2526,
+   "name": "Whispering Circlet",
+   "cls": "legendary",
+   "passives": 2
+  },
+  {
+   "id": 2530,
+   "name": "Diadem of Songs",
+   "cls": "legendary",
+   "passives": 2
+  },
+  {
+   "id": 3008,
+   "name": "Gluttonous Greaves",
+   "cls": "boots",
+   "passives": 1
+  },
+  {
+   "id": 3070,
+   "name": "Tear of the Goddess",
+   "cls": "starter",
+   "passives": 2
+  },
+  {
+   "id": 3107,
+   "name": "Redemption",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 3168,
+   "name": "Immortal Path",
+   "cls": "boots",
+   "passives": 2
+  },
+  {
+   "id": 3170,
+   "name": "Swiftmarch",
+   "cls": "boots",
+   "passives": 2
+  },
+  {
+   "id": 3171,
+   "name": "Crimson Lucidity",
+   "cls": "boots",
+   "passives": 2
+  },
+  {
+   "id": 3173,
+   "name": "Chainlaced Crushers",
+   "cls": "boots",
+   "passives": 1
+  },
+  {
+   "id": 3174,
+   "name": "Armored Advance",
+   "cls": "boots",
+   "passives": 2
+  },
+  {
+   "id": 3222,
+   "name": "Mikael's Blessing",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 3330,
+   "name": "Scarecrow Effigy",
+   "cls": "trinket",
+   "passives": 1
+  },
+  {
+   "id": 3340,
+   "name": "Stealth Ward",
+   "cls": "trinket",
+   "passives": 1
+  },
+  {
+   "id": 3363,
+   "name": "Farsight Alteration",
+   "cls": "trinket",
+   "passives": 1
+  },
+  {
+   "id": 3364,
+   "name": "Oracle Lens",
+   "cls": "trinket",
+   "passives": 1
+  },
+  {
+   "id": 3599,
+   "name": "Kalista's Black Spear",
+   "cls": "champion-specific",
+   "passives": 1
+  },
+  {
+   "id": 3600,
+   "name": "Kalista's Black Spear",
+   "cls": "champion-specific",
+   "passives": 1
+  },
+  {
+   "id": 3865,
+   "name": "World Atlas",
+   "cls": "support-quest",
+   "passives": 2
+  },
+  {
+   "id": 3866,
+   "name": "Runic Compass",
+   "cls": "support-quest",
+   "passives": 3
+  },
+  {
+   "id": 3867,
+   "name": "Bounty of Worlds",
+   "cls": "support-quest",
+   "passives": 2
+  },
+  {
+   "id": 3869,
+   "name": "Celestial Opposition",
+   "cls": "support-quest",
+   "passives": 2
+  },
+  {
+   "id": 3870,
+   "name": "Dream Maker",
+   "cls": "support-quest",
+   "passives": 2
+  },
+  {
+   "id": 3871,
+   "name": "Zaz'Zak's Realmspike",
+   "cls": "support-quest",
+   "passives": 2
+  },
+  {
+   "id": 3876,
+   "name": "Solstice Sleigh",
+   "cls": "support-quest",
+   "passives": 2
+  },
+  {
+   "id": 3877,
+   "name": "Bloodsong",
+   "cls": "support-quest",
+   "passives": 2
+  },
+  {
+   "id": 6616,
+   "name": "Staff of Flowing Water",
+   "cls": "legendary",
+   "passives": 1
+  },
+  {
+   "id": 6621,
+   "name": "Dawncore",
+   "cls": "legendary",
+   "passives": 1
+  }
+ ]
+}

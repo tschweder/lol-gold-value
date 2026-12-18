@@ -1,0 +1,37 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Noxian Guillotine|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Darius
+|skill        = R
+|icon         = Noxian Guillotine.png
+|blurb        = {{sbc|Active:}} {{ci|Darius}} {{tip|lunge|leaps}} to an enemy champion and strikes a lethal blow, dealing {{as|true damage}} based on the target's current ''{{ai|Hemorrhage|Darius}}'' stacks.
+|blurb2       = If the target dies very briefly afterwards, ''Noxian Guillotine's'' cooldown is temporarily {{sti|ah|reset}}, and nearby {{tip|minions}} and {{tip|monsters}} are {{tip|fear|feared}} and {{tip|slow|slowed}}.
+|blurb4       = At max rank, ''Noxian Guillotine'' permanently resets its cooldown if the target dies very briefly afterwards.
+|description  = {{sbc|Active:}} '''Darius''' attempts to execute the target enemy {{tip|champion}}, {{tip|lunge|leaping}} towards them to deal {{sti|{{as|true damage}}}}, increased by {{pp|type=target's [[File:Hemorrhage.png|20px]] Hemorrhage stacks|key=%|0 to 100 by 20|0 to 5|formula=20% for every Hemorrhage stack the target has, capped at 100% at 5 stacks}}, and granting {{tip|sight}} of the area around them for {{fd|2.5}} seconds from the start of the cast time.
+|leveling     = {{st|True Damage|{{ap|125 to 375}} {{as|(+ 75% '''bonus''' AD)}}|Bonus Damage Per Stack|{{ap|125*0.2 to 375*0.2}} {{as|(+ 15% '''bonus''' AD)}}|Maximum True Damage|{{ap|125*2 to 375*2}} {{as|(+ 150% '''bonus''' AD)}}}}
+|description2 = If the target dies within {{fd|0.15}} seconds after being hit by ''Noxian Guillotine'', '''Darius''' {{tip|fear|fears}} nearby {{tip|minions}} and {{tip|monsters}} for 3 seconds, during which they are gradually {{tip|slow|slowed}} by up to 99% over the duration. He can also recast the ability within 20 seconds at no cost, which refreshes on further successful executions.
+|description3 = At rank 3, ''Noxian Guillotine'' has no {{sti|{{as|mana cost}}}} and recast timer.
+|description4 = '''''Darius''' is unable to cast {{ai|Decimate|Darius}} or {{ai|Apprehend|Darius}} for {{fd|0.25}} seconds after Noxian Guillotine's cast time.''
+|target range = {{tip|cr|icononly = true}} 475
+|cooldown     = {{ap|120 to 80}}
+|cdstart      = on-cast
+|cost         = {{ap|100|100|0}}
+|costtype     = mana
+|cast time = {{fd|0.3667}}
+|targeting    = Unit
+|affects      = Enemies
+|damagetype   = True
+|spellshield  = True
+|spelleffects = spell
+|projectile   = 
+|grounded     = True
+|knockdown    = False
+|callforhelp  = True
+|notes        = 
+* ''Noxian Guillotine's'' cooldown after the recast or recast window is calculated by taking the values at the end, and using this formula: (''Noxian Guillotine's'' Cooldown - time since first cast){{times}}100{{divided by}}(100 + {{sti|AH}}).
+* ''Noxian Guillotine'' applies {{ai|Hemorrhage|Darius}} after the damage.
+* '''Darius''' will only leap towards the target if it is at range, or leap backwards if it is very close.
+** This leap can pass very thin terrain and will otherwise not be able to. In any case, '''Darius''' will still hit the target.[https://www.youtube.com/watch?v=jE6vb4IqvC8]
+** The ability is disabled while {{tip|ground|grounded}} or {{tip|root|rooted}} even if '''Darius''' is in the range in which he does not leap.
+* ''Noxian Guillotine'' will not reset nor trigger {{ai|Hemorrhage 2|Darius|Noxian Might}} if used to kill a {{tip|clone}} or a target protected by {{tip|resurrection}}.
+* ''Noxian Guillotine'' will reset but not trigger {{ai|Hemorrhage 2|Darius|Noxian Might}} if it finishes off a target that is in a {{tip|zombie state}}.
+{{Unit-targeted cancel conditions}}
+}}

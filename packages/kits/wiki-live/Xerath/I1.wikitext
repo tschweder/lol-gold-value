@@ -1,0 +1,18 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Mana Surge|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Xerath
+|skill        = I
+|icon         = Mana Surge.png
+|blurb        = {{sbc|Innate:}} Periodically, {{cis|Xerath}} next basic attack restores {{sti|{{as|mana}}}}, doubled against an enemy {{tip|champion}}.
+|blurb2       = Killing enemies {{sti|ah|reduces}} this ability's {{sti|cooldown}}.
+|description  = {{sbc|Innate:}} Periodically, '''Xerath''' empowers his next {{tip|basic attack}} {{tip|on-hit}} to restore {{sti|mana|{{pp|27 + 3*x for 3; then +6*x for 3; then +9*x for 4; then +12*x for 5; then +15*x for 5|formula=27 + 3 at each level up to 3, then + 6 at each level up to 6, then + 9 at each level up to 10, 12 at each level up to 15, then + 15 at each level|color=mana}} {{as|mana}}}}, doubled to {{pp|54 + 6*x for 3; then +12*x for 3; then +18*x for 4; then +24*x for 5; then +30*x for 5|formula=54 + 6 at each level up to 3, then + 12 at each level up to 6, then + 18 at each level up to 10, then + 24 at each level up to 15, then + 30 at each level|color=mana}} against enemy {{tip|champions}}.
+|description2 = ''Mana Surge's'' {{sti|cooldown}} is reduced by {{fd|3.5}} seconds whenever '''Xerath''' kills an enemy.
+|description3 = ''Mana Surge does not trigger if '''Xerath''' would restore above {{as|his '''maximum''' mana}}.''
+|static       = 16
+|targeting   = Passive
+|affects     = Self
+|parry = unknown
+|notes   =
+* ''Mana Surge'' will trigger even if the attack is {{tip|blocked}}, but not if it misses due to {{tip|blind}}.
+* The empowered attack will trigger against {{tip|structures}}.
+* {{Pending for test}}: ''Mana Surge's '' interactions with {{tip|dodge|dodging}} effects.
+}}

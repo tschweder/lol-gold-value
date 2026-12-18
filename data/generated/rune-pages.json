@@ -1,0 +1,10401 @@
+{
+ "Aatrox": {
+  "primaryStyle": 8000,
+  "subStyle": 8400,
+  "perks": [
+   8010,
+   9111,
+   9105,
+   8299,
+   8473,
+   8453
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000519 (map 11, default position TOP)",
+  "position": "TOP",
+  "championKey": 266,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8100,
+    "perks": [
+     8010,
+     9111,
+     9105,
+     8299,
+     8139,
+     8135
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000520"
+   }
+  ]
+ },
+ "Ahri": {
+  "primaryStyle": 8100,
+  "subStyle": 8200,
+  "perks": [
+   8112,
+   8139,
+   8140,
+   8106,
+   8226,
+   8210
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000521 (map 11, default position MIDDLE)",
+  "position": "MIDDLE",
+  "championKey": 103,
+  "alternatives": [
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8100,
+    "perks": [
+     8992,
+     8226,
+     8210,
+     8237,
+     8139,
+     8106
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000522"
+   },
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8300,
+    "perks": [
+     8112,
+     8139,
+     8140,
+     8106,
+     8345,
+     8347
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000523"
+   }
+  ]
+ },
+ "Akali": {
+  "primaryStyle": 8100,
+  "subStyle": 8400,
+  "perks": [
+   8112,
+   8143,
+   8140,
+   8106,
+   8451,
+   8444
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000524 (map 11, default position MIDDLE)",
+  "position": "MIDDLE",
+  "championKey": 84,
+  "alternatives": [
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8200,
+    "perks": [
+     8112,
+     8143,
+     8140,
+     8106,
+     8275,
+     8237
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000525"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8400,
+    "perks": [
+     8010,
+     8009,
+     9105,
+     8014,
+     8451,
+     8444
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000526"
+   }
+  ]
+ },
+ "Akshan": {
+  "primaryStyle": 8000,
+  "subStyle": 8200,
+  "perks": [
+   8005,
+   8009,
+   9104,
+   8017,
+   8233,
+   8236
+  ],
+  "shards": [
+   5005,
+   5008,
+   5011
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000530 (map 11, default position MIDDLE)",
+  "position": "MIDDLE",
+  "championKey": 166,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8400,
+    "perks": [
+     8005,
+     8009,
+     9104,
+     8014,
+     8473,
+     8451
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000531"
+   },
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8000,
+    "perks": [
+     8112,
+     8143,
+     8141,
+     8105,
+     8014,
+     8009
+    ],
+    "shards": [
+     5005,
+     5008,
+     5011
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000532"
+   }
+  ]
+ },
+ "Alistar": {
+  "primaryStyle": 8400,
+  "subStyle": 8300,
+  "perks": [
+   8439,
+   8463,
+   8473,
+   8242,
+   8347,
+   8306
+  ],
+  "shards": [
+   5007,
+   5001,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000533 (map 11, default position UTILITY)",
+  "position": "UTILITY",
+  "championKey": 12,
+  "alternatives": [
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8200,
+    "perks": [
+     8439,
+     8463,
+     8473,
+     8242,
+     8275,
+     8232
+    ],
+    "shards": [
+     5007,
+     5001,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.000534"
+   },
+   {
+    "primaryStyle": 8300,
+    "subStyle": 8400,
+    "perks": [
+     8351,
+     8306,
+     8345,
+     8347,
+     8473,
+     8242
+    ],
+    "shards": [
+     5007,
+     5001,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.000535"
+   }
+  ]
+ },
+ "Ambessa": {
+  "primaryStyle": 8400,
+  "subStyle": 8100,
+  "perks": [
+   8437,
+   8401,
+   8444,
+   8451,
+   8143,
+   8106
+  ],
+  "shards": [
+   5008,
+   5008,
+   5011
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000539 (map 11, default position TOP)",
+  "position": "TOP",
+  "championKey": 799,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8400,
+    "perks": [
+     8010,
+     9111,
+     9105,
+     8299,
+     8451,
+     8444
+    ],
+    "shards": [
+     5008,
+     5008,
+     5011
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000540"
+   },
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8300,
+    "perks": [
+     8437,
+     8401,
+     8444,
+     8451,
+     8345,
+     8304
+    ],
+    "shards": [
+     5008,
+     5008,
+     5011
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000541"
+   }
+  ]
+ },
+ "Amumu": {
+  "primaryStyle": 8000,
+  "subStyle": 8100,
+  "perks": [
+   8010,
+   9111,
+   9105,
+   8299,
+   8126,
+   8106
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000542 (map 11, default position JUNGLE)",
+  "position": "JUNGLE",
+  "championKey": 32,
+  "alternatives": [
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8100,
+    "perks": [
+     8439,
+     8463,
+     8473,
+     8242,
+     8126,
+     8106
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000543"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8400,
+    "perks": [
+     8010,
+     9111,
+     9105,
+     8299,
+     8429,
+     8451
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000544"
+   }
+  ]
+ },
+ "Anivia": {
+  "primaryStyle": 8100,
+  "subStyle": 8000,
+  "perks": [
+   8112,
+   8126,
+   8140,
+   8105,
+   8014,
+   8009
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000548 (map 11, default position MIDDLE)",
+  "position": "MIDDLE",
+  "championKey": 34,
+  "alternatives": [
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8200,
+    "perks": [
+     8112,
+     8126,
+     8140,
+     8105,
+     8226,
+     8237
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000549"
+   },
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8000,
+    "perks": [
+     8229,
+     8226,
+     8210,
+     8237,
+     8014,
+     8009
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000550"
+   }
+  ]
+ },
+ "Annie": {
+  "primaryStyle": 8100,
+  "subStyle": 8200,
+  "perks": [
+   8112,
+   8126,
+   8140,
+   8105,
+   8233,
+   8224
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000557 (map 11, default position MIDDLE)",
+  "position": "MIDDLE",
+  "championKey": 1,
+  "alternatives": [
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8000,
+    "perks": [
+     8992,
+     8226,
+     8234,
+     8237,
+     8017,
+     9105
+    ],
+    "shards": [
+     5005,
+     5010,
+     5011
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000558"
+   },
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8300,
+    "perks": [
+     8112,
+     8126,
+     8140,
+     8106,
+     8345,
+     8347
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000559"
+   }
+  ]
+ },
+ "Aphelios": {
+  "primaryStyle": 8000,
+  "subStyle": 8300,
+  "perks": [
+   8005,
+   9111,
+   9103,
+   8017,
+   8321,
+   8313
+  ],
+  "shards": [
+   5005,
+   5008,
+   5011
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000563 (map 11, default position BOTTOM)",
+  "position": "BOTTOM",
+  "championKey": 523,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8200,
+    "perks": [
+     8005,
+     9101,
+     9103,
+     8017,
+     8233,
+     8236
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.000564"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8200,
+    "perks": [
+     8008,
+     9101,
+     9103,
+     8017,
+     8233,
+     8236
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.000565"
+   }
+  ]
+ },
+ "Ashe": {
+  "primaryStyle": 8000,
+  "subStyle": 8300,
+  "perks": [
+   8008,
+   8009,
+   9104,
+   8017,
+   8410,
+   8345
+  ],
+  "shards": [
+   5005,
+   5008,
+   5011
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000566 (map 11, default position BOTTOM)",
+  "position": "BOTTOM",
+  "championKey": 22,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8100,
+    "perks": [
+     8005,
+     9111,
+     9104,
+     8014,
+     8126,
+     8106
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.000567"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8300,
+    "perks": [
+     8005,
+     8009,
+     9103,
+     8014,
+     8410,
+     8345
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.000568"
+   }
+  ]
+ },
+ "AurelionSol": {
+  "primaryStyle": 8200,
+  "subStyle": 8400,
+  "perks": [
+   8992,
+   8226,
+   8233,
+   8237,
+   8473,
+   8451
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000575 (map 11, default position MIDDLE)",
+  "position": "MIDDLE",
+  "championKey": 136,
+  "alternatives": [
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8000,
+    "perks": [
+     8992,
+     8226,
+     8233,
+     8237,
+     8017,
+     8009
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000576"
+   },
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8400,
+    "perks": [
+     8229,
+     8226,
+     8233,
+     8237,
+     8473,
+     8451
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000577"
+   }
+  ]
+ },
+ "Aurora": {
+  "primaryStyle": 8100,
+  "subStyle": 8200,
+  "perks": [
+   8112,
+   8139,
+   8140,
+   8106,
+   8226,
+   8210
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000578 (map 11, default position MIDDLE)",
+  "position": "MIDDLE",
+  "championKey": 893,
+  "alternatives": [
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8000,
+    "perks": [
+     8112,
+     8143,
+     8140,
+     8106,
+     8017,
+     8009
+    ],
+    "shards": [
+     5005,
+     5008,
+     5011
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000579"
+   },
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8100,
+    "perks": [
+     8229,
+     8226,
+     8210,
+     8237,
+     8143,
+     8106
+    ],
+    "shards": [
+     5005,
+     5008,
+     5011
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000580"
+   }
+  ]
+ },
+ "Azir": {
+  "primaryStyle": 8000,
+  "subStyle": 8400,
+  "perks": [
+   8005,
+   8009,
+   9104,
+   8017,
+   8473,
+   8451
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000584 (map 11, default position MIDDLE)",
+  "position": "MIDDLE",
+  "championKey": 268,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8400,
+    "perks": [
+     8008,
+     8009,
+     9104,
+     8017,
+     8473,
+     8451
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000585"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8200,
+    "perks": [
+     8008,
+     8009,
+     9104,
+     8017,
+     8236,
+     8226
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000586"
+   }
+  ]
+ },
+ "Bard": {
+  "primaryStyle": 8100,
+  "subStyle": 8300,
+  "perks": [
+   8112,
+   8126,
+   8141,
+   8135,
+   8316,
+   8304
+  ],
+  "shards": [
+   5005,
+   5010,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000587 (map 11, default position UTILITY)",
+  "position": "UTILITY",
+  "championKey": 432,
+  "alternatives": [
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8300,
+    "perks": [
+     8112,
+     8126,
+     8141,
+     8135,
+     8347,
+     8304
+    ],
+    "shards": [
+     5005,
+     5010,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.000588"
+   },
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8200,
+    "perks": [
+     8112,
+     8126,
+     8141,
+     8105,
+     8234,
+     8237
+    ],
+    "shards": [
+     5005,
+     5008,
+     5011
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.000589"
+   },
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8300,
+    "perks": [
+     8992,
+     8275,
+     8210,
+     8237,
+     8316,
+     8304
+    ],
+    "shards": [
+     5005,
+     5010,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.000590"
+   },
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8300,
+    "perks": [
+     8992,
+     8275,
+     8210,
+     8237,
+     8347,
+     8304
+    ],
+    "shards": [
+     5005,
+     5010,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.000591"
+   }
+  ]
+ },
+ "Belveth": {
+  "primaryStyle": 8000,
+  "subStyle": 8300,
+  "perks": [
+   8008,
+   9111,
+   9104,
+   8014,
+   8321,
+   8313
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000592 (map 11, default position JUNGLE)",
+  "position": "JUNGLE",
+  "championKey": 200,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8300,
+    "perks": [
+     8005,
+     9111,
+     9104,
+     8014,
+     8321,
+     8313
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000593"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8300,
+    "perks": [
+     8010,
+     9111,
+     9104,
+     8014,
+     8347,
+     8304
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000594"
+   }
+  ]
+ },
+ "Blitzcrank": {
+  "primaryStyle": 8300,
+  "subStyle": 8200,
+  "perks": [
+   8351,
+   8306,
+   8345,
+   8347,
+   8234,
+   8275
+  ],
+  "shards": [
+   5007,
+   5001,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000595 (map 11, default position UTILITY)",
+  "position": "UTILITY",
+  "championKey": 53,
+  "alternatives": [
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8300,
+    "perks": [
+     8439,
+     8446,
+     8429,
+     8451,
+     8345,
+     8347
+    ],
+    "shards": [
+     5007,
+     5001,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.000596"
+   },
+   {
+    "primaryStyle": 8300,
+    "subStyle": 8400,
+    "perks": [
+     8351,
+     8306,
+     8345,
+     8347,
+     8473,
+     8242
+    ],
+    "shards": [
+     5007,
+     5001,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.000597"
+   }
+  ]
+ },
+ "Brand": {
+  "primaryStyle": 8200,
+  "subStyle": 8000,
+  "perks": [
+   8992,
+   8226,
+   8210,
+   8237,
+   8017,
+   8009
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000601 (map 11, default position UTILITY)",
+  "position": "UTILITY",
+  "championKey": 63,
+  "alternatives": [
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8200,
+    "perks": [
+     8128,
+     8139,
+     8140,
+     8135,
+     8226,
+     8237
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.000602"
+   },
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8300,
+    "perks": [
+     8229,
+     8226,
+     8210,
+     8237,
+     8345,
+     8347
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.000603"
+   }
+  ]
+ },
+ "Braum": {
+  "primaryStyle": 8400,
+  "subStyle": 8300,
+  "perks": [
+   8465,
+   8463,
+   8473,
+   8242,
+   8345,
+   8347
+  ],
+  "shards": [
+   5005,
+   5001,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000604 (map 11, default position UTILITY)",
+  "position": "UTILITY",
+  "championKey": 201,
+  "alternatives": [
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8000,
+    "perks": [
+     8465,
+     8463,
+     8473,
+     8242,
+     9105,
+     9111
+    ],
+    "shards": [
+     5005,
+     5001,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.000605"
+   },
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8300,
+    "perks": [
+     8439,
+     8463,
+     8473,
+     8242,
+     8345,
+     8347
+    ],
+    "shards": [
+     5005,
+     5001,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.000606"
+   }
+  ]
+ },
+ "Briar": {
+  "primaryStyle": 8000,
+  "subStyle": 8100,
+  "perks": [
+   8005,
+   9111,
+   9104,
+   8014,
+   8143,
+   8135
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000607 (map 11, default position JUNGLE)",
+  "position": "JUNGLE",
+  "championKey": 233,
+  "alternatives": [
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8300,
+    "perks": [
+     9923,
+     8143,
+     8137,
+     8135,
+     8321,
+     8313
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000608"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8300,
+    "perks": [
+     8005,
+     9111,
+     9104,
+     8014,
+     8347,
+     8304
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000609"
+   }
+  ]
+ },
+ "Caitlyn": {
+  "primaryStyle": 8000,
+  "subStyle": 8200,
+  "perks": [
+   8008,
+   8009,
+   9103,
+   8014,
+   8233,
+   8236
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000610 (map 11, default position BOTTOM)",
+  "position": "BOTTOM",
+  "championKey": 51,
+  "alternatives": [
+   {
+    "primaryStyle": 8300,
+    "subStyle": 8200,
+    "perks": [
+     8369,
+     8304,
+     8345,
+     8347,
+     8233,
+     8236
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.000611"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8200,
+    "perks": [
+     8021,
+     8009,
+     9103,
+     8014,
+     8233,
+     8236
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.000612"
+   }
+  ]
+ },
+ "Camille": {
+  "primaryStyle": 8400,
+  "subStyle": 8300,
+  "perks": [
+   8437,
+   8401,
+   8473,
+   8242,
+   8345,
+   8304
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000613 (map 11, default position TOP)",
+  "position": "TOP",
+  "championKey": 164,
+  "alternatives": [
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8000,
+    "perks": [
+     8437,
+     8401,
+     8473,
+     8242,
+     9104,
+     9111
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000614"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8400,
+    "perks": [
+     8010,
+     9111,
+     9104,
+     8299,
+     8473,
+     8401
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000615"
+   }
+  ]
+ },
+ "Cassiopeia": {
+  "primaryStyle": 8200,
+  "subStyle": 8000,
+  "perks": [
+   8992,
+   8226,
+   8210,
+   8237,
+   8014,
+   8009
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000622 (map 11, default position MIDDLE)",
+  "position": "MIDDLE",
+  "championKey": 69,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8200,
+    "perks": [
+     8010,
+     8009,
+     9105,
+     8299,
+     8226,
+     8210
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000623"
+   },
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8000,
+    "perks": [
+     8230,
+     8226,
+     8210,
+     8237,
+     8014,
+     8009
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000624"
+   }
+  ]
+ },
+ "Chogath": {
+  "primaryStyle": 8100,
+  "subStyle": 8200,
+  "perks": [
+   9923,
+   8126,
+   8140,
+   8106,
+   8224,
+   8234
+  ],
+  "shards": [
+   5008,
+   5010,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000628 (map 11, default position JUNGLE)",
+  "position": "JUNGLE",
+  "championKey": 31,
+  "alternatives": [
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8300,
+    "perks": [
+     9923,
+     8126,
+     8140,
+     8106,
+     8410,
+     8304
+    ],
+    "shards": [
+     5005,
+     5010,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000629"
+   },
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8300,
+    "perks": [
+     8437,
+     8446,
+     8429,
+     8451,
+     8410,
+     8304
+    ],
+    "shards": [
+     5005,
+     5001,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000630"
+   }
+  ]
+ },
+ "Corki": {
+  "primaryStyle": 8000,
+  "subStyle": 8300,
+  "perks": [
+   8010,
+   8009,
+   9104,
+   8017,
+   8321,
+   8313
+  ],
+  "shards": [
+   5005,
+   5008,
+   5011
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000634 (map 11, default position BOTTOM)",
+  "position": "BOTTOM",
+  "championKey": 42,
+  "alternatives": [
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8000,
+    "perks": [
+     9923,
+     8143,
+     8140,
+     8135,
+     8014,
+     8009
+    ],
+    "shards": [
+     5005,
+     5008,
+     5011
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.000635"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8300,
+    "perks": [
+     8021,
+     9101,
+     9104,
+     8017,
+     8345,
+     8347
+    ],
+    "shards": [
+     5005,
+     5008,
+     5011
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.000636"
+   }
+  ]
+ },
+ "Darius": {
+  "primaryStyle": 8000,
+  "subStyle": 8200,
+  "perks": [
+   8010,
+   9111,
+   9104,
+   8299,
+   8224,
+   8234
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000646 (map 11, default position TOP)",
+  "position": "TOP",
+  "championKey": 122,
+  "alternatives": [
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8000,
+    "perks": [
+     8230,
+     8275,
+     8234,
+     8236,
+     9104,
+     9111
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000647"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8400,
+    "perks": [
+     8010,
+     9111,
+     9105,
+     8299,
+     8473,
+     8242
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000648"
+   }
+  ]
+ },
+ "Diana": {
+  "primaryStyle": 8100,
+  "subStyle": 8400,
+  "perks": [
+   8112,
+   8143,
+   8140,
+   8135,
+   8473,
+   8401
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000652 (map 11, default position MIDDLE)",
+  "position": "MIDDLE",
+  "championKey": 131,
+  "alternatives": [
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8200,
+    "perks": [
+     8112,
+     8143,
+     8140,
+     8135,
+     8226,
+     8237
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000653"
+   },
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8400,
+    "perks": [
+     8230,
+     8226,
+     8210,
+     8237,
+     8473,
+     8401
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000654"
+   }
+  ]
+ },
+ "Draven": {
+  "primaryStyle": 8000,
+  "subStyle": 8300,
+  "perks": [
+   8008,
+   8009,
+   9104,
+   8017,
+   8321,
+   8313
+  ],
+  "shards": [
+   5005,
+   5008,
+   5011
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000661 (map 11, default position BOTTOM)",
+  "position": "BOTTOM",
+  "championKey": 119,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8200,
+    "perks": [
+     8008,
+     8009,
+     9104,
+     8299,
+     8233,
+     8236
+    ],
+    "shards": [
+     5005,
+     5008,
+     5011
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.000662"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8200,
+    "perks": [
+     8005,
+     8009,
+     9104,
+     8299,
+     8233,
+     8236
+    ],
+    "shards": [
+     5005,
+     5008,
+     5011
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.000663"
+   }
+  ]
+ },
+ "DrMundo": {
+  "primaryStyle": 8400,
+  "subStyle": 8300,
+  "perks": [
+   8437,
+   8446,
+   8444,
+   8451,
+   8410,
+   8304
+  ],
+  "shards": [
+   5005,
+   5001,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000658 (map 11, default position TOP)",
+  "position": "TOP",
+  "championKey": 36,
+  "alternatives": [
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8000,
+    "perks": [
+     8437,
+     8446,
+     8444,
+     8451,
+     8299,
+     9111
+    ],
+    "shards": [
+     5005,
+     5001,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000659"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8300,
+    "perks": [
+     8021,
+     9111,
+     9104,
+     8014,
+     8410,
+     8304
+    ],
+    "shards": [
+     5005,
+     5001,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000660"
+   }
+  ]
+ },
+ "Ekko": {
+  "primaryStyle": 8100,
+  "subStyle": 8000,
+  "perks": [
+   9923,
+   8143,
+   8140,
+   8105,
+   8017,
+   9105
+  ],
+  "shards": [
+   5008,
+   5008,
+   5011
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000667 (map 11, default position MIDDLE)",
+  "position": "MIDDLE",
+  "championKey": 245,
+  "alternatives": [
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8200,
+    "perks": [
+     8112,
+     8143,
+     8140,
+     8135,
+     8233,
+     8236
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000668"
+   },
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8200,
+    "perks": [
+     9923,
+     8143,
+     8140,
+     8105,
+     8233,
+     8237
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000669"
+   }
+  ]
+ },
+ "Elise": {
+  "primaryStyle": 8100,
+  "subStyle": 8000,
+  "perks": [
+   8128,
+   8126,
+   8140,
+   8105,
+   8014,
+   9111
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000670 (map 11, default position JUNGLE)",
+  "position": "JUNGLE",
+  "championKey": 60,
+  "alternatives": [
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8200,
+    "perks": [
+     8112,
+     8126,
+     8140,
+     8105,
+     8275,
+     8232
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000671"
+   },
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8200,
+    "perks": [
+     8128,
+     8126,
+     8140,
+     8105,
+     8275,
+     8232
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000672"
+   }
+  ]
+ },
+ "Evelynn": {
+  "primaryStyle": 8100,
+  "subStyle": 8200,
+  "perks": [
+   8112,
+   8143,
+   8140,
+   8105,
+   8233,
+   8236
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000676 (map 11, default position JUNGLE)",
+  "position": "JUNGLE",
+  "championKey": 28,
+  "alternatives": [
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8200,
+    "perks": [
+     8128,
+     8143,
+     8140,
+     8105,
+     8233,
+     8236
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000677"
+   },
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8300,
+    "perks": [
+     8112,
+     8143,
+     8140,
+     8105,
+     8347,
+     8304
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000678"
+   }
+  ]
+ },
+ "Ezreal": {
+  "primaryStyle": 8000,
+  "subStyle": 8300,
+  "perks": [
+   8008,
+   8009,
+   9103,
+   8014,
+   8345,
+   8304
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000679 (map 11, default position BOTTOM)",
+  "position": "BOTTOM",
+  "championKey": 81,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8300,
+    "perks": [
+     8005,
+     8009,
+     9103,
+     8014,
+     8345,
+     8304
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.000680"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8300,
+    "perks": [
+     8010,
+     8009,
+     9103,
+     8014,
+     8345,
+     8304
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.000681"
+   }
+  ]
+ },
+ "Fiddlesticks": {
+  "primaryStyle": 8100,
+  "subStyle": 8200,
+  "perks": [
+   8112,
+   8126,
+   8140,
+   8106,
+   8224,
+   8210
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000682 (map 11, default position JUNGLE)",
+  "position": "JUNGLE",
+  "championKey": 9,
+  "alternatives": [
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8300,
+    "perks": [
+     8128,
+     8126,
+     8140,
+     8106,
+     8321,
+     8347
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000683"
+   },
+   {
+    "primaryStyle": 8300,
+    "subStyle": 8100,
+    "perks": [
+     8369,
+     8321,
+     8313,
+     8347,
+     8126,
+     8106
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000684"
+   }
+  ]
+ },
+ "Fiora": {
+  "primaryStyle": 8000,
+  "subStyle": 8400,
+  "perks": [
+   8010,
+   9111,
+   9104,
+   8299,
+   8473,
+   8242
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000691 (map 11, default position TOP)",
+  "position": "TOP",
+  "championKey": 114,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8300,
+    "perks": [
+     8005,
+     9111,
+     9104,
+     8299,
+     8345,
+     8347
+    ],
+    "shards": [
+     5008,
+     5008,
+     5011
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000692"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8300,
+    "perks": [
+     8005,
+     9111,
+     9104,
+     8299,
+     8345,
+     8316
+    ],
+    "shards": [
+     5008,
+     5008,
+     5011
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000693"
+   },
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8200,
+    "perks": [
+     8437,
+     8446,
+     8444,
+     8242,
+     8226,
+     8237
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000694"
+   }
+  ]
+ },
+ "Fizz": {
+  "primaryStyle": 8100,
+  "subStyle": 8200,
+  "perks": [
+   8112,
+   8143,
+   8140,
+   8135,
+   8237,
+   8210
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000695 (map 11, default position MIDDLE)",
+  "position": "MIDDLE",
+  "championKey": 105,
+  "alternatives": [
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8000,
+    "perks": [
+     8112,
+     8143,
+     8140,
+     8135,
+     8014,
+     9111
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000696"
+   },
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8000,
+    "perks": [
+     8128,
+     8143,
+     8140,
+     8135,
+     8014,
+     9111
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000697"
+   }
+  ]
+ },
+ "Galio": {
+  "primaryStyle": 8200,
+  "subStyle": 8400,
+  "perks": [
+   8230,
+   8226,
+   8210,
+   8237,
+   8444,
+   8242
+  ],
+  "shards": [
+   5008,
+   5008,
+   5011
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000698 (map 11, default position MIDDLE)",
+  "position": "MIDDLE",
+  "championKey": 3,
+  "alternatives": [
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8200,
+    "perks": [
+     8439,
+     8401,
+     8473,
+     8451,
+     8275,
+     8210
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000699"
+   },
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8200,
+    "perks": [
+     8112,
+     8143,
+     8140,
+     8135,
+     8275,
+     8237
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000700"
+   }
+  ]
+ },
+ "Gangplank": {
+  "primaryStyle": 8200,
+  "subStyle": 8000,
+  "perks": [
+   8992,
+   8275,
+   8210,
+   8237,
+   8017,
+   9105
+  ],
+  "shards": [
+   5008,
+   5008,
+   5011
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000704 (map 11, default position TOP)",
+  "position": "TOP",
+  "championKey": 41,
+  "alternatives": [
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8400,
+    "perks": [
+     8992,
+     8275,
+     8210,
+     8237,
+     8473,
+     8242
+    ],
+    "shards": [
+     5008,
+     5008,
+     5011
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000705"
+   },
+   {
+    "primaryStyle": 8300,
+    "subStyle": 8000,
+    "perks": [
+     8369,
+     8321,
+     8313,
+     8347,
+     8017,
+     9105
+    ],
+    "shards": [
+     5008,
+     5008,
+     5011
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000706"
+   }
+  ]
+ },
+ "Garen": {
+  "primaryStyle": 8000,
+  "subStyle": 8200,
+  "perks": [
+   8010,
+   9111,
+   9105,
+   8299,
+   8224,
+   8234
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000707 (map 11, default position TOP)",
+  "position": "TOP",
+  "championKey": 86,
+  "alternatives": [
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8400,
+    "perks": [
+     8230,
+     8224,
+     8234,
+     8236,
+     8451,
+     8444
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000708"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8400,
+    "perks": [
+     8010,
+     9111,
+     9105,
+     8299,
+     8429,
+     8451
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000709"
+   }
+  ]
+ },
+ "Gnar": {
+  "primaryStyle": 8000,
+  "subStyle": 8400,
+  "perks": [
+   8021,
+   9111,
+   9104,
+   8299,
+   8473,
+   8451
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000710 (map 11, default position TOP)",
+  "position": "TOP",
+  "championKey": 150,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8400,
+    "perks": [
+     8008,
+     9111,
+     9104,
+     8299,
+     8473,
+     8451
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000711"
+   },
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8000,
+    "perks": [
+     8437,
+     8446,
+     8473,
+     8451,
+     9104,
+     9111
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000712"
+   }
+  ]
+ },
+ "Gragas": {
+  "primaryStyle": 8200,
+  "subStyle": 8300,
+  "perks": [
+   8230,
+   8226,
+   8210,
+   8237,
+   8345,
+   8347
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000719 (map 11, default position TOP)",
+  "position": "TOP",
+  "championKey": 79,
+  "alternatives": [
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8300,
+    "perks": [
+     8229,
+     8226,
+     8210,
+     8237,
+     8345,
+     8347
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000720"
+   },
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8200,
+    "perks": [
+     8437,
+     8446,
+     8444,
+     8451,
+     8226,
+     8237
+    ],
+    "shards": [
+     5007,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000721"
+   }
+  ]
+ },
+ "Graves": {
+  "primaryStyle": 8100,
+  "subStyle": 8000,
+  "perks": [
+   8128,
+   8143,
+   8140,
+   8135,
+   9104,
+   9111
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000722 (map 11, default position JUNGLE)",
+  "position": "JUNGLE",
+  "championKey": 104,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8300,
+    "perks": [
+     8021,
+     9111,
+     9104,
+     8014,
+     8347,
+     8304
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000723"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8100,
+    "perks": [
+     8021,
+     9111,
+     9104,
+     8014,
+     8137,
+     8135
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000724"
+   }
+  ]
+ },
+ "Gwen": {
+  "primaryStyle": 8000,
+  "subStyle": 8400,
+  "perks": [
+   8010,
+   8009,
+   9104,
+   8299,
+   8473,
+   8242
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000733 (map 11, default position TOP)",
+  "position": "TOP",
+  "championKey": 887,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8300,
+    "perks": [
+     8010,
+     8009,
+     9104,
+     8299,
+     8345,
+     8304
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000734"
+   },
+   {
+    "primaryStyle": 8300,
+    "subStyle": 8200,
+    "perks": [
+     8369,
+     8321,
+     8345,
+     8316,
+     8233,
+     8236
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000735"
+   },
+   {
+    "primaryStyle": 8300,
+    "subStyle": 8200,
+    "perks": [
+     8369,
+     8321,
+     8345,
+     8347,
+     8233,
+     8236
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000736"
+   }
+  ]
+ },
+ "Hecarim": {
+  "primaryStyle": 8200,
+  "subStyle": 8000,
+  "perks": [
+   8230,
+   8275,
+   8234,
+   8232,
+   9105,
+   9111
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000737 (map 11, default position JUNGLE)",
+  "position": "JUNGLE",
+  "championKey": 120,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8200,
+    "perks": [
+     8010,
+     9111,
+     9105,
+     8299,
+     8234,
+     8275
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000738"
+   },
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8100,
+    "perks": [
+     8230,
+     8275,
+     8234,
+     8232,
+     8140,
+     8135
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000739"
+   }
+  ]
+ },
+ "Heimerdinger": {
+  "primaryStyle": 8000,
+  "subStyle": 8200,
+  "perks": [
+   8010,
+   8009,
+   9105,
+   8017,
+   8233,
+   8236
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000743 (map 11, default position TOP)",
+  "position": "TOP",
+  "championKey": 74,
+  "alternatives": [
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8100,
+    "perks": [
+     8229,
+     8226,
+     8233,
+     8237,
+     8139,
+     8135
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000744"
+   },
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8300,
+    "perks": [
+     8229,
+     8226,
+     8233,
+     8237,
+     8345,
+     8304
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000745"
+   }
+  ]
+ },
+ "Hwei": {
+  "primaryStyle": 8200,
+  "subStyle": 8000,
+  "perks": [
+   8229,
+   8226,
+   8210,
+   8237,
+   8017,
+   9105
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000749 (map 11, default position MIDDLE)",
+  "position": "MIDDLE",
+  "championKey": 910,
+  "alternatives": [
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8000,
+    "perks": [
+     8992,
+     8226,
+     8210,
+     8237,
+     8017,
+     9105
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000750"
+   },
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8300,
+    "perks": [
+     8229,
+     8226,
+     8210,
+     8237,
+     8345,
+     8347
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000751"
+   }
+  ]
+ },
+ "Illaoi": {
+  "primaryStyle": 8400,
+  "subStyle": 8000,
+  "perks": [
+   8437,
+   8446,
+   8473,
+   8451,
+   8299,
+   8009
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000755 (map 11, default position TOP)",
+  "position": "TOP",
+  "championKey": 420,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8400,
+    "perks": [
+     8010,
+     8009,
+     9105,
+     8299,
+     8473,
+     8446
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000756"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8300,
+    "perks": [
+     8010,
+     9111,
+     9105,
+     8299,
+     8345,
+     8347
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000757"
+   }
+  ]
+ },
+ "Irelia": {
+  "primaryStyle": 8000,
+  "subStyle": 8300,
+  "perks": [
+   8010,
+   9111,
+   9104,
+   8299,
+   8347,
+   8313
+  ],
+  "shards": [
+   5005,
+   5008,
+   5011
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000761 (map 11, default position TOP)",
+  "position": "TOP",
+  "championKey": 39,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8300,
+    "perks": [
+     8010,
+     9111,
+     9104,
+     8299,
+     8316,
+     8313
+    ],
+    "shards": [
+     5005,
+     5008,
+     5011
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000762"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8400,
+    "perks": [
+     8010,
+     9111,
+     9104,
+     8299,
+     8473,
+     8242
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000763"
+   }
+  ]
+ },
+ "Ivern": {
+  "primaryStyle": 8200,
+  "subStyle": 8300,
+  "perks": [
+   8214,
+   8275,
+   8210,
+   8232,
+   8321,
+   8347
+  ],
+  "shards": [
+   5007,
+   5010,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000764 (map 11, default position JUNGLE)",
+  "position": "JUNGLE",
+  "championKey": 427,
+  "alternatives": [
+   {
+    "primaryStyle": 8300,
+    "subStyle": 8400,
+    "perks": [
+     8351,
+     8321,
+     8313,
+     8347,
+     8463,
+     8453
+    ],
+    "shards": [
+     5007,
+     5010,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000765"
+   },
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8100,
+    "perks": [
+     8214,
+     8275,
+     8210,
+     8232,
+     8140,
+     8105
+    ],
+    "shards": [
+     5007,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000766"
+   }
+  ]
+ },
+ "Janna": {
+  "primaryStyle": 8200,
+  "subStyle": 8400,
+  "perks": [
+   8214,
+   8226,
+   8234,
+   8236,
+   8463,
+   8453
+  ],
+  "shards": [
+   5008,
+   5010,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000770 (map 11, default position UTILITY)",
+  "position": "UTILITY",
+  "championKey": 40,
+  "alternatives": [
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8100,
+    "perks": [
+     8214,
+     8226,
+     8234,
+     8237,
+     8126,
+     8105
+    ],
+    "shards": [
+     5007,
+     5010,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.000771"
+   },
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8100,
+    "perks": [
+     8229,
+     8226,
+     8234,
+     8237,
+     8105,
+     8139
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.000772"
+   }
+  ]
+ },
+ "JarvanIV": {
+  "primaryStyle": 8000,
+  "subStyle": 8300,
+  "perks": [
+   8010,
+   9111,
+   9104,
+   8014,
+   8347,
+   8304
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000773 (map 11, default position JUNGLE)",
+  "position": "JUNGLE",
+  "championKey": 59,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8100,
+    "perks": [
+     8010,
+     9111,
+     9104,
+     8014,
+     8105,
+     8143
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000774"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8300,
+    "perks": [
+     8005,
+     9111,
+     9104,
+     8014,
+     8347,
+     8304
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000775"
+   }
+  ]
+ },
+ "Jax": {
+  "primaryStyle": 8000,
+  "subStyle": 8400,
+  "perks": [
+   8008,
+   9111,
+   9104,
+   8299,
+   8473,
+   8242
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000779 (map 11, default position TOP)",
+  "position": "TOP",
+  "championKey": 24,
+  "alternatives": [
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8300,
+    "perks": [
+     8437,
+     8446,
+     8444,
+     8242,
+     8345,
+     8347
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000780"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8400,
+    "perks": [
+     8010,
+     9111,
+     9104,
+     8299,
+     8473,
+     8242
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000781"
+   }
+  ]
+ },
+ "Jayce": {
+  "primaryStyle": 8200,
+  "subStyle": 8300,
+  "perks": [
+   8230,
+   8226,
+   8233,
+   8236,
+   8345,
+   8304
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000785 (map 11, default position TOP)",
+  "position": "TOP",
+  "championKey": 126,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8300,
+    "perks": [
+     8010,
+     8009,
+     9104,
+     8299,
+     8345,
+     8304
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000786"
+   },
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8300,
+    "perks": [
+     8437,
+     8446,
+     8444,
+     8451,
+     8345,
+     8304
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000787"
+   }
+  ]
+ },
+ "Jhin": {
+  "primaryStyle": 8000,
+  "subStyle": 8300,
+  "perks": [
+   8021,
+   8009,
+   9103,
+   8017,
+   8321,
+   8347
+  ],
+  "shards": [
+   5008,
+   5008,
+   5011
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000788 (map 11, default position BOTTOM)",
+  "position": "BOTTOM",
+  "championKey": 202,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8300,
+    "perks": [
+     8021,
+     8009,
+     9103,
+     8017,
+     8321,
+     8316
+    ],
+    "shards": [
+     5008,
+     5008,
+     5011
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.000789"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8200,
+    "perks": [
+     8021,
+     8009,
+     9103,
+     8014,
+     8234,
+     8236
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.000790"
+   },
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8000,
+    "perks": [
+     8128,
+     8139,
+     8140,
+     8135,
+     8014,
+     8009
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.000791"
+   }
+  ]
+ },
+ "Jinx": {
+  "primaryStyle": 8000,
+  "subStyle": 8300,
+  "perks": [
+   8008,
+   8009,
+   9103,
+   8017,
+   8321,
+   8313
+  ],
+  "shards": [
+   5005,
+   5008,
+   5011
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000792 (map 11, default position BOTTOM)",
+  "position": "BOTTOM",
+  "championKey": 222,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8200,
+    "perks": [
+     8008,
+     8009,
+     9103,
+     8014,
+     8233,
+     8236
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.000793"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8200,
+    "perks": [
+     8021,
+     8009,
+     9103,
+     8014,
+     8233,
+     8236
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.000794"
+   }
+  ]
+ },
+ "Kaisa": {
+  "primaryStyle": 8000,
+  "subStyle": 8300,
+  "perks": [
+   8008,
+   8009,
+   9103,
+   8014,
+   8345,
+   8304
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000798 (map 11, default position BOTTOM)",
+  "position": "BOTTOM",
+  "championKey": 145,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8100,
+    "perks": [
+     8005,
+     8009,
+     9103,
+     8014,
+     8139,
+     8135
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.000799"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8300,
+    "perks": [
+     8005,
+     8009,
+     9103,
+     8014,
+     8345,
+     8304
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.000800"
+   }
+  ]
+ },
+ "Kalista": {
+  "primaryStyle": 8000,
+  "subStyle": 8100,
+  "perks": [
+   8008,
+   9111,
+   9104,
+   8299,
+   8143,
+   8135
+  ],
+  "shards": [
+   5005,
+   5008,
+   5011
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000801 (map 11, default position BOTTOM)",
+  "position": "BOTTOM",
+  "championKey": 429,
+  "alternatives": [
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8000,
+    "perks": [
+     9923,
+     8143,
+     8140,
+     8135,
+     9104,
+     9111
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.000802"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8100,
+    "perks": [
+     8005,
+     9111,
+     9104,
+     8299,
+     8143,
+     8135
+    ],
+    "shards": [
+     5005,
+     5008,
+     5011
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.000803"
+   }
+  ]
+ },
+ "Karma": {
+  "primaryStyle": 8200,
+  "subStyle": 8400,
+  "perks": [
+   8214,
+   8226,
+   8210,
+   8236,
+   8463,
+   8453
+  ],
+  "shards": [
+   5007,
+   5008,
+   5011
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000804 (map 11, default position UTILITY)",
+  "position": "UTILITY",
+  "championKey": 43,
+  "alternatives": [
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8100,
+    "perks": [
+     8229,
+     8226,
+     8233,
+     8237,
+     8137,
+     8106
+    ],
+    "shards": [
+     5007,
+     5008,
+     5011
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.000805"
+   },
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8300,
+    "perks": [
+     8229,
+     8226,
+     8210,
+     8237,
+     8345,
+     8347
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.000806"
+   }
+  ]
+ },
+ "Karthus": {
+  "primaryStyle": 8100,
+  "subStyle": 8200,
+  "perks": [
+   8128,
+   8126,
+   8140,
+   8106,
+   8224,
+   8236
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000810 (map 11, default position JUNGLE)",
+  "position": "JUNGLE",
+  "championKey": 30,
+  "alternatives": [
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8000,
+    "perks": [
+     8992,
+     8224,
+     8233,
+     8236,
+     8299,
+     9111
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000811"
+   },
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8000,
+    "perks": [
+     8128,
+     8126,
+     8140,
+     8135,
+     8014,
+     8009
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000812"
+   }
+  ]
+ },
+ "Kassadin": {
+  "primaryStyle": 8300,
+  "subStyle": 8100,
+  "perks": [
+   8369,
+   8321,
+   8313,
+   8347,
+   8143,
+   8106
+  ],
+  "shards": [
+   5008,
+   5001,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000813 (map 11, default position MIDDLE)",
+  "position": "MIDDLE",
+  "championKey": 38,
+  "alternatives": [
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8000,
+    "perks": [
+     8112,
+     8143,
+     8140,
+     8106,
+     8299,
+     8009
+    ],
+    "shards": [
+     5008,
+     5001,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000814"
+   },
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8400,
+    "perks": [
+     8112,
+     8143,
+     8140,
+     8106,
+     8451,
+     8444
+    ],
+    "shards": [
+     5008,
+     5001,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000815"
+   }
+  ]
+ },
+ "Katarina": {
+  "primaryStyle": 8100,
+  "subStyle": 8000,
+  "perks": [
+   8112,
+   8143,
+   8140,
+   8105,
+   8014,
+   9111
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000819 (map 11, default position MIDDLE)",
+  "position": "MIDDLE",
+  "championKey": 55,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8100,
+    "perks": [
+     8010,
+     9111,
+     9104,
+     8014,
+     8105,
+     8143
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000820"
+   },
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8000,
+    "perks": [
+     8128,
+     8143,
+     8140,
+     8105,
+     8014,
+     9111
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000821"
+   }
+  ]
+ },
+ "Kayle": {
+  "primaryStyle": 8000,
+  "subStyle": 8200,
+  "perks": [
+   8005,
+   9101,
+   9104,
+   8299,
+   8234,
+   8236
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000825 (map 11, default position TOP)",
+  "position": "TOP",
+  "championKey": 10,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8200,
+    "perks": [
+     8008,
+     9101,
+     9104,
+     8299,
+     8234,
+     8236
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000826"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8200,
+    "perks": [
+     8021,
+     9101,
+     9104,
+     8299,
+     8234,
+     8236
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000827"
+   }
+  ]
+ },
+ "Kayn": {
+  "primaryStyle": 8100,
+  "subStyle": 8300,
+  "perks": [
+   8128,
+   8143,
+   8140,
+   8135,
+   8347,
+   8304
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000828 (map 11, default position JUNGLE)",
+  "position": "JUNGLE",
+  "championKey": 141,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8200,
+    "perks": [
+     8010,
+     9111,
+     9105,
+     8299,
+     8224,
+     8210
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000829"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8300,
+    "perks": [
+     8010,
+     9111,
+     9105,
+     8299,
+     8347,
+     8304
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000830"
+   }
+  ]
+ },
+ "Kennen": {
+  "primaryStyle": 8100,
+  "subStyle": 8200,
+  "perks": [
+   8112,
+   8139,
+   8140,
+   8106,
+   8233,
+   8237
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000834 (map 11, default position TOP)",
+  "position": "TOP",
+  "championKey": 85,
+  "alternatives": [
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8100,
+    "perks": [
+     8214,
+     8275,
+     8210,
+     8237,
+     8139,
+     8106
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000835"
+   },
+   {
+    "primaryStyle": 8300,
+    "subStyle": 8100,
+    "perks": [
+     8369,
+     8304,
+     8352,
+     8347,
+     8139,
+     8106
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000836"
+   }
+  ]
+ },
+ "Khazix": {
+  "primaryStyle": 8300,
+  "subStyle": 8100,
+  "perks": [
+   8369,
+   8321,
+   8313,
+   8347,
+   8143,
+   8135
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000837 (map 11, default position JUNGLE)",
+  "position": "JUNGLE",
+  "championKey": 121,
+  "alternatives": [
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8000,
+    "perks": [
+     8128,
+     8143,
+     8140,
+     8135,
+     8014,
+     9111
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000838"
+   },
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8200,
+    "perks": [
+     8128,
+     8143,
+     8140,
+     8135,
+     8233,
+     8236
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000839"
+   }
+  ]
+ },
+ "Kindred": {
+  "primaryStyle": 8000,
+  "subStyle": 8100,
+  "perks": [
+   8005,
+   9111,
+   9104,
+   8014,
+   8143,
+   8135
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000840 (map 11, default position JUNGLE)",
+  "position": "JUNGLE",
+  "championKey": 203,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8100,
+    "perks": [
+     8010,
+     9111,
+     9104,
+     8014,
+     8143,
+     8135
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000841"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8300,
+    "perks": [
+     8005,
+     9111,
+     9104,
+     8014,
+     8347,
+     8304
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000842"
+   }
+  ]
+ },
+ "Kled": {
+  "primaryStyle": 8000,
+  "subStyle": 8400,
+  "perks": [
+   8010,
+   9111,
+   9104,
+   8299,
+   8473,
+   8446
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000843 (map 11, default position TOP)",
+  "position": "TOP",
+  "championKey": 240,
+  "alternatives": [
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8000,
+    "perks": [
+     8437,
+     8446,
+     8444,
+     8451,
+     8299,
+     9104
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000844"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8100,
+    "perks": [
+     8010,
+     9111,
+     9104,
+     8299,
+     8143,
+     8135
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000845"
+   }
+  ]
+ },
+ "KogMaw": {
+  "primaryStyle": 8000,
+  "subStyle": 8400,
+  "perks": [
+   8008,
+   9111,
+   9103,
+   8299,
+   8429,
+   8451
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000846 (map 11, default position BOTTOM)",
+  "position": "BOTTOM",
+  "championKey": 96,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8400,
+    "perks": [
+     8005,
+     9111,
+     9103,
+     8299,
+     8429,
+     8451
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.000847"
+   },
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8000,
+    "perks": [
+     8229,
+     8226,
+     8233,
+     8237,
+     8017,
+     8009
+    ],
+    "shards": [
+     5005,
+     5008,
+     5011
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.000848"
+   }
+  ]
+ },
+ "KSante": {
+  "primaryStyle": 8400,
+  "subStyle": 8000,
+  "perks": [
+   8437,
+   8401,
+   8444,
+   8451,
+   8299,
+   9111
+  ],
+  "shards": [
+   5005,
+   5001,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000795 (map 11, default position TOP)",
+  "position": "TOP",
+  "championKey": 897,
+  "alternatives": [
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8300,
+    "perks": [
+     8437,
+     8401,
+     8444,
+     8451,
+     8345,
+     8347
+    ],
+    "shards": [
+     5005,
+     5001,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000796"
+   },
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8300,
+    "perks": [
+     8439,
+     8401,
+     8444,
+     8451,
+     8345,
+     8347
+    ],
+    "shards": [
+     5005,
+     5001,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000797"
+   }
+  ]
+ },
+ "Leblanc": {
+  "primaryStyle": 8100,
+  "subStyle": 8200,
+  "perks": [
+   8112,
+   8143,
+   8140,
+   8105,
+   8236,
+   8210
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000852 (map 11, default position MIDDLE)",
+  "position": "MIDDLE",
+  "championKey": 7,
+  "alternatives": [
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8000,
+    "perks": [
+     8112,
+     8143,
+     8140,
+     8105,
+     9101,
+     8017
+    ],
+    "shards": [
+     5005,
+     5008,
+     5011
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000853"
+   }
+  ]
+ },
+ "LeeSin": {
+  "primaryStyle": 8000,
+  "subStyle": 8300,
+  "perks": [
+   8010,
+   9111,
+   9104,
+   8014,
+   8347,
+   8304
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000856 (map 11, default position JUNGLE)",
+  "position": "JUNGLE",
+  "championKey": 64,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8100,
+    "perks": [
+     8010,
+     9111,
+     9104,
+     8014,
+     8143,
+     8135
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000857"
+   },
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8000,
+    "perks": [
+     8112,
+     8143,
+     8140,
+     8106,
+     8014,
+     9111
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000858"
+   }
+  ]
+ },
+ "Leona": {
+  "primaryStyle": 8400,
+  "subStyle": 8000,
+  "perks": [
+   8439,
+   8463,
+   8444,
+   8451,
+   9105,
+   9111
+  ],
+  "shards": [
+   5007,
+   5001,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000859 (map 11, default position UTILITY)",
+  "position": "UTILITY",
+  "championKey": 89,
+  "alternatives": [
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8300,
+    "perks": [
+     8439,
+     8463,
+     8473,
+     8242,
+     8345,
+     8347
+    ],
+    "shards": [
+     5007,
+     5001,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.000860"
+   },
+   {
+    "primaryStyle": 8300,
+    "subStyle": 8400,
+    "perks": [
+     8351,
+     8306,
+     8345,
+     8347,
+     8473,
+     8242
+    ],
+    "shards": [
+     5007,
+     5001,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.000861"
+   }
+  ]
+ },
+ "Lillia": {
+  "primaryStyle": 8000,
+  "subStyle": 8300,
+  "perks": [
+   8010,
+   9111,
+   9105,
+   8014,
+   8347,
+   8304
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000862 (map 11, default position JUNGLE)",
+  "position": "JUNGLE",
+  "championKey": 876,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8200,
+    "perks": [
+     8010,
+     9111,
+     9105,
+     8014,
+     8234,
+     8232
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000863"
+   },
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8200,
+    "perks": [
+     8128,
+     8126,
+     8140,
+     8135,
+     8234,
+     8232
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000864"
+   }
+  ]
+ },
+ "Lissandra": {
+  "primaryStyle": 8100,
+  "subStyle": 8200,
+  "perks": [
+   8112,
+   8126,
+   8140,
+   8106,
+   8226,
+   8210
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000865 (map 11, default position MIDDLE)",
+  "position": "MIDDLE",
+  "championKey": 127,
+  "alternatives": [
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8100,
+    "perks": [
+     8229,
+     8226,
+     8210,
+     8237,
+     8126,
+     8106
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000866"
+   },
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8300,
+    "perks": [
+     8112,
+     8126,
+     8140,
+     8106,
+     8345,
+     8347
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000867"
+   }
+  ]
+ },
+ "Locke": {
+  "primaryStyle": 8100,
+  "subStyle": 8400,
+  "perks": [
+   8112,
+   8143,
+   8137,
+   8106,
+   8473,
+   8453
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000871 (map 11, default position MIDDLE)",
+  "position": "MIDDLE",
+  "championKey": 805,
+  "alternatives": [
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8000,
+    "perks": [
+     8112,
+     8143,
+     8140,
+     8135,
+     8017,
+     9111
+    ],
+    "shards": [
+     5008,
+     5008,
+     5011
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000872"
+   },
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8400,
+    "perks": [
+     8230,
+     8226,
+     8234,
+     8237,
+     8473,
+     8453
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000873"
+   }
+  ]
+ },
+ "Lucian": {
+  "primaryStyle": 8000,
+  "subStyle": 8300,
+  "perks": [
+   8005,
+   8009,
+   9103,
+   8014,
+   8345,
+   8304
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000874 (map 11, default position BOTTOM)",
+  "position": "BOTTOM",
+  "championKey": 236,
+  "alternatives": [
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8200,
+    "perks": [
+     8112,
+     8143,
+     8140,
+     8135,
+     8226,
+     8237
+    ],
+    "shards": [
+     5008,
+     5008,
+     5011
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.000875"
+   },
+   {
+    "primaryStyle": 8300,
+    "subStyle": 8000,
+    "perks": [
+     8369,
+     8304,
+     8345,
+     8347,
+     9103,
+     8009
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.000876"
+   }
+  ]
+ },
+ "Lulu": {
+  "primaryStyle": 8200,
+  "subStyle": 8400,
+  "perks": [
+   8214,
+   8226,
+   8210,
+   8237,
+   8473,
+   8453
+  ],
+  "shards": [
+   5007,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000877 (map 11, default position UTILITY)",
+  "position": "UTILITY",
+  "championKey": 117,
+  "alternatives": [
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8300,
+    "perks": [
+     8214,
+     8226,
+     8210,
+     8237,
+     8345,
+     8347
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.000878"
+   },
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8300,
+    "perks": [
+     8465,
+     8463,
+     8473,
+     8453,
+     8345,
+     8347
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.000879"
+   }
+  ]
+ },
+ "Lux": {
+  "primaryStyle": 8200,
+  "subStyle": 8100,
+  "perks": [
+   8229,
+   8226,
+   8210,
+   8237,
+   8126,
+   8106
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000883 (map 11, default position UTILITY)",
+  "position": "UTILITY",
+  "championKey": 99,
+  "alternatives": [
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8200,
+    "perks": [
+     8128,
+     8126,
+     8140,
+     8106,
+     8226,
+     8210
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.000884"
+   },
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8300,
+    "perks": [
+     8229,
+     8226,
+     8210,
+     8237,
+     8345,
+     8347
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.000885"
+   }
+  ]
+ },
+ "Malphite": {
+  "primaryStyle": 8200,
+  "subStyle": 8400,
+  "perks": [
+   8229,
+   8226,
+   8210,
+   8237,
+   8451,
+   8444
+  ],
+  "shards": [
+   5005,
+   5001,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000892 (map 11, default position TOP)",
+  "position": "TOP",
+  "championKey": 54,
+  "alternatives": [
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8200,
+    "perks": [
+     8437,
+     8401,
+     8429,
+     8451,
+     8226,
+     8210
+    ],
+    "shards": [
+     5005,
+     5001,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000893"
+   },
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8300,
+    "perks": [
+     8229,
+     8226,
+     8210,
+     8237,
+     8345,
+     8347
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000894"
+   }
+  ]
+ },
+ "Malzahar": {
+  "primaryStyle": 8200,
+  "subStyle": 8300,
+  "perks": [
+   8992,
+   8226,
+   8210,
+   8237,
+   8347,
+   8304
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000898 (map 11, default position MIDDLE)",
+  "position": "MIDDLE",
+  "championKey": 90,
+  "alternatives": [
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8000,
+    "perks": [
+     8214,
+     8226,
+     8210,
+     8237,
+     8014,
+     8009
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000899"
+   },
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8300,
+    "perks": [
+     8229,
+     8226,
+     8210,
+     8236,
+     8347,
+     8304
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000900"
+   }
+  ]
+ },
+ "Maokai": {
+  "primaryStyle": 8400,
+  "subStyle": 8300,
+  "perks": [
+   8439,
+   8463,
+   8473,
+   8242,
+   8345,
+   8347
+  ],
+  "shards": [
+   5008,
+   5001,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000910 (map 11, default position UTILITY)",
+  "position": "UTILITY",
+  "championKey": 57,
+  "alternatives": [
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8000,
+    "perks": [
+     8439,
+     8463,
+     8429,
+     8451,
+     9105,
+     9111
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.000911"
+   },
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8100,
+    "perks": [
+     8229,
+     8226,
+     8210,
+     8237,
+     8126,
+     8106
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.000912"
+   }
+  ]
+ },
+ "MasterYi": {
+  "primaryStyle": 8100,
+  "subStyle": 8000,
+  "perks": [
+   9923,
+   8143,
+   8140,
+   8135,
+   9104,
+   9111
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000913 (map 11, default position JUNGLE)",
+  "position": "JUNGLE",
+  "championKey": 11,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8300,
+    "perks": [
+     8008,
+     9111,
+     9104,
+     8014,
+     8347,
+     8304
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000914"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8100,
+    "perks": [
+     8008,
+     9111,
+     9104,
+     8014,
+     8140,
+     8135
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000915"
+   }
+  ]
+ },
+ "Mel": {
+  "primaryStyle": 8200,
+  "subStyle": 8000,
+  "perks": [
+   8229,
+   8226,
+   8210,
+   8237,
+   8014,
+   8009
+  ],
+  "shards": [
+   5007,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000919 (map 11, default position MIDDLE)",
+  "position": "MIDDLE",
+  "championKey": 800,
+  "alternatives": [
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8200,
+    "perks": [
+     8128,
+     8126,
+     8137,
+     8106,
+     8226,
+     8237
+    ],
+    "shards": [
+     5008,
+     5008,
+     5011
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000920"
+   },
+   {
+    "primaryStyle": 8300,
+    "subStyle": 8200,
+    "perks": [
+     8369,
+     8304,
+     8345,
+     8347,
+     8236,
+     8226
+    ],
+    "shards": [
+     5007,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000921"
+   }
+  ]
+ },
+ "Milio": {
+  "primaryStyle": 8200,
+  "subStyle": 8400,
+  "perks": [
+   8214,
+   8226,
+   8210,
+   8237,
+   8473,
+   8453
+  ],
+  "shards": [
+   5007,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000925 (map 11, default position UTILITY)",
+  "position": "UTILITY",
+  "championKey": 902,
+  "alternatives": [
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8300,
+    "perks": [
+     8214,
+     8226,
+     8210,
+     8237,
+     8345,
+     8347
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.000926"
+   },
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8300,
+    "perks": [
+     8465,
+     8463,
+     8473,
+     8453,
+     8345,
+     8347
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.000927"
+   }
+  ]
+ },
+ "MissFortune": {
+  "primaryStyle": 8000,
+  "subStyle": 8300,
+  "perks": [
+   8005,
+   8009,
+   9103,
+   8014,
+   8345,
+   8304
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000928 (map 11, default position BOTTOM)",
+  "position": "BOTTOM",
+  "championKey": 21,
+  "alternatives": [
+   {
+    "primaryStyle": 8300,
+    "subStyle": 8200,
+    "perks": [
+     8369,
+     8321,
+     8345,
+     8316,
+     8236,
+     8226
+    ],
+    "shards": [
+     5008,
+     5008,
+     5011
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.000929"
+   },
+   {
+    "primaryStyle": 8300,
+    "subStyle": 8200,
+    "perks": [
+     8369,
+     8321,
+     8345,
+     8347,
+     8236,
+     8226
+    ],
+    "shards": [
+     5008,
+     5008,
+     5011
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.000930"
+   },
+   {
+    "primaryStyle": 8300,
+    "subStyle": 8000,
+    "perks": [
+     8369,
+     8304,
+     8345,
+     8347,
+     8014,
+     8009
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.000931"
+   }
+  ]
+ },
+ "MonkeyKing": {
+  "primaryStyle": 8000,
+  "subStyle": 8300,
+  "perks": [
+   8010,
+   9111,
+   9104,
+   8299,
+   8347,
+   8304
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001277 (map 11, default position JUNGLE)",
+  "position": "JUNGLE",
+  "championKey": 62,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8100,
+    "perks": [
+     8010,
+     9111,
+     9104,
+     8014,
+     8143,
+     8106
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.001278"
+   },
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8000,
+    "perks": [
+     8112,
+     8143,
+     8140,
+     8106,
+     8014,
+     9111
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.001279"
+   }
+  ]
+ },
+ "Mordekaiser": {
+  "primaryStyle": 8000,
+  "subStyle": 8400,
+  "perks": [
+   8010,
+   9111,
+   9105,
+   8299,
+   8473,
+   8453
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000932 (map 11, default position TOP)",
+  "position": "TOP",
+  "championKey": 82,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8200,
+    "perks": [
+     8010,
+     9111,
+     9105,
+     8299,
+     8236,
+     8210
+    ],
+    "shards": [
+     5007,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000933"
+   }
+  ]
+ },
+ "Morgana": {
+  "primaryStyle": 8200,
+  "subStyle": 8100,
+  "perks": [
+   8229,
+   8226,
+   8210,
+   8237,
+   8126,
+   8106
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000934 (map 11, default position UTILITY)",
+  "position": "UTILITY",
+  "championKey": 25,
+  "alternatives": [
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8300,
+    "perks": [
+     8229,
+     8226,
+     8210,
+     8237,
+     8345,
+     8321
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.000935"
+   },
+   {
+    "primaryStyle": 8300,
+    "subStyle": 8200,
+    "perks": [
+     8351,
+     8321,
+     8345,
+     8347,
+     8226,
+     8210
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.000936"
+   }
+  ]
+ },
+ "Naafiri": {
+  "primaryStyle": 8000,
+  "subStyle": 8300,
+  "perks": [
+   8010,
+   9111,
+   9104,
+   8014,
+   8347,
+   8304
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000937 (map 11, default position JUNGLE)",
+  "position": "JUNGLE",
+  "championKey": 950,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8100,
+    "perks": [
+     8010,
+     9111,
+     9104,
+     8014,
+     8143,
+     8135
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000938"
+   },
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8000,
+    "perks": [
+     8112,
+     8143,
+     8140,
+     8135,
+     8014,
+     8009
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000939"
+   }
+  ]
+ },
+ "Nami": {
+  "primaryStyle": 8200,
+  "subStyle": 8400,
+  "perks": [
+   8214,
+   8226,
+   8210,
+   8237,
+   8473,
+   8453
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000943 (map 11, default position UTILITY)",
+  "position": "UTILITY",
+  "championKey": 267,
+  "alternatives": [
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8300,
+    "perks": [
+     8214,
+     8226,
+     8210,
+     8237,
+     8345,
+     8347
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.000944"
+   },
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8200,
+    "perks": [
+     8112,
+     8126,
+     8140,
+     8105,
+     8226,
+     8237
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.000945"
+   }
+  ]
+ },
+ "Nasus": {
+  "primaryStyle": 8000,
+  "subStyle": 8400,
+  "perks": [
+   8021,
+   9111,
+   9105,
+   8299,
+   8444,
+   8242
+  ],
+  "shards": [
+   5007,
+   5001,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000949 (map 11, default position TOP)",
+  "position": "TOP",
+  "championKey": 75,
+  "alternatives": [
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8300,
+    "perks": [
+     8230,
+     8226,
+     8210,
+     8237,
+     8410,
+     8345
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000950"
+   },
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8300,
+    "perks": [
+     8214,
+     8226,
+     8210,
+     8237,
+     8410,
+     8345
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000951"
+   }
+  ]
+ },
+ "Nautilus": {
+  "primaryStyle": 8400,
+  "subStyle": 8300,
+  "perks": [
+   8439,
+   8401,
+   8473,
+   8242,
+   8345,
+   8347
+  ],
+  "shards": [
+   5007,
+   5001,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000952 (map 11, default position UTILITY)",
+  "position": "UTILITY",
+  "championKey": 111,
+  "alternatives": [
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8000,
+    "perks": [
+     8439,
+     8401,
+     8429,
+     8453,
+     9105,
+     9111
+    ],
+    "shards": [
+     5005,
+     5001,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.000953"
+   },
+   {
+    "primaryStyle": 8300,
+    "subStyle": 8400,
+    "perks": [
+     8351,
+     8306,
+     8345,
+     8347,
+     8473,
+     8242
+    ],
+    "shards": [
+     5005,
+     5001,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.000954"
+   }
+  ]
+ },
+ "Neeko": {
+  "primaryStyle": 8200,
+  "subStyle": 8100,
+  "perks": [
+   8229,
+   8226,
+   8210,
+   8237,
+   8126,
+   8106
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000958 (map 11, default position UTILITY)",
+  "position": "UTILITY",
+  "championKey": 518,
+  "alternatives": [
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8300,
+    "perks": [
+     8229,
+     8226,
+     8210,
+     8237,
+     8345,
+     8347
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.000959"
+   },
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8200,
+    "perks": [
+     8112,
+     8139,
+     8140,
+     8135,
+     8226,
+     8237
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.000960"
+   }
+  ]
+ },
+ "Nidalee": {
+  "primaryStyle": 8100,
+  "subStyle": 8200,
+  "perks": [
+   8128,
+   8143,
+   8140,
+   8135,
+   8210,
+   8232
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000961 (map 11, default position JUNGLE)",
+  "position": "JUNGLE",
+  "championKey": 76,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8200,
+    "perks": [
+     8010,
+     9111,
+     9105,
+     8014,
+     8210,
+     8232
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000962"
+   },
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8200,
+    "perks": [
+     8112,
+     8143,
+     8140,
+     8135,
+     8210,
+     8232
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000963"
+   }
+  ]
+ },
+ "Nilah": {
+  "primaryStyle": 8000,
+  "subStyle": 8300,
+  "perks": [
+   8010,
+   9111,
+   9104,
+   8299,
+   8321,
+   8347
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000967 (map 11, default position BOTTOM)",
+  "position": "BOTTOM",
+  "championKey": 895,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8100,
+    "perks": [
+     8010,
+     9111,
+     9103,
+     8299,
+     8143,
+     8135
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.000968"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8100,
+    "perks": [
+     8005,
+     9111,
+     9103,
+     8299,
+     8143,
+     8135
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.000969"
+   }
+  ]
+ },
+ "Nocturne": {
+  "primaryStyle": 8100,
+  "subStyle": 8000,
+  "perks": [
+   9923,
+   8143,
+   8140,
+   8106,
+   9104,
+   9111
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000970 (map 11, default position JUNGLE)",
+  "position": "JUNGLE",
+  "championKey": 56,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8100,
+    "perks": [
+     8010,
+     9111,
+     9104,
+     8299,
+     8140,
+     8106
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000971"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8100,
+    "perks": [
+     8008,
+     9111,
+     9104,
+     8299,
+     8140,
+     8106
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000972"
+   }
+  ]
+ },
+ "Nunu": {
+  "primaryStyle": 8100,
+  "subStyle": 8200,
+  "perks": [
+   8128,
+   8126,
+   8140,
+   8105,
+   8234,
+   8232
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000973 (map 11, default position JUNGLE)",
+  "position": "JUNGLE",
+  "championKey": 20,
+  "alternatives": [
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8000,
+    "perks": [
+     8230,
+     8275,
+     8234,
+     8232,
+     9105,
+     9111
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000974"
+   },
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8100,
+    "perks": [
+     8230,
+     8275,
+     8234,
+     8232,
+     8126,
+     8105
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.000975"
+   }
+  ]
+ },
+ "Olaf": {
+  "primaryStyle": 8000,
+  "subStyle": 8300,
+  "perks": [
+   8010,
+   9111,
+   9104,
+   8299,
+   8410,
+   8345
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000982 (map 11, default position TOP)",
+  "position": "TOP",
+  "championKey": 2,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8400,
+    "perks": [
+     8010,
+     9111,
+     9104,
+     8299,
+     8473,
+     8453
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000983"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8300,
+    "perks": [
+     8005,
+     9111,
+     9104,
+     8299,
+     8410,
+     8345
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000984"
+   }
+  ]
+ },
+ "Orianna": {
+  "primaryStyle": 8200,
+  "subStyle": 8000,
+  "perks": [
+   8214,
+   8226,
+   8210,
+   8237,
+   8014,
+   8009
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000985 (map 11, default position MIDDLE)",
+  "position": "MIDDLE",
+  "championKey": 61,
+  "alternatives": [
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8000,
+    "perks": [
+     8230,
+     8226,
+     8210,
+     8237,
+     9105,
+     8009
+    ],
+    "shards": [
+     5005,
+     5008,
+     5011
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000986"
+   },
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8300,
+    "perks": [
+     8230,
+     8226,
+     8210,
+     8237,
+     8345,
+     8347
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.000987"
+   }
+  ]
+ },
+ "Ornn": {
+  "primaryStyle": 8400,
+  "subStyle": 8300,
+  "perks": [
+   8437,
+   8446,
+   8473,
+   8451,
+   8345,
+   8304
+  ],
+  "shards": [
+   5005,
+   5001,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.000988 (map 11, default position TOP)",
+  "position": "TOP",
+  "championKey": 516,
+  "alternatives": [
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8000,
+    "perks": [
+     8437,
+     8446,
+     8429,
+     8451,
+     9105,
+     9111
+    ],
+    "shards": [
+     5005,
+     5001,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000989"
+   },
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8400,
+    "perks": [
+     8214,
+     8226,
+     8210,
+     8237,
+     8446,
+     8444
+    ],
+    "shards": [
+     5005,
+     5001,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.000990"
+   }
+  ]
+ },
+ "Pantheon": {
+  "primaryStyle": 8000,
+  "subStyle": 8100,
+  "perks": [
+   8005,
+   9111,
+   9105,
+   8014,
+   8126,
+   8105
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001000 (map 11, default position UTILITY)",
+  "position": "UTILITY",
+  "championKey": 80,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8100,
+    "perks": [
+     8010,
+     9111,
+     9105,
+     8014,
+     8126,
+     8105
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.001001"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8300,
+    "perks": [
+     8005,
+     9111,
+     9105,
+     8014,
+     8347,
+     8306
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.001002"
+   }
+  ]
+ },
+ "Poppy": {
+  "primaryStyle": 8400,
+  "subStyle": 8300,
+  "perks": [
+   8439,
+   8463,
+   8473,
+   8242,
+   8347,
+   8306
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001008 (map 11, default position UTILITY)",
+  "position": "UTILITY",
+  "championKey": 78,
+  "alternatives": [
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8000,
+    "perks": [
+     9923,
+     8143,
+     8137,
+     8135,
+     8014,
+     9111
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.001009"
+   },
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8300,
+    "perks": [
+     9923,
+     8143,
+     8137,
+     8135,
+     8347,
+     8306
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.001010"
+   }
+  ]
+ },
+ "Pyke": {
+  "primaryStyle": 8100,
+  "subStyle": 8400,
+  "perks": [
+   9923,
+   8126,
+   8137,
+   8106,
+   8473,
+   8242
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001011 (map 11, default position UTILITY)",
+  "position": "UTILITY",
+  "championKey": 555,
+  "alternatives": [
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8300,
+    "perks": [
+     9923,
+     8143,
+     8137,
+     8135,
+     8347,
+     8304
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.001012"
+   },
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8000,
+    "perks": [
+     8112,
+     8143,
+     8140,
+     8106,
+     8014,
+     9111
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.001013"
+   }
+  ]
+ },
+ "Qiyana": {
+  "primaryStyle": 8300,
+  "subStyle": 8100,
+  "perks": [
+   8369,
+   8304,
+   8313,
+   8347,
+   8143,
+   8106
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001014 (map 11, default position JUNGLE)",
+  "position": "JUNGLE",
+  "championKey": 246,
+  "alternatives": [
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8000,
+    "perks": [
+     8112,
+     8143,
+     8140,
+     8135,
+     8299,
+     8009
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.001015"
+   },
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8300,
+    "perks": [
+     8112,
+     8143,
+     8140,
+     8135,
+     8347,
+     8304
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.001016"
+   }
+  ]
+ },
+ "Quinn": {
+  "primaryStyle": 8100,
+  "subStyle": 8200,
+  "perks": [
+   8112,
+   8143,
+   8140,
+   8135,
+   8233,
+   8236
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001020 (map 11, default position JUNGLE)",
+  "position": "JUNGLE",
+  "championKey": 133,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8100,
+    "perks": [
+     8005,
+     9111,
+     9103,
+     8017,
+     8139,
+     8135
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.001021"
+   },
+   {
+    "primaryStyle": 8300,
+    "subStyle": 8000,
+    "perks": [
+     8369,
+     8321,
+     8313,
+     8347,
+     8017,
+     9104
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.001022"
+   }
+  ]
+ },
+ "Rakan": {
+  "primaryStyle": 8400,
+  "subStyle": 8100,
+  "perks": [
+   8465,
+   8463,
+   8473,
+   8242,
+   8137,
+   8106
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001029 (map 11, default position UTILITY)",
+  "position": "UTILITY",
+  "championKey": 497,
+  "alternatives": [
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8200,
+    "perks": [
+     8465,
+     8446,
+     8473,
+     8453,
+     8234,
+     8275
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.001030"
+   },
+   {
+    "primaryStyle": 8300,
+    "subStyle": 8100,
+    "perks": [
+     8360,
+     8304,
+     8345,
+     8347,
+     8141,
+     8106
+    ],
+    "shards": [
+     5007,
+     5010,
+     5011
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.001031"
+   },
+   {
+    "primaryStyle": 8300,
+    "subStyle": 8100,
+    "perks": [
+     8351,
+     8321,
+     8345,
+     8347,
+     8137,
+     8106
+    ],
+    "shards": [
+     5007,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.001032"
+   }
+  ]
+ },
+ "Rammus": {
+  "primaryStyle": 8400,
+  "subStyle": 8000,
+  "perks": [
+   8439,
+   8463,
+   8429,
+   8242,
+   9104,
+   9111
+  ],
+  "shards": [
+   5005,
+   5001,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001033 (map 11, default position JUNGLE)",
+  "position": "JUNGLE",
+  "championKey": 33,
+  "alternatives": [
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8200,
+    "perks": [
+     8439,
+     8463,
+     8429,
+     8242,
+     8234,
+     8232
+    ],
+    "shards": [
+     5005,
+     5001,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.001034"
+   }
+  ]
+ },
+ "RekSai": {
+  "primaryStyle": 8000,
+  "subStyle": 8300,
+  "perks": [
+   8010,
+   9111,
+   9104,
+   8014,
+   8347,
+   8304
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001035 (map 11, default position JUNGLE)",
+  "position": "JUNGLE",
+  "championKey": 421,
+  "alternatives": [
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8300,
+    "perks": [
+     9923,
+     8143,
+     8140,
+     8105,
+     8347,
+     8304
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.001036"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8100,
+    "perks": [
+     8010,
+     9111,
+     9104,
+     8014,
+     8140,
+     8135
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.001037"
+   }
+  ]
+ },
+ "Rell": {
+  "primaryStyle": 8400,
+  "subStyle": 8300,
+  "perks": [
+   8439,
+   8401,
+   8473,
+   8242,
+   8347,
+   8306
+  ],
+  "shards": [
+   5007,
+   5001,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001038 (map 11, default position UTILITY)",
+  "position": "UTILITY",
+  "championKey": 526,
+  "alternatives": [
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8000,
+    "perks": [
+     8439,
+     8401,
+     8473,
+     8242,
+     9105,
+     9111
+    ],
+    "shards": [
+     5007,
+     5001,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.001039"
+   },
+   {
+    "primaryStyle": 8300,
+    "subStyle": 8400,
+    "perks": [
+     8351,
+     8306,
+     8345,
+     8347,
+     8473,
+     8242
+    ],
+    "shards": [
+     5007,
+     5001,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.001040"
+   }
+  ]
+ },
+ "Renata": {
+  "primaryStyle": 8400,
+  "subStyle": 8100,
+  "perks": [
+   8465,
+   8401,
+   8473,
+   8242,
+   8105,
+   8137
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001041 (map 11, default position UTILITY)",
+  "position": "UTILITY",
+  "championKey": 888,
+  "alternatives": [
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8300,
+    "perks": [
+     8465,
+     8401,
+     8473,
+     8453,
+     8345,
+     8347
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.001042"
+   },
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8400,
+    "perks": [
+     8214,
+     8226,
+     8210,
+     8237,
+     8473,
+     8453
+    ],
+    "shards": [
+     5007,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.001043"
+   }
+  ]
+ },
+ "Renekton": {
+  "primaryStyle": 8000,
+  "subStyle": 8400,
+  "perks": [
+   8010,
+   9111,
+   9104,
+   8299,
+   8473,
+   8242
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001044 (map 11, default position TOP)",
+  "position": "TOP",
+  "championKey": 58,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8400,
+    "perks": [
+     8005,
+     9111,
+     9104,
+     8299,
+     8473,
+     8242
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.001045"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8100,
+    "perks": [
+     8005,
+     9111,
+     9105,
+     8299,
+     8126,
+     8106
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.001046"
+   }
+  ]
+ },
+ "Rengar": {
+  "primaryStyle": 8000,
+  "subStyle": 8100,
+  "perks": [
+   8021,
+   9111,
+   9104,
+   8017,
+   8143,
+   8106
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001047 (map 11, default position JUNGLE)",
+  "position": "JUNGLE",
+  "championKey": 107,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8100,
+    "perks": [
+     8010,
+     9111,
+     9104,
+     8014,
+     8143,
+     8106
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.001048"
+   },
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8000,
+    "perks": [
+     8112,
+     8143,
+     8140,
+     8105,
+     8017,
+     9104
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.001049"
+   }
+  ]
+ },
+ "Riven": {
+  "primaryStyle": 8000,
+  "subStyle": 8300,
+  "perks": [
+   8010,
+   9111,
+   9105,
+   8299,
+   8321,
+   8316
+  ],
+  "shards": [
+   5007,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001053 (map 11, default position TOP)",
+  "position": "TOP",
+  "championKey": 92,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8300,
+    "perks": [
+     8010,
+     9111,
+     9105,
+     8299,
+     8321,
+     8347
+    ],
+    "shards": [
+     5007,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.001054"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8200,
+    "perks": [
+     8010,
+     9111,
+     9105,
+     8299,
+     8275,
+     8210
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.001055"
+   }
+  ]
+ },
+ "Rumble": {
+  "primaryStyle": 8200,
+  "subStyle": 8400,
+  "perks": [
+   8992,
+   8275,
+   8233,
+   8237,
+   8473,
+   8242
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001056 (map 11, default position TOP)",
+  "position": "TOP",
+  "championKey": 68,
+  "alternatives": [
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8400,
+    "perks": [
+     8229,
+     8275,
+     8233,
+     8237,
+     8473,
+     8242
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.001057"
+   },
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8100,
+    "perks": [
+     8229,
+     8275,
+     8233,
+     8237,
+     8139,
+     8106
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.001058"
+   }
+  ]
+ },
+ "Ryze": {
+  "primaryStyle": 8200,
+  "subStyle": 8400,
+  "perks": [
+   8230,
+   8226,
+   8210,
+   8236,
+   8473,
+   8451
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001059 (map 11, default position MIDDLE)",
+  "position": "MIDDLE",
+  "championKey": 13,
+  "alternatives": [
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8400,
+    "perks": [
+     8992,
+     8226,
+     8234,
+     8237,
+     8473,
+     8451
+    ],
+    "shards": [
+     5005,
+     5010,
+     5011
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.001060"
+   },
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8300,
+    "perks": [
+     8230,
+     8226,
+     8210,
+     8232,
+     8345,
+     8347
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.001061"
+   }
+  ]
+ },
+ "Samira": {
+  "primaryStyle": 8000,
+  "subStyle": 8100,
+  "perks": [
+   8010,
+   9111,
+   9103,
+   8299,
+   8139,
+   8135
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001065 (map 11, default position BOTTOM)",
+  "position": "BOTTOM",
+  "championKey": 360,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8400,
+    "perks": [
+     8010,
+     9111,
+     9103,
+     8299,
+     8473,
+     8453
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.001066"
+   }
+  ]
+ },
+ "Sejuani": {
+  "primaryStyle": 8400,
+  "subStyle": 8000,
+  "perks": [
+   8439,
+   8463,
+   8429,
+   8451,
+   9104,
+   9111
+  ],
+  "shards": [
+   5005,
+   5001,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001067 (map 11, default position JUNGLE)",
+  "position": "JUNGLE",
+  "championKey": 113,
+  "alternatives": [
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8100,
+    "perks": [
+     8439,
+     8463,
+     8429,
+     8451,
+     8126,
+     8106
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.001068"
+   },
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8000,
+    "perks": [
+     8230,
+     8275,
+     8234,
+     8232,
+     9104,
+     9111
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.001069"
+   }
+  ]
+ },
+ "Senna": {
+  "primaryStyle": 8200,
+  "subStyle": 8300,
+  "perks": [
+   8992,
+   8226,
+   8234,
+   8236,
+   8316,
+   8304
+  ],
+  "shards": [
+   5005,
+   5008,
+   5011
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001070 (map 11, default position UTILITY)",
+  "position": "UTILITY",
+  "championKey": 235,
+  "alternatives": [
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8300,
+    "perks": [
+     8992,
+     8226,
+     8234,
+     8236,
+     8347,
+     8304
+    ],
+    "shards": [
+     5005,
+     5008,
+     5011
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.001071"
+   },
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8000,
+    "perks": [
+     8992,
+     8226,
+     8234,
+     8236,
+     8017,
+     8009
+    ],
+    "shards": [
+     5005,
+     5008,
+     5011
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.001072"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8400,
+    "perks": [
+     8021,
+     8009,
+     9104,
+     8017,
+     8473,
+     8453
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.001073"
+   }
+  ]
+ },
+ "Seraphine": {
+  "primaryStyle": 8200,
+  "subStyle": 8400,
+  "perks": [
+   8214,
+   8226,
+   8210,
+   8236,
+   8463,
+   8453
+  ],
+  "shards": [
+   5007,
+   5008,
+   5011
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001074 (map 11, default position UTILITY)",
+  "position": "UTILITY",
+  "championKey": 147,
+  "alternatives": [
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8300,
+    "perks": [
+     8229,
+     8226,
+     8210,
+     8237,
+     8345,
+     8347
+    ],
+    "shards": [
+     5007,
+     5008,
+     5011
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.001075"
+   },
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8300,
+    "perks": [
+     8214,
+     8226,
+     8210,
+     8237,
+     8345,
+     8347
+    ],
+    "shards": [
+     5007,
+     5008,
+     5011
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.001076"
+   }
+  ]
+ },
+ "Sett": {
+  "primaryStyle": 8000,
+  "subStyle": 8400,
+  "perks": [
+   8010,
+   9111,
+   9104,
+   8299,
+   8444,
+   8242
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001077 (map 11, default position TOP)",
+  "position": "TOP",
+  "championKey": 875,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8400,
+    "perks": [
+     8005,
+     9111,
+     9104,
+     8299,
+     8444,
+     8242
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.001078"
+   },
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8000,
+    "perks": [
+     8437,
+     8446,
+     8444,
+     8451,
+     8299,
+     9111
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.001079"
+   }
+  ]
+ },
+ "Shaco": {
+  "primaryStyle": 8100,
+  "subStyle": 8000,
+  "perks": [
+   9923,
+   8143,
+   8140,
+   8105,
+   8014,
+   9104
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001080 (map 11, default position JUNGLE)",
+  "position": "JUNGLE",
+  "championKey": 35,
+  "alternatives": [
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8000,
+    "perks": [
+     8229,
+     8224,
+     8210,
+     8236,
+     8017,
+     9105
+    ],
+    "shards": [
+     5007,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.001081"
+   },
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8200,
+    "perks": [
+     8128,
+     8126,
+     8140,
+     8106,
+     8236,
+     8210
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.001082"
+   }
+  ]
+ },
+ "Shen": {
+  "primaryStyle": 8400,
+  "subStyle": 8300,
+  "perks": [
+   8437,
+   8401,
+   8444,
+   8451,
+   8410,
+   8345
+  ],
+  "shards": [
+   5005,
+   5001,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001089 (map 11, default position TOP)",
+  "position": "TOP",
+  "championKey": 98,
+  "alternatives": [
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8100,
+    "perks": [
+     8437,
+     8401,
+     8444,
+     8453,
+     8126,
+     8106
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.001090"
+   }
+  ]
+ },
+ "Shyvana": {
+  "primaryStyle": 8000,
+  "subStyle": 8300,
+  "perks": [
+   8005,
+   9111,
+   9105,
+   8299,
+   8347,
+   8304
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001094 (map 11, default position JUNGLE)",
+  "position": "JUNGLE",
+  "championKey": 102,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8300,
+    "perks": [
+     8010,
+     9111,
+     9104,
+     8299,
+     8347,
+     8304
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.001095"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8400,
+    "perks": [
+     8005,
+     9111,
+     9105,
+     8299,
+     8429,
+     8242
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.001096"
+   }
+  ]
+ },
+ "Singed": {
+  "primaryStyle": 8200,
+  "subStyle": 8000,
+  "perks": [
+   8992,
+   8275,
+   8234,
+   8237,
+   8299,
+   9111
+  ],
+  "shards": [
+   5008,
+   5008,
+   5011
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001097 (map 11, default position TOP)",
+  "position": "TOP",
+  "championKey": 27,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8200,
+    "perks": [
+     8010,
+     9111,
+     9104,
+     8299,
+     8234,
+     8275
+    ],
+    "shards": [
+     5008,
+     5010,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.001098"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8400,
+    "perks": [
+     8010,
+     9111,
+     9104,
+     8299,
+     8451,
+     8444
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.001099"
+   }
+  ]
+ },
+ "Sion": {
+  "primaryStyle": 8400,
+  "subStyle": 8300,
+  "perks": [
+   8437,
+   8446,
+   8429,
+   8451,
+   8410,
+   8321
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001106 (map 11, default position TOP)",
+  "position": "TOP",
+  "championKey": 14,
+  "alternatives": [
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8000,
+    "perks": [
+     8437,
+     8446,
+     8429,
+     8451,
+     9105,
+     9111
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.001107"
+   },
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8400,
+    "perks": [
+     8230,
+     8226,
+     8233,
+     8236,
+     8429,
+     8446
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.001108"
+   }
+  ]
+ },
+ "Sivir": {
+  "primaryStyle": 8000,
+  "subStyle": 8300,
+  "perks": [
+   8008,
+   8009,
+   9103,
+   8017,
+   8321,
+   8313
+  ],
+  "shards": [
+   5005,
+   5008,
+   5011
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001109 (map 11, default position BOTTOM)",
+  "position": "BOTTOM",
+  "championKey": 15,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8200,
+    "perks": [
+     8008,
+     8009,
+     9104,
+     8017,
+     8233,
+     8236
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.001110"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8200,
+    "perks": [
+     8021,
+     8009,
+     9104,
+     8017,
+     8233,
+     8236
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.001111"
+   }
+  ]
+ },
+ "Skarner": {
+  "primaryStyle": 8400,
+  "subStyle": 8300,
+  "perks": [
+   8437,
+   8401,
+   8429,
+   8451,
+   8410,
+   8304
+  ],
+  "shards": [
+   5007,
+   5001,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001112 (map 11, default position JUNGLE)",
+  "position": "JUNGLE",
+  "championKey": 72,
+  "alternatives": [
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8300,
+    "perks": [
+     8439,
+     8401,
+     8429,
+     8451,
+     8347,
+     8304
+    ],
+    "shards": [
+     5007,
+     5001,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.001113"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8400,
+    "perks": [
+     8010,
+     9111,
+     9104,
+     8299,
+     8429,
+     8451
+    ],
+    "shards": [
+     5007,
+     5001,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.001114"
+   }
+  ]
+ },
+ "Smolder": {
+  "primaryStyle": 8200,
+  "subStyle": 8300,
+  "perks": [
+   8992,
+   8275,
+   8234,
+   8236,
+   8347,
+   8304
+  ],
+  "shards": [
+   5008,
+   5010,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001121 (map 11, default position BOTTOM)",
+  "position": "BOTTOM",
+  "championKey": 901,
+  "alternatives": [
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8300,
+    "perks": [
+     8992,
+     8275,
+     8234,
+     8236,
+     8316,
+     8304
+    ],
+    "shards": [
+     5008,
+     5010,
+     5001
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.001122"
+   }
+  ]
+ },
+ "Sona": {
+  "primaryStyle": 8200,
+  "subStyle": 8400,
+  "perks": [
+   8214,
+   8226,
+   8210,
+   8236,
+   8429,
+   8453
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001125 (map 11, default position UTILITY)",
+  "position": "UTILITY",
+  "championKey": 37,
+  "alternatives": [
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8000,
+    "perks": [
+     8214,
+     8226,
+     8210,
+     8237,
+     8017,
+     8009
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.001126"
+   },
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8300,
+    "perks": [
+     8229,
+     8226,
+     8210,
+     8237,
+     8345,
+     8347
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.001127"
+   }
+  ]
+ },
+ "Soraka": {
+  "primaryStyle": 8200,
+  "subStyle": 8400,
+  "perks": [
+   8214,
+   8226,
+   8210,
+   8237,
+   8473,
+   8453
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001128 (map 11, default position UTILITY)",
+  "position": "UTILITY",
+  "championKey": 16,
+  "alternatives": [
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8300,
+    "perks": [
+     8465,
+     8463,
+     8473,
+     8453,
+     8345,
+     8347
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.001129"
+   },
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8300,
+    "perks": [
+     8214,
+     8226,
+     8210,
+     8237,
+     8345,
+     8347
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.001130"
+   }
+  ]
+ },
+ "Swain": {
+  "primaryStyle": 8000,
+  "subStyle": 8400,
+  "perks": [
+   8010,
+   8009,
+   9105,
+   8299,
+   8429,
+   8451
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001140 (map 11, default position UTILITY)",
+  "position": "UTILITY",
+  "championKey": 50,
+  "alternatives": [
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8000,
+    "perks": [
+     8112,
+     8126,
+     8140,
+     8106,
+     8014,
+     8009
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.001141"
+   },
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8300,
+    "perks": [
+     8112,
+     8126,
+     8140,
+     8106,
+     8321,
+     8347
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.001142"
+   }
+  ]
+ },
+ "Sylas": {
+  "primaryStyle": 8000,
+  "subStyle": 8400,
+  "perks": [
+   8010,
+   8009,
+   9105,
+   8299,
+   8444,
+   8242
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001146 (map 11, default position MIDDLE)",
+  "position": "MIDDLE",
+  "championKey": 517,
+  "alternatives": [
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8200,
+    "perks": [
+     8112,
+     8143,
+     8140,
+     8105,
+     8237,
+     8210
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.001147"
+   },
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8000,
+    "perks": [
+     8112,
+     8143,
+     8140,
+     8105,
+     9105,
+     8009
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.001148"
+   }
+  ]
+ },
+ "Syndra": {
+  "primaryStyle": 8200,
+  "subStyle": 8300,
+  "perks": [
+   8229,
+   8226,
+   8210,
+   8237,
+   8347,
+   8313
+  ],
+  "shards": [
+   5005,
+   5008,
+   5011
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001149 (map 11, default position MIDDLE)",
+  "position": "MIDDLE",
+  "championKey": 134,
+  "alternatives": [
+   {
+    "primaryStyle": 8300,
+    "subStyle": 8200,
+    "perks": [
+     8369,
+     8304,
+     8345,
+     8347,
+     8226,
+     8210
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.001150"
+   },
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8200,
+    "perks": [
+     8112,
+     8139,
+     8140,
+     8106,
+     8226,
+     8210
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.001151"
+   }
+  ]
+ },
+ "TahmKench": {
+  "primaryStyle": 8400,
+  "subStyle": 8000,
+  "perks": [
+   8437,
+   8401,
+   8444,
+   8242,
+   9104,
+   9111
+  ],
+  "shards": [
+   5005,
+   5001,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001154 (map 11, default position UTILITY)",
+  "position": "UTILITY",
+  "championKey": 223,
+  "alternatives": [
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8100,
+    "perks": [
+     8437,
+     8401,
+     8444,
+     8453,
+     8126,
+     8106
+    ],
+    "shards": [
+     5005,
+     5001,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.001155"
+   },
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8300,
+    "perks": [
+     8465,
+     8463,
+     8473,
+     8242,
+     8410,
+     8345
+    ],
+    "shards": [
+     5005,
+     5001,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.001156"
+   }
+  ]
+ },
+ "Taliyah": {
+  "primaryStyle": 8200,
+  "subStyle": 8000,
+  "perks": [
+   8992,
+   8226,
+   8210,
+   8237,
+   9105,
+   8009
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001160 (map 11, default position MIDDLE)",
+  "position": "MIDDLE",
+  "championKey": 163,
+  "alternatives": [
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8000,
+    "perks": [
+     8230,
+     8226,
+     8210,
+     8237,
+     9105,
+     8009
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.001161"
+   },
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8200,
+    "perks": [
+     8112,
+     8139,
+     8140,
+     8135,
+     8226,
+     8210
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.001162"
+   }
+  ]
+ },
+ "Talon": {
+  "primaryStyle": 8000,
+  "subStyle": 8300,
+  "perks": [
+   8021,
+   9111,
+   9104,
+   8014,
+   8347,
+   8304
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001163 (map 11, default position JUNGLE)",
+  "position": "JUNGLE",
+  "championKey": 91,
+  "alternatives": [
+   {
+    "primaryStyle": 8300,
+    "subStyle": 8100,
+    "perks": [
+     8369,
+     8321,
+     8313,
+     8347,
+     8143,
+     8135
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.001164"
+   },
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8300,
+    "perks": [
+     8112,
+     8143,
+     8140,
+     8106,
+     8347,
+     8304
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.001165"
+   }
+  ]
+ },
+ "Taric": {
+  "primaryStyle": 8300,
+  "subStyle": 8400,
+  "perks": [
+   8351,
+   8304,
+   8345,
+   8347,
+   8429,
+   8453
+  ],
+  "shards": [
+   5005,
+   5001,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001169 (map 11, default position UTILITY)",
+  "position": "UTILITY",
+  "championKey": 44,
+  "alternatives": [
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8000,
+    "perks": [
+     8465,
+     8463,
+     8473,
+     8453,
+     9105,
+     8009
+    ],
+    "shards": [
+     5005,
+     5001,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.001170"
+   },
+   {
+    "primaryStyle": 8300,
+    "subStyle": 8000,
+    "perks": [
+     8351,
+     8304,
+     8345,
+     8347,
+     9105,
+     8009
+    ],
+    "shards": [
+     5005,
+     5001,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.001171"
+   }
+  ]
+ },
+ "Teemo": {
+  "primaryStyle": 8000,
+  "subStyle": 8400,
+  "perks": [
+   8005,
+   9111,
+   9104,
+   8299,
+   8473,
+   8451
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001175 (map 11, default position TOP)",
+  "position": "TOP",
+  "championKey": 17,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8200,
+    "perks": [
+     8005,
+     9111,
+     9104,
+     8014,
+     8236,
+     8226
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.001176"
+   },
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8100,
+    "perks": [
+     8437,
+     8446,
+     8473,
+     8451,
+     8126,
+     8106
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.001177"
+   }
+  ]
+ },
+ "Thresh": {
+  "primaryStyle": 8400,
+  "subStyle": 8300,
+  "perks": [
+   8439,
+   8463,
+   8473,
+   8242,
+   8345,
+   8347
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001181 (map 11, default position UTILITY)",
+  "position": "UTILITY",
+  "championKey": 412,
+  "alternatives": [
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8300,
+    "perks": [
+     8465,
+     8463,
+     8473,
+     8242,
+     8345,
+     8347
+    ],
+    "shards": [
+     5007,
+     5001,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.001182"
+   },
+   {
+    "primaryStyle": 8300,
+    "subStyle": 8400,
+    "perks": [
+     8351,
+     8306,
+     8345,
+     8347,
+     8473,
+     8242
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.001183"
+   }
+  ]
+ },
+ "Tristana": {
+  "primaryStyle": 8000,
+  "subStyle": 8100,
+  "perks": [
+   8008,
+   9111,
+   9104,
+   8014,
+   8139,
+   8135
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001184 (map 11, default position BOTTOM)",
+  "position": "BOTTOM",
+  "championKey": 18,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8300,
+    "perks": [
+     8008,
+     9111,
+     9104,
+     8017,
+     8345,
+     8304
+    ],
+    "shards": [
+     5005,
+     5008,
+     5011
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.001185"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8100,
+    "perks": [
+     8005,
+     9111,
+     9104,
+     8014,
+     8139,
+     8135
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.001186"
+   }
+  ]
+ },
+ "Trundle": {
+  "primaryStyle": 8000,
+  "subStyle": 8400,
+  "perks": [
+   8008,
+   9111,
+   9104,
+   8299,
+   8473,
+   8446
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001190 (map 11, default position TOP)",
+  "position": "TOP",
+  "championKey": 48,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8400,
+    "perks": [
+     8005,
+     9111,
+     9104,
+     8299,
+     8473,
+     8446
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.001191"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8400,
+    "perks": [
+     8010,
+     9111,
+     9104,
+     8299,
+     8473,
+     8446
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.001192"
+   }
+  ]
+ },
+ "Tryndamere": {
+  "primaryStyle": 8100,
+  "subStyle": 8000,
+  "perks": [
+   9923,
+   8143,
+   8140,
+   8135,
+   8299,
+   9104
+  ],
+  "shards": [
+   5008,
+   5008,
+   5011
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001196 (map 11, default position TOP)",
+  "position": "TOP",
+  "championKey": 23,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8400,
+    "perks": [
+     8008,
+     9111,
+     9104,
+     8299,
+     8446,
+     8444
+    ],
+    "shards": [
+     5005,
+     5008,
+     5011
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.001197"
+   },
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8000,
+    "perks": [
+     8437,
+     8446,
+     8444,
+     8453,
+     8299,
+     9104
+    ],
+    "shards": [
+     5005,
+     5008,
+     5011
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.001198"
+   }
+  ]
+ },
+ "TwistedFate": {
+  "primaryStyle": 8200,
+  "subStyle": 8400,
+  "perks": [
+   8229,
+   8226,
+   8234,
+   8237,
+   8473,
+   8242
+  ],
+  "shards": [
+   5005,
+   5010,
+   5011
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001199 (map 11, default position MIDDLE)",
+  "position": "MIDDLE",
+  "championKey": 4,
+  "alternatives": [
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8300,
+    "perks": [
+     8229,
+     8226,
+     8234,
+     8236,
+     8345,
+     8347
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.001200"
+   },
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8400,
+    "perks": [
+     8112,
+     8139,
+     8140,
+     8135,
+     8473,
+     8451
+    ],
+    "shards": [
+     5005,
+     5008,
+     5011
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.001201"
+   }
+  ]
+ },
+ "Twitch": {
+  "primaryStyle": 8000,
+  "subStyle": 8200,
+  "perks": [
+   8008,
+   9111,
+   9104,
+   8017,
+   8224,
+   8236
+  ],
+  "shards": [
+   5005,
+   5008,
+   5011
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001202 (map 11, default position BOTTOM)",
+  "position": "BOTTOM",
+  "championKey": 29,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8100,
+    "perks": [
+     8008,
+     9111,
+     9104,
+     8014,
+     8143,
+     8135
+    ],
+    "shards": [
+     5005,
+     5008,
+     5011
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.001203"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8200,
+    "perks": [
+     8005,
+     9111,
+     9104,
+     8017,
+     8224,
+     8236
+    ],
+    "shards": [
+     5005,
+     5008,
+     5011
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.001204"
+   }
+  ]
+ },
+ "Udyr": {
+  "primaryStyle": 8000,
+  "subStyle": 8300,
+  "perks": [
+   8005,
+   9111,
+   9105,
+   8014,
+   8410,
+   8304
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001205 (map 11, default position JUNGLE)",
+  "position": "JUNGLE",
+  "championKey": 77,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8300,
+    "perks": [
+     8010,
+     9111,
+     9105,
+     8299,
+     8410,
+     8304
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.001206"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8200,
+    "perks": [
+     8010,
+     9111,
+     9105,
+     8299,
+     8234,
+     8232
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.001207"
+   }
+  ]
+ },
+ "Urgot": {
+  "primaryStyle": 8000,
+  "subStyle": 8400,
+  "perks": [
+   8005,
+   9111,
+   9105,
+   8299,
+   8473,
+   8451
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001211 (map 11, default position TOP)",
+  "position": "TOP",
+  "championKey": 6,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8300,
+    "perks": [
+     8005,
+     9111,
+     9103,
+     8299,
+     8410,
+     8304
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.001212"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8400,
+    "perks": [
+     8010,
+     9111,
+     9105,
+     8299,
+     8473,
+     8451
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.001213"
+   }
+  ]
+ },
+ "Varus": {
+  "primaryStyle": 8000,
+  "subStyle": 8300,
+  "perks": [
+   8008,
+   9101,
+   9104,
+   8017,
+   8345,
+   8347
+  ],
+  "shards": [
+   5005,
+   5008,
+   5011
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001214 (map 11, default position BOTTOM)",
+  "position": "BOTTOM",
+  "championKey": 110,
+  "alternatives": [
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8300,
+    "perks": [
+     8229,
+     8226,
+     8210,
+     8237,
+     8321,
+     8313
+    ],
+    "shards": [
+     5005,
+     5008,
+     5011
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.001215"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8100,
+    "perks": [
+     8005,
+     9111,
+     9104,
+     8014,
+     8139,
+     8135
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.001216"
+   }
+  ]
+ },
+ "Vayne": {
+  "primaryStyle": 8000,
+  "subStyle": 8400,
+  "perks": [
+   8008,
+   9111,
+   9104,
+   8014,
+   8429,
+   8451
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001220 (map 11, default position BOTTOM)",
+  "position": "BOTTOM",
+  "championKey": 67,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8100,
+    "perks": [
+     8005,
+     9111,
+     9104,
+     8014,
+     8139,
+     8135
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.001221"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8400,
+    "perks": [
+     8005,
+     9111,
+     9104,
+     8014,
+     8429,
+     8451
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.001222"
+   }
+  ]
+ },
+ "Veigar": {
+  "primaryStyle": 8300,
+  "subStyle": 8200,
+  "perks": [
+   8369,
+   8304,
+   8345,
+   8347,
+   8226,
+   8210
+  ],
+  "shards": [
+   5007,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001229 (map 11, default position MIDDLE)",
+  "position": "MIDDLE",
+  "championKey": 45,
+  "alternatives": [
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8100,
+    "perks": [
+     8229,
+     8226,
+     8210,
+     8236,
+     8126,
+     8106
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.001230"
+   },
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8200,
+    "perks": [
+     8112,
+     8139,
+     8140,
+     8135,
+     8226,
+     8210
+    ],
+    "shards": [
+     5007,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.001231"
+   }
+  ]
+ },
+ "Velkoz": {
+  "primaryStyle": 8200,
+  "subStyle": 8100,
+  "perks": [
+   8229,
+   8226,
+   8210,
+   8237,
+   8126,
+   8106
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001241 (map 11, default position UTILITY)",
+  "position": "UTILITY",
+  "championKey": 161,
+  "alternatives": [
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8200,
+    "perks": [
+     8128,
+     8126,
+     8141,
+     8105,
+     8226,
+     8237
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.001242"
+   },
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8300,
+    "perks": [
+     8229,
+     8226,
+     8210,
+     8237,
+     8345,
+     8347
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.001243"
+   }
+  ]
+ },
+ "Vex": {
+  "primaryStyle": 8100,
+  "subStyle": 8200,
+  "perks": [
+   8112,
+   8139,
+   8140,
+   8106,
+   8226,
+   8210
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001244 (map 11, default position MIDDLE)",
+  "position": "MIDDLE",
+  "championKey": 711,
+  "alternatives": [
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8200,
+    "perks": [
+     8128,
+     8139,
+     8140,
+     8106,
+     8226,
+     8210
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.001245"
+   },
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8300,
+    "perks": [
+     8112,
+     8139,
+     8140,
+     8106,
+     8345,
+     8347
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.001246"
+   }
+  ]
+ },
+ "Vi": {
+  "primaryStyle": 8000,
+  "subStyle": 8300,
+  "perks": [
+   8010,
+   9111,
+   9105,
+   8014,
+   8347,
+   8304
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001247 (map 11, default position JUNGLE)",
+  "position": "JUNGLE",
+  "championKey": 254,
+  "alternatives": [
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8000,
+    "perks": [
+     9923,
+     8143,
+     8140,
+     8105,
+     9104,
+     9111
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.001248"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8100,
+    "perks": [
+     8010,
+     9111,
+     9104,
+     8014,
+     8143,
+     8106
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.001249"
+   }
+  ]
+ },
+ "Viego": {
+  "primaryStyle": 8100,
+  "subStyle": 8000,
+  "perks": [
+   9923,
+   8143,
+   8137,
+   8135,
+   9104,
+   9111
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001250 (map 11, default position JUNGLE)",
+  "position": "JUNGLE",
+  "championKey": 234,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8300,
+    "perks": [
+     8010,
+     9111,
+     9104,
+     8014,
+     8347,
+     8304
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.001251"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8100,
+    "perks": [
+     8010,
+     9111,
+     9104,
+     8014,
+     8143,
+     8135
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.001252"
+   }
+  ]
+ },
+ "Viktor": {
+  "primaryStyle": 8200,
+  "subStyle": 8400,
+  "perks": [
+   8992,
+   8226,
+   8210,
+   8237,
+   8473,
+   8401
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001255 (map 11, default position MIDDLE)",
+  "position": "MIDDLE",
+  "championKey": 112,
+  "alternatives": [
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8000,
+    "perks": [
+     8992,
+     8226,
+     8234,
+     8237,
+     8017,
+     9105
+    ],
+    "shards": [
+     5005,
+     5008,
+     5011
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.001256"
+   },
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8400,
+    "perks": [
+     8214,
+     8226,
+     8210,
+     8237,
+     8473,
+     8401
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.001257"
+   }
+  ]
+ },
+ "Vladimir": {
+  "primaryStyle": 8200,
+  "subStyle": 8000,
+  "perks": [
+   8230,
+   8275,
+   8210,
+   8236,
+   8299,
+   9105
+  ],
+  "shards": [
+   5007,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001258 (map 11, default position MIDDLE)",
+  "position": "MIDDLE",
+  "championKey": 8,
+  "alternatives": [
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8000,
+    "perks": [
+     8992,
+     8275,
+     8210,
+     8236,
+     8299,
+     9105
+    ],
+    "shards": [
+     5007,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.001259"
+   },
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8000,
+    "perks": [
+     8214,
+     8275,
+     8210,
+     8237,
+     8299,
+     9105
+    ],
+    "shards": [
+     5007,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.001260"
+   }
+  ]
+ },
+ "Volibear": {
+  "primaryStyle": 8000,
+  "subStyle": 8400,
+  "perks": [
+   8008,
+   9111,
+   9105,
+   8299,
+   8446,
+   8453
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001268 (map 11, default position TOP)",
+  "position": "TOP",
+  "championKey": 106,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8200,
+    "perks": [
+     8008,
+     9111,
+     9105,
+     8299,
+     8234,
+     8232
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.001269"
+   },
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8000,
+    "perks": [
+     8437,
+     8401,
+     8444,
+     8453,
+     9105,
+     8009
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.001270"
+   }
+  ]
+ },
+ "Warwick": {
+  "primaryStyle": 8000,
+  "subStyle": 8200,
+  "perks": [
+   8008,
+   9111,
+   9104,
+   8299,
+   8234,
+   8232
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001271 (map 11, default position JUNGLE)",
+  "position": "JUNGLE",
+  "championKey": 19,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8200,
+    "perks": [
+     8005,
+     9111,
+     9104,
+     8299,
+     8234,
+     8232
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.001272"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8100,
+    "perks": [
+     8005,
+     9111,
+     9104,
+     8299,
+     8140,
+     8105
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.001273"
+   }
+  ]
+ },
+ "Xayah": {
+  "primaryStyle": 8000,
+  "subStyle": 8300,
+  "perks": [
+   8008,
+   8009,
+   9103,
+   8014,
+   8345,
+   8304
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001283 (map 11, default position BOTTOM)",
+  "position": "BOTTOM",
+  "championKey": 498,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8300,
+    "perks": [
+     8010,
+     8009,
+     9103,
+     8014,
+     8345,
+     8304
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.001284"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8100,
+    "perks": [
+     8005,
+     8009,
+     9103,
+     8014,
+     8139,
+     8106
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.001285"
+   }
+  ]
+ },
+ "Xerath": {
+  "primaryStyle": 8200,
+  "subStyle": 8000,
+  "perks": [
+   8229,
+   8226,
+   8210,
+   8237,
+   8014,
+   8009
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001289 (map 11, default position UTILITY)",
+  "position": "UTILITY",
+  "championKey": 101,
+  "alternatives": [
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8300,
+    "perks": [
+     8229,
+     8226,
+     8210,
+     8237,
+     8345,
+     8347
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.001290"
+   },
+   {
+    "primaryStyle": 8300,
+    "subStyle": 8200,
+    "perks": [
+     8369,
+     8304,
+     8345,
+     8347,
+     8226,
+     8237
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.001291"
+   }
+  ]
+ },
+ "XinZhao": {
+  "primaryStyle": 8000,
+  "subStyle": 8300,
+  "perks": [
+   8010,
+   9111,
+   9104,
+   8014,
+   8347,
+   8304
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001292 (map 11, default position JUNGLE)",
+  "position": "JUNGLE",
+  "championKey": 5,
+  "alternatives": [
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8000,
+    "perks": [
+     9923,
+     8143,
+     8140,
+     8105,
+     9104,
+     9111
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.001293"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8300,
+    "perks": [
+     8005,
+     9111,
+     9104,
+     8014,
+     8347,
+     8304
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.001294"
+   }
+  ]
+ },
+ "Yasuo": {
+  "primaryStyle": 8000,
+  "subStyle": 8400,
+  "perks": [
+   8008,
+   9101,
+   9104,
+   8299,
+   8451,
+   8444
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001297 (map 11, default position MIDDLE)",
+  "position": "MIDDLE",
+  "championKey": 157,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8400,
+    "perks": [
+     8021,
+     9101,
+     9104,
+     8299,
+     8451,
+     8444
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.001298"
+   },
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8000,
+    "perks": [
+     8437,
+     8446,
+     8444,
+     8451,
+     8017,
+     9104
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.001299"
+   }
+  ]
+ },
+ "Yone": {
+  "primaryStyle": 8000,
+  "subStyle": 8400,
+  "perks": [
+   8008,
+   9101,
+   9104,
+   8299,
+   8451,
+   8444
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001303 (map 11, default position MIDDLE)",
+  "position": "MIDDLE",
+  "championKey": 777,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8400,
+    "perks": [
+     8021,
+     9101,
+     9104,
+     8299,
+     8451,
+     8444
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.001304"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8400,
+    "perks": [
+     8010,
+     9101,
+     9104,
+     8299,
+     8451,
+     8444
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.001305"
+   }
+  ]
+ },
+ "Yorick": {
+  "primaryStyle": 8400,
+  "subStyle": 8000,
+  "perks": [
+   8437,
+   8446,
+   8473,
+   8451,
+   9103,
+   8009
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001309 (map 11, default position TOP)",
+  "position": "TOP",
+  "championKey": 83,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8400,
+    "perks": [
+     8010,
+     9111,
+     9103,
+     8299,
+     8473,
+     8446
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.001310"
+   },
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8300,
+    "perks": [
+     8229,
+     8226,
+     8210,
+     8236,
+     8345,
+     8304
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.001311"
+   }
+  ]
+ },
+ "Yunara": {
+  "primaryStyle": 8000,
+  "subStyle": 8300,
+  "perks": [
+   8008,
+   9111,
+   9104,
+   8017,
+   8345,
+   8304
+  ],
+  "shards": [
+   5005,
+   5008,
+   5011
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001312 (map 11, default position BOTTOM)",
+  "position": "BOTTOM",
+  "championKey": 804,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8200,
+    "perks": [
+     8005,
+     9111,
+     9104,
+     8017,
+     8224,
+     8236
+    ],
+    "shards": [
+     5005,
+     5008,
+     5011
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.001313"
+   }
+  ]
+ },
+ "Yuumi": {
+  "primaryStyle": 8200,
+  "subStyle": 8400,
+  "perks": [
+   8214,
+   8226,
+   8210,
+   8237,
+   8463,
+   8453
+  ],
+  "shards": [
+   5007,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001314 (map 11, default position UTILITY)",
+  "position": "UTILITY",
+  "championKey": 350,
+  "alternatives": [
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8000,
+    "perks": [
+     8214,
+     8226,
+     8210,
+     8237,
+     8017,
+     8009
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.001315"
+   },
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8000,
+    "perks": [
+     8229,
+     8226,
+     8210,
+     8237,
+     8017,
+     8009
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.001316"
+   }
+  ]
+ },
+ "Zaahen": {
+  "primaryStyle": 8000,
+  "subStyle": 8400,
+  "perks": [
+   8010,
+   9111,
+   9105,
+   8014,
+   8473,
+   8453
+  ],
+  "shards": [
+   5005,
+   5008,
+   5011
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001319 (map 11, default position TOP)",
+  "position": "TOP",
+  "championKey": 904,
+  "alternatives": [
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8200,
+    "perks": [
+     9923,
+     8143,
+     8140,
+     8106,
+     8275,
+     8210
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.001320"
+   },
+   {
+    "primaryStyle": 8400,
+    "subStyle": 8300,
+    "perks": [
+     8437,
+     8446,
+     8444,
+     8453,
+     8345,
+     8347
+    ],
+    "shards": [
+     5005,
+     5008,
+     5011
+    ],
+    "position": "TOP",
+    "recommendationId": "2026-11-08.001321"
+   }
+  ]
+ },
+ "Zac": {
+  "primaryStyle": 8400,
+  "subStyle": 8000,
+  "perks": [
+   8439,
+   8463,
+   8429,
+   8453,
+   9105,
+   9111
+  ],
+  "shards": [
+   5007,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001322 (map 11, default position JUNGLE)",
+  "position": "JUNGLE",
+  "championKey": 154,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8300,
+    "perks": [
+     8010,
+     9111,
+     9105,
+     8299,
+     8347,
+     8304
+    ],
+    "shards": [
+     5007,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.001323"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8400,
+    "perks": [
+     8010,
+     9111,
+     9105,
+     8299,
+     8429,
+     8453
+    ],
+    "shards": [
+     5007,
+     5008,
+     5001
+    ],
+    "position": "JUNGLE",
+    "recommendationId": "2026-11-08.001324"
+   }
+  ]
+ },
+ "Zed": {
+  "primaryStyle": 8300,
+  "subStyle": 8000,
+  "perks": [
+   8369,
+   8321,
+   8313,
+   8316,
+   8017,
+   9105
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001331 (map 11, default position MIDDLE)",
+  "position": "MIDDLE",
+  "championKey": 238,
+  "alternatives": [
+   {
+    "primaryStyle": 8300,
+    "subStyle": 8000,
+    "perks": [
+     8369,
+     8321,
+     8313,
+     8347,
+     8017,
+     9105
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.001332"
+   },
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8200,
+    "perks": [
+     8112,
+     8139,
+     8140,
+     8106,
+     8237,
+     8210
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.001333"
+   },
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8000,
+    "perks": [
+     8112,
+     8143,
+     8140,
+     8106,
+     8014,
+     9111
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.001334"
+   }
+  ]
+ },
+ "Zeri": {
+  "primaryStyle": 8000,
+  "subStyle": 8300,
+  "perks": [
+   8008,
+   9111,
+   9103,
+   8017,
+   8321,
+   8313
+  ],
+  "shards": [
+   5005,
+   5008,
+   5011
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001335 (map 11, default position BOTTOM)",
+  "position": "BOTTOM",
+  "championKey": 221,
+  "alternatives": [
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8400,
+    "perks": [
+     8008,
+     9111,
+     9104,
+     8299,
+     8429,
+     8451
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.001336"
+   },
+   {
+    "primaryStyle": 8000,
+    "subStyle": 8400,
+    "perks": [
+     8021,
+     9111,
+     9104,
+     8299,
+     8429,
+     8451
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.001337"
+   }
+  ]
+ },
+ "Ziggs": {
+  "primaryStyle": 8200,
+  "subStyle": 8000,
+  "perks": [
+   8229,
+   8226,
+   8210,
+   8237,
+   8014,
+   8009
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001338 (map 11, default position BOTTOM)",
+  "position": "BOTTOM",
+  "championKey": 115,
+  "alternatives": [
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8300,
+    "perks": [
+     8229,
+     8226,
+     8210,
+     8237,
+     8345,
+     8304
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.001339"
+   },
+   {
+    "primaryStyle": 8300,
+    "subStyle": 8200,
+    "perks": [
+     8369,
+     8304,
+     8345,
+     8347,
+     8226,
+     8210
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "BOTTOM",
+    "recommendationId": "2026-11-08.001340"
+   }
+  ]
+ },
+ "Zilean": {
+  "primaryStyle": 8200,
+  "subStyle": 8100,
+  "perks": [
+   8214,
+   8226,
+   8210,
+   8232,
+   8126,
+   8105
+  ],
+  "shards": [
+   5007,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001347 (map 11, default position UTILITY)",
+  "position": "UTILITY",
+  "championKey": 26,
+  "alternatives": [
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8300,
+    "perks": [
+     8229,
+     8226,
+     8210,
+     8237,
+     8345,
+     8347
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.001348"
+   },
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8300,
+    "perks": [
+     8214,
+     8226,
+     8210,
+     8232,
+     8347,
+     8313
+    ],
+    "shards": [
+     5007,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.001349"
+   }
+  ]
+ },
+ "Zoe": {
+  "primaryStyle": 8100,
+  "subStyle": 8200,
+  "perks": [
+   8112,
+   8143,
+   8140,
+   8105,
+   8275,
+   8210
+  ],
+  "shards": [
+   5005,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001350 (map 11, default position MIDDLE)",
+  "position": "MIDDLE",
+  "championKey": 142,
+  "alternatives": [
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8000,
+    "perks": [
+     8112,
+     8139,
+     8140,
+     8105,
+     8017,
+     9105
+    ],
+    "shards": [
+     5005,
+     5008,
+     5011
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.001351"
+   },
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8200,
+    "perks": [
+     8128,
+     8143,
+     8140,
+     8105,
+     8275,
+     8210
+    ],
+    "shards": [
+     5005,
+     5008,
+     5001
+    ],
+    "position": "MIDDLE",
+    "recommendationId": "2026-11-08.001352"
+   }
+  ]
+ },
+ "Zyra": {
+  "primaryStyle": 8200,
+  "subStyle": 8100,
+  "perks": [
+   8229,
+   8226,
+   8210,
+   8237,
+   8105,
+   8139
+  ],
+  "shards": [
+   5008,
+   5008,
+   5001
+  ],
+  "source": "CommunityDragon 16.23 plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json, recommendationId 2026-11-08.001359 (map 11, default position UTILITY)",
+  "position": "UTILITY",
+  "championKey": 143,
+  "alternatives": [
+   {
+    "primaryStyle": 8100,
+    "subStyle": 8200,
+    "perks": [
+     8112,
+     8126,
+     8140,
+     8106,
+     8226,
+     8210
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.001360"
+   },
+   {
+    "primaryStyle": 8200,
+    "subStyle": 8300,
+    "perks": [
+     8229,
+     8226,
+     8210,
+     8237,
+     8345,
+     8347
+    ],
+    "shards": [
+     5008,
+     5008,
+     5001
+    ],
+    "position": "UTILITY",
+    "recommendationId": "2026-11-08.001361"
+   }
+  ]
+ }
+}

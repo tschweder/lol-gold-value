@@ -1,0 +1,26 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Denting Blows|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Vi
+|skill        = W
+|icon         = Denting Blows.png
+|blurb        = {{sbc|Passive:}} {{cis|Vi}} {{tip|basic attacks}} and ''{{ai|Vault Breaker|Vi}}'' apply a {{tip|stack}} of ''Denting Blows''.
+|blurb2      = The third stack consumes them all to deal {{as|'''bonus''' physical damage}} based on the {{as|target's '''maximum''' health}} and inflict {{sti|armor|{{as|armor reduction}}}} for a few seconds. '''Vi''' will also gain {{sti|as|{{as|'''bonus''' attack speed}}}} for a few seconds.
+|description  = {{sbc|Passive:}} '''Vi's''' {{tip|basic attacks}} {{tip|on-hit}} and ''{{ai|Vault Breaker|Vi}}'' apply a {{tip|stack}} of ''Denting Blows'' to enemies hit for 4 seconds, refreshing on subsequent applications and stacking up to 3 times. The third stack consumes them all to deal {{as|'''bonus''' physical damage}}, capped at 300 against non-champions, and inflict {{sti|armor penetration|{{as|20% armor reduction}}}} for 4 seconds.
+|leveling     = {{st|Bonus Physical Damage|{{as|{{ap|4 to 8}}% {{as|(+ {{fd|3.5}}% per 100 '''bonus''' AD)}} of target's '''maximum''' health}}}}
+|icon2        = Denting Blows 2.png
+|description2 = After consuming ''Denting Blows'', '''Vi''' gains {{sti|as|{{as|'''bonus''' attack speed}}}} for 4 seconds, which refreshes on subsequent triggers.
+|leveling2    = {{st|Bonus Attack Speed|{{ap|30 to 50}}%}}
+|targeting    = Passive
+|affects      = Self, Enemies
+|damagetype   = Physical
+|spellshield  = False
+|spelleffects = Proc
+|parry        = Special
+|projectile   = 
+|grounded     = 
+|knockdown    = 
+|notes        = 
+* The armor penetration will apply after the triggering damage.
+* The enhanced attack applies other {{tip|on-hit}} effects and can both {{tip|critical strike|critically strike}} as normal as well as apply {{sti|life steal|link=true}} (the bonus damage cannot do either).
+* ''Denting Blows'' can be {{tip|blocked}} but cannot be {{tip|dodged}} nor missed while '''Vi''' is {{tip|blind|blinded}}.
+* The attacks do not affect {{tip|structures}} nor {{tip|wards}}.
+}}

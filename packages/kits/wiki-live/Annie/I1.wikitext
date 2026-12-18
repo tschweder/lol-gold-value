@@ -1,0 +1,19 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Pyromania|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Annie
+|skill        = I
+|icon         = Pyromania.png
+|description  = {{sbc|Innate - Pyromania:}} '''Annie''' generates a {{tip|stack}} of ''Pyromania'' whenever she hits an enemy with ''{{ai|Disintegrate|Annie}}'' or casts her other {{tip|abilities}}, stacking up to 4 times, at which she gains ''Energized''.
+|description2 = {{sbc|Energized:}} '''Annie''' empowers her next cast of ''{{ai|Disintegrate|Annie}}'', ''{{ai|Incinerate|Annie}}'', or ''{{ai|Summon: Tibbers|Annie}}'' to consume all ''Pyromania'' stacks to {{tip|stun}} enemies hit for {{pp|1.25;1.5;1.75|1;6;11}} seconds.
+|description3 = '''Annie''' gains maximum stacks of ''Pyromania'' when the game starts and upon [[death|respawning]]. She will lose ''Energized'' and all ''Pyromania'' stacks upon [[death]].
+|targeting    = Passive
+|affects      = Self, Enemies
+|spellshield  = True
+|notes        = 
+* '''Annie''' does not lose any stacks upon entering or exiting {{tip|resurrection}}.
+* Stacks are gained even if the ability is blocked by {{tip|spell shield}}.
+* ''Pyromania's'' current stacks are represented by a counter under '''Annie's''' [[health bar]], visible to all players. It lights up when the empowered effect is available.
+|tips         =
+* The stun applies to the first ability that lands when the stun is available. If you cast {{ai|Disintegrate|Annie}} followed by {{ai|Incinerate|Annie}} while the stun is available and ''Incinerate'' lands first, the stun will be applied through ''Incinerate''.
+<!-- Blurb -->
+|blurb        = {{sbc|Innate:}} {{cis|Annie}} spell-casts generate stacks. At maximum stacks, her next offensive spell will consume them to {{tip|stun}} the target.
+}}

@@ -1,0 +1,768 @@
+{
+  "meta": {
+    "generatedBy": "scripts/recon/crosscheck-passive-numbers.mjs",
+    "generatedAt": "2026-12-04T15:52:25.049Z",
+    "note": "A number \"not found\" is not necessarily wrong: the wiki often omits internal durations, expresses values per tick instead of per second, or pre-multiplies stacks. Read the two texts side by side.",
+    "passivesCompared": 222,
+    "numbersCompared": 642,
+    "numbersFoundInWikiText": 571,
+    "passivesFullyConfirmed": 175,
+    "passivesWithUnconfirmedNumbers": 47
+  },
+  "unconfirmed": [
+    {
+      "itemId": 1054,
+      "item": "Doran's Shield",
+      "passive": "Enduring Focus",
+      "numbers": 4,
+      "notFoundInWikiText": [
+        {
+          "key": "FlatHPRegenMod",
+          "value": 4
+        },
+        {
+          "key": "MaxRegenAmount",
+          "value": 40
+        },
+        {
+          "key": "MaxRangeRegenAmount",
+          "value": 30
+        }
+      ],
+      "ourText": "Restore 4 Health every 5 seconds.\nAfter taking damage from a champion, restore up to 40 (melee) / 30 (ranged) Health over 8 seconds.",
+      "wikiText": "After taking damage from a champion, gain bonus health regeneration per second equal to 0 to 5 for 11 (melee) / 0 to 3.75 for 11 (ranged) for 8 seconds, refreshing on subsequent champion damage taken. Area of effect, damage over time, or proc damage taken trigger this effect with the ranged values."
+    },
+    {
+      "itemId": 1083,
+      "item": "Cull",
+      "passive": "Reap",
+      "numbers": 4,
+      "notFoundInWikiText": [
+        {
+          "key": "OnHitHeal",
+          "value": 3
+        },
+        {
+          "key": "CompleteGold",
+          "value": 350
+        }
+      ],
+      "ourText": "Restore 3 Health On-Hit.\nKilling minions grants 1 gold, up to 100. Reaching the limit grants another 350 gold.",
+      "wikiText": "Killing a minion grants an additional 1 gold, up to a maximum of 100 gold."
+    },
+    {
+      "itemId": 2031,
+      "item": "Refillable Potion",
+      "passive": "Active",
+      "numbers": 3,
+      "notFoundInWikiText": [
+        {
+          "key": "MaxCharges",
+          "value": 2
+        }
+      ],
+      "ourText": "Restores 100 Health over 12 seconds.\nRefills upon visiting the shop.",
+      "wikiText": "Consumes a charge to Health regeneration 4.166 health every 0.5 seconds over 12 seconds, restoring a total of 100 health (1 second cooldown)."
+    },
+    {
+      "itemId": 2139,
+      "item": "Elixir of Sorcery",
+      "passive": "Consume",
+      "numbers": 5,
+      "notFoundInWikiText": [
+        {
+          "key": "Effect4Amount",
+          "value": 3
+        }
+      ],
+      "ourText": "Grants 50 Ability Power and 15% Mana Regen for 3 minutes. While active, damaging a champion or turret deals 25 bonus true damage (5s against champions).",
+      "wikiText": "Grants 50 ability power and 15 bonus mana regeneration for 180 seconds. While active, dealing damage to enemy champions or turrets deals 25 bonus true damage (5 second cooldown on each champion, no cooldown against turrets). Can be used while dead."
+    },
+    {
+      "itemId": 2140,
+      "item": "Elixir of Wrath",
+      "passive": "Consume",
+      "numbers": 3,
+      "notFoundInWikiText": [
+        {
+          "key": "Effect4Amount",
+          "value": 3
+        }
+      ],
+      "ourText": "Grants 30 Attack Damage and 12% Physical Vamp against champions for 3 minutes.",
+      "wikiText": "Grants 30 bonus attack damage and heals for 12% of physical damage dealt to champions for 180 seconds. The heal is reduced to 33% effectiveness for area damage. Can be used while dead."
+    },
+    {
+      "itemId": 2503,
+      "item": "Blackfire Torch",
+      "passive": "Baleful Blaze",
+      "numbers": 3,
+      "notFoundInWikiText": [
+        {
+          "key": "BurnDamagePerSecondCalc",
+          "value": 20
+        },
+        {
+          "key": "BurnDamagePerSecondCalc~abilityPower:total",
+          "value": 0.02
+        }
+      ],
+      "ourText": "Damaging Abilities deals 20 + 0.02 x abilityPower:total bonus magic damage per second for 3 seconds.",
+      "wikiText": "Dealing ability damage burns enemies, causing them to take [60/6] (+ [6/6]% AP) magic damage every 0.5 seconds over 3 seconds, for a total of 60 (+ 6% AP). Against monsters, the burn deals 10 bonus magic damage per tick, dealing a total of [(60/6)+10] (+ [6/6]% AP) magic damage per tick for up to [60+(10*6)] (+ 6% AP)."
+    },
+    {
+      "itemId": 2508,
+      "item": "Fated Ashes",
+      "passive": "Inflame",
+      "numbers": 3,
+      "notFoundInWikiText": [
+        {
+          "key": "MonsterDamageBonus",
+          "value": 45
+        }
+      ],
+      "ourText": "Damaging Abilities deal 15 bonus magic damage over 3 seconds.\nDeals an additional 45 magic damage to monsters.",
+      "wikiText": "Dealing ability damage burns enemies, causing them to take [15/6] magic damage every 0.5 seconds over 3 seconds, for a total of 15. Against monsters, the burn deals 7.5 bonus magic damage per tick, dealing a total of [(15/6)+7.5] magic damage per tick for up to [15+(7.5*6)]."
+    },
+    {
+      "itemId": 2520,
+      "item": "Bastionbreaker",
+      "passive": "Sabotage",
+      "numbers": 7,
+      "notFoundInWikiText": [
+        {
+          "key": "BuffDuration",
+          "value": 25000
+        }
+      ],
+      "ourText": "Taking down a champion within 3 seconds of damaging them grants Sabotage for 25000 seconds. While you have Sabotage, your next Attack against an Epic Monster or Turret deals an additional 300 + 25 x lethality:total (melee) / 240 + 20 x lethality:total (ranged) true damage over 3 seconds.",
+      "wikiText": "Scoring a takedown against an enemy champion within 3 seconds of damaging them grants you Sabotage, empowering your next basic attack against a turret or epic monster to consume the effect to deal 300 (melee) / 240 (ranged) (+ 25 (melee) / 20 (ranged) per 1 lethality) bonus true damage over 3 seconds."
+    },
+    {
+      "itemId": 3033,
+      "item": "Mortal Reminder",
+      "passive": "Grievous Wounds",
+      "numbers": 2,
+      "notFoundInWikiText": [
+        {
+          "key": "GrievousAmount",
+          "value": 40
+        }
+      ],
+      "ourText": "Dealing physical damage applies 40% Wounds to enemy champions for 3 seconds.",
+      "wikiText": "Dealing physical damage to enemy champions inflicts them with Grievous Wounds for 3 seconds."
+    },
+    {
+      "itemId": 3042,
+      "item": "Muramana",
+      "passive": "Shock",
+      "numbers": 3,
+      "notFoundInWikiText": [
+        {
+          "key": "MeleeItemCalcValue~resource(mana):total",
+          "value": 0.04
+        },
+        {
+          "key": "RangedItemCalcValue~resource(mana):total",
+          "value": 0.03
+        }
+      ],
+      "ourText": "Attacks against champions deal 0.012 x resource(mana):total bonus physical damage On-Hit.\nDamaging Abilities against champions deal 0.04 x resource(mana):total (melee) / 0.03 x resource(mana):total (ranged) bonus physical damage.",
+      "wikiText": "Basic attacks on-hit against champions deal 1.2% maximum mana bonus physical damage."
+    },
+    {
+      "itemId": 3075,
+      "item": "Thornmail",
+      "passive": "Thorns",
+      "numbers": 4,
+      "notFoundInWikiText": [
+        {
+          "key": "GrievousAmount",
+          "value": 40
+        }
+      ],
+      "ourText": "When struck by an Attack, deal 20 + 0.1 x armor:bonus magic damage to the attacker and apply 40% Wounds for 3 seconds if they are a champion.",
+      "wikiText": "When struck by a basic attack on-hit, deal 20 (+ 10% bonus armor) magic damage to the attacker and, if they are a champion, inflict them with Grievous Wounds for 3 seconds."
+    },
+    {
+      "itemId": 3076,
+      "item": "Bramble Vest",
+      "passive": "Thorns",
+      "numbers": 3,
+      "notFoundInWikiText": [
+        {
+          "key": "GrievousAmount",
+          "value": 40
+        }
+      ],
+      "ourText": "When hit by an Attack, deal 10 magic damage to the attacker and apply 40% Wounds for 3 seconds if they are a champion.",
+      "wikiText": "When struck by a basic attack on-hit, deal 10 magic damage to the attacker and, if they are a champion, inflict them with Grievous Wounds for 3 seconds."
+    },
+    {
+      "itemId": 3083,
+      "item": "Warmog's Armor",
+      "passive": "Warmog's Heart",
+      "numbers": 3,
+      "notFoundInWikiText": [
+        {
+          "key": "HealthThreshold",
+          "value": 2000
+        }
+      ],
+      "ourText": "If you have 2000 bonus Health and have not taken damage within 8 seconds, restore 0.03 x maxHealth:total Health per second.",
+      "wikiText": "Health regeneration1.5% maximum health every 0.5 secondsif damage has not been taken in the last 8 seconds (3 seconds for damage from non-champions)."
+    },
+    {
+      "itemId": 3084,
+      "item": "Heartsteel",
+      "passive": "Goliath",
+      "numbers": 3,
+      "notFoundInWikiText": [
+        {
+          "key": "HealthSizeThreshold",
+          "value": 1000
+        },
+        {
+          "key": "SizeAmount",
+          "value": 3
+        }
+      ],
+      "ourText": "For each 1000 max Health, gain 3% increased size, up to 30%.",
+      "wikiText": "Gain [0 to 30 for 11 increased size."
+    },
+    {
+      "itemId": 3087,
+      "item": "Statikk Shiv",
+      "passive": "Electrospark",
+      "numbers": 4,
+      "notFoundInWikiText": [
+        {
+          "key": "BounceCount",
+          "value": 7
+        }
+      ],
+      "ourText": "Your Energized Attacks fire chain lightning, dealing 60 magic damage to up to 4-7 (lvl 1-18) targets, increased to 90 magic damage against Minions and Monsters. Applies On-Hit effects to secondary bounce targets.",
+      "wikiText": "When fully Energized, your next basic attack on-hit is empowered to form chain lightning, dealing 60 bonus magic damage, increased to 90 against non-champions. This bounces to the closest target within 500 units, repeating from the new target to strike up to [4 to 8 by 1 | 1;6;10;14;20] targets, dealing the same damage and applying on-hit effects to secondary targets hit."
+    },
+    {
+      "itemId": 3123,
+      "item": "Executioner's Calling",
+      "passive": "Grievous Wounds",
+      "numbers": 2,
+      "notFoundInWikiText": [
+        {
+          "key": "GrievousAmount",
+          "value": 40
+        }
+      ],
+      "ourText": "Dealing physical damage to champions applies 40% Wounds for 3 seconds.",
+      "wikiText": "Dealing physical damage to enemy champions inflicts them with Grievous Wounds for 3 seconds."
+    },
+    {
+      "itemId": 3165,
+      "item": "Morellonomicon",
+      "passive": "Grievous Wounds",
+      "numbers": 2,
+      "notFoundInWikiText": [
+        {
+          "key": "GrievousAmount",
+          "value": 40
+        }
+      ],
+      "ourText": "Dealing magic damage to champions applies 40% Wounds for 3 seconds.",
+      "wikiText": "Dealing magic damage to enemy champions inflicts them with Grievous Wounds for 3 seconds."
+    },
+    {
+      "itemId": 3173,
+      "item": "Chainlaced Crushers",
+      "passive": "Noxian Persistence",
+      "numbers": 5,
+      "notFoundInWikiText": [
+        {
+          "key": "ShieldAmountCalc",
+          "value": 90
+        },
+        {
+          "key": "ShieldAmountCalc",
+          "value": 190
+        }
+      ],
+      "ourText": "After taking magic damage from a Champion, gain a 90-190 (lvl 1-18) + 0.08 x maxHealth:bonus magic shield for 5 seconds.",
+      "wikiText": "Taking magic damage from champions grants you a shield that absorbs [100 to 200] (+ 8% bonus health) magic damage for 5 seconds."
+    },
+    {
+      "itemId": 3174,
+      "item": "Armored Advance",
+      "passive": "Noxian Endurance",
+      "numbers": 5,
+      "notFoundInWikiText": [
+        {
+          "key": "ShieldAmountCalc",
+          "value": 90
+        },
+        {
+          "key": "ShieldAmountCalc",
+          "value": 190
+        }
+      ],
+      "ourText": "After taking physical damage from a Champion, gain a 90-190 (lvl 1-18) + 0.08 x maxHealth:bonus physical shield for 5 seconds.",
+      "wikiText": "Taking physical damage from champions grants you a shield that absorbs [100 to 200] (+ 8% bonus health) physical damage for 5 seconds."
+    },
+    {
+      "itemId": 3179,
+      "item": "Umbral Glaive",
+      "passive": "Blackout",
+      "numbers": 4,
+      "notFoundInWikiText": [
+        {
+          "key": "TotalWardDamage",
+          "value": 3
+        },
+        {
+          "key": "TotalWardDamage",
+          "value": 2.001
+        }
+      ],
+      "ourText": "When you are near enemy Stealth Wards and traps, reveal them for 8 seconds. While revealing wards, your attacks deal 3 (melee) / 2.001 (ranged) damage to them.",
+      "wikiText": "When spotted by enemy stealthed wards or traps, gain Blackout for 8 seconds."
+    },
+    {
+      "itemId": 3181,
+      "item": "Hullbreaker",
+      "passive": "Skipper",
+      "numbers": 8,
+      "notFoundInWikiText": [
+        {
+          "key": "MaxStackDamage~attackDamage:base",
+          "value": 0.84
+        },
+        {
+          "key": "MaxStackDamage~maxHealth:total",
+          "value": 0.035
+        },
+        {
+          "key": "MaxStackDamageVSStructures~attackDamage:base",
+          "value": 2.1
+        },
+        {
+          "key": "MaxStackDamageVSStructures~maxHealth:total",
+          "value": 0.07
+        }
+      ],
+      "ourText": "Every fifth Attack against champions and epic monsters deals 1.2 x attackDamage:base + 0.05 x maxHealth:total (melee) / 0.84 x attackDamage:base + 0.035 x maxHealth:total (ranged) bonus physical damage, increased to 3 x attackDamage:base + 0.1 x maxHealth:total (melee) / 2.1 x attackDamage:base + 0.07 x maxHealth:total (ranged) against structures.",
+      "wikiText": "Basic attacks on-hit against any enemy grant a stack for 10 seconds, stacking up to 5 times. At maximum stacks, or 4 stacks, your next basic attack on-hit against a champion, epic monster, or structure consumes all stacks to deal 120% (melee) / [120*0.7]% (ranged) base AD (+ 5% (melee) / [5*0.7]% (ranged) maximum health) bonus physical damage, increased to 300% (melee) / [300*0.7]% (ranged) base AD (+ 10% (melee) / [10*0.7]% (ranged) maximum health) against structures."
+    },
+    {
+      "itemId": 3181,
+      "item": "Hullbreaker",
+      "passive": "Boarding Party",
+      "numbers": 4,
+      "notFoundInWikiText": [
+        {
+          "key": "BonusMinionResists",
+          "value": 35
+        },
+        {
+          "key": "BonusMinionResists",
+          "value": 65
+        }
+      ],
+      "ourText": "Nearby allied siege and super minions gain 70-130 (lvl 1-18) (melee) / 35-65 (lvl 1-18) (ranged) Armor and Magic Resist.",
+      "wikiText": "Allied Blue Siege Minion and Blue Super Minion within er 1050 units gain 70 to 130 for 11 (melee) / 70*0.5 to 130*0.5 for 11 (ranged) bonus armor and bonus magic resistance, as well as 10% increased size."
+    },
+    {
+      "itemId": 3302,
+      "item": "Terminus",
+      "passive": "Juxtaposition",
+      "numbers": 8,
+      "notFoundInWikiText": [
+        {
+          "key": "ARMRMaxScaling",
+          "value": 18
+        },
+        {
+          "key": "ARMRMaxScaling",
+          "value": 24
+        }
+      ],
+      "ourText": "Alternate between Light and Dark Attacks against champions:\n- Light Attacks grant 6-8 (lvl 1-18) Armor and Magic Resist (up to 18-24 (lvl 1-18)) for 5s.\n- Dark Attacks grant 10% Armor Penetration and Magic Penetration (up to 30%) for 5s.",
+      "wikiText": "Basic attacks on-hit against champions alternate between Light and Dark hits, each one granting a bonus for 5 seconds that stacks up to 3 times. Light hits grant [6 to 8 for 3 | 1;11;14] bonus armor and bonus magic resistance while Dark hits grant 10% armor penetration and magic penetration, for a total of [6*3 to 8*3 for 3 | 1;11;14] bonus resistances and 30% resistances penetration at maximum stacks of each."
+    },
+    {
+      "itemId": 3330,
+      "item": "Scarecrow Effigy",
+      "passive": "Active - Trinket",
+      "numbers": 4,
+      "notFoundInWikiText": [
+        {
+          "key": "AmmoRechargeTime",
+          "value": 115
+        },
+        {
+          "key": "AmmoRechargeTime",
+          "value": 30
+        }
+      ],
+      "ourText": "Places an effigy that lasts for 130-300 (lvl 1-18) seconds and appears exactly as Fiddlesticks does to enemies. Stores one charge every 115-30 (lvl 1-18) seconds, up to maximum 2 charges.\nEnemy champions approaching an effigy will activate it, causing the effigy to fake a random action, after which the effigy will fall apart.",
+      "wikiText": "Consume a charge to place a visible Effigy at the target location, which grants sight over the surrounding area for [130 to 300] seconds. For enemies, it visually appears identical to Fiddlesticks (including on the minimap) and has no visible health bar until it activates. Enemy champions that approach it will activate it, causing it to automatically sound a Danger ping to its allies as well as fake a random action for up to 2 seconds. If not destroyed by that time, it will deal 1 damage to itself."
+    },
+    {
+      "itemId": 3340,
+      "item": "Stealth Ward",
+      "passive": "Active",
+      "numbers": 5,
+      "notFoundInWikiText": [
+        {
+          "key": "StartingSingleChargeTime",
+          "value": 210
+        }
+      ],
+      "ourText": "Places an Invisible Stealth Ward that grants vision for 90-120 seconds.",
+      "wikiText": "Consume a charge to place an invisible Totem Ward at the target location, which grants sight of the surrounding area for [90 to 120] seconds."
+    },
+    {
+      "itemId": 3364,
+      "item": "Oracle Lens",
+      "passive": "Active",
+      "numbers": 4,
+      "notFoundInWikiText": [
+        {
+          "key": "StartingSingleChargeTime",
+          "value": 160
+        },
+        {
+          "key": "EndingSingleChargeTime",
+          "value": 100
+        },
+        {
+          "key": "MaxAmmo",
+          "value": 2
+        }
+      ],
+      "ourText": "Reveals enemy Stealth Wards and traps around you for 8 seconds.",
+      "wikiText": "Consume one charge to summon a Sweeper Drone that escorts you for the next 8 seconds, detecting nearby enemies that are not visible."
+    },
+    {
+      "itemId": 3508,
+      "item": "Essence Reaver",
+      "passive": "Spellblade",
+      "numbers": 5,
+      "notFoundInWikiText": [
+        {
+          "key": "TotalManaRefund~critChance:total",
+          "value": 25
+        }
+      ],
+      "ourText": "After using an Ability, your next Attack deals 1.25 x attackDamage:base + 50 x critChance:total bonus physical damage and grants 0.625 x attackDamage:base + 25 x critChance:total Mana On-Hit.",
+      "wikiText": "After using an ability, your next basic attack within 10 seconds deals 125% base AD (+ [0 to 50 bonus physical damage on-hit and restores mana equal to50% of that amount(1.5 second cooldown, starts after using the empowered attack)."
+    },
+    {
+      "itemId": 3803,
+      "item": "Catalyst of Aeons",
+      "passive": "Eternity",
+      "numbers": 2,
+      "notFoundInWikiText": [
+        {
+          "key": "EternityHealthRestore",
+          "value": 25
+        }
+      ],
+      "ourText": "Restores 10% of the damage taken from champions as Mana.\nCasting an Ability heals for 25% of Mana spent.",
+      "wikiText": "Restore mana equal to 10% of pre-mitigation damage taken from champions, and heal for [0 to 20 | 0 to 80 by 5] per cast. Toggled abilities can only heal for up to 20 per second."
+    },
+    {
+      "itemId": 3866,
+      "item": "Runic Compass",
+      "passive": "Active",
+      "numbers": 1,
+      "notFoundInWikiText": [
+        {
+          "key": "StealthWardCap",
+          "value": 3
+        }
+      ],
+      "ourText": "Places an Invisible Stealth Ward that grants vision.",
+      "wikiText": "Consumes a charge to place a Stealth Ward at the target location, which grants sight of the surrounding area. Warding charges refill upon visiting the shop."
+    },
+    {
+      "itemId": 3867,
+      "item": "Bounty of Worlds",
+      "passive": "Active",
+      "numbers": 1,
+      "notFoundInWikiText": [
+        {
+          "key": "StealthWardCap",
+          "value": 4
+        }
+      ],
+      "ourText": "Places an Invisible Stealth Ward that grants vision.",
+      "wikiText": "Consumes a charge to place a Stealth Ward at the target location, which grants sight of the surrounding area. Charges refill upon visiting the shop."
+    },
+    {
+      "itemId": 3869,
+      "item": "Celestial Opposition",
+      "passive": "Active",
+      "numbers": 1,
+      "notFoundInWikiText": [
+        {
+          "key": "StealthWardCap",
+          "value": 4
+        }
+      ],
+      "ourText": "Places an Invisible Stealth Ward that grants vision.",
+      "wikiText": "Consumes a charge to place a Stealth Ward at the target location, which grants sight of the surrounding area. Charges refill upon visiting the shop."
+    },
+    {
+      "itemId": 3870,
+      "item": "Dream Maker",
+      "passive": "Active",
+      "numbers": 1,
+      "notFoundInWikiText": [
+        {
+          "key": "StealthWardCap",
+          "value": 4
+        }
+      ],
+      "ourText": "Places an Invisible Stealth Ward that grants vision.",
+      "wikiText": "Consumes a charge to place a Stealth Ward at the target location, which grants sight of the surrounding area. Charges refill upon visiting the shop."
+    },
+    {
+      "itemId": 3871,
+      "item": "Zaz'Zak's Realmspike",
+      "passive": "Active",
+      "numbers": 1,
+      "notFoundInWikiText": [
+        {
+          "key": "StealthWardCap",
+          "value": 4
+        }
+      ],
+      "ourText": "Places an Invisible Stealth Ward that grants vision.",
+      "wikiText": "Consumes a charge to place a Stealth Ward at the target location, which grants sight of the surrounding area. Charges refill upon visiting the shop."
+    },
+    {
+      "itemId": 3876,
+      "item": "Solstice Sleigh",
+      "passive": "Active",
+      "numbers": 1,
+      "notFoundInWikiText": [
+        {
+          "key": "StealthWardCap",
+          "value": 4
+        }
+      ],
+      "ourText": "Places an Invisible Stealth Ward that grants vision.",
+      "wikiText": "Consumes a charge to place a Stealth Ward at the target location, which grants sight of the surrounding area. Charges refill upon visiting the shop."
+    },
+    {
+      "itemId": 3877,
+      "item": "Bloodsong",
+      "passive": "Active",
+      "numbers": 1,
+      "notFoundInWikiText": [
+        {
+          "key": "StealthWardCap",
+          "value": 4
+        }
+      ],
+      "ourText": "Places an Invisible Stealth Ward that grants vision.",
+      "wikiText": "Consumes a charge to place a Stealth Ward at the target location, which grants sight of the surrounding area. Charges refill upon visiting the shop."
+    },
+    {
+      "itemId": 3916,
+      "item": "Oblivion Orb",
+      "passive": "Grievous Wounds",
+      "numbers": 2,
+      "notFoundInWikiText": [
+        {
+          "key": "GrievousAmount",
+          "value": 40
+        }
+      ],
+      "ourText": "Dealing magic damage to champions applies 40% Wounds for 3 seconds.",
+      "wikiText": "Dealing magic damage to enemy champions inflicts them with Grievous Wounds for 3 seconds."
+    },
+    {
+      "itemId": 4645,
+      "item": "Shadowflame",
+      "passive": "Cinderbloom",
+      "numbers": 2,
+      "notFoundInWikiText": [
+        {
+          "key": "SpellItemDamageAmp",
+          "value": 20
+        }
+      ],
+      "ourText": "Magic and true damage Critically Strike enemies below 40% Health, dealing 20% increased damage.",
+      "wikiText": "Your magic and true damage will critically strike for 120% damage against enemies below 40% maximum health."
+    },
+    {
+      "itemId": 6609,
+      "item": "Chempunk Chainsword",
+      "passive": "Hackshorn",
+      "numbers": 2,
+      "notFoundInWikiText": [
+        {
+          "key": "GrievousAmount",
+          "value": 40
+        }
+      ],
+      "ourText": "Dealing physical damage applies 40% Wounds to enemy champions for 3 seconds.",
+      "wikiText": "Dealing physical damage to enemy champions inflicts them with Grievous Wounds for 3 seconds."
+    },
+    {
+      "itemId": 6620,
+      "item": "Echoes of Helia",
+      "passive": "Soul Siphon",
+      "numbers": 4,
+      "notFoundInWikiText": [
+        {
+          "key": "ChargeToHealConversion",
+          "value": 100
+        }
+      ],
+      "ourText": "Gain 30% of pre-mitigation damage dealt to champions as Soul Charges, up to 80-250 (lvl 1-18) Charges. Healing or Shielding an ally consumes all Soul Charges to restore 100% of that value as Health.",
+      "wikiText": "Gain 30% of pre-mitigation damage dealt to champions as Soul Charges, up to [80 to 250]. Healing or shielding an allied champion (excluding yourself) consumes all charges to heal them equal to the consumed amount."
+    },
+    {
+      "itemId": 6653,
+      "item": "Liandry's Torment",
+      "passive": "Torment",
+      "numbers": 2,
+      "notFoundInWikiText": [
+        {
+          "key": "BurnPercentHealthDamage",
+          "value": 2
+        }
+      ],
+      "ourText": "Damaging Abilities burn enemies for 2% max Health magic damage per second for 3 seconds.",
+      "wikiText": "Dealing ability damage or pet damage burns enemies, causing them to take1% of the target's maximum health magic damage every 0.5 seconds over 3 seconds, capped at 20 per tick against monsters."
+    },
+    {
+      "itemId": 6655,
+      "item": "Luden's Echo",
+      "passive": "Echo",
+      "numbers": 7,
+      "notFoundInWikiText": [
+        {
+          "key": "SingleTargetMax",
+          "value": 150
+        },
+        {
+          "key": "SingleTargetMax~abilityPower:total",
+          "value": 0.1
+        }
+      ],
+      "ourText": "Damaging Abilities fire 6 Echoes that deal 75 + 0.05 x abilityPower:total bonus magic damage to the target and nearby enemies. Remaining Echoes fire on the primary target, dealing 20% damage. (Maximum: 150 + 0.1 x abilityPower:total)",
+      "wikiText": "Gain 6 Echo stacks. Dealing ability damage to an enemy consumes all Echo stacks to deal 75 (+ 5% AP) bonus magic damage to them and, for each stack consumed beyond the first, an additional enemy within cr 600 units of them, firing an orb at each secondary target that impacts after 0.5 to deal the damage. If the number of additional targets fired at is less than the number of stacks consumed,deal an additional [75*0.2 to 75*5*0.2 for 5 (+ [5*0.2 to 5*5*0.2 for 5 magic damage to the primary target, for a total of [(75*0.2)+75 to (75*5*0.2)+75 for 5 (+ [(5*0.2)+5 to (5*5*0.2)+5 for 5"
+    },
+    {
+      "itemId": 6657,
+      "item": "Rod of Ages",
+      "passive": "Timeless",
+      "numbers": 5,
+      "notFoundInWikiText": [
+        {
+          "key": "SecondsPerStack",
+          "value": 60
+        }
+      ],
+      "ourText": "This item gains 10 Health, 30 Mana and 3 Ability Power every 60 seconds up to 10 times. Upon reaching max stacks, gain a level.",
+      "wikiText": "This item gains 10 bonus health, 30 bonus mana, and 3 ability power every minute, up to 10 times, for a maximum of 100 bonus health, 300 bonus mana, and 30 ability power. Upon reaching maximum stacks, gain a level that preserves your current experience (level cap remains the same)."
+    },
+    {
+      "itemId": 6657,
+      "item": "Rod of Ages",
+      "passive": "Eternity",
+      "numbers": 2,
+      "notFoundInWikiText": [
+        {
+          "key": "EternityHealthRestore",
+          "value": 25
+        }
+      ],
+      "ourText": "Taking damage from champions restores 10% of the damage as Mana.\nCasting an ability heals for 25% of Mana spent.",
+      "wikiText": "Restore mana equal to 10% of pre-mitigation damage taken from champions, and heal for [0 to 20 | 0 to 80 by 5] per cast. Toggled abilities can only heal for up to 20 per second."
+    },
+    {
+      "itemId": 6662,
+      "item": "Iceborn Gauntlet",
+      "passive": "Spellblade",
+      "numbers": 5,
+      "notFoundInWikiText": [
+        {
+          "key": "RangedItemCalcValue",
+          "value": 12.5
+        }
+      ],
+      "ourText": "After using an Ability, your next Attack deals 1.5 x attackDamage:base bonus physical damage On-Hit and creates a frost field for 2s that Slows by 25% (melee) / 12.5% (ranged).",
+      "wikiText": "After using an ability, your next basic attack within 10 seconds deals 150% base AD bonus physical damage on-hit and creates a 300 radius frost field for 2 seconds. Enemies within the field are slowed by 25% (melee) / [25*0.5]% (ranged) (1.5 second cooldown, starts after using the empowered attack)."
+    },
+    {
+      "itemId": 6664,
+      "item": "Hollow Radiance",
+      "passive": "Desolate",
+      "numbers": 2,
+      "notFoundInWikiText": [
+        {
+          "key": "ProcDamageTOOLTIPONLY",
+          "value": 30
+        }
+      ],
+      "ourText": "Killing an enemy deals 30 + 0.02 x maxHealth:bonus magic damage around them.",
+      "wikiText": "Killing a non-champion unit causes an eruption around their death location that deals[*2] (+ [*2]% bonus health) magic damageto enemies within 350 units. Scoring a takedown against an enemy champion within 3 seconds of damaging them causes a larger eruption that deals[*4] (+ [*4]% bonus health) magic damageto enemies within 500 units."
+    },
+    {
+      "itemId": 6672,
+      "item": "Kraken Slayer",
+      "passive": "Bring It Down",
+      "numbers": 8,
+      "notFoundInWikiText": [
+        {
+          "key": "DamageAmount",
+          "value": 120
+        },
+        {
+          "key": "DamageAmount",
+          "value": 160
+        },
+        {
+          "key": "MaximumDamage",
+          "value": 262.5
+        },
+        {
+          "key": "MaximumDamage",
+          "value": 350
+        },
+        {
+          "key": "MaximumDamage",
+          "value": 210
+        },
+        {
+          "key": "MaximumDamage",
+          "value": 280
+        }
+      ],
+      "ourText": "Every third Attack deals 150-200 (lvl 1-18) (melee) / 120-160 (lvl 1-18) (ranged) bonus physical damage On-Hit, increased up to 262.5-350 (lvl 1-18) (melee) / 210-280 (lvl 1-18) (ranged) based on their missing Health.",
+      "wikiText": "Basic attacks on-hit (melee) / on-attack (ranged) grant a stack for 4 seconds, up to 2 stacks. At 2 stacks, the next basic attack consumes all stacks to deal 150 + 5*(x-1) for 13 (melee) / 0.8*(150 + 5*(x-1)) for 13 (ranged) bonus physical damage on-hit, increased by [0 to 75 by 5 | 0 to 100], for up to 1.75*(150 + 5*(x-1)) for 13 (melee) / 0.8*1.75*(150 + 5*(x-1)) for 13 (ranged) bonus physical damage."
+    },
+    {
+      "itemId": 6673,
+      "item": "Immortal Shieldbow",
+      "passive": "Lifeline",
+      "numbers": 7,
+      "notFoundInWikiText": [
+        {
+          "key": "ShieldAmount",
+          "value": 320
+        },
+        {
+          "key": "ShieldAmount",
+          "value": 560
+        }
+      ],
+      "ourText": "Taking damage that would reduce your Health below 30% grants a 400-700 (lvl 1-18) (melee) / 320-560 (lvl 1-18) (ranged) Shield for 3 seconds.",
+      "wikiText": "If you would take damage that would reduce you below 30% of your maximum health, you first gain a shield that absorbs 400 to 700 for 11 (melee) / 400*0.8 to 700*0.8 for 11 (ranged) damage for 3 seconds."
+    }
+  ]
+}

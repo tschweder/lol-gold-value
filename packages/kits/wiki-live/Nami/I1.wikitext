@@ -1,0 +1,12 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Surging Tides|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Nami
+|skill        = I
+|icon         = Surging Tides.png
+|blurb        = {{sbc|Innate:}} {{cis|Nami}} {{tip|abilities}} grant a burst of {{sti|ms|{{as|movement speed}}}} to allied champions hit. The bonus is doubled from ''{{ai|Tidal Wave|Nami}}''.
+|description  = {{sbc|Innate:}} '''Nami's''' {{tip|abilities}} grant {{sti|ms|{{as|100|ms}}}} {{as|(+ 25% AP)}} {{as|'''bonus''' movement speed}} to allied {{tip|champions}} hit, decaying over {{fd|1.5}} seconds. The bonus is{{ft|doubled|increased to {{as|200|ms}} {{as|(+ 50% AP)}}}}from ''{{ai|Tidal Wave|Nami}}''.
+|targeting    = Passive
+|affects      = Allies
+|notes        = 
+* ''Tidal Wave'' uses a separate empowered buff that has priority over the normal buff, and it will be used even if the full/current strength of the empowered buff is weaker than the full-strength normal buff.
+** If the normal buff remains ongoing when the empowered buff expires, it will then begin with full strength and completely decay over its '''remaining''' duration.
+}}

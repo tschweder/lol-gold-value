@@ -1,0 +1,140 @@
+[
+ {
+  "kind": "build",
+  "url": "/build?champ=Jinx&items=3031,3046,3094,3036",
+  "sel": {
+   "value": "[data-testid=hero-value]"
+  },
+  "got": {
+   "value": "23,488"
+  }
+ },
+ {
+  "kind": "build",
+  "url": "/build?champ=Ahri&items=6655,3020,4645,3089&scn=late-tank",
+  "sel": {
+   "value": "[data-testid=hero-value]"
+  },
+  "got": {
+   "value": "18,249"
+  }
+ },
+ {
+  "kind": "build",
+  "url": "/build?items=3031,3046,3094",
+  "sel": {
+   "value": "[data-testid=hero-value]"
+  },
+  "got": {
+   "value": "10,183"
+  }
+ },
+ {
+  "kind": "dummy",
+  "url": "/dummy?champ=Ahri&lvl=11&dt=practice&d.hp=3000",
+  "sel": {
+   "dps": "[data-testid=dps-value]",
+   "total": "[data-testid=dps-total]"
+  },
+  "got": {
+   "dps": "230",
+   "total": "2,303"
+  }
+ },
+ {
+  "kind": "dummy",
+  "url": "/dummy?champ=Jinx&items=3031,3046",
+  "sel": {
+   "dps": "[data-testid=dps-value]",
+   "total": "[data-testid=dps-total]"
+  },
+  "got": {
+   "dps": "404",
+   "total": "2,528"
+  }
+ },
+ {
+  "kind": "dummy",
+  "url": "/dummy?champ=Zed&scn=late-squishy&dur=20&fm=autos",
+  "sel": {
+   "dps": "[data-testid=dps-value]",
+   "total": "[data-testid=dps-total]"
+  },
+  "got": {
+   "dps": "72",
+   "total": "1,440"
+  }
+ },
+ {
+  "kind": "champdmg",
+  "url": "/champions/Zed/damage",
+  "sel": {
+   "q": "[data-testid=card-Q] [data-testid=card-total]",
+   "r": "[data-testid=card-R] [data-testid=card-total]"
+  },
+  "got": {
+   "q": "156",
+   "r": "256"
+  }
+ },
+ {
+  "kind": "champdmg",
+  "url": "/champions/Karthus/damage?lvl=16&items=3089,4645",
+  "sel": {
+   "q": "[data-testid=card-Q] [data-testid=card-total]",
+   "r": "[data-testid=card-R] [data-testid=card-total]"
+  },
+  "got": {
+   "q": "160",
+   "r": "544"
+  }
+ },
+ {
+  "kind": "champdmg",
+  "url": "/champions/Jinx/damage?d.ar=200&crit=always",
+  "sel": {
+   "w": "[data-testid=card-W] [data-testid=card-total]",
+   "aa": "[data-testid=aa-after]"
+  },
+  "got": {
+   "w": "86",
+   "aa": "66"
+  }
+ },
+ {
+  "kind": "table",
+  "url": "/?cls=all&sort=gpass&dir=desc",
+  "sel": {
+   "first": "[data-testid=ranked-rows] tr[data-item] >> nth=0",
+   "rows": "COUNT:[data-testid=ranked-rows] tr[data-item]"
+  },
+  "got": {
+   "first": "Doran's RingStarterHPAP400g600g+195g795g600 + 195199%+39—+",
+   "rows": 191
+  }
+ },
+ {
+  "kind": "table",
+  "url": "/?q=kraken&champ=Jinx",
+  "sel": {
+   "first": "[data-testid=ranked-rows] tr[data-item] >> nth=0",
+   "rows": "COUNT:[data-testid=ranked-rows] tr[data-item]"
+  },
+  "got": {
+   "first": "Kraken SlayerLegendaryADASMS%3,000g2,835g+1,663g4,498g2,835 + 1,663150%+19164%▲ ",
+   "rows": 1
+  }
+ },
+ {
+  "kind": "table",
+  "url": "/?cls=boots&stat=as",
+  "sel": {
+   "first": "[data-testid=ranked-rows] tr[data-item] >> nth=0",
+   "rows": "COUNT:[data-testid=ranked-rows] tr[data-item]"
+  },
+  "got": {
+   "first": "Berserker's GreavesBootsASMS1,100g1,290g—1,290g1,290117%+17—+",
+   "rows": 1
+  }
+ }
+]

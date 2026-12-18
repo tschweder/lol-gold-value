@@ -1,0 +1,38 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Prismatic Barrier|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Lux
+|skill        = W
+|icon         = Prismatic Barrier.png
+|blurb        = {{sbc|Active:}} {{ci|Lux}} throws her wand in the target direction that homes back to her after reaching maximum range.
+|blurb2       = Allied champions hit by the wand gain a {{tip|shield}} for a short time, which can stack up to twice. '''Lux''' receives the shield upon throwing the wand and upon its return.
+|description  = {{sbc|Active:}} '''Lux''' throws her wand in the target direction that homes back to her after reaching maximum range. Allied champions hit by the wand gain a {{tip|shield}} for {{fd|2.5}} seconds, which can stack up to 2 times, stacking with the previous shield and refreshing its duration.
+|leveling     = {{st|Shield Strength|{{ap|40 to 100}} {{as|(+ 40% AP)}}|Maximum Shield|{{ap|40*2 to 100*2}} {{as|(+ {{ap|40*2}}% AP)}}}}
+|description2 =  '''Lux''' gains the shield upon throwing and upon retrieving the wand.
+|range        = {{tip|cr|icononly = true}} 1175
+|width        = {{tip|er|icononly = true}} {{tt|220|Both outgoing and returning, homing missile}}
+|effect radius= {{tip|er|icononly = true}} {{tt|110|Circle check upon commencing of direction reversal}}
+|speed        = {{tt|2400|Original speed; decelerates/accelerates depending on travel time, see notes}}
+|cooldown     = {{ap|12 to 10}}
+|cast time    = {{tt|{{fd|0.25}}|Effect starts at beginning of cast time}}
+|cost         = {{ap|60 to 80}}
+|costtype     = Mana
+|targeting    = Direction
+|affects      = Allies
+|damagetype   = 
+|spellshield  = 
+|spelleffects = 
+|projectile   = special
+|grounded     = 
+|knockdown    = 
+|notes        = 
+* Each pass of the wand grants a shield to each target once.
+* ''Prismatic Barrier'' may only stack up to 2 times. Subsequent instances of passing through the wand have no effect on the shield's strength nor duration.
+* The shield will also be granted to allies near the wand's return location.
+* Both passes of ''Prismatic Barrier'' cannot hit units whose {{tip|center range|center}} is beyond the missile range or behind its origin, even if their {{tip|edge range|hitbox radius}} overlaps.
+** At the return location, this behaviour is overridden by an additional center check with the same diameter as the missile width.
+* If '''Lux''' {{tip|death|dies}} before her wand returns it will fizzle upon reaching maximum range.
+* There is an additional circle check at the end of the missile's length that allows it to hit the edge of an ally's radius. This is intended.
+* '''Lux's''' wand decelerates on the way out and accelerates on the way back.
+{{Effect at cast time start}}
+* ''Prismatic Barrier'' is destroyed by {{ai|Wind Wall|Yasuo}}, {{ai|Blade Whirl|Samira}}, and {{ai|Rebuttal|Mel}} but not {{ai|Unbreakable|Braum}}.
+|yvideo       = siy2UhTGTas
+}}

@@ -1,0 +1,30 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Wind Slash|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Riven
+|skill        = R
+|icon         = Wind Slash.png
+|blurb        = {{sbc|Active:}} {{ci|Riven}} unleashes a wave of energy in a cone in the target direction that deals {{as|physical damage}} to enemies hit based on {{as|their '''missing''' health}}.
+|pre-blurb = Riven/Blade of the Exile
+|description  = {{sbc|Active:}} '''Riven''' unleashes a wave of energy in a cone in the target direction that deals {{as|physical damage}} to enemies hit, increased by {{as|{{pp|type= target's '''missing''' health|key=%|0 to 200 for 9|key1=%|0 to 75|formula=2.667% per 1% missing health. ''This is capped at 200% bonus damage at 75% missing health.''}}|health}}.
+|leveling = {{st|Minimum Physical Damage|{{ap|100 to 200}} {{as|(+ 55% '''bonus''' AD)}}|Maximum Physical Damage|{{ap|100*3 to 200*3}} {{as|(+ {{ap|55*3}}% '''bonus''' AD)}}}}
+|target range = {{tip|cr|icononly = true}} {{tt|1100|Range of each missile (see notes)}}
+|width        = {{tip|er|icononly = true}} {{tt|200|Width of each missile (see notes)}}
+|angle        = {{tt|18{{degree}}|Right and left missiles at 9° to their side, respectively (see notes)}}
+|cast time    = {{fd|0.25}}
+|speed        = 1600
+|targeting    = Direction
+|affects      = Enemies
+|damagetype   = physical
+|projectile   = true
+|spelleffects = aoe
+|onhiteffects = 
+|spellshield  = True
+|notes        = 
+* ''Wind Slash'' counts as an ability activation for the purposes of on-cast effects such as {{tip|Spellblade}} and triggering {{ais|Force Pulse|Kassadin}} passive.
+{{Effect at cast time end}}
+* The ability will cast to wherever the caster's cursor was at the start of cast time.
+* ''Wind Slash's'' wave is made up of three individual missiles spread in a cone.
+** Each enemy can be damaged by only one missile.<!--Marker buff duration?-->
+* If ''Wind Slash'' hits an enemy while ''Riven'' is not visible, it will briefly grant {{tip|sight}} of the area around her to enemies.<!--Radius? Perception bubble duration? Same as the 'upon targeting/attacking from Bush or Fog' one?-->
+* If '''Riven''' has a basic attack buffered before the end of ''Wind Slash's'' cast time, the buffered basic attack will start {{fd|0.528}} seconds after the end of the cast time.
+** The delay is not applied if a basic attack command is input after the cast time.
+}}

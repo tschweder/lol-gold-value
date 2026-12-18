@@ -1,0 +1,30 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Razor Shuriken|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Zed
+|skill        = Q
+|icon         = Razor Shuriken.png
+|blurb        = {{sbc|Active:}} {{ci|Zed}} throws a shuriken in the target direction that deals {{as|physical damage}} to enemies hit.
+|description  = {{sbc|Active:}} '''Zed''' throws a shuriken in the target direction that deals {{as|physical damage}} to enemies hit, reduced to 60% against targets beyond the first.
+|leveling     = {{st|Physical Damage|{{ap|80 to 240}} {{as|(+ 100% '''bonus''' AD)}}|Reduced Damage|{{ap|80*0.6 to 240*0.6}} {{as|(+ {{ap|100*0.6}}% '''bonus''' AD)}}}}
+|target range = {{tip|cr|icononly = true}} 925
+|width        = {{tip|er|icononly = true}} 100
+|speed        = 1700
+|cast time    = {{fd|0.25}}
+|cooldown     = 6
+|cost         = {{ap|75 to 55}}
+|costtype     = energy
+|targeting    = Direction
+|affects      = Enemies
+|damagetype   = Physical
+|spellshield  = true
+|spelleffects = Area of effect
+|projectile   = True
+|grounded     = 
+|knockdown    = 
+|notes        =
+* ''Shurikens'' blocked by {{tip|spell shield}} still count as being hit for the reduced pass-through damage.
+* ''Razor Shuriken'' is special cased to not lock out {{ais|Living Shadow 2|Zed|Living Shadow}} recast during its cast time.
+** Other abilities are locked out and buffered to cast after ''Razor Shuriken's'' cast time, as normal.
+* If '''Zed''' buffers an attack command during ''Razor Shuriken's'' cast time the attack will perform slower than if '''Zed''' had attacked after the cast time.
+** The same does not happen if '''Zed''' recasts {{ai|Living Shadow 2|Zed|Living Shadow}} during ''Razor Shuriken's'' cast time.
+{{Effect at cast time end}}
+}}

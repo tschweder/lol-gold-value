@@ -1,0 +1,68 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Shuriken Flip|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Akali
+|skill        = E
+|icon         = Shuriken Flip.png
+|description  = {{sbc|Active:}} '''Akali''' {{tip|dash|flips}} backward after {{fd|0.15}} seconds into the cast time, and after the cast time throws a shuriken in the target direction that deals {{as|magic damage}} to the first enemy hit.
+|leveling     = {{st|Magic Damage|{{ap|70*0.3 to 350*0.3}} {{as|(+ {{ap|100*0.3}}% AD)}} {{as|(+ {{ap|110*0.3}}% AP)}}}}
+|description2 = The shuriken ''marks'' and {{tip|true sight|reveals}} the enemy or the last ''{{ai|Twilight Shroud|Akali}}'' smoke section hit for 3 seconds, during which ''Shuriken Flip'' can be recast to consume the mark.
+|icon3        = Shuriken Flip 2.png
+|description3 = {{sbc|Recast:}} '''Akali''' {{tip|dash|dashes}} towards the marked target or smoke section. Against enemies she deals {{as|magic damage}} upon arrival.
+|leveling3    = {{st|Magic Damage|{{ap|70*0.7 to 350*0.7}} {{as|(+ {{ap|100*0.7}}% AD)}} {{as|(+ {{ap|110*0.7}}% AP)}}|Total Magic Damage|{{ap|70 to 350}} {{as|(+ 100% AD)}} {{as|(+ 110% AP)}}}}
+|description4 = '''''Akali''' will not flip backwards if she is {{tip|immobilized}} or {{tip|grounded}} in the first {{fd|0.15}} seconds of the cast time. {{ai|Twilight Shroud|Akali}} and {{ai|Perfect Execution|Akali}} can be cast during the recast's dash.''
+|cooldown     = {{ap|16 to 10}}
+|cdstart      = on-cast
+|cost         = 30
+|costtype     = energy
+|target range = {{tip|er|icononly = true}} {{tt|825|Shuriken range, based off of Akali's original location}}
+|width        = {{tip|er|icononly = true}} {{tt|120|Shuriken missile width}}
+|speed        = {{dv|{{tt|1800|Shuriken missile speed}}|{{tt|1500|First and second dash speed}}}}
+|effect radius= {{tt|Global|Recast range}}
+|cast time    = {{dv|{{tt|{{fd|0.25}}|Initial cast}}|{{tt|{{fd|0.1}}|Recast}}}}
+|queue time   = {{dv|{{tt|{{fd|0.5}}|Initial cast}}|{{tt|{{fd|0.3}}|Recast}}}}
+|targeting    = {{dv|[[Direction-targeted|Direction]]|[[Auto-targeted|Auto]]}}
+|affects      = Enemies, Self
+|damagetype   = magic
+|spellshield  = True
+|spelleffects = spell
+|projectile   = True
+|grounded     = True
+|knockdown    = True
+|notes        = 
+* '''Akali''' will track the target if they change locations.
+** She will not stop tracking the target until she reaches them, as there is no maximum tracking distance.
+* Both casts count as ability activations for the purposes of on-cast effects such as {{tip|Spellblade}} and triggering {{ais|Force Pulse|Kassadin}} passive.
+* ''Shuriken Flip's'' first cast does not interrupt '''Akali's''' previous move or attack orders.
+** The recast does.
+* ''Shuriken Flip'' cannot be recast if the target is {{tip|untargetable}} or is in another realm.
+* '''Akali''' will be ordered to basic attack the target after the recast's dash ends.
+* '''Akali''' will dash backwards up-to 400 units in a straight line. This dash can cross terrain if the end point is beyond it. If she would end the dash inside terrain, she will instead look for a location in either direction left or right that is outside of terrain and dash there. If there is no such location, she will dash only up to the wall at her normal speed, ending the dash early.
+{{Effect at cast time end}}
+** The shuriken missile will fire from wherever '''Akali''' is at the end of the cast time (usually mid-dash), but always towards and reaching the location that was 825 units in front of her at the start of cast. The only exception is if she moves via {{si|Flash}}, in which case the range of the missile is decreased relative to the distance she blinked.
+* Killing an enemy with the shuriken will still mark the last area of the {{ai|Twilight Shroud|Akali|shroud}} hit.
+* Attempting to cast {{ai|Five Point Strike|Akali}} during either dash will buffer it to cast as soon as the dash ends.
+{{ct|attack=false|move=false|cast={{ai|Twilight Shroud|Akali}} is usable. {{ai|Shuriken Flip|Akali}} is disabled for 10 seconds and then interrupts. Both dashes of {{ai|Perfect Execution|Akali}} interrupt.|items=true,,,interrupts|spells=true,interrupts,true,true,false}}
+<!-- Damage -->
+|damage       = true
+|damageextra  = 
+* This ability's damage is calculated based on the caster's stats at the time of its application.
+|damagedetails=
+{{Infobox damage
+|dtitle      = Akali - Shuriken Flip: Mark Application
+|dtype       = m
+|dtags       = ability
+|dproperties = 
+|dnotes      = 
+}}
+{{Infobox damage
+|dtitle      = Akali - Shuriken Flip: Mark Consumption
+|dtype       = m
+|dtags       = ability
+|dproperties = 
+|dnotes      = 
+* EnableCallForHelp is disabled in spite of the damage being single unit-targeted.
+}}
+<!-- Blurb -->
+|blurb        = {{sbc|Active:}} {{ci|Akali}} {{tip|dashes}} backward and throws a shuriken forward that deals {{as|magic damage}} and marks the first enemy or {{ai|Twilight Shroud|Akali|smoke cloud}} hit for a short time.
+|blurb2       = While ''Shuriken Flip'' marks a target, it can be recast.
+|blurb3       = {{sbc|Recast:}} '''Akali''' {{tip|dashes}} to the marked target across any distance, dealing {{as|magic damage}}.
+}}

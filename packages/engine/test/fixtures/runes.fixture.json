@@ -1,0 +1,1011 @@
+{
+ "meta": {
+  "note": "Test fixture (packages/engine/test/runes.test.ts): the rune trees and shard rows of data/generated/runes.json (16.23.1) and a subset of its records, frozen so the rune tests do not move when packages/runes regenerates. Values are the bin numbers copied from runes.json."
+ },
+ "trees": [
+  {
+   "id": 8000,
+   "name": "Precision",
+   "icon": "8000.png",
+   "rows": [
+    [
+     8005,
+     8008,
+     8021,
+     8010
+    ],
+    [
+     9101,
+     9111,
+     8009
+    ],
+    [
+     9104,
+     9105,
+     9103
+    ],
+    [
+     8014,
+     8017,
+     8299
+    ]
+   ]
+  },
+  {
+   "id": 8100,
+   "name": "Domination",
+   "icon": "8100.png",
+   "rows": [
+    [
+     8112,
+     8128,
+     9923
+    ],
+    [
+     8126,
+     8139,
+     8143
+    ],
+    [
+     8137,
+     8140,
+     8141
+    ],
+    [
+     8135,
+     8105,
+     8106
+    ]
+   ]
+  },
+  {
+   "id": 8200,
+   "name": "Sorcery",
+   "icon": "8200.png",
+   "rows": [
+    [
+     8214,
+     8229,
+     8230,
+     8992
+    ],
+    [
+     8224,
+     8226,
+     8275
+    ],
+    [
+     8210,
+     8234,
+     8233
+    ],
+    [
+     8237,
+     8232,
+     8236
+    ]
+   ]
+  },
+  {
+   "id": 8400,
+   "name": "Resolve",
+   "icon": "8400.png",
+   "rows": [
+    [
+     8437,
+     8439,
+     8465
+    ],
+    [
+     8446,
+     8463,
+     8401
+    ],
+    [
+     8429,
+     8444,
+     8473
+    ],
+    [
+     8451,
+     8453,
+     8242
+    ]
+   ]
+  },
+  {
+   "id": 8300,
+   "name": "Inspiration",
+   "icon": "8300.png",
+   "rows": [
+    [
+     8351,
+     8360,
+     8369
+    ],
+    [
+     8306,
+     8304,
+     8321
+    ],
+    [
+     8313,
+     8352,
+     8345
+    ],
+    [
+     8347,
+     8410,
+     8316
+    ]
+   ]
+  }
+ ],
+ "shardRows": [
+  [
+   5008,
+   5005,
+   5007
+  ],
+  [
+   5008,
+   5010,
+   5001
+  ],
+  [
+   5011,
+   5013,
+   5001
+  ]
+ ],
+ "runes": [
+  {
+   "id": 8112,
+   "key": "Electrocute",
+   "name": "Electrocute",
+   "tree": "Domination",
+   "treeId": 8100,
+   "row": 0,
+   "icon": "8112.png",
+   "text": "Hitting a champion with 3 separate attacks or abilities within 3s deals 70–240 (based on level) (+ 5% AP) (+ 10% bonus AD) bonus adaptive damage.\nCooldown: 20s",
+   "rawText": "Hitting a champion with 3 <b>separate</b> attacks or abilities within @WindowDuration@s deals <font color='#48C4B7'>@TotalDamage@</font> bonus <lol-uikit-tooltipped-keyword key='LinkTooltip_Description_AdaptiveDmg'><font color='#48C4B7'>adaptive damage</font></lol-uikit-tooltipped-keyword>.<br>Cooldown: @Cooldown@s<br><hr><br>Total Damage Dealt: <scaleAD>@f1@</scaleAD>",
+   "textHash": "bb0d85e770b4",
+   "values": [
+    {
+     "key": "Cooldown",
+     "kind": "constant",
+     "value": 20,
+     "modes": {
+      "NEXUSBLITZ": 20,
+      "URF": 10,
+      "ARAM": 15,
+      "KINGPORO": 15
+     }
+    },
+    {
+     "key": "TotalDamage",
+     "kind": "calculation",
+     "perLevel": [
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130,
+      140,
+      150,
+      160,
+      170,
+      180,
+      190,
+      200,
+      210,
+      220,
+      230,
+      240
+     ],
+     "ratios": [
+      {
+       "stat": "ap",
+       "coeff": 0.05
+      },
+      {
+       "stat": "bonusAd",
+       "coeff": 0.1
+      }
+     ],
+     "display": "70–240 (based on level) (+ 5% AP) (+ 10% bonus AD)",
+     "source": "bin"
+    }
+   ],
+   "cooldown": 20,
+   "endOfGameStats": [
+    {
+     "var": 1,
+     "label": "Total Damage Dealt",
+     "meaning": "damage"
+    }
+   ]
+  },
+  {
+   "id": 8010,
+   "key": "Conqueror",
+   "name": "Conqueror",
+   "tree": "Precision",
+   "treeId": 8000,
+   "row": 0,
+   "icon": "8010.png",
+   "text": "Basic attacks or spells that deal damage to an enemy champion grant 2 stacks of Conqueror for 5s, gaining 1.8–4 (based on level) Adaptive Force per stack. Stacks up to 12 times. Ranged champions gain only 1 stack per basic attack.\n\nWhen fully stacked, heal for 8% of the damage you deal to champions (5% for ranged champions).",
+   "rawText": "Basic attacks or spells that deal damage to an enemy champion grant 2 stacks of Conqueror for @BuffDuration@s, gaining {{perk_substring_ConquerorAdaptive_@f4@}} per stack. Stacks up to @MaxStacks@ times. Ranged champions gain only 1 stack per basic attack.<br><br>When fully stacked, heal for @HealingPercent*100@% of the damage you deal to champions (@RangedHealingPercent*100@% for ranged champions).<br><br>Total Healing: @f1@",
+   "textHash": "f08aa0a3ece1",
+   "values": [
+    {
+     "key": "MaxStacks",
+     "kind": "constant",
+     "value": 12
+    },
+    {
+     "key": "HealingPercent",
+     "kind": "constant",
+     "value": 0.08
+    },
+    {
+     "key": "AdaptivePerStackByLevel",
+     "kind": "calculation",
+     "perLevel": [
+      1.8,
+      1.929412,
+      2.058824,
+      2.188235,
+      2.317647,
+      2.447059,
+      2.576471,
+      2.705882,
+      2.835294,
+      2.964706,
+      3.094118,
+      3.223529,
+      3.352941,
+      3.482353,
+      3.611765,
+      3.741176,
+      3.870588,
+      4
+     ],
+     "ratios": [],
+     "display": "1.8–4 (based on level)",
+     "source": "derived-linear"
+    }
+   ],
+   "endOfGameStats": [
+    {
+     "var": 1,
+     "label": "Total healing",
+     "meaning": "healing"
+    }
+   ]
+  },
+  {
+   "id": 8005,
+   "key": "PressTheAttack",
+   "name": "Press the Attack",
+   "tree": "Precision",
+   "treeId": 8000,
+   "row": 0,
+   "icon": "8005.png",
+   "text": "Hitting an enemy champion with 3 consecutive basic attacks deals 40–160 bonus adaptive damage (based on level) and amplifies your damage dealt by 8% until you leave combat with champions.\n\n3-Hit Cooldown: 6s",
+   "rawText": "Hitting an enemy champion with @HitsRequired@ consecutive basic attacks deals <scaleLevel>@f4@</scaleLevel> bonus <lol-uikit-tooltipped-keyword key='LinkTooltip_Description_AdaptiveDmg'><font color='#48C4B7'>adaptive damage</font></lol-uikit-tooltipped-keyword> (based on level) and amplifies your damage dealt by @BonusPercentDamage*100@% until you leave combat with champions.<br><hr><br>Bonus Damage Dealt: <scaleAD>@f2@</scaleAD><br>3-Hit Cooldown: @Cooldown@s",
+   "textHash": "ba74e496e7b8",
+   "values": [
+    {
+     "key": "HitsRequired",
+     "kind": "constant",
+     "value": 3
+    },
+    {
+     "key": "BonusPercentDamage",
+     "kind": "constant",
+     "value": 0.08
+    },
+    {
+     "key": "Cooldown",
+     "kind": "constant",
+     "value": 6
+    },
+    {
+     "key": "DamageByLevel",
+     "kind": "calculation",
+     "perLevel": [
+      40,
+      47.058824,
+      54.117647,
+      61.176471,
+      68.235294,
+      75.294118,
+      82.352941,
+      89.411765,
+      96.470588,
+      103.529412,
+      110.588235,
+      117.647059,
+      124.705882,
+      131.764706,
+      138.823529,
+      145.882353,
+      152.941176,
+      160
+     ],
+     "ratios": [],
+     "display": "40–160 (based on level)",
+     "source": "derived-linear"
+    }
+   ],
+   "cooldown": 6,
+   "endOfGameStats": [
+    {
+     "var": 1,
+     "label": "Total Damage",
+     "meaning": "damage"
+    },
+    {
+     "var": 2,
+     "label": "Bonus Damage",
+     "meaning": "damage",
+     "note": "fixtures (16.16): var1 = var2 for both players (2018 / 2018, 4133 / 4133): count one of them, not both"
+    }
+   ]
+  },
+  {
+   "id": 8369,
+   "key": "FirstStrike",
+   "name": "First Strike",
+   "tree": "Inspiration",
+   "treeId": 8300,
+   "row": 0,
+   "icon": "8369.png",
+   "text": "Attacks or abilities against an enemy champion within 0.25s of entering champion combat grant 10 gold and First Strike for 3 seconds, causing you to deal 7% extra damage against champions, and granting 50% (melee) / 35% (ranged) of that damage dealt as gold.\n\nCooldown: 25–15s (based on level)",
+   "rawText": "Attacks or abilities against an enemy champion within @GraceWindow.2@s of entering champion combat grant @GoldProcBonus@ gold and <b>First Strike</b> for @Duration@ seconds, causing you to deal <truedamage>@DamageAmp*100@%</truedamage> extra <truedamage>damage</truedamage> against champions, and granting <gold>{{ Item_Melee_Ranged_Split }}</gold> of that damage dealt as <gold>gold</gold>.<br><br>Cooldown: <scaleLevel>@Cooldown@</scaleLevel>s<br><hr><br>Damage Dealt: @f1@<br>Gold Gained: @f2@",
+   "textHash": "63c9827c3c4f",
+   "values": [
+    {
+     "key": "DamageAmp",
+     "kind": "constant",
+     "value": 0.07
+    },
+    {
+     "key": "Cooldown",
+     "kind": "calculation",
+     "perLevel": [
+      25,
+      24.411765,
+      23.823529,
+      23.235294,
+      22.647059,
+      22.058824,
+      21.470588,
+      20.882353,
+      20.294118,
+      19.705882,
+      19.117647,
+      18.529412,
+      17.941176,
+      17.352941,
+      16.764706,
+      16.176471,
+      15.588235,
+      15
+     ],
+     "ratios": [],
+     "display": "25–15 (based on level)",
+     "source": "bin"
+    },
+    {
+     "key": "ChampRange",
+     "kind": "calculation",
+     "perLevel": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "ratios": [],
+     "display": "1 (melee) / 2 (ranged)",
+     "source": "bin",
+     "ranged": {
+      "perLevel": [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      "ratios": []
+     }
+    },
+    {
+     "key": "MeleeItemCalcValue",
+     "kind": "calculation",
+     "perLevel": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "ratios": [],
+     "percent": true,
+     "display": "50%",
+     "source": "bin"
+    },
+    {
+     "key": "RangedItemCalcValue",
+     "kind": "calculation",
+     "perLevel": [
+      0.35,
+      0.35,
+      0.35,
+      0.35,
+      0.35,
+      0.35,
+      0.35,
+      0.35,
+      0.35,
+      0.35,
+      0.35,
+      0.35,
+      0.35,
+      0.35,
+      0.35,
+      0.35,
+      0.35,
+      0.35
+     ],
+     "ratios": [],
+     "percent": true,
+     "display": "35%",
+     "source": "bin"
+    },
+    {
+     "key": "{792cf56b}",
+     "kind": "calculation",
+     "perLevel": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "ratios": [],
+     "display": "1",
+     "source": "bin"
+    },
+    {
+     "key": "{06387172}",
+     "kind": "calculation",
+     "perLevel": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "ratios": [],
+     "display": "2",
+     "source": "bin"
+    }
+   ],
+   "cooldown": [
+    25,
+    24.411765,
+    23.823529,
+    23.235294,
+    22.647059,
+    22.058824,
+    21.470588,
+    20.882353,
+    20.294118,
+    19.705882,
+    19.117647,
+    18.529412,
+    17.941176,
+    17.352941,
+    16.764706,
+    16.176471,
+    15.588235,
+    15
+   ],
+   "endOfGameStats": [
+    {
+     "var": 1,
+     "label": "Damage Dealt",
+     "meaning": "damage"
+    },
+    {
+     "var": 2,
+     "label": "Gold Gained",
+     "meaning": "gold"
+    }
+   ]
+  },
+  {
+   "id": 8128,
+   "key": "DarkHarvest",
+   "name": "Dark Harvest",
+   "tree": "Domination",
+   "treeId": 8100,
+   "row": 0,
+   "icon": "8128.png",
+   "text": "Damaging a champion below 50% health deals 30 (+ 5% AP) (+ 10% bonus AD) (+11 per soul) adaptive damage and harvests their soul, permanently increasing Dark Harvest's damage by 11. Cooldown: 35s (resets to 1s on takedown)",
+   "rawText": "Damaging a champion below @HarvestThreshold*100@% health deals {{perk_substring_DarkHarvestadaptive_@f2@}} and harvests their soul, permanently increasing {{perk_displayname_DarkHarvest}}'s damage by <font color='#fc314e'>@DamagePerSoulEssence@</font>. Cooldown: @Cooldown@s (resets to @CooldownResetValue.01@s on takedown)<br><br>Souls harvested: <font color='#fc314e'>@f5@</font><br>Current damage: @TotalDamage@ <font color='#fc314e'>(+@f6@)</font><br>Total damage dealt: @f9@",
+   "textHash": "3a562b501733",
+   "values": [
+    {
+     "key": "HarvestThreshold",
+     "kind": "constant",
+     "value": 0.5
+    },
+    {
+     "key": "Cooldown",
+     "kind": "constant",
+     "value": 35,
+     "modes": {
+      "URF": 12
+     }
+    },
+    {
+     "key": "BaseDamage",
+     "kind": "constant",
+     "value": 30,
+     "modes": {
+      "NEXUSBLITZ": 15,
+      "URF": 10
+     }
+    },
+    {
+     "key": "TotalDamage",
+     "kind": "calculation",
+     "perLevel": [
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30
+     ],
+     "ratios": [
+      {
+       "stat": "ap",
+       "coeff": 0.05
+      },
+      {
+       "stat": "bonusAd",
+       "coeff": 0.1
+      }
+     ],
+     "display": "30 (+ 5% AP) (+ 10% bonus AD)",
+     "source": "bin"
+    }
+   ],
+   "cooldown": 35,
+   "endOfGameStats": [
+    {
+     "var": 1,
+     "label": "Total Damage Dealt",
+     "meaning": "damage"
+    },
+    {
+     "var": 2,
+     "label": "Total Souls Harvested",
+     "meaning": "stacks"
+    }
+   ]
+  },
+  {
+   "id": 8017,
+   "key": "CutDown",
+   "name": "Cut Down",
+   "tree": "Precision",
+   "treeId": 8000,
+   "row": 3,
+   "icon": "8017.png",
+   "text": "Deal 8% more damage to champions who have more than 60% health.",
+   "rawText": "{{perk_long_desc_CutDown}}<br><hr><br>Total bonus damage: <scaleAD>@f1@</scaleAD>",
+   "textHash": "58828429d6ea",
+   "values": [
+    {
+     "key": "EnemyHealthPercentageThreshold",
+     "kind": "constant",
+     "value": 0.6
+    },
+    {
+     "key": "BonusPercentDamage",
+     "kind": "constant",
+     "value": 0.08
+    }
+   ],
+   "endOfGameStats": [
+    {
+     "var": 1,
+     "label": "Total Bonus Damage",
+     "meaning": "damage"
+    }
+   ]
+  },
+  {
+   "id": 8437,
+   "key": "GraspOfTheUndying",
+   "name": "Grasp of the Undying",
+   "tree": "Resolve",
+   "treeId": 8400,
+   "row": 0,
+   "icon": "8437.png",
+   "text": "Every 4s in combat, your next basic attack on a champion will:\nDeal 3.5% maximum health (melee) / 1.4% maximum health (ranged) bonus magic damage.\nHeal you for 1.3% maximum health (melee) / 0.52% maximum health (ranged) Health.\nPermanently increase your health by 5 for melee Attacks and 2 for ranged ones.",
+   "rawText": "Every @TriggerTime@s in combat, your next basic attack on a champion will:<li>Deal <magicDamage>@DamageCalc@ bonus magic damage</magicDamage>.<li>Heal you for <healing>@HealCalc@ Health</healing>.<li>Permanently increase your health by <healing>@MaxHealthPerProc@</healing> for melee Attacks and <healing>@RangedHealthPerProc@</healing> for ranged ones.<br><br>Max Health gained: <scaleHealth>@f4@</scaleHealth><br>Damage to Champions: <scaleHealth>@f1@</scaleHealth><br>Total Healing: <scaleHealth>@f2@</scaleHealth><br>Times Used: @f3@",
+   "textHash": "f7edc104ca94",
+   "values": [
+    {
+     "key": "DamageCalc",
+     "kind": "calculation",
+     "perLevel": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "ratios": [
+      {
+       "stat": "maxHealth",
+       "coeff": 0.035
+      }
+     ],
+     "display": "3.5% maximum health (melee) / 1.4% maximum health (ranged)",
+     "source": "bin",
+     "ranged": {
+      "perLevel": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "ratios": [
+       {
+        "stat": "maxHealth",
+        "coeff": 0.014
+       }
+      ]
+     }
+    },
+    {
+     "key": "HealCalc",
+     "kind": "calculation",
+     "perLevel": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "ratios": [
+      {
+       "stat": "maxHealth",
+       "coeff": 0.013
+      }
+     ],
+     "display": "1.3% maximum health (melee) / 0.52% maximum health (ranged)",
+     "source": "bin",
+     "ranged": {
+      "perLevel": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "ratios": [
+       {
+        "stat": "maxHealth",
+        "coeff": 0.0052
+       }
+      ]
+     }
+    }
+   ],
+   "endOfGameStats": [
+    {
+     "var": 1,
+     "label": "Total damage",
+     "meaning": "damage"
+    },
+    {
+     "var": 2,
+     "label": "Total Healing",
+     "meaning": "healing"
+    }
+   ]
+  },
+  {
+   "id": 8401,
+   "key": "ShieldBash",
+   "name": "Shield Bash",
+   "tree": "Resolve",
+   "treeId": 8400,
+   "row": 1,
+   "icon": "8401.png",
+   "text": "Whenever you gain a new shield, your next basic attack against a champion deals 5–30 (based on level) (+2.5% bonus health) (+15% New Shield Amount) bonus adaptive damage.\n\nYou have up to 2s after the shield expires to use this effect.",
+   "rawText": "Whenever you gain a new shield, your next basic attack against a champion deals <scaleLevel>@f4@</scaleLevel> <scaleHealth>(+@f2@)</scaleHealth> <scaleMana>(+@ShieldRatio.1@% New Shield Amount)</scaleMana> bonus {{perk_substring_shieldbashadaptive_@f5@}}.<br><br>You have up to @ProcDuration@s after the shield expires to use this effect.<br><hr><br>Total Damage Dealt: @f1@",
+   "textHash": "df185c5abc2d",
+   "values": [
+    {
+     "key": "DamageByLevel",
+     "kind": "calculation",
+     "perLevel": [
+      5,
+      6.470588,
+      7.941176,
+      9.411765,
+      10.882353,
+      12.352941,
+      13.823529,
+      15.294118,
+      16.764706,
+      18.235294,
+      19.705882,
+      21.176471,
+      22.647059,
+      24.117647,
+      25.588235,
+      27.058824,
+      28.529412,
+      30
+     ],
+     "ratios": [],
+     "display": "5–30 (based on level)",
+     "source": "derived-linear"
+    }
+   ],
+   "endOfGameStats": [
+    {
+     "var": 1,
+     "label": "Total Damage",
+     "meaning": "damage"
+    }
+   ]
+  },
+  {
+   "id": 5005,
+   "key": "StatModAttackSpeed",
+   "name": "Attack Speed",
+   "tree": "Shards",
+   "treeId": 5000,
+   "row": 0,
+   "icon": "5005.png",
+   "text": "+10% Attack Speed",
+   "rawText": "+@StatGain@% Attack Speed",
+   "textHash": "67c3969be714",
+   "values": [
+    {
+     "key": "StatGain",
+     "kind": "constant",
+     "value": 10
+    }
+   ]
+  },
+  {
+   "id": 5008,
+   "key": "StatModAdaptive",
+   "name": "Adaptive Force",
+   "tree": "Shards",
+   "treeId": 5000,
+   "row": 0,
+   "icon": "5008.png",
+   "text": "+9 Adaptive Force (+5.4 Attack Damage or +9 Ability Power)",
+   "rawText": "{{perk_tooltip_dynamic_StatModAdaptive_@f1@}}",
+   "textHash": "457cd1641d4f",
+   "values": [
+    {
+     "key": "StatGain2",
+     "kind": "constant",
+     "value": 9
+    },
+    {
+     "key": "StatGain1",
+     "kind": "constant",
+     "value": 5.4
+    }
+   ]
+  },
+  {
+   "id": 5001,
+   "key": "StatModHealthScaling",
+   "name": "Health Scaling",
+   "tree": "Shards",
+   "treeId": 5000,
+   "row": 1,
+   "icon": "5001.png",
+   "text": "+10–180 Health (based on level)",
+   "rawText": "<scaleHealth>+@f1@ Health</scaleHealth> (based on level)",
+   "textHash": "4bdb65ddfa35",
+   "values": [
+    {
+     "key": "HealthByLevel",
+     "kind": "calculation",
+     "perLevel": [
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130,
+      140,
+      150,
+      160,
+      170,
+      180
+     ],
+     "ratios": [],
+     "display": "10–180 (based on level)",
+     "source": "derived-linear"
+    }
+   ]
+  },
+  {
+   "id": 5011,
+   "key": "StatModHealth",
+   "name": "Health",
+   "tree": "Shards",
+   "treeId": 5000,
+   "row": 2,
+   "icon": "5011.png",
+   "text": "+65 Health",
+   "rawText": "<scaleHealth>+@StatGain@ Health</scaleHealth>",
+   "textHash": "6793f31c0261",
+   "values": [
+    {
+     "key": "StatGain",
+     "kind": "constant",
+     "value": 65
+    }
+   ]
+  }
+ ]
+}

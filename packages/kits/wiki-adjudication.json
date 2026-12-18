@@ -1,0 +1,377 @@
+{
+ "Belveth.R.cooldown": {
+  "believe": "neither (modelling value)",
+  "why": "No cooldown in the game data (0) — Endless Banquet needs a Void Coral. The wiki \"1\" is the cast lockout. 60 s is a modelling value flagged in the kit notes and ignores haste.",
+  "status": "representation"
+ },
+ "Sejuani.E.cooldown": {
+  "believe": "both",
+  "why": "1.5 s (bin, Data Dragon, wiki) is the cast lockout; the kit uses the per-champion lockout from bin data value PerChampionCD = 8 s because that is what limits casts on one target.",
+  "status": "representation"
+ },
+ "Talon.E.cooldown": {
+  "believe": "n/a",
+  "why": "Assassin's Path has no parts; the bin has no cooldown (placeholder 1 s), the wiki lists a 2 s static cooldown plus per-wall cooldowns.",
+  "status": "not-comparable"
+ },
+ "Urgot.W.cooldown": {
+  "believe": "both",
+  "why": "Same numbers for ranks 1-3 (12/9/6); rank 4 (3 s) and rank 5 (0, toggle) are capped at the 4 s firing duration in the kit so the cast model stays finite.",
+  "status": "representation"
+ },
+ "Velkoz.W.cooldown": {
+  "believe": "bin",
+  "why": "Resolved (second pass): bin VelkozW mAmmoRechargeTime = [19, 18, 17, 16, 15, 14, 14]. Ammo arrays are indexed [rank] with index 0 an unused rank-0 entry: every other charge ability whose index 0 differs from index 1 matches the wiki only under that indexing (Ashe E [100,90,...] = wiki 90-50, Caitlyn W [38,26,...] = 26-10, Jhin E [28,24,...] = 24-14, Kalista W [100,90,...] = 90-50, Zyra W [17.5,16,...] = 16-10, Teemo R [0,35,30,25] = 35/30/25, Rengar W [22,16,...] = 16-10). Read the same way Vel'Koz is 18/17/16/15/14; the wiki's 19-15 is this array read from index 0 (one rank too low). Its patch history has no entry for the recharge time. Game data kept; the tooltip in game is computed from the same array.",
+  "status": "wiki-outdated"
+ },
+ "Yasuo.E.cooldown": {
+  "believe": "both",
+  "why": "0.5-0.1 s (bin = wiki) is the dash lockout; the kit uses bin data value PerTargetCooldown 10/9/8/7/6 s, the limit against one champion.",
+  "status": "representation"
+ },
+ "Aphelios.Q.cost": {
+  "believe": "bin",
+  "why": "Slot spell costs 60 mana in bin and Data Dragon; the wiki lists the five weapon abilities separately (parser picked a different number).",
+  "status": "not-comparable"
+ },
+ "Ashe.E.cost": {
+  "believe": "both",
+  "why": "1 charge (wiki) is the ammo system; mana cost is 0 in all sources",
+  "status": "representation"
+ },
+ "Gangplank.E.cost": {
+  "believe": "both",
+  "why": "1 charge (wiki) is the ammo system; mana cost is 0 in all sources",
+  "status": "representation"
+ },
+ "Zoe.W.cost": {
+  "believe": "both",
+  "why": "Spell Shard pickup, no mana cost",
+  "status": "representation"
+ },
+ "Zyra.W.cost": {
+  "believe": "both",
+  "why": "Seed charge, no mana cost",
+  "status": "representation"
+ },
+ "Sett.W.cost": {
+  "believe": "both",
+  "why": "consumes Grit, no mana",
+  "status": "representation"
+ },
+ "Samira.R.cost": {
+  "believe": "both",
+  "why": "the wiki \"6\" is the Style rank requirement, not a cost",
+  "status": "representation"
+ },
+ "DrMundo.Q.cost": {
+  "believe": "both",
+  "why": "Health cost: the game stores it in a data value (cost array is 0); the kit sets costType \"health\" with cost 0. The wiki numbers are the health amounts.",
+  "status": "representation"
+ },
+ "DrMundo.E.cost": {
+  "believe": "both",
+  "why": "Health cost: the game stores it in a data value (cost array is 0); the kit sets costType \"health\" with cost 0. The wiki numbers are the health amounts.",
+  "status": "representation"
+ },
+ "Olaf.E.cost": {
+  "believe": "both",
+  "why": "Health cost: the game stores it in a data value (cost array is 0); the kit sets costType \"health\" with cost 0. The wiki numbers are the health amounts.",
+  "status": "representation"
+ },
+ "Jinx.Q.cost": {
+  "believe": "both",
+  "why": "20 mana per rocket attack (bin = wiki); the kit sets cost 0 because the toggle itself is free and rocket attacks are not modelled as casts.",
+  "status": "representation"
+ },
+ "Kassadin.R.cost": {
+  "believe": "both",
+  "why": "40 mana (bin, Data Dragon) is the base cost; it doubles per Riftwalk stack (wiki: 40 x 2^stacks, up to 640). The kit carries the average over a chain cast on cooldown in a 10 s fight: 93.3 / 150 / 313.3 by rank (second pass; the first pass kept the flat 40).",
+  "status": "representation"
+ },
+ "KogMaw.R.cost": {
+  "believe": "both",
+  "why": "40 mana (bin, Data Dragon) is the base cost; +40 per stack within 8 s up to 400 (wiki). The kit carries the average over a chain cast on cooldown in a 10 s fight: 140 / 180 / 236 by rank (second pass; the first pass kept the flat 40).",
+  "status": "representation"
+ },
+ "Soraka.W.cost": {
+  "believe": "bin",
+  "why": "The wiki states the cost in a form the comparison parser does not read (scaling / stacking cost text); bin and Data Dragon agree on the listed base cost.",
+  "status": "not-comparable"
+ },
+ "Udyr.W.cost": {
+  "believe": "bin",
+  "why": "The wiki states the cost in a form the comparison parser does not read (scaling / stacking cost text); bin and Data Dragon agree on the listed base cost.",
+  "status": "not-comparable"
+ },
+ "Udyr.E.cost": {
+  "believe": "bin",
+  "why": "The wiki states the cost in a form the comparison parser does not read (scaling / stacking cost text); bin and Data Dragon agree on the listed base cost.",
+  "status": "not-comparable"
+ },
+ "Udyr.R.cost": {
+  "believe": "bin",
+  "why": "The wiki states the cost in a form the comparison parser does not read (scaling / stacking cost text); bin and Data Dragon agree on the listed base cost.",
+  "status": "not-comparable"
+ },
+ "Kindred.E.cost": {
+  "believe": "wiki",
+  "why": "Slot spell KindredEWrapper has no mana field (0 in Data Dragon too), but the spell it casts (KindredE) costs 50 mana in the bin — the wiki is right. Fixed by overrides/Kindred.ts.",
+  "status": "fixed"
+ },
+ "Nilah.E.cost": {
+  "believe": "game data",
+  "why": "Resolved for the kit (second pass): the functional game data says 40 at every rank in three Riot exports — bin NilahE `mana` [40 x6] and `manaValues.values` [40 x6], Data Dragon 16.23.1 costBurn \"40\" — while the same bin has Q = 30 (which the wiki also lists) and R = 100 (the V26.01 change the wiki does list), so the bin is current. The wiki's 30 comes from the V12.13 release notes and its patch history records no later change to this cost; Meraki (wiki-derived) repeats 30. Either an undocumented change or a wiki entry error; the game data is kept. Residual doubt: not checked in a live game from here. Effect on the model: 10 mana per cast.",
+  "status": "wiki-outdated"
+ },
+ "Aphelios.W.isToggle": {
+  "believe": "kit",
+  "why": "The wiki description uses the \"Toggle:\" label for weapon swap / form swap / spellbook key presses; these are not sustained toggles with a per-second effect.",
+  "status": "representation"
+ },
+ "Elise.R.isToggle": {
+  "believe": "kit",
+  "why": "The wiki description uses the \"Toggle:\" label for weapon swap / form swap / spellbook key presses; these are not sustained toggles with a per-second effect.",
+  "status": "representation"
+ },
+ "Heimerdinger.R.isToggle": {
+  "believe": "kit",
+  "why": "The wiki description uses the \"Toggle:\" label for weapon swap / form swap / spellbook key presses; these are not sustained toggles with a per-second effect.",
+  "status": "representation"
+ },
+ "Hwei.Q.isToggle": {
+  "believe": "kit",
+  "why": "The wiki description uses the \"Toggle:\" label for weapon swap / form swap / spellbook key presses; these are not sustained toggles with a per-second effect.",
+  "status": "representation"
+ },
+ "Hwei.W.isToggle": {
+  "believe": "kit",
+  "why": "The wiki description uses the \"Toggle:\" label for weapon swap / form swap / spellbook key presses; these are not sustained toggles with a per-second effect.",
+  "status": "representation"
+ },
+ "Hwei.E.isToggle": {
+  "believe": "kit",
+  "why": "The wiki description uses the \"Toggle:\" label for weapon swap / form swap / spellbook key presses; these are not sustained toggles with a per-second effect.",
+  "status": "representation"
+ },
+ "Hwei.R.isToggle": {
+  "believe": "kit",
+  "why": "The wiki description uses the \"Toggle:\" label for weapon swap / form swap / spellbook key presses; these are not sustained toggles with a per-second effect.",
+  "status": "representation"
+ },
+ "Azir.W.parts.missing": {
+  "believe": "both",
+  "why": "Persistent on-hit / per-attack damage: the kit carries it in the champion passive (trigger onHit) instead of the ability parts; the numbers are the same bin values.",
+  "status": "representation"
+ },
+ "Draven.Q.parts.missing": {
+  "believe": "both",
+  "why": "Persistent on-hit / per-attack damage: the kit carries it in the champion passive (trigger onHit) instead of the ability parts; the numbers are the same bin values.",
+  "status": "representation"
+ },
+ "Gnar.W.parts.missing": {
+  "believe": "both",
+  "why": "Persistent on-hit / per-attack damage: the kit carries it in the champion passive (trigger onHit) instead of the ability parts; the numbers are the same bin values.",
+  "status": "representation"
+ },
+ "KogMaw.W.parts.missing": {
+  "believe": "both",
+  "why": "Persistent on-hit / per-attack damage: the kit carries it in the champion passive (trigger onHit) instead of the ability parts; the numbers are the same bin values.",
+  "status": "representation"
+ },
+ "MasterYi.E.parts.missing": {
+  "believe": "both",
+  "why": "Persistent on-hit / per-attack damage: the kit carries it in the champion passive (trigger onHit) instead of the ability parts; the numbers are the same bin values.",
+  "status": "representation"
+ },
+ "Neeko.W.parts.missing": {
+  "believe": "both",
+  "why": "Persistent on-hit / per-attack damage: the kit carries it in the champion passive (trigger onHit) instead of the ability parts; the numbers are the same bin values.",
+  "status": "representation"
+ },
+ "Qiyana.W.parts.missing": {
+  "believe": "both",
+  "why": "Persistent on-hit / per-attack damage: the kit carries it in the champion passive (trigger onHit) instead of the ability parts; the numbers are the same bin values.",
+  "status": "representation"
+ },
+ "Teemo.E.parts.missing": {
+  "believe": "both",
+  "why": "Persistent on-hit / per-attack damage: the kit carries it in the champion passive (trigger onHit) instead of the ability parts; the numbers are the same bin values.",
+  "status": "representation"
+ },
+ "TwistedFate.E.parts.missing": {
+  "believe": "both",
+  "why": "Persistent on-hit / per-attack damage: the kit carries it in the champion passive (trigger onHit) instead of the ability parts; the numbers are the same bin values.",
+  "status": "representation"
+ },
+ "Varus.W.parts.missing": {
+  "believe": "both",
+  "why": "Persistent on-hit / per-attack damage: the kit carries it in the champion passive (trigger onHit) instead of the ability parts; the numbers are the same bin values.",
+  "status": "representation"
+ },
+ "Vayne.W.parts.missing": {
+  "believe": "both",
+  "why": "Persistent on-hit / per-attack damage: the kit carries it in the champion passive (trigger onHit) instead of the ability parts; the numbers are the same bin values.",
+  "status": "representation"
+ },
+ "Vi.W.parts.missing": {
+  "believe": "both",
+  "why": "Persistent on-hit / per-attack damage: the kit carries it in the champion passive (trigger onHit) instead of the ability parts; the numbers are the same bin values.",
+  "status": "representation"
+ },
+ "Yunara.Q.parts.missing": {
+  "believe": "both",
+  "why": "Persistent on-hit / per-attack damage: the kit carries it in the champion passive (trigger onHit) instead of the ability parts; the numbers are the same bin values.",
+  "status": "representation"
+ },
+ "Zeri.Q.parts.missing": {
+  "believe": "both",
+  "why": "Persistent on-hit / per-attack damage: the kit carries it in the champion passive (trigger onHit) instead of the ability parts; the numbers are the same bin values.",
+  "status": "representation"
+ },
+ "Evelynn.W.parts.missing": {
+  "believe": "bin",
+  "why": "The 250-450 bonus damage is monster-only (bin calc MonsterDamageTotalTOOLTIP); against champions Allure only shreds magic resist.",
+  "status": "representation"
+ },
+ "Ivern.W.parts.missing": {
+  "believe": "kit",
+  "why": "Brush-only on-hit bonus: deliberately not counted (situational).",
+  "status": "representation"
+ },
+ "Kalista.W.parts.missing": {
+  "believe": "kit",
+  "why": "Soul-Marked damage needs the Oathsworn ally's attack: deliberately not counted.",
+  "status": "representation"
+ },
+ "Zoe.W.parts.missing": {
+  "believe": "kit",
+  "why": "Bolts only after a summoner-spell / item-active pickup: deliberately not counted.",
+  "status": "representation"
+ },
+ "Sivir.W.parts.missing": {
+  "believe": "kit",
+  "why": "Ricochet bounces only hit other targets: no single-target part.",
+  "status": "representation"
+ },
+ "Illaoi.E.parts.missing": {
+  "believe": "both",
+  "why": "Not a damage / heal / shield amount: damage transmission percentage, not a damage number.",
+  "status": "not-comparable"
+ },
+ "MonkeyKing.W.parts.missing": {
+  "believe": "both",
+  "why": "Not a damage / heal / shield amount: clone damage percentage.",
+  "status": "not-comparable"
+ },
+ "Ryze.R.parts.missing": {
+  "believe": "both",
+  "why": "Not a damage / heal / shield amount: Overload amplification percentage.",
+  "status": "not-comparable"
+ },
+ "TahmKench.E.parts.missing": {
+  "believe": "both",
+  "why": "Not a damage / heal / shield amount: grey-health percentages.",
+  "status": "not-comparable"
+ },
+ "Yone.E.parts.missing": {
+  "believe": "both",
+  "why": "Not a damage / heal / shield amount: stored-damage percentage.",
+  "status": "not-comparable"
+ },
+ "Yorick.W.parts.missing": {
+  "believe": "both",
+  "why": "Not a damage / heal / shield amount: wall hit count.",
+  "status": "not-comparable"
+ },
+ "Yuumi.W.parts.missing": {
+  "believe": "both",
+  "why": "Not a damage / heal / shield amount: heal/shield power and an ally on-hit heal (situational).",
+  "status": "not-comparable"
+ },
+ "Janna.Q.part.unmatched": {
+  "believe": "both",
+  "why": "Kit value is a deliberate 50/50 blend of the minimum and maximum (or normal and empowered) bin calculations, so it matches neither wiki line; both ends match the wiki.",
+  "status": "representation"
+ },
+ "Mel.W.part.unmatched": {
+  "believe": "both",
+  "why": "Kit value is a deliberate 50/50 blend of the minimum and maximum (or normal and empowered) bin calculations, so it matches neither wiki line; both ends match the wiki.",
+  "status": "representation"
+ },
+ "Sion.Q.part.unmatched": {
+  "believe": "both",
+  "why": "Kit value is a deliberate 50/50 blend of the minimum and maximum (or normal and empowered) bin calculations, so it matches neither wiki line; both ends match the wiki.",
+  "status": "representation"
+ },
+ "Vladimir.E.part.unmatched": {
+  "believe": "both",
+  "why": "Kit value is a deliberate 50/50 blend of the minimum and maximum (or normal and empowered) bin calculations, so it matches neither wiki line; both ends match the wiki.",
+  "status": "representation"
+ },
+ "Yuumi.Q.part.unmatched": {
+  "believe": "both",
+  "why": "Kit value is a deliberate 50/50 blend of the minimum and maximum (or normal and empowered) bin calculations, so it matches neither wiki line; both ends match the wiki.",
+  "status": "representation"
+ },
+ "Zoe.Q.part.unmatched": {
+  "believe": "both",
+  "why": "Kit value is a deliberate 50/50 blend of the minimum and maximum (or normal and empowered) bin calculations, so it matches neither wiki line; both ends match the wiki.",
+  "status": "representation"
+ },
+ "Fizz.Q.part.unmatched": {
+  "believe": "both",
+  "why": "Urchin Strike deals 100% AD physical plus the magic part; the wiki states the AD part in the description text, not as a leveling line.",
+  "status": "representation"
+ },
+ "JarvanIV.W.part.unmatched": {
+  "believe": "bin",
+  "why": "Per-champion bonus shield (1.3% max health per enemy champion nearby) — in the wiki description, not in a leveling line the parser reads.",
+  "status": "not-comparable"
+ },
+ "Rakan.Q.part.unmatched": {
+  "believe": "bin",
+  "why": "Gleaming Quill heal is level-scaled on the wiki (not a per-rank leveling line); bin HealCalc used.",
+  "status": "not-comparable"
+ },
+ "Skarner.W.part.unmatched": {
+  "believe": "bin",
+  "why": "Shield = 8% max health (bin); the wiki line is not in a form the parser reads.",
+  "status": "not-comparable"
+ },
+ "Yorick.Q.part.unmatched": {
+  "believe": "both",
+  "why": "Heal scales with missing health (wiki: 6-10% missing health); the kit evaluates it at 50% health plus the level-scaled minimum.",
+  "status": "representation"
+ },
+ "KSante.W.part0.ratios": {
+  "believe": "both",
+  "why": "Same numbers; the wiki nests \"per 100 bonus armor / magic resistance\" inside the %-health term in a way the comparison parser splits differently.",
+  "status": "representation"
+ },
+ "Kled.W.part0.ratios": {
+  "believe": "both",
+  "why": "Same numbers; nested \"per 100 bonus health\" term parsed differently.",
+  "status": "representation"
+ },
+ "Quinn.R.cooldown": {
+  "believe": "neither (modelling value)",
+  "why": "3 s (bin = wiki) is the cooldown after leaving the form. The only damage, Skystrike, happens once per engagement (re-entering needs an uninterrupted 2 s channel), so the kit uses 30 s as a modelling value that ignores haste; with 3 s the engine cast it 4.3 times per 10 s fight (second pass).",
+  "status": "representation"
+ },
+ "RekSai.W.cooldown": {
+  "believe": "both",
+  "why": "4 s (bin = wiki) is the Burrow toggle. The kit's W part is the Un-burrow knock-up, which each enemy can only suffer once per KnockupImmunity = 10/9/8/7/6 s (bin data value); that per-target lockout is used as the cooldown (second pass).",
+  "status": "representation"
+ },
+ "Taric.Q.cooldown": {
+  "believe": "both",
+  "why": "3 s (bin = wiki) is the lockout between casts and 15 s the charge time per stack. A cast spends all 1-5 stacks, so the kit carries the full-stack heal on the time needed to recharge all stacks (15 s x 1-5 by rank) (second pass).",
+  "status": "representation"
+ },
+ "LeeSin.Q.cost": {
+  "believe": "both",
+  "why": "Sonic Wave costs 50 energy and Resonating Strike 25 more (wiki lists both). The kit's Q parts hold both casts, so the cost is their sum, 75 (round 2: the first pass charged 50 for both).",
+  "status": "representation"
+ }
+}

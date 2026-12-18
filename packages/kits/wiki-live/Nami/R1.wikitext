@@ -1,0 +1,32 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Tidal Wave|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Nami
+|skill        = R
+|icon         = Tidal Wave.png
+|blurb        = {{sbc|Active:}} {{ci|Nami}} surges a tidal wave in the target direction that deals {{as|magic damage}} and briefly knocks up enemies hit. The wave also {{tip|slow|slows}} enemies based on the distance traveled.
+|description  = {{sbc|Active:}} '''Nami''' surges a tidal wave in the target direction, granting {{tip|sight}} around its trajectory as it travels, dealing {{as|magic damage}} to enemies hit, {{tip|airborne|knocking them up}} for {{tt|{{fd|0.5}}|Estimated}} seconds, and {{tip|slow|slowing}} them by 70% for {{pp|type=distance traveled|2 to 4 by 0.2|0 to 2750|formula = ''Capped at 2750 range.''}} seconds.
+|leveling     = {{st|Magic Damage|{{ap|150|250|350}} {{as|(+ 60% AP)}}}}
+|target range = 2750
+|speed        = 850
+|width        = {{tip|er|icononly = true}} 500
+|effect radius= {{tt|750|vision radius}}
+|cooldown     = {{ap|120|110|100}}
+|cast time    = {{fd|0.5}}
+|cost         = 100
+|costtype     = mana
+|targeting    = Direction
+|affects      = Enemies
+|damagetype   = Magic
+|spellshield  = True
+|spelleffects = spellaoe
+|projectile   = True
+|grounded     = 
+|knockdown    = 
+|notes        = 
+{{Effect at cast time end}}
+* {{ai|Surging Tides|Nami}} will trigger immediately on '''Nami''' on-cast.
+* The wave travels over {{rutngt|{{#expr:2750 / 850 round 4}}}}.
+<!--* The wave places the caster slightly closer to '''Nami's''' cast position. ''what?''-->
+<!--* {{tip|Suspension}} does not remove ''Tidal Wave's'' {{tip|airborne|knock up}}.{{bug}}-->
+{{ct|cast|spells=true,false,false,false,false}}
+|flavorsound = {{sm2|Nami_Original_R_5.ogg}} ''"Oceans, spill forth!"''
+}}

@@ -1,0 +1,53 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Living Shadow|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Zed
+|skill        = W
+|icon         = false
+|description  = {{sbc|Passive:}} '''Zed''' restores {{sti|{{as|energy}}}} whenever he and his [[File:Zed's Shadow.png|20px|border|link=]] ''Shadows'' or multiple ''Shadows'' hit an ability on the same target. This may only occur once per cast ability.
+|leveling     = {{st|Energy Restored|{{as|{{ap|30 to 50}}|energy}}}}
+|icon2        = Living Shadow.png
+|description2 = {{sbc|Active:}} '''Zed''' creates a [[File:Zed's Shadow.png|20px|border|link=]] ''Shadow'' that dashes to the target location and remains there for {{fd|5.25}} seconds, being able to mimic ''{{ai|Razor Shuriken|Zed}}'' and ''{{ai|Shadow Slash|Zed}}'' regardless of range. ''Living Shadow'' can be recast while within range of the ''Shadow''.
+|icon3        = Living Shadow 2.png
+|description3 = {{sbc|Recast - Shadow Swap:}} '''Zed''' and the [[File:Zed's Shadow.png|20px|border|link=]] ''Shadow'' {{tip|blink}} to swap places.
+|description4 = ''If an ability is cast while the Shadow is dashing, it will cast that ability once it has been placed. See [[Zed#Pets|Pets]] for more details about Shadows.''
+|target range = {{tt|325 - 650|Minimum and maximum shadow placement range (minimum range estimated)}}
+|effect radius= {{dv|{{tt|2000|Recast range}}|{{tt|Global|Ability mimic range}}}}
+|speed        = 2500
+|cast time    = none
+|cooldown     = {{ap|20 to 16}}
+|cdstart      = on-cast
+|cost         = {{ap|40 to 20}}
+|costtype     = energy
+|targeting    = {{dv|[[Location-targeted|Location]]|[[Auto-targeted|Auto]]}}
+|affects      = Self
+|damagetype   = 
+|spellshield  =
+|spelleffects = 
+|projectile   = 
+|grounded     = special
+|outofrange   = Target at maximum range (first cast clamped)
+|notes        = 
+* '''Zed''' gains a buff for {{fd|5.25}} seconds that indicates and determines the duration in which he may recast ''Living Shadow''.
+** The buff is granted briefly after ''Living Shadow'' is cast.
+*** If cast at minimum distance, the buff and the ''Shadow's'' individual durations will effectively start at the same time.
+*** If cast at greater than the minimum distance, then the buff's duration will start before the ''Shadow's'' duration.
+* The passive is available while the ability has not been learned. It will grant the {{sti|energy}} refund strength at rank 1.
+* The {{sti|energy}} refund is not granted if the mimicked ability is blocked by a {{tip|spell shield}}.
+* ''Living Shadow's'' recast can be queued to cast while the ''Shadow'' is dashing; the recast will occur once it has been placed.
+* ''Living Shadow'' cannot be recast while {{tip|ground|grounded}} or {{tip|root|rooted}}.
+* If ''Living Shadow'' is recast during {{ais|Q|Zed}} cast, '''Zed''' will instantly release the shuriken from the cast location of {{ai|Q|Zed}} while still remaining in cast time. Once he has swapped places, he will then throw the shuriken that the [[File:Zed's Shadow.png|20px|border|link=]] ''Shadow'' would have thrown instead.
+** '''Zed''' will cast {{ai|Razor Shuriken|Zed}} as he normally would from the new location, but over the remaining cast time and towards the same point of cast.
+** The [[File:Zed's Shadow.png|20px|border|link=]] ''Shadow'' will not throw a shuriken from its new location, but will continue to play the cast animation for {{ai|Q|Zed}}.
+** This special interaction does not occur with the swap recast of {{ai|Death Mark 2|Zed|Death Mark}}; the recast will be buffered if used during {{ais|Q|Zed}} cast.
+* '''Zed''' will swap places with the [[File:Zed's Shadow.png|20px|border|link=]] ''Shadow'' by all means if he buffers ''Living Shadow's'' recast during its dash.{{bug|2}}
+** ''Living Shadow'' cannot be recast while '''Zed''' is marking his target with {{ai|R|Zed}}, but may still be recast if it was buffered.{{bug|1}}
+* If '''Zed''' casts ''Living Shadow'' while a non-''{{ai|Death Mark 2|Zed|Death Mark}} Shadow'' is already present, the previous ''Shadow'' will instantly disappear.
+* If a [[File:Zed's Shadow.png|20px|border|link=]] ''Shadow'' expires while in the cast time of {{ai|Q|Zed}}, the mimicked cast will be cancelled.
+* [[File:Zed's Shadow.png|20px|border|link=]] ''Shadows'' will cast {{ai|E|Zed}} independently of being in {{ais|Q|Zed}} cast time or not.{{bug|2}}
+* [[File:Zed's Shadow.png|20px|border|link=]] ''Shadows'' spawned from ''Living Shadow'' may sometimes last for up to an additional {{fd|0.25}} seconds.{{bug}}
+* [[File:Zed's Shadow.png|20px|border|link=]] ''Shadows'' will not disappear when '''Zed''' dies.{{bug}}
+|flavorsound  = {{sm2|Zed_Original_Move_0.ogg}} ''"The shadows have enlightened me."''
+<!-- Blurb -->
+|blurb        = {{sbc|Passive:}} Whenever {{ci|Zed}} and his [[File:Zed's Shadow.png|20px|border]] ''Shadows'' hit an ability on the same target, he restores {{sti|{{as|energy}}}}.
+|blurb2       = {{sbc|Active:}} '''Zed''' sends a [[File:Zed's Shadow.png|20px|border]] ''Shadow'' to the target location that will remain for a few seconds, being able to mimic his ''{{ai|Razor Shuriken|Zed}}'' and ''{{ai|Shadow Slash|Zed}}''. ''Living Shadow'' can be recast while within range of the ''Shadow''.
+|blurb3       = {{sbc|Recast:}} '''Zed''' and the [[File:Zed's Shadow.png|20px|border]] ''Shadow'' {{tip|blink}} to swap places.
+}}

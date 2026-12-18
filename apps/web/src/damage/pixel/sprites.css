@@ -1,0 +1,11 @@
+/* sprites (original pixel art, public/img/pixel) and their CSS stand-ins */
+.pxs { display: inline-block; background-repeat: no-repeat; image-rendering: pixelated; vertical-align: middle; }
+.pxfx-fb { display: inline-block; width: 18px; height: 18px; background: var(--gold); box-shadow: 0 0 0 3px var(--px-edge); animation: px-fb 360ms steps(3) infinite; }
+.pxfx-fb.is-still { animation: none; }
+.pxfx-fb--rune-electrocute { background: var(--under); }
+.pxfx-fb--rune-conqueror-flame, .pxfx-fb--rune-conqueror-pip { background: var(--under); }
+.pxfx-fb--rune-dark-harvest-soul { background: #c2424f; }
+.pxfx-fb--rune-arcane-comet, .pxfx-fb--rune-summon-aery, .pxfx-fb--rune-phase-rush, .pxfx-fb--item-spellblade-ring { background: var(--dmg-magic); }
+.pxfx-fb--rune-grasp-ring { background: var(--over); }
+.pxfx-fb--rune-lethal-tempo-pip, .pxfx-fb--rune-conqueror-pip { width: 6px; height: 6px; box-shadow: 0 0 0 1px var(--px-edge); }
+@keyframes px-fb { 50% { transform: scale(1.35); opacity: 0.6; } }

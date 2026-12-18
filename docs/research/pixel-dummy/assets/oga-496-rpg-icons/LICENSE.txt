@@ -1,0 +1,14 @@
+Asset:    "496 pixel art icons for medieval/fantasy RPG" (only 7 icons kept here)
+Source:   https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg
+          (zip: https://opengameart.org/sites/default/files/496_RPG_icons.zip)
+Uploader: gnola14 (repack, 2015-03-24). Original artist: Henrique Lazarini ("7Soul1"), sets
+          "420 -Pixel Art- Icons for RPG", "Extra 98 Free RPG Icons", "RPG Icons - Gold Series".
+Licence:  CC0 1.0 Universal - page field "License(s): CC0"   https://creativecommons.org/publicdomain/zero/1.0/
+Provenance note (quoted from the page): "I had to remove some icons that were not compatible with the Public
+          Domain license, since they were derivative works from copyrighted games." The original 420-icon OGA page
+          (http://opengameart.org/content/420-pixel-art-icons-for-medievalfantasy-rpg) returned 403 on 2026-12-05,
+          so the original release terms could not be re-checked. Treat as CC0 per the repack page, low-medium risk.
+Attribution: not required. Courtesy credit: "Icons by Henrique Lazarini (7Soul1), CC0".
+Files kept: S_Holy01 (heart), S_Holy09 (winged shield), S_Water07 / S_Ice06 / S_Magic04 / S_Light03 (orbs),
+          A_Armor04 (helmet). All 34x34 px.
+Retrieved: 2026-12-05.

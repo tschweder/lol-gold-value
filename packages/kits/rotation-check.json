@@ -1,0 +1,79 @@
+{
+ "meta": {
+  "scenarios": [
+   "mid-bruiser",
+   "early-squishy",
+   "early-bruiser",
+   "early-tank",
+   "mid-squishy",
+   "mid-tank",
+   "late-squishy",
+   "late-bruiser",
+   "late-tank",
+   "full-squishy",
+   "full-bruiser",
+   "full-tank"
+  ],
+  "tolerance": "0.01 % per source and scenario (floor 0.001)",
+  "baselineGeneratedAt": "2026-12-05T00:38:58.196Z",
+  "champions": 173,
+  "failing": 0,
+  "largestRelativeDifference": 0.0000010066893321183456
+ },
+ "failing": [],
+ "vsOriginal": {
+  "note": "information only: the kits before this round vs now = the coefficient-rounding correction (REVIEW.md §16)",
+  "originalGeneratedAt": "2026-12-04T20:52:55.854Z",
+  "largestRelativeDifference": 0.027157961412825515,
+  "champions": [
+   {
+    "id": "Aatrox",
+    "scenario": "early-tank",
+    "source": "passive",
+    "before": 51.34,
+    "after": 51.36,
+    "rel": 0.0003774
+   },
+   {
+    "id": "Evelynn",
+    "scenario": "full-tank",
+    "source": "E",
+    "before": 638.51,
+    "after": 656.33,
+    "rel": 0.027158
+   },
+   {
+    "id": "Mordekaiser",
+    "scenario": "early-tank",
+    "source": "passive",
+    "before": 252.86,
+    "after": 252.89,
+    "rel": 0.0001139
+   },
+   {
+    "id": "Vayne",
+    "scenario": "early-tank",
+    "source": "passive",
+    "before": 178.27,
+    "after": 178.31,
+    "rel": 0.0001808
+   },
+   {
+    "id": "Vi",
+    "scenario": "full-squishy",
+    "source": "passive",
+    "before": 528.97,
+    "after": 522.71,
+    "rel": 0.0118413
+   },
+   {
+    "id": "Gnar",
+    "scenario": "early-tank",
+    "source": "passive",
+    "before": 144.48,
+    "after": 144.46,
+    "rel": 0.0001149
+   }
+  ]
+ }
+}

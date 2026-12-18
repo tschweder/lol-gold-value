@@ -1,0 +1,14 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Essence Theft|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Ahri
+|skill        = I
+|icon         = Essence Theft.png
+|description  = {{sbc|Innate:}} '''Ahri''' generates a {{tip|stack}} of ''Essence Fragment'' whenever she kills a {{tip|minion}} or {{tip|monster}}. At 9 stacks, she consumes them to {{tip|heal}} herself for {{pplevel|35 to 95|color=heal}} {{as|(+ 20% AP)}}.
+|description2 = Additionally, whenever '''Ahri''' scores a champion {{tip|takedown}} within 3 seconds of damaging them, she consumes their essence to heal herself for {{pplevel|75 to 165|color=heal}} {{as|(+ 30% AP)}}.
+|targeting    = Passive
+|affects      = Self
+|notes        = 
+* No additional details.
+<!-- Blurb -->
+|blurb        = {{sbc|Innate:}} {{ci|Ahri}} generates a {{tip|stack}} of ''Essence Fragment'' from killing {{tip|minions}} and {{tip|monsters}}. At max stacks, she consumes them to {{as|{{sti|heal}}}} herself.
+|blurb2       = Whenever '''Ahri''' scores a champion {{tip|takedown}} within a short time of damaging them, she consumes their essence to {{as|{{sti|heal}}}} herself.
+}}

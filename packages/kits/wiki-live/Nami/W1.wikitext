@@ -1,0 +1,28 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Ebb and Flow|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Nami
+|skill        = W
+|icon         = Ebb and Flow.png
+|blurb        = {{sbc|Active:}} {{ci|Nami}} unleashes a stream of water onto the target champion or herself, which then bounces to nearby champions up to twice, alternating between enemies and allies and Nami.
+|blurb2      = ''Ebb and Flow'' {{tip|heal|heals}} allies and deals {{as|magic damage}} to enemies, with subsequent bounces becoming less potent.
+|description  = {{sbc|Active:}} '''Nami''' unleashes a stream of water onto the target champion or herself, which then bounces to nearby unaffected champions up to twice, alternating between enemies and allies and '''Nami'''.
+|description2 = ''Ebb and Flow'' {{tip|Heal|heals}} allies and deals {{as|magic damage}} to enemies, with each bounce modifying the effectiveness of the next by -20% {{as|(+ 15% per 100 AP)}}.
+|leveling2    = {{st|Heal|{{ap|55 to 155}} {{as|(+ 40% AP)}}|Minimum Heal|{{ap|(55 to 155)*(1-0.2*2)}} {{as|(+ {{ap|40*(1-0.2*2)}}% AP)}}}}
+{{st|Magic Damage|{{ap|60 to 200}} {{as|(+ 50% AP)}}|Minimum Damage|{{ap|(60 to 200)*(1-0.2*2)}} {{as|(+ {{ap|50*(1-0.2*2)}}% AP)}}}}
+|target range = {{tip|cr|icononly = true}} 725
+|effect radius= {{tip|cr|icononly = true}} {{tt|800|Bounce range}}
+|speed        = {{dv|{{tt|2500|Initial speed}}|{{tt|1500|Bounce speed}}}}
+|cooldown     = 10
+|cost         = {{ap|70 to 90}}
+|cast time    = {{fd|0.25}}
+|costtype     = mana
+|targeting    = Unit
+|affects = Enemies, Allies
+|damagetype   = Magic
+|projectile   = True
+|callforhelp  = True
+|spelleffects = aoe
+|spellshield  = True
+|notes        = 
+* If cast on an enemy with a {{tip|spell shield}} they will not take damage but ''Ebb and Flow'' will still continue to bounce, and the target who blocked the ability may be targeted again by the final bounce.
+{{Unit-targeted cancel conditions}}
+}}

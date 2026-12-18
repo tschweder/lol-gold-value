@@ -1,0 +1,64 @@
+timelines: 2771
+frameInterval: {60000: 2770, 0: 1}
+participantFrame keys: ['championStats', 'currentGold', 'damageStats', 'goldPerSecond', 'jungleMinionsKilled', 'level', 'minionsKilled', 'participantId', 'position', 'timeEnemySpentControlled', 'totalGold', 'xp']
+championStats keys: ['abilityHaste', 'abilityPower', 'armor', 'armorPen', 'armorPenPercent', 'attackDamage', 'attackSpeed', 'bonusArmorPenPercent', 'bonusMagicPenPercent', 'ccReduction', 'cooldownReduction', 'health', 'healthMax', 'healthRegen', 'lifesteal', 'magicPen', 'magicPenPercent', 'magicResist', 'movementSpeed', 'omnivamp', 'physicalVamp', 'power', 'powerMax', 'powerRegen', 'spellVamp']
+damageStats keys: ['magicDamageDone', 'magicDamageDoneToChampions', 'magicDamageTaken', 'physicalDamageDone', 'physicalDamageDoneToChampions', 'physicalDamageTaken', 'totalDamageDone', 'totalDamageDoneToChampions', 'totalDamageTaken', 'trueDamageDone', 'trueDamageDoneToChampions', 'trueDamageTaken']
+
+event types:
+  ITEM_PURCHASED                606489  keys=['itemId', 'participantId', 'timestamp', 'type']
+  ITEM_DESTROYED                584704  keys=['itemId', 'participantId', 'timestamp', 'type']
+  WARD_PLACED                   558282  keys=['creatorId', 'timestamp', 'type', 'wardType']
+  SKILL_LEVEL_UP                407648  keys=['levelUpType', 'participantId', 'skillSlot', 'timestamp', 'type']
+  LEVEL_UP                      376399  keys=['level', 'participantId', 'timestamp', 'type']
+  CHAMPION_KILL                 158456  keys=['assistingParticipantIds', 'bounty', 'killStreakLength', 'killerId', 'position', 'shutdownBounty', 'timestamp', 'type', 'victimDamageDealt', 'victimDamageReceived', 'victimId', 'victimTeamfightDamageDealt', 'victimTeamfightDamageReceived']
+  TURRET_PLATE_DESTROYED        149021  keys=['killerId', 'laneType', 'position', 'teamId', 'timestamp', 'type']
+  WARD_KILL                      98690  keys=['killerId', 'timestamp', 'type', 'wardType']
+  BUILDING_KILL                  35251  keys=['assistingParticipantIds', 'bounty', 'buildingType', 'killerId', 'laneType', 'position', 'teamId', 'timestamp', 'towerType', 'type']
+  ELITE_MONSTER_KILL             24281  keys=['assistingParticipantIds', 'bounty', 'killerId', 'killerTeamId', 'monsterSubType', 'monsterType', 'position', 'timestamp', 'type']
+  ITEM_UNDO                      23870  keys=['afterId', 'beforeId', 'goldGain', 'participantId', 'timestamp', 'type']
+  ITEM_SOLD                      22854  keys=['itemId', 'participantId', 'timestamp', 'type']
+  CHAMPION_SPECIAL_KILL          22704  keys=['killType', 'killerId', 'multiKillLength', 'position', 'timestamp', 'type']
+  DRAGON_SOUL_GIVEN               3449  keys=['name', 'teamId', 'timestamp', 'type']
+  OBJECTIVE_BOUNTY_PRESTART       2878  keys=['actualStartTime', 'teamId', 'timestamp', 'type']
+  GAME_END                        2771  keys=['gameId', 'realTimestamp', 'timestamp', 'type', 'winningTeam']
+  PAUSE_END                       2770  keys=['realTimestamp', 'timestamp', 'type']
+  OBJECTIVE_BOUNTY_FINISH         1019  keys=['teamId', 'timestamp', 'type']
+  CHAMPION_TRANSFORM               176  keys=['participantId', 'timestamp', 'transformType', 'type']
+
+damage-breakdown entry keys: ['basic', 'magicDamage', 'name', 'participantId', 'physicalDamage', 'spellName', 'spellSlot', 'trueDamage', 'type']
+damage-breakdown (field,type) counts: {('victimDamageDealt', 'OTHER'): 1009604, ('victimDamageReceived', 'MINION'): 148251, ('victimDamageReceived', 'OTHER'): 1723599, ('victimDamageReceived', 'MONSTER'): 35232, ('victimDamageReceived', 'TOWER'): 28398, ('victimDamageDealt', 'MINION'): 1466, ('victimDamageDealt', 'MONSTER'): 147}
+
+spellSlot distribution by type:
+  OTHER: {0: 802120, -1: 312304, 2: 287947, 63: 252257, 1: 250819, 3: 193965, 64: 183378, 7: 109364, 65: 107170, 73: 30975, 5: 30257, 4: 27455}
+  MINION: {64: 103239, 65: 40110, 4: 1645, 5: 1633, -1: 1215, 0: 515, 63: 243, 2: 203, 3: 172, 73: 123, 1: 112, 8: 98}
+  MONSTER: {64: 18427, 65: 9401, 0: 2610, 66: 1254, 2: 1093, -1: 1047, 1: 537, 68: 395, 67: 265, 63: 111, 4: 55, 5: 54}
+  TOWER: {46: 12001, 47: 7986, 48: 4790, 49: 3002, 64: 278, -1: 256, 3: 24, 8: 17, 7: 14, 2: 10, 9: 8, 6: 8}
+
+most common spellName per type (top 40):
+  [OTHER] [('', 742713), ('burning', 51840), ('summonerdot', 39637), ('sennapassive', 13133), ('seraphinepassive', 8454), ('jarvanivmartialcadence', 8273), ('namie', 7876), ('sonapassive', 7726), ('sylaspassive', 7701), ('kaisapassive', 7080), ('3152active', 7079), ('lucianpassive', 7021), ('ezrealq', 6778), ('vaynetumble', 6401), ('jhinpassive', 6241), ('sylasw', 6203), ('ezrealbasicattack', 6144), ('s5_summonersmiteplayerganker', 5957), ('ekkopassive', 5884), ('sennaq', 5846), ('talonq', 5722), ('sonaq', 5608), ('nautiluspassive', 5593), ('nautilussplashzone', 5491), ('gravesbasicattack', 5455), ('summonersmiteavataroffensive', 5413), ('seraphineq', 5354), ('kaisaq', 5337), ('akalip', 5331), ('6631active', 5322), ('summonersmiteavatarutility', 5319), ('volley', 5315), ('aatroxpassive', 5296), ('sylasq', 5285), ('shenq', 5222), ('viegoq', 5196), ('6698active', 5153), ('namiw', 5077), ('nautiluspiercinggaze', 5010), ('caitlynpassive', 5009)]
+  [MINION] [('sru_orderminionmeleebasicattack', 20558), ('sru_chaosminionmeleebasicattack', 20537), ('sru_chaosminionrangedbasicattack', 20093), ('sru_chaosminionrangedbasicattack2', 20024), ('sru_orderminionrangedbasicattack2', 20017), ('sru_orderminionrangedbasicattack', 19970), ('sru_chaosminionsiegebasicattack', 10576), ('sru_orderminionsiegebasicattack', 10369), ('summonersmiteavataroffensive', 1425), ('', 1378), ('summonersmiteavatarutility', 1338), ('sru_orderminionsuperbasicattack', 523), ('summonersmiteavatardefensive', 505), ('sru_chaosminionsuperbasicattack', 494), ('itemknightsvow', 283), ('belvethr', 82), ('illaoie', 69), ('3513_active', 66), ('feast', 52), ('s5_baronminionrangedattack', 33), ('burning', 32), ('s5_baronminionsiegeattack', 32), ('melpassive', 29), ('heraldleapattack', 29), ('jinxcritattack', 20), ('kaynq', 18), ('gravesbasicattack', 17), ('sru_riftherald_controlbattlesled', 17), ('khazixqlong', 16), ('smolderq', 14), ('tristanacritattack', 13), ('aphelioscrescendumattack', 12), ('hecarimrapidslash', 12), ('smoldercritattack', 12), ('talonpassive', 11), ('pantheonq', 11), ('nunuq', 11), ('leesinbasicattack', 10), ('ekkopassive', 10), ('kalistaexpungewrapper', 10)]
+  [MONSTER] [('sru_razorbeakminibasicattack', 2468), ('sru_razorbeakminibasicattack2', 2459), ('sru_razorbeakbasicattack', 2224), ('sru_grompbasicattack', 1988), ('baronacidballchampion', 1743), ('sru_bluebasicattack', 1531), ('sru_razorbeakbasicattack2', 1436), ('sru_murkwolfbasicattack2', 1411), ('sru_murkwolfminibasicattack2', 1397), ('sru_murkwolfbasicattack', 1389), ('sru_murkwolfminibasicattack', 1381), ('sru_redbasicattack', 1363), ('sru_hordebasicattack', 1166), ('', 1106), ('baronspellcaster', 1046), ('sru_dragon_hextech_attack', 1030), ('sru_krugbasicattack2', 900), ('baronbasicattack', 897), ('sru_krugbasicattack', 886), ('sru_krugminibasicattack2', 728), ('sru_krugminibasicattack3', 663), ('baronattackmelee', 593), ('sru_dragon_infernal_attack', 590), ('sru_krugbasicattack3', 554), ('sru_dragon_chemtech_attack', 497), ('sru_dragon_cloud_attack', 460), ('sru_dragon_mountain_attack', 421), ('sru_dragon_ocean_attack', 387), ('sru_krugminibasicattack5', 377), ('sru_riftheraldbasicattack', 311), ('sru_krugminibasicattack', 279), ('baronspike', 275), ('sru_krugminibasicattack4', 255), ('heraldspinattack', 217), ('elderdragonattack', 101), ('itemknightsvow', 98), ('heraldleapattack', 71), ('summonersmiteavatarutility', 37), ('summonersmiteavataroffensive', 33), ('sru_krugminiminibasicattack2', 32)]
+  [TOWER] [('turretbasicattack', 12001), ('turretbasicattack2', 7986), ('turretbasicattack3', 4790), ('turretbasicattack4', 3002), ('', 257), ('sruap_magecrystalbasicattack', 155), ('sruap_turret_order5basicattack', 123), ('itemknightsvow', 50), ('volibearr', 24), ('illaoie', 10)]
+
+examples:
+  ('victimDamageDealt', 'OTHER'): {"basic": false, "magicDamage": 0, "name": "Qiyana", "participantId": 3, "physicalDamage": 0, "spellName": "summonerdot", "spellSlot": 4, "trueDamage": 22, "type": "OTHER"}
+  ('victimDamageDealt', 'OTHER'): {"basic": false, "magicDamage": 0, "name": "Qiyana", "participantId": 3, "physicalDamage": 109, "spellName": "qiyanaq_rock", "spellSlot": 0, "trueDamage": 0, "type": "OTHER"}
+  ('victimDamageDealt', 'OTHER'): {"basic": false, "magicDamage": 0, "name": "Qiyana", "participantId": 3, "physicalDamage": 68, "spellName": "qiyanaq_grass", "spellSlot": 0, "trueDamage": 0, "type": "OTHER"}
+  ('victimDamageReceived', 'MINION'): {"basic": true, "magicDamage": 0, "name": "SRU_OrderMinionRanged", "participantId": 0, "physicalDamage": 44, "spellName": "sru_orderminionsiegebasicattack", "spellSlot": 64, "trueDamage": 0, "type": "MINION"}
+  ('victimDamageReceived', 'MINION'): {"basic": true, "magicDamage": 0, "name": "SRU_OrderMinionRanged", "participantId": 0, "physicalDamage": 24, "spellName": "sru_orderminionrangedbasicattack", "spellSlot": 64, "trueDamage": 0, "type": "MINION"}
+  ('victimDamageReceived', 'MINION'): {"basic": true, "magicDamage": 0, "name": "SRU_OrderMinionRanged", "participantId": 0, "physicalDamage": 8, "spellName": "sru_orderminionmeleebasicattack", "spellSlot": 64, "trueDamage": 0, "type": "MINION"}
+  ('victimDamageReceived', 'OTHER'): {"basic": true, "magicDamage": 0, "name": "Ryze", "participantId": 3, "physicalDamage": 43, "spellName": "ryzebasicattack", "spellSlot": 64, "trueDamage": 0, "type": "OTHER"}
+  ('victimDamageReceived', 'OTHER'): {"basic": true, "magicDamage": 0, "name": "Ryze", "participantId": 3, "physicalDamage": 43, "spellName": "ryzebasicattack3", "spellSlot": 66, "trueDamage": 0, "type": "OTHER"}
+  ('victimDamageReceived', 'OTHER'): {"basic": false, "magicDamage": 58, "name": "Ryze", "participantId": 3, "physicalDamage": 0, "spellName": "ryzew", "spellSlot": 1, "trueDamage": 0, "type": "OTHER"}
+  ('victimDamageReceived', 'MONSTER'): {"basic": true, "magicDamage": 185, "name": "SRU_Gromp", "participantId": 0, "physicalDamage": 0, "spellName": "sru_grompbasicattack", "spellSlot": 64, "trueDamage": 0, "type": "MONSTER"}
+  ('victimDamageReceived', 'MONSTER'): {"basic": true, "magicDamage": 0, "name": "SRU_Horde_Mini", "participantId": 0, "physicalDamage": 3, "spellName": "sru_hordebasicattack", "spellSlot": 64, "trueDamage": 0, "type": "MONSTER"}
+  ('victimDamageReceived', 'MONSTER'): {"basic": true, "magicDamage": 0, "name": "SRU_Horde", "participantId": 0, "physicalDamage": 528, "spellName": "sru_hordebasicattack", "spellSlot": 64, "trueDamage": 0, "type": "MONSTER"}
+  ('victimDamageReceived', 'TOWER'): {"basic": true, "magicDamage": 0, "name": "", "participantId": 0, "physicalDamage": 285, "spellName": "turretbasicattack2", "spellSlot": 47, "trueDamage": 0, "type": "TOWER"}
+  ('victimDamageReceived', 'TOWER'): {"basic": true, "magicDamage": 0, "name": "", "participantId": 0, "physicalDamage": 190, "spellName": "turretbasicattack", "spellSlot": 46, "trueDamage": 0, "type": "TOWER"}
+  ('victimDamageReceived', 'TOWER'): {"basic": true, "magicDamage": 0, "name": "", "participantId": 0, "physicalDamage": 336, "spellName": "turretbasicattack2", "spellSlot": 47, "trueDamage": 0, "type": "TOWER"}
+  ('victimDamageDealt', 'MINION'): {"basic": true, "magicDamage": 0, "name": "SRU_OrderMinionSiege", "participantId": 8, "physicalDamage": 37, "spellName": "summonersmiteavatardefensive", "spellSlot": 4, "trueDamage": 0, "type": "MINION"}
+  ('victimDamageDealt', 'MINION'): {"basic": true, "magicDamage": 0, "name": "SRU_OrderMinionRanged", "participantId": 9, "physicalDamage": 43, "spellName": "sru_orderminionrangedbasicattack2", "spellSlot": 65, "trueDamage": 0, "type": "MINION"}
+  ('victimDamageDealt', 'MINION'): {"basic": true, "magicDamage": 0, "name": "SRU_OrderMinionRanged", "participantId": 9, "physicalDamage": 74, "spellName": "summonersmiteavatardefensive", "spellSlot": 4, "trueDamage": 0, "type": "MINION"}
+  ('victimDamageDealt', 'MONSTER'): {"basic": true, "magicDamage": 0, "name": "SRU_KrugMiniMini", "participantId": 1, "physicalDamage": 13, "spellName": "garencritattack", "spellSlot": 73, "trueDamage": 0, "type": "MONSTER"}
+  ('victimDamageDealt', 'MONSTER'): {"basic": true, "magicDamage": 0, "name": "SRU_KrugMiniMini", "participantId": 3, "physicalDamage": 12, "spellName": "summonersmiteavatarutility", "spellSlot": 4, "trueDamage": 0, "type": "MONSTER"}
+  ('victimDamageDealt', 'MONSTER'): {"basic": false, "magicDamage": 0, "name": "SRU_RiftHerald", "participantId": 6, "physicalDamage": 89, "spellName": "heraldspinattack", "spellSlot": 1, "trueDamage": 0, "type": "MONSTER"}

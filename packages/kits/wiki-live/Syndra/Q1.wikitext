@@ -1,0 +1,30 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Dark Sphere|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Syndra
+|skill        = Q
+|icon         = Dark Sphere.png
+|blurb        = {{sbc|Active:}} After a brief delay, {{ci|Syndra}} conjures a ''Dark Sphere'' at the target location that deals {{as|magic damage}} to nearby enemies. The ''Dark Sphere'' then remains on the ground for a few seconds.
+|blurb4      = {{sbc|{{ai|Transcendent|Syndra}} Bonus:}} '''Syndra''' periodically stocks a ''Dark Sphere'' charge.
+|description  = {{sbc|Active:}} '''Syndra''' conjures a ''Dark Sphere'' at the target location that appears after a {{fd|0.6}}-second delay, dealing {{as|magic damage}} to nearby enemies. The ''Dark Sphere'' then remains on the ground for 6 seconds.
+|leveling     = {{st|Magic Damage|{{ap|90 to 230}} {{as|(+ 70% AP)}}}}
+|icon2        = Dark Sphere 2.png
+|description2 = {{sbc|{{ai|Transcendent|Syndra}} Bonus:}} Collecting {{as|40 Splinters of Wrath|buzzword}} causes '''Syndra''' to periodically [[stock]] a ''Dark Sphere'' charge, up to a maximum of 2.
+|cooldown     = 7
+|recharge     = {{tt|7|Recharge timer for Dark Sphere with the Transcendent bonus}}
+|static       = {{tt|{{fd|1.25}}|Cooldown between casts for Dark Sphere with the Transcendent bonus}}
+|cost         = {{ap|40 to 60}}
+|costtype     = Mana
+|target range = 800
+|effect radius = {{tip|cr|icononly = true}} 210
+|targeting    = Location
+|cast time = none
+|affects      = Enemies
+|damagetype   = magic
+|spelleffects = Aoe
+|onhiteffects = 
+|spellshield  = True
+|outofrange   = cast at max
+|notes        = 
+* ''Dark Sphere'' can be conjured inside terrain, but cannot be thrown there with {{ai|Force of Will|Syndra}}.
+* There is no limit as to how many ''Dark Spheres'' can be active at a time.
+* After '''Syndra''' gains the {{ai|Transcendent|Syndra}} bonus, the number of ''Dark Sphere'' charges available is represented by small Sphere icons under her [[health bar]], visible to the player only.
+}}

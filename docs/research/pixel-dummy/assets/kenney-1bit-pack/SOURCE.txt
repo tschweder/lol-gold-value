@@ -1,0 +1,13 @@
+Asset:    Kenney "1-Bit Pack" v1.1 (License.txt in this folder is the original file from the zip)
+Source:   https://kenney.nl/assets/1-bit-pack  (page states "CC0 License", 16x16 tiles, 1,078 assets)
+          Downloaded from Kenney's own OpenGameArt mirror: https://opengameart.org/content/1-bit-pack
+          (https://opengameart.org/sites/default/files/1bitpack_kenney_1.1.zip; page field "License(s): CC0")
+Author:   Kenney (www.kenney.nl)
+Licence:  CC0 1.0 - "This content is free to use in personal, educational and commercial projects.
+          Support us by crediting Kenney or www.kenney.nl (this is not mandatory)"
+Kept:     the two transparent packed tilesheets (48x22 tiles of 16x16, no spacing) and icons/*.png, single tiles
+          cropped from them (tile column,row): heart 39,10; heart-outline 40,10; heart-broken 41,10; heart-cracked 42,10;
+          shield-wood 37,3; shield-steel 39,3; shield-checker 39,4; shield-banded 40,4; magic-burst 36,11;
+          sparkle-seal 37,11; potion-blue 39,11; flask-blue 40,11; ring-gem-blue 46,6; skull 38,11; coin 43,12;
+          plus 36,20; minus 37,20. "-mono" = same tile from the monochrome sheet (white, recolourable).
+Retrieved: 2026-12-05.

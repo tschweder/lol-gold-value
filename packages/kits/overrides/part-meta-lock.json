@@ -1,0 +1,2125 @@
+{
+ "Aatrox.Q": [
+  "damage:physical 51.5625/128.9063/206.25/283.5938/360.9375 + 3.0938/3.4805/3.8672/4.2539/4.6406 ad [share0.75]"
+ ],
+ "Aatrox.W": [
+  "damage:physical 30/40/50/60/70 + 0.4 ad"
+ ],
+ "Aatrox.R": [
+  "damage:physical 0.2/0.3/0.4 ad [/s,dur10]"
+ ],
+ "Aatrox.P": [
+  "damage:magic 0.0036..0.02 targetMaxHealth",
+  "heal 0.0022..0.012 targetMaxHealth [self]",
+  "heal 0.096(+0.0001/bonusHealth) ad [self]"
+ ],
+ "Ahri.Q": [
+  "damage:magic 35/60/85/110/135 + 0.5 ap",
+  "damage:true 35/60/85/110/135 + 0.5 ap"
+ ],
+ "Ahri.W": [
+  "damage:magic 72/108/144/180/216 + 0.72 ap"
+ ],
+ "Ahri.E": [
+  "damage:magic 80/120/160/200/240 + 0.85 ap"
+ ],
+ "Ahri.R": [
+  "damage:magic 225/375/525 + 1.05 ap [share0.8]"
+ ],
+ "Akali.Q": [
+  "damage:magic 45/70/95/120/145 + 0.65 ad + 0.6 ap"
+ ],
+ "Akali.E": [
+  "damage:magic 21/42/63/84/105 + 0.3 ad + 0.33 ap",
+  "damage:magic 49/98/147/196/245 + 0.7 ad + 0.77 ap"
+ ],
+ "Akali.R": [
+  "damage:magic 110/220/330 + 0.5 bonusAd + 0.3 ap",
+  "damage:magic 140/280/420 + 0.6 ap"
+ ],
+ "Akali.P": [
+  "damage:magic 35..182 + 0.6 bonusAd + 0.55 ap [share0.6]"
+ ],
+ "Akshan.Q": [
+  "damage:physical 45/75/105/135/165 + 0.7 bonusAd"
+ ],
+ "Akshan.E": [
+  "damage:physical 32/64/96/128/160 + 1 ad [crit,onhit]"
+ ],
+ "Akshan.R": [
+  "damage:physical 175/294/441 + 1.05/1.26/1.47 ad [share0.8]",
+  "damage:physical 75/126/189 + 0.45/0.54/0.63 ad [crit,share0.8]"
+ ],
+ "Akshan.P": [
+  "damage:physical 0.5 ad [share0.8]",
+  "damage:magic 10..100 + 0.4 ap"
+ ],
+ "Alistar.Q": [
+  "damage:magic 60/100/140/180/220 + 0.8 ap"
+ ],
+ "Alistar.W": [
+  "damage:magic 55/110/165/220/275 + 1 ap"
+ ],
+ "Alistar.E": [
+  "damage:magic 80/110/140/170/200 + 0.7 ap [dur5,share0.7]",
+  "damage:magic 20/65/110/155/200 [share0.5]"
+ ],
+ "Alistar.R": [
+  "shield 0.308/0.364/0.42 maxHealth [self]"
+ ],
+ "Ambessa.Q": [
+  "damage:physical 40/60/80/100/120 + 0.6 bonusAd + 0.04/0.045/0.05/0.055/0.06(+0.0003/bonusAd) targetMaxHealth [share0.75]",
+  "damage:physical 50/75/100/125/150 + 0.9 bonusAd + 0.04/0.045/0.05/0.055/0.06(+0.0004/bonusAd) targetMaxHealth [share0.75]"
+ ],
+ "Ambessa.W": [
+  "shield 50/97.6471/145.2941/192.9412/240.5882 + 1.5 bonusAd [self]",
+  "damage:physical 50/75/100/125/150 + 0.5 bonusAd"
+ ],
+ "Ambessa.E": [
+  "damage:physical 40/60/80/100/120 + 0.5 bonusAd"
+ ],
+ "Ambessa.R": [
+  "damage:physical 150/250/350 + 0.8 bonusAd"
+ ],
+ "Amumu.Q": [
+  "damage:magic 70/95/120/145/170 + 0.85 ap"
+ ],
+ "Amumu.W": [
+  "damage:magic 10 + 0.01/0.0125/0.015/0.0175/0.02(+0.0001/ap) targetMaxHealth [/s]"
+ ],
+ "Amumu.E": [
+  "damage:magic 65/95/125/155/185 + 0.5 ap"
+ ],
+ "Amumu.R": [
+  "damage:magic 200/300/400 + 0.8 ap"
+ ],
+ "Anivia.Q": [
+  "damage:magic 50/70/90/110/130 + 0.25 ap",
+  "damage:magic 60/95/130/165/200 + 0.45 ap"
+ ],
+ "Anivia.E": [
+  "damage:magic 96.25/140/183.75/227.5/271.25 + 0.9625 ap"
+ ],
+ "Anivia.R": [
+  "damage:magic 75/112.5/150 + 0.3125 ap [/s]"
+ ],
+ "Annie.Q": [
+  "damage:magic 80/125/170/215/260 + 0.8 ap"
+ ],
+ "Annie.W": [
+  "damage:magic 70/110/150/190/230 + 0.8 ap"
+ ],
+ "Annie.E": [
+  "shield 60/95/130/165/200 + 0.4 ap [ally]",
+  "damage:magic 25/35/45/55/65 + 0.4 ap"
+ ],
+ "Annie.R": [
+  "damage:magic 150/275/400 + 0.75 ap",
+  "damage:magic 10/15/20 + 0.04 ap [/s,dur10,share0.6]",
+  "damage:magic 105/175/245 + 0.35 ap"
+ ],
+ "Aphelios.Q": [
+  "damage:physical 51/69/105/123/159/159 + 0.382/0.414/0.478/0.51/0.574/0.574 bonusAd + 0.78 ap + 0.58 ad"
+ ],
+ "Aphelios.R": [
+  "damage:physical 125/175/225 + 0.2 bonusAd + 1 ap",
+  "damage:physical 1 ad [crit]"
+ ],
+ "Ashe.Q": [
+  "damage:physical 0.6/0.9/1.2/1.5/1.8 ad [crit]"
+ ],
+ "Ashe.W": [
+  "damage:physical 60/95/130/165/200 + 1 bonusAd"
+ ],
+ "Ashe.R": [
+  "damage:magic 200/400/600 + 1.2 ap"
+ ],
+ "AurelionSol.Q": [
+  "damage:magic 45/60/75/90/105 + 0.55 ap [/s,dur3.25]",
+  "damage:magic 60/70/80/90/100 + 0.3 ap + 0 targetMaxHealth [/s,dur3.25]"
+ ],
+ "AurelionSol.E": [
+  "damage:magic 10/16/22/28/34 + 0.12/0.13/0.14/0.15/0.16 ap [/s,dur5,share0.6]"
+ ],
+ "AurelionSol.R": [
+  "damage:magic 150/250/350 + 0.75 ap"
+ ],
+ "Aurora.Q": [
+  "damage:magic 45/70/95/120/145 + 0.4 ap [onhit]",
+  "damage:magic 56.25/87.5/118.75/150/181.25 + 0.5 ap [onhit,share0.8]"
+ ],
+ "Aurora.E": [
+  "damage:magic 80/120/160/200/240 + 0.7 ap"
+ ],
+ "Aurora.R": [
+  "damage:magic 175/275/375 + 0.7 ap"
+ ],
+ "Azir.Q": [
+  "damage:magic 75/95/115/135/155 + 0.35/0.4/0.45/0.5/0.55 ap"
+ ],
+ "Azir.E": [
+  "shield 70/110/150/190/230 + 0.6 ap [self]",
+  "damage:magic 70/110/150/190/230 + 0.6 ap"
+ ],
+ "Azir.R": [
+  "damage:magic 200/400/600 + 0.75 ap"
+ ],
+ "Azir.P": [
+  "damage:magic 50..182 + 0.35..0.65 ap + -1 ad"
+ ],
+ "Bard.Q": [
+  "damage:magic 80/125/170/215/260 + 1 ap"
+ ],
+ "Bard.W": [
+  "heal 37.5/68.75/100/131.25/162.5 + 0.55 ap [ally]"
+ ],
+ "Belveth.Q": [
+  "damage:physical 12/14/16/18/20 + 1.05 ad"
+ ],
+ "Belveth.W": [
+  "damage:magic 80/140/200/260/320 + 1.5 ap"
+ ],
+ "Belveth.E": [
+  "damage:physical 90/108/126/144/162 + 1.08 ad [share0.8]"
+ ],
+ "Belveth.R": [
+  "damage:true 150/200/250 + 1.5 ap + 0.2 targetMissingHealth [share0.5]"
+ ],
+ "Belveth.P": [
+  "damage:true 0..30 + 0..0.15 bonusAd"
+ ],
+ "Blitzcrank.Q": [
+  "damage:magic 110/160/210/260/310 + 1.2 ap"
+ ],
+ "Blitzcrank.E": [
+  "damage:physical 1 ad + 0.25 ap"
+ ],
+ "Blitzcrank.R": [
+  "damage:magic 275/400/525 + 1 ap"
+ ],
+ "Brand.Q": [
+  "damage:magic 70/100/130/160/190 + 0.65 ap"
+ ],
+ "Brand.W": [
+  "damage:magic 84.375/135/185.625/236.25/286.875 + 0.7875 ap"
+ ],
+ "Brand.E": [
+  "damage:magic 55/80/105/130/155 + 0.6 ap"
+ ],
+ "Brand.R": [
+  "damage:magic 200/350/500 + 0.6 ap"
+ ],
+ "Brand.P": [
+  "damage:magic 0.02 targetMaxHealth [dur4]"
+ ],
+ "Braum.Q": [
+  "damage:magic 75/120/165/210/255 + 0.025 maxHealth"
+ ],
+ "Braum.R": [
+  "damage:magic 150/250/350 + 0.6 ap"
+ ],
+ "Briar.Q": [
+  "damage:physical 60/85/110/135/160 + 0.6 ap + 0.8 bonusAd"
+ ],
+ "Briar.W": [
+  "damage:physical 5/20/35/50/65 + 0.05 ad + 0.09(+0.0003/bonusAd) targetMissingHealth"
+ ],
+ "Briar.E": [
+  "damage:magic 80/115/150/185/220 + 1 bonusAd + 1 ap [share0.8]",
+  "damage:magic 140/215/290/365/440 + 2.4 bonusAd + 2.4 ap [share0.3]",
+  "heal 0.1/0.115/0.13/0.145/0.16 maxHealth [dur1,self]"
+ ],
+ "Briar.R": [
+  "damage:magic 150/250/350 + 1.3 ap"
+ ],
+ "Caitlyn.Q": [
+  "damage:physical 50/95/140/185/230 + 1.25/1.45/1.65/1.85/2.05 ad"
+ ],
+ "Caitlyn.W": [
+  "damage:physical 35/80/125/170/215 + 0.3 bonusAd [share0.2]"
+ ],
+ "Caitlyn.E": [
+  "damage:magic 80/130/180/230/280 + 0.8 ap"
+ ],
+ "Caitlyn.R": [
+  "damage:physical 210/332.5/455 + 0.7 bonusAd",
+  "damage:physical 90/142.5/195 + 0.3 bonusAd [crit]"
+ ],
+ "Camille.Q": [
+  "damage:physical 0.2/0.25/0.3/0.35/0.4 ad",
+  "damage:physical 0.4/0.5/0.6/0.7/0.8 ad"
+ ],
+ "Camille.W": [
+  "damage:physical 60/85/110/135/160 + 0.6 bonusAd",
+  "damage:physical 0.07/0.075/0.08/0.085/0.09(+0.0003/bonusAd) targetMaxHealth [share0.7]"
+ ],
+ "Camille.E": [
+  "damage:physical 60/90/120/150/180 + 0.75 bonusAd"
+ ],
+ "Camille.R": [
+  "damage:magic 0.12/0.24/0.4 targetCurrentHealth"
+ ],
+ "Cassiopeia.Q": [
+  "damage:magic 65/100/135/170/205 + 0.75 ap [dur3]"
+ ],
+ "Cassiopeia.W": [
+  "damage:magic 20/25/30/35/40 + 0.1 ap [/s,dur5,share0.5]"
+ ],
+ "Cassiopeia.E": [
+  "damage:magic 50/62.3528/74.7056/87.0584/99.4112 + 0.2 ap",
+  "damage:magic 20/45/70/95/120 + 0.45 ap [share0.85]",
+  "heal 0.1/0.115/0.13/0.145/0.16 ap [share0.85,self]"
+ ],
+ "Cassiopeia.R": [
+  "damage:magic 125/225/325 + 0.75 ap"
+ ],
+ "Chogath.Q": [
+  "damage:magic 80/135/190/245/300 + 1 ap"
+ ],
+ "Chogath.W": [
+  "damage:magic 80/130/180/230/280 + 0.7 ap"
+ ],
+ "Chogath.E": [
+  "damage:magic 90/150/210/270/330 + 0.9 ap + 0.075/0.0855/0.096/0.1065/0.117 targetMaxHealth"
+ ],
+ "Chogath.R": [
+  "damage:true 300/475/650 + 0.5 ap + 0.1 bonusHealth"
+ ],
+ "Corki.Q": [
+  "damage:magic 60/105/150/195/240 + 1.25 bonusAd + 1 ap"
+ ],
+ "Corki.W": [
+  "damage:magic 150/225/300/375/450 + 1.5 ap + 2 bonusAd [share0.5]"
+ ],
+ "Corki.E": [
+  "damage:physical 80/130/180/230/280 + 2.4 bonusAd [dur4,share0.7]"
+ ],
+ "Corki.R": [
+  "damage:physical 133.3333/253.3333/373.3333 + 1.2 bonusAd"
+ ],
+ "Corki.P": [
+  "damage:true 0.2 ad [crit]"
+ ],
+ "Darius.Q": [
+  "damage:physical 43.5/69.6/95.7/121.8/147.9 + 0.87/0.957/1.044/1.131/1.218 ad"
+ ],
+ "Darius.W": [
+  "damage:physical 0.4/0.45/0.5/0.55/0.6 ad"
+ ],
+ "Darius.R": [
+  "damage:true 225/450/675 + 1.35 bonusAd"
+ ],
+ "Darius.P": [
+  "damage:physical 13..30 + 0.3 bonusAd [dur5]"
+ ],
+ "Diana.Q": [
+  "damage:magic 70/105/140/175/210 + 0.7 ap"
+ ],
+ "Diana.W": [
+  "damage:magic 60/96/132/168/204 + 0.54 ap",
+  "shield 67.5/90/112.5/135/157.5 + 0.45 ap + 0.21 bonusHealth [self]"
+ ],
+ "Diana.E": [
+  "damage:magic 50/70/90/110/130 + 0.6 ap"
+ ],
+ "Diana.R": [
+  "damage:magic 200/300/400 + 0.6 ap"
+ ],
+ "Diana.P": [
+  "damage:magic 6.6667..73.3333 + 0.1667 ap"
+ ],
+ "DrMundo.Q": [
+  "damage:magic 0.2/0.225/0.25/0.275/0.3 targetCurrentHealth"
+ ],
+ "DrMundo.W": [
+  "damage:magic 20/35/50/65/80 [/s,dur4]",
+  "damage:magic 20/35/50/65/80 + 0.07 bonusHealth"
+ ],
+ "DrMundo.E": [
+  "damage:physical 6/18/30/42/54 + 0.06 bonusHealth"
+ ],
+ "DrMundo.R": [
+  "heal 0.075/0.1/0.125 maxHealth [self]",
+  "heal 0.2/0.4/0.6 maxHealth [self]"
+ ],
+ "Draven.E": [
+  "damage:physical 75/110/145/180/215 + 0.5 bonusAd"
+ ],
+ "Draven.R": [
+  "damage:physical 300/450/600 + 1.65/1.95/2.25 bonusAd [share0.8]"
+ ],
+ "Draven.P": [
+  "damage:physical 40..60 + 0.75..1.15 bonusAd [share0.75]"
+ ],
+ "Ekko.Q": [
+  "damage:magic 80/95/110/125/140 + 0.3 ap",
+  "damage:magic 40/65/90/115/140 + 0.7 ap [share0.8]"
+ ],
+ "Ekko.W": [
+  "shield 100/120/140/160/180 + 1.5 ap [share0.6,self]"
+ ],
+ "Ekko.E": [
+  "damage:magic 50/75/100/125/150 + 0.4 ap"
+ ],
+ "Ekko.R": [
+  "damage:magic 200/350/500 + 1.75 ap",
+  "heal 200/300/400 + 1.2 ap [self]"
+ ],
+ "Ekko.P": [
+  "damage:magic 15..70 + 0.4 ap"
+ ],
+ "Elise.Q": [
+  "damage:magic 40/70/100/130/160 + 0.04(+0.0003/ap) targetCurrentHealth",
+  "damage:magic 50/80/110/140/170",
+  "damage:magic 0.08(+0.0003/ap) targetMissingHealth"
+ ],
+ "Elise.W": [
+  "damage:magic 60/100/140/180/220 + 0.75 ap [share0.7]"
+ ],
+ "Elise.P": [
+  "damage:magic 14..44 + 0.15 ap [share0.5]",
+  "damage:magic 20..80 + 0.3 ap [share0.4]"
+ ],
+ "Evelynn.Q": [
+  "damage:magic 145/195/245/295/345 + 1.75 ap [share0.8]"
+ ],
+ "Evelynn.E": [
+  "damage:magic 66/99/132/165/198 + 0.021(+0.0001/ap) targetMaxHealth + 0.012(+0.0001/ap) targetMaxHealth"
+ ],
+ "Evelynn.R": [
+  "damage:magic 212.5/425/637.5 + 1.275 ap"
+ ],
+ "Ezreal.Q": [
+  "damage:physical 20/45/70/95/120 + 1.3 ad + 0.4 ap [onhit]"
+ ],
+ "Ezreal.W": [
+  "damage:magic 80/135/190/245/300 + 1.15 bonusAd + 1 ap"
+ ],
+ "Ezreal.E": [
+  "damage:magic 80/130/180/230/280 + 0.6 bonusAd + 0.75 ap"
+ ],
+ "Ezreal.R": [
+  "damage:magic 350/600/850 + 1.1 bonusAd + 1.2 ap"
+ ],
+ "Fiddlesticks.Q": [
+  "damage:magic 0.02/0.0225/0.025/0.0275/0.03(+0.0001/ap) targetCurrentHealth + 0.04/0.045/0.05/0.055/0.06(+0.0003/ap) targetCurrentHealth"
+ ],
+ "Fiddlesticks.W": [
+  "damage:magic 60/90/120/150/180 + 0.45 ap [/s,dur2,share0.8]",
+  "damage:magic 0.12/0.145/0.17/0.195/0.22 targetMissingHealth [share0.8]"
+ ],
+ "Fiddlesticks.E": [
+  "damage:magic 70/105/140/175/210 + 0.5 ap"
+ ],
+ "Fiddlesticks.R": [
+  "damage:magic 750/1250/1750 + 2.5 ap [dur5,share0.6]"
+ ],
+ "Fiora.Q": [
+  "damage:physical 70/80/90/100/110 + 0.9/0.95/1/1.05/1.1 bonusAd"
+ ],
+ "Fiora.W": [
+  "damage:magic 110/150/190/230/270 + 1 ap"
+ ],
+ "Fiora.E": [
+  "damage:physical 0.6/0.7/0.8/0.9/1 ad"
+ ],
+ "Fiora.R": [
+  "damage:true 0.12(+0.0016/bonusAd) targetMaxHealth [share0.75]",
+  "heal 80/105/130 + 0.7 bonusAd [/s,dur5,share0.5,self]"
+ ],
+ "Fiora.P": [
+  "damage:true 0.0075(+0.0001/bonusAd) targetMaxHealth"
+ ],
+ "Fizz.Q": [
+  "damage:physical 1 ad",
+  "damage:magic 10/25/40/55/70 + 0.55 ap"
+ ],
+ "Fizz.W": [
+  "damage:magic 50/75/100/125/150 + 0.45 ap",
+  "damage:magic 60/75/90/105/120 + 0.9 ap [share0.8]"
+ ],
+ "Fizz.E": [
+  "damage:magic 80/130/180/230/280 + 0.95 ap"
+ ],
+ "Fizz.R": [
+  "damage:magic 225/375/525 + 0.75 ap"
+ ],
+ "Fizz.P": [
+  "damage:magic 10..30 + 0.0833 ap"
+ ],
+ "Galio.Q": [
+  "damage:magic 70/105/140/175/210 + 0.7 ap",
+  "damage:magic 0.08(+0.0004/ap) targetMaxHealth [dur2,share0.6]"
+ ],
+ "Galio.W": [
+  "shield 0.08/0.11/0.14/0.17/0.2 maxHealth [self]",
+  "damage:magic 40/60/80/100/120 + 0.6 ap"
+ ],
+ "Galio.E": [
+  "damage:magic 100/135/170/205/240 + 1 ap"
+ ],
+ "Galio.R": [
+  "damage:magic 150/250/350 + 0.7 ap + 1 bonusMr"
+ ],
+ "Galio.P": [
+  "damage:magic 3..23 + 0 ad + 0.08 ap + 0.12 bonusMr"
+ ],
+ "Gangplank.Q": [
+  "damage:physical 10/40/70/100/130 + 1 ad [crit,onhit]"
+ ],
+ "Gangplank.W": [
+  "heal 45/70/95/120/145 + 0.9 ap + 0.065 maxHealth [self]"
+ ],
+ "Gangplank.E": [
+  "damage:physical 75/95/115/135/155 + 1 ad [crit,share0.6]"
+ ],
+ "Gangplank.R": [
+  "damage:magic 480/840/1200 + 1.2 ap [share0.4]"
+ ],
+ "Garen.Q": [
+  "damage:physical 30/60/90/120/150 + 0.5 ad"
+ ],
+ "Garen.W": [
+  "shield 65/85/105/125/145 + 0.18 bonusHealth [self]"
+ ],
+ "Garen.E": [
+  "damage:physical 35/61.25/87.5/113.75/140 + 3.5/3.7625/4.025/4.2875/4.55 ad [crit,share0.75]"
+ ],
+ "Garen.R": [
+  "damage:true 125/200/275 + 0.25/0.3/0.35 targetMissingHealth"
+ ],
+ "Gnar.Q": [
+  "damage:physical 5/45/85/125/165 + 1.35 ad [share0.8]"
+ ],
+ "Gnar.E": [
+  "damage:physical 50/85/120/155/190 + 0.06 maxHealth"
+ ],
+ "Gnar.R": [
+  "damage:physical 250/375/500 + 1.25 ap + 0.625 bonusAd"
+ ],
+ "Gnar.P": [
+  "damage:magic 0..13.3333 + 0.3333 ap",
+  "damage:magic 0.02..0.0467 targetMaxHealth"
+ ],
+ "Gragas.Q": [
+  "damage:magic 100/150/200/250/300 + 1 ap"
+ ],
+ "Gragas.W": [
+  "damage:magic 20/50/80/110/140 + 0.7 ap + 0.07 targetMaxHealth"
+ ],
+ "Gragas.E": [
+  "damage:magic 80/125/170/215/260 + 0.6 ap"
+ ],
+ "Gragas.R": [
+  "damage:magic 200/300/400 + 0.8 ap"
+ ],
+ "Graves.Q": [
+  "damage:physical 50/75/100/125/150 + 0.55 bonusAd",
+  "damage:physical 80/125/170/215/260 + 0.45/0.6/0.75/0.9/1.05 bonusAd [share0.7]"
+ ],
+ "Graves.W": [
+  "damage:magic 60/110/160/210/260 + 0.6 ap"
+ ],
+ "Graves.R": [
+  "damage:physical 275/425/575 + 1.5 bonusAd"
+ ],
+ "Graves.P": [
+  "damage:physical 0.0497..0.4996 ad"
+ ],
+ "Gwen.Q": [
+  "damage:magic 90/127/164/201/238 + 0.5 ap"
+ ],
+ "Gwen.E": [
+  "damage:magic 60 + 0.8 ap"
+ ],
+ "Gwen.R": [
+  "damage:magic 30/50/70 + 0.1 ap [share0.75]",
+  "damage:magic 90/150/210 + 0.3 ap [share0.75]",
+  "damage:magic 150/250/350 + 0.5 ap [share0.75]",
+  "damage:magic 0.09(+0.0005/ap) targetMaxHealth [share0.75]"
+ ],
+ "Gwen.P": [
+  "damage:magic 0.01(+0.0001/ap) targetMaxHealth"
+ ],
+ "Hecarim.Q": [
+  "damage:physical 60/90/120/150/180 + 0.9 bonusAd"
+ ],
+ "Hecarim.W": [
+  "damage:magic 80/120/160/200/240 + 0.8 ap [dur4,share0.7]"
+ ],
+ "Hecarim.E": [
+  "damage:physical 45/67.5/90/112.5/135 + 0.75 bonusAd"
+ ],
+ "Hecarim.R": [
+  "damage:magic 150/250/350 + 1 ap"
+ ],
+ "Heimerdinger.Q": [
+  "damage:magic 7/11/15/19/23 + 0.35 ap [/s,dur8,share0.7]",
+  "damage:magic 40/60/80/100/120 + 0.55 ap [share0.7]"
+ ],
+ "Heimerdinger.W": [
+  "damage:magic 90/135/180/225/270 + 1.03 ap [share0.7]"
+ ],
+ "Heimerdinger.E": [
+  "damage:magic 60/100/140/180/220 + 0.6 ap"
+ ],
+ "Heimerdinger.R": [
+  "damage:magic 503/697.5/892 + 1.83 ap [share0.5]"
+ ],
+ "Hwei.Q": [
+  "damage:magic 50/80/110/140/170 + 0.8 ap + 0.03/0.04/0.05/0.06/0.07 targetMaxHealth"
+ ],
+ "Hwei.W": [
+  "shield 100/140/180/220/260 + 0.6 ap [share0.5,ally]"
+ ],
+ "Hwei.E": [
+  "damage:magic 70/110/150/190/230 + 0.65 ap"
+ ],
+ "Hwei.R": [
+  "damage:magic 10/20/30 + 0.05 ap [/s,dur3]",
+  "damage:magic 200/325/450 + 0.8 ap"
+ ],
+ "Hwei.P": [
+  "damage:magic 16..114 + 0.14 ap"
+ ],
+ "Illaoi.Q": [
+  "damage:physical 9.9/45.0529/83.2235/124.4118/168.6177 + 1.21/1.265/1.32/1.375/1.43 ad + 0.44/0.46/0.48/0.5/0.52 ap [share0.7]"
+ ],
+ "Illaoi.W": [
+  "damage:physical 0.03/0.035/0.04/0.045/0.05(+0.0004/ad) targetMaxHealth"
+ ],
+ "Illaoi.R": [
+  "damage:physical 150/250/350 + 0.5 bonusAd"
+ ],
+ "Irelia.Q": [
+  "damage:physical 5/25/45/65/85 + 0.8 ad",
+  "heal 0.09/0.1/0.11/0.12/0.13 ad [self]"
+ ],
+ "Irelia.W": [
+  "damage:physical 20/40/60/80/100 + 0.8 ad + 1 ap"
+ ],
+ "Irelia.E": [
+  "damage:magic 70/110/150/190/230 + 1 ap"
+ ],
+ "Irelia.R": [
+  "damage:magic 125/200/275 + 1 ap",
+  "damage:magic 125/200/275 + 1 ap [share0.5]"
+ ],
+ "Irelia.P": [
+  "damage:magic 10..61 + 0.2 bonusAd [share0.8]"
+ ],
+ "Ivern.Q": [
+  "damage:magic 80/125/170/215/260 + 0.7 ap"
+ ],
+ "Ivern.E": [
+  "shield 75/115/155/195/235 + 0.5 ap [ally]",
+  "damage:magic 70/90/110/130/150 + 0.8 ap"
+ ],
+ "Ivern.R": [
+  "damage:magic 180/280/380 + 1 ap",
+  "damage:physical 420/600/780 + 0.9 ap"
+ ],
+ "Janna.Q": [
+  "damage:magic 70/112.5/155/197.5/240 + 0.65 ap"
+ ],
+ "Janna.W": [
+  "damage:magic 74/105/136/167/198 + 0.5 ap"
+ ],
+ "Janna.E": [
+  "shield 80/120/160/200/240 + 0.55 ap [ally]"
+ ],
+ "Janna.R": [
+  "heal 300/450/600 + 1.5 ap [dur3,share0.7,ally]"
+ ],
+ "JarvanIV.Q": [
+  "damage:physical 90/130/170/210/250 + 1.45 bonusAd"
+ ],
+ "JarvanIV.W": [
+  "shield 60/80/100/120/140 + 0.7 bonusAd [self]",
+  "shield 0.013 maxHealth [self]"
+ ],
+ "JarvanIV.E": [
+  "damage:magic 80/120/160/200/240 + 0.8 ap"
+ ],
+ "JarvanIV.R": [
+  "damage:physical 200/325/450 + 1.8 bonusAd"
+ ],
+ "Jax.Q": [
+  "damage:physical 65/105/145/185/225 + 1 bonusAd"
+ ],
+ "Jax.W": [
+  "damage:magic 50/85/120/155/190 + 0.6 ap"
+ ],
+ "Jax.E": [
+  "damage:magic 60/105/150/195/240 + 1.05 ap + 0.06 targetMaxHealth"
+ ],
+ "Jax.R": [
+  "damage:magic 100/175/250 + 1 ap"
+ ],
+ "Jax.P": [
+  "damage:magic 0..61.6667 + 0..0.2 ap"
+ ],
+ "Jayce.Q": [
+  "damage:physical 60/110/160/210/260/310 + 1.35 bonusAd",
+  "damage:physical 96/145.2/194.4/243.6/292.8/342 + 1.56 bonusAd [share0.7]"
+ ],
+ "Jayce.W": [
+  "damage:magic 140/200/260/320/380/440 + 1 ap [share0.6]",
+  "damage:physical 2.1/2.34/2.58/2.82/3.06/3.3 ad [crit,share0.9]"
+ ],
+ "Jayce.E": [
+  "damage:magic 1 bonusAd + 0.08/0.108/0.136/0.164/0.192/0.22 targetMaxHealth"
+ ],
+ "Jhin.Q": [
+  "damage:physical 44/69/94/119/144 + 0.44/0.515/0.59/0.665/0.74 ad + 0.6 ap"
+ ],
+ "Jhin.W": [
+  "damage:physical 70/105/140/175/210 + 0.5 ad"
+ ],
+ "Jhin.E": [
+  "damage:magic 20/80/140/200/260 + 1.2 ad + 1 ap [share0.3]"
+ ],
+ "Jhin.R": [
+  "damage:physical 800/1600/2400 + 3.125 ad [share0.7]"
+ ],
+ "Jinx.Q": [
+  "damage:physical 0.1875/0.3438/0.5/0.6563/0.8125 ad [/s,crit]"
+ ],
+ "Jinx.W": [
+  "damage:physical 10/60/110/160/210 + 1.4 ad [share0.6]"
+ ],
+ "Jinx.E": [
+  "damage:magic 90/140/190/240/290 + 1 ap [share0.4]"
+ ],
+ "Jinx.R": [
+  "damage:physical 110/192.5/275 + 0.66 bonusAd",
+  "damage:physical 0.25/0.3/0.35 targetMissingHealth"
+ ],
+ "KSante.Q": [
+  "damage:physical 70/100/130/160/190 + 0.4 bonusArmor + 0.4 bonusMr"
+ ],
+ "KSante.W": [
+  "damage:physical 45/85/125/165/205 + 0.08(+0.0002/bonusArmor,0.0002/bonusMr) targetMaxHealth"
+ ],
+ "KSante.E": [
+  "shield 70/112.5/155/197.5/240 + 0.135 bonusHealth [self]"
+ ],
+ "KSante.R": [
+  "damage:physical 80/115/150",
+  "damage:physical 80/115/150 + 0.05 bonusHealth"
+ ],
+ "Kaisa.Q": [
+  "damage:physical 90/123.75/157.5/191.25/225 + 1.2375 bonusAd + 0.45 ap"
+ ],
+ "Kaisa.W": [
+  "damage:magic 30/55/80/105/130 + 1.3 ad + 0.45 ap"
+ ],
+ "Kaisa.R": [
+  "shield 100/150/200 + 0.9/1.35/1.8 ad + 1.2 ap [self]"
+ ],
+ "Kaisa.P": [
+  "damage:magic 6..46 + 0.18 ap",
+  "damage:magic 0.03(+0.0001/ap) targetMissingHealth"
+ ],
+ "Kalista.Q": [
+  "damage:physical 10/75/140/205/270 + 1.05 ad"
+ ],
+ "Kalista.E": [
+  "damage:physical 33/71/109/147/185 + 1.5/1.8/2.1/2.4/2.7 ad + 2.65 ap [share0.8]"
+ ],
+ "Karma.Q": [
+  "damage:magic 60/110/160/210/260 + 0.7 ap"
+ ],
+ "Karma.W": [
+  "damage:magic 40/65/90/115/140 + 0.45 ap",
+  "damage:magic 40/65/90/115/140 + 0.45 ap [share0.6]"
+ ],
+ "Karma.E": [
+  "shield 80/130/180/230/280 + 0.6 ap [ally]"
+ ],
+ "Karma.R": [
+  "damage:magic 40/100/160/220 + 0.3 ap",
+  "damage:magic 40/130/220/310 + 0.5 ap [share0.6]"
+ ],
+ "Karthus.Q": [
+  "damage:magic 60/88.5/117/145.5/174 + 0.525 ap [share0.7]"
+ ],
+ "Karthus.E": [
+  "damage:magic 30/50/70/90/110 + 0.2 ap [/s]"
+ ],
+ "Karthus.R": [
+  "damage:magic 200/350/500 + 0.7 ap"
+ ],
+ "Kassadin.Q": [
+  "damage:magic 65/95/125/155/185 + 0.8 ap",
+  "shield 80/110/140/170/200 + 0.3 ap [self]"
+ ],
+ "Kassadin.W": [
+  "damage:magic 50/75/100/125/150 + 0.8 ap"
+ ],
+ "Kassadin.E": [
+  "damage:magic 70/100/130/160/190 + 0.7 ap"
+ ],
+ "Kassadin.R": [
+  "damage:magic 115/162.5/238.3315 + 0.57/0.605/0.6633 ap + 0.03/0.035/0.0433 maxMana"
+ ],
+ "Kassadin.P": [
+  "damage:magic 25 + 0.1 ap"
+ ],
+ "Katarina.Q": [
+  "damage:magic 80/115/150/185/220 + 0.4 ap"
+ ],
+ "Katarina.E": [
+  "damage:magic 20/30/40/50/60 + 0.25 ap + 0.4 ad"
+ ],
+ "Katarina.R": [
+  "damage:magic 375/562.5/750 + 2.85 ap [share0.6]",
+  "damage:physical 2.4 bonusAd [share0.6]"
+ ],
+ "Katarina.P": [
+  "damage:magic 27.2738..96.0062 + 0.24 bonusAd + 0.28..0.4 ap"
+ ],
+ "Kayle.Q": [
+  "damage:magic 60/90/120/150/180 + 0.5 ap + 0.6 bonusAd"
+ ],
+ "Kayle.W": [
+  "heal 55/80/105/130/155 + 0.25 ap [ally]"
+ ],
+ "Kayle.E": [
+  "damage:magic 0.08/0.085/0.09/0.095/0.1(+0.0001/ap) targetMissingHealth"
+ ],
+ "Kayle.R": [
+  "damage:magic 200/300/400 + 0.7 ap + 1 bonusAd"
+ ],
+ "Kayle.P": [
+  "damage:magic 15..35 + 0.2 ap + 0.1 bonusAd",
+  "damage:magic 0..41 + 0..0.25 ap + 0..0.1 bonusAd"
+ ],
+ "Kayn.Q": [
+  "damage:physical 150/210/270/330/390 + 1.7 bonusAd [share0.8]"
+ ],
+ "Kayn.W": [
+  "damage:physical 85/130/175/220/265 + 1.1 bonusAd"
+ ],
+ "Kayn.E": [
+  "heal 90/100/110/120/130 + 0.45 bonusAd [self]"
+ ],
+ "Kayn.R": [
+  "damage:physical 150/250/350 + 1.5 bonusAd"
+ ],
+ "Kennen.Q": [
+  "damage:magic 75/125/175/225/275 + 0.75 ap"
+ ],
+ "Kennen.W": [
+  "damage:magic 70/95/120/145/170 + 0.8 ap"
+ ],
+ "Kennen.E": [
+  "damage:magic 80/120/160/200/240 + 0.8 ap"
+ ],
+ "Kennen.R": [
+  "damage:magic 300/600/900 + 1.875 ap [share0.6]"
+ ],
+ "Kennen.P": [
+  "damage:magic 7..15 + 0.07 ap + 0.16..0.24 bonusAd"
+ ],
+ "Khazix.Q": [
+  "damage:physical 124/162.75/201.5/240.25/279 + 1.6275 bonusAd"
+ ],
+ "Khazix.W": [
+  "damage:physical 75/105/135/165/195 + 1 bonusAd",
+  "heal 55/75/95/115/135 + 0.5 ap [self]"
+ ],
+ "Khazix.E": [
+  "damage:physical 65/100/135/170/205 + 0.4 bonusAd"
+ ],
+ "Khazix.R": [
+  "damage:magic 114/184/254 + 1 bonusAd"
+ ],
+ "Kindred.Q": [
+  "damage:physical 40/65/90/115/140 + 0.75 bonusAd"
+ ],
+ "Kindred.W": [
+  "damage:magic 125/150/175/200/225 + 1 bonusAd + 1 ap + 0.075 targetCurrentHealth"
+ ],
+ "Kindred.E": [
+  "damage:physical 40/55/70/85/100 + 0.5 bonusAd + 0.025 targetMissingHealth",
+  "damage:physical 40/55/70/85/100 + 0.5 bonusAd + 0.025 targetMissingHealth [crit]"
+ ],
+ "Kindred.R": [
+  "heal 225/300/375 [ally]"
+ ],
+ "Kled.Q": [
+  "damage:physical 30/55/80/105/130 + 0.6 bonusAd",
+  "damage:physical 60/110/160/210/260 + 1.2 bonusAd [share0.7]"
+ ],
+ "Kled.W": [
+  "damage:physical 20/30/40/50/60 + 0.045/0.05/0.055/0.06/0.065(+0.0002/bonusAd,0/bonusHealth) targetMaxHealth"
+ ],
+ "Kled.E": [
+  "damage:physical 70/120/170/220/270 + 1.1 bonusAd [share0.8]"
+ ],
+ "Kled.R": [
+  "shield 100/150/200 + 1.5 bonusAd [self]",
+  "damage:magic 0.08/0.12/0.16(+0.0006/bonusAd) targetMaxHealth"
+ ],
+ "KogMaw.Q": [
+  "damage:magic 80/125/170/215/260 + 0.9 ap"
+ ],
+ "KogMaw.E": [
+  "damage:magic 70/110/150/190/230 + 0.65 ap"
+ ],
+ "KogMaw.R": [
+  "damage:magic 150.4167/210.4167/270.4167 + 0.525/0.6/0.675 ap + 1.125 bonusAd [share0.6]"
+ ],
+ "KogMaw.P": [
+  "damage:magic 0.03..0.06(+0.0001/ap) targetMaxHealth [share0.5]"
+ ],
+ "Leblanc.Q": [
+  "damage:magic 65/90/115/140/165 + 0.35 ap",
+  "damage:magic 65/90/115/140/165 + 0.35 ap [share0.8]"
+ ],
+ "Leblanc.W": [
+  "damage:magic 75/115/155/195/235 + 0.9 ap"
+ ],
+ "Leblanc.E": [
+  "damage:magic 50/70/90/110/130 + 0.4 ap",
+  "damage:magic 80/120/160/200/240 + 0.85 ap [share0.6]"
+ ],
+ "Leblanc.R": [
+  "damage:magic 150/315/480 + 0.9 ap"
+ ],
+ "LeeSin.Q": [
+  "damage:physical 60/90/120/150/180 + 0.9 bonusAd",
+  "damage:physical 90/135/180/225/270 + 1.35 bonusAd"
+ ],
+ "LeeSin.W": [
+  "shield 60/105/150/195/240 + 0.8 ap [self]"
+ ],
+ "LeeSin.E": [
+  "damage:magic 35/60/85/110/135 + 0.9 ad [onhit]"
+ ],
+ "LeeSin.R": [
+  "damage:physical 150/350/550 + 2 bonusAd"
+ ],
+ "Leona.Q": [
+  "damage:magic 10/35/60/85/110 + 0.3 ap"
+ ],
+ "Leona.W": [
+  "damage:magic 55/85/115/145/175 + 0.4 ap"
+ ],
+ "Leona.E": [
+  "damage:magic 50/90/130/170/210 + 0.4 ap"
+ ],
+ "Leona.R": [
+  "damage:magic 150/225/300 + 0.8 ap"
+ ],
+ "Lillia.Q": [
+  "damage:magic 35/45/55/65/75 + 0.35 ap",
+  "damage:true 35/45/55/65/75 + 0.35 ap"
+ ],
+ "Lillia.W": [
+  "damage:magic 160/200/240/280/320 + 0.7 ap [share0.7]"
+ ],
+ "Lillia.E": [
+  "damage:magic 60/85/110/135/160 + 0.5 ap"
+ ],
+ "Lillia.R": [
+  "damage:magic 100/150/200 + 0.4 ap"
+ ],
+ "Lillia.P": [
+  "damage:magic 0.05(+0.0001/ap) targetMaxHealth [dur3]"
+ ],
+ "Lissandra.Q": [
+  "damage:magic 80/115/150/185/220 + 0.75 ap"
+ ],
+ "Lissandra.W": [
+  "damage:magic 70/105/140/175/210 + 0.7 ap"
+ ],
+ "Lissandra.E": [
+  "damage:magic 70/105/140/175/210 + 0.6 ap"
+ ],
+ "Lissandra.R": [
+  "heal 100/150/200 + 0.55 ap [share0.3,self]",
+  "damage:magic 150/250/350 + 0.75 ap"
+ ],
+ "Locke.Q": [
+  "damage:magic 80/96/112/128/144 + 0.4 ap",
+  "damage:magic 36/52.8/69.6/86.4/103.2 + 0.6/0.66/0.72/0.78/0.84 ap"
+ ],
+ "Locke.W": [
+  "heal 40/60/80/100/120 + 1 ap [share0.8,self]",
+  "heal 20/51.7647/83.5294/115.2941/147.0588 + 0.2 ap [share0.5,self]"
+ ],
+ "Locke.E": [
+  "damage:magic 40/55/70/85/100 + 0.5 ap",
+  "damage:magic 40/60/80/100/120 + 0.4 ap"
+ ],
+ "Locke.R": [
+  "damage:magic 150/225/300 + 0.6 ap"
+ ],
+ "Locke.P": [
+  "damage:magic 7.5..60 + 0.15 ap"
+ ],
+ "Lucian.Q": [
+  "damage:physical 90/130/170/210/250 + 1 bonusAd"
+ ],
+ "Lucian.W": [
+  "damage:magic 75/110/145/180/215 + 0.9 ap"
+ ],
+ "Lucian.R": [
+  "damage:physical 330/660/990 + 5.5 ad + 3.3 ap [crit,share0.6]"
+ ],
+ "Lucian.P": [
+  "damage:physical 0.5..0.6 ad [crit,onhit]"
+ ],
+ "Lulu.Q": [
+  "damage:magic 60/95/130/165/200 + 0.5 ap",
+  "damage:magic 30/47.5/65/82.5/100 + 0.25 ap"
+ ],
+ "Lulu.E": [
+  "shield 70/110/150/190/230 + 0.5 ap [share0.7,ally]",
+  "damage:magic 70/110/150/190/230 + 0.5 ap [share0.3]"
+ ],
+ "Lulu.R": [
+  "heal 275/425/575 + 0.55 ap [ally]"
+ ],
+ "Lulu.P": [
+  "damage:magic 15..117 + 0.15 ap [share0.8]"
+ ],
+ "Lux.Q": [
+  "damage:magic 80/120/160/200/240 + 0.75 ap"
+ ],
+ "Lux.W": [
+  "shield 60/82.5/105/127.5/150 + 0.6 ap [ally]"
+ ],
+ "Lux.E": [
+  "damage:magic 65/115/165/215/265 + 0.8 ap"
+ ],
+ "Lux.R": [
+  "damage:magic 300/400/500 + 1.2 ap"
+ ],
+ "Lux.P": [
+  "damage:magic 30..200 + 0.35 ap [share0.5]"
+ ],
+ "Malphite.Q": [
+  "damage:magic 70/120/170/220/270 + 0.6 ap"
+ ],
+ "Malphite.W": [
+  "damage:physical 30/40/50/60/70 + 0.2 ap + 0.15 armor",
+  "damage:physical 45/75/105/135/165 + 0.9 ap + 0.45 armor"
+ ],
+ "Malphite.E": [
+  "damage:magic 60/95/130/165/200 + 0.4 armor + 0.6 ap"
+ ],
+ "Malphite.R": [
+  "damage:magic 200/300/400 + 0.9 ap"
+ ],
+ "Malzahar.Q": [
+  "damage:magic 70/105/140/175/210 + 0.55 ap"
+ ],
+ "Malzahar.W": [
+  "damage:magic 170/295/420/545/670 + 4 bonusAd + 2 ap [share0.5]"
+ ],
+ "Malzahar.E": [
+  "damage:magic 80/115/150/185/220 + 0.8 ap [dur4]"
+ ],
+ "Malzahar.R": [
+  "damage:magic 125/200/275 + 0.8 ap [dur2.5]",
+  "damage:magic 0.1/0.15/0.2(+0.0003/ap) targetMaxHealth [dur5,share0.5]"
+ ],
+ "Maokai.Q": [
+  "damage:magic 75/120/165/210/255 + 0.5 ap + 0.025/0.03/0.035/0.04/0.045 targetMaxHealth"
+ ],
+ "Maokai.W": [
+  "damage:magic 60/85/110/135/160 + 0.4 ap"
+ ],
+ "Maokai.E": [
+  "damage:magic 75/112.5/150/187.5/225 + 0.375 ap + 0.075 bonusHealth"
+ ],
+ "Maokai.R": [
+  "damage:magic 150/225/300 + 0.75 ap"
+ ],
+ "MasterYi.Q": [
+  "damage:physical 35/70/105/140/175 + 1.05 ad [crit]"
+ ],
+ "MasterYi.W": [
+  "heal 120/200/280/360/440 + 1 ap [dur4,share0.5,self]"
+ ],
+ "MasterYi.E": [
+  "damage:true 120/150/180/210/240 + 2.1 bonusAd"
+ ],
+ "MasterYi.R": [
+  "damage:physical 0.17/0.306/0.442 ad [/s,dur7,crit]"
+ ],
+ "MasterYi.P": [
+  "damage:physical 0.125 ad [crit,onhit]"
+ ],
+ "Mel.Q": [
+  "damage:magic 90/126/172/228/294 + 0.7/0.79/0.88/0.97/1.06 ap [share0.75]"
+ ],
+ "Mel.W": [
+  "damage:magic 20/27.5/35/42.5/50 + 0.075 ap",
+  "shield 50/90/130/170/210 + 0.5 ap [ally]"
+ ],
+ "Mel.E": [
+  "damage:magic 60/105/150/195/240 + 0.7 ap",
+  "damage:magic 16/28/40/52/64 + 0.08 ap [/s,dur2]"
+ ],
+ "Mel.R": [
+  "damage:magic 145/235/325 + 0.5 ap"
+ ],
+ "Milio.Q": [
+  "damage:magic 80/140/200/260/320 + 1.2 ap"
+ ],
+ "Milio.W": [
+  "heal 70/90/110/130/150 + 0.15 ap [ally]"
+ ],
+ "Milio.E": [
+  "shield 45/75/105/135/165 + 0.45 ap [ally]"
+ ],
+ "Milio.R": [
+  "heal 150/250/350 + 0.5 ap [ally]"
+ ],
+ "MissFortune.Q": [
+  "damage:physical 20/45/70/95/120 + 1 ad + 0.35 ap [crit]"
+ ],
+ "MissFortune.E": [
+  "damage:magic 90/120/150/180/210 + 1.2 ap [share0.6]"
+ ],
+ "MissFortune.R": [
+  "damage:physical 280/480/720 + 8.4/9.6/10.8 ad + 3.5/4/4.5 ap [crit,share0.5]"
+ ],
+ "MonkeyKing.Q": [
+  "damage:physical 20/45/70/95/120 + 0.5 bonusAd"
+ ],
+ "MonkeyKing.E": [
+  "damage:magic 80/120/160/200/240 + 1 ap"
+ ],
+ "MonkeyKing.R": [
+  "damage:physical 4.125 ad + 0.12/0.18/0.24 targetMaxHealth [dur2,share0.8]"
+ ],
+ "Mordekaiser.Q": [
+  "damage:magic 92/135.125/180/235.2/310 + 1.38/1.41/1.44/1.47/1.5 bonusAd + 0.805/0.8225/0.84/0.8575/0.875 ap"
+ ],
+ "Mordekaiser.W": [
+  "shield 0.175 maxHealth [self]"
+ ],
+ "Mordekaiser.E": [
+  "damage:magic 60/80/100/120/140 + 0.45 ap"
+ ],
+ "Mordekaiser.P": [
+  "damage:magic 5 + 0.3 ap [share0.7]",
+  "damage:magic 0.01..0.05 targetMaxHealth [share0.7]",
+  "damage:magic 0.24 ap"
+ ],
+ "Morgana.Q": [
+  "damage:magic 80/135/190/245/300 + 0.9 ap"
+ ],
+ "Morgana.W": [
+  "damage:magic 27/46.5/66/85.5/105 + 0.3 ap [/s,dur5,share0.6]"
+ ],
+ "Morgana.E": [
+  "shield 100/155/210/265/320 + 0.7 ap [ally]"
+ ],
+ "Morgana.R": [
+  "damage:magic 200/275/350 + 0.8 ap",
+  "damage:magic 200/275/350 + 0.8 ap [share0.5]"
+ ],
+ "Naafiri.Q": [
+  "damage:physical 35/40/45/50/55 + 0.2 bonusAd",
+  "damage:physical 35/60/85/110/135 + 0.8 bonusAd",
+  "damage:physical 45/63.75/82.5/101.25/120 + 0.9 bonusAd [share0.8]",
+  "heal 55/70/85/100/115 + 0.45 bonusAd [self]"
+ ],
+ "Naafiri.E": [
+  "damage:physical 15/25/35/45/55 + 0.4 bonusAd",
+  "damage:physical 60/85/110/135/160 + 0.8 bonusAd"
+ ],
+ "Naafiri.R": [
+  "damage:physical 125/200/275 + 1 bonusAd",
+  "shield 100/150/200 + 1.5 bonusAd [self]"
+ ],
+ "Nami.Q": [
+  "damage:magic 90/145/200/255/310 + 0.5 ap"
+ ],
+ "Nami.W": [
+  "heal 55/80/105/130/155 + 0.4 ap [ally]",
+  "damage:magic 60/95/130/165/200 + 0.5 ap"
+ ],
+ "Nami.E": [
+  "damage:magic 60/105/150/195/240 + 0.6 ap"
+ ],
+ "Nami.R": [
+  "damage:magic 150/250/350 + 0.6 ap"
+ ],
+ "Nasus.Q": [
+  "damage:physical 30/90/160/240/330"
+ ],
+ "Nasus.E": [
+  "damage:magic 50/80/110/140/170 + 0.6 ap",
+  "damage:magic 50/80/110/140/170 + 0.6 ap [dur5]"
+ ],
+ "Nasus.R": [
+  "heal 300/450/600 [self]",
+  "damage:magic 0.03/0.04/0.05(+0.0001/ap) targetMaxHealth [/s,dur15,share0.6]"
+ ],
+ "Nautilus.Q": [
+  "damage:magic 85/125/165/205/245 + 0.9 ap"
+ ],
+ "Nautilus.W": [
+  "shield 50/60/70/80/90 + 0.08/0.09/0.1/0.11/0.12 maxHealth [self]",
+  "damage:magic 90/120/150/180/210 + 1.2 ap [share0.8]"
+ ],
+ "Nautilus.E": [
+  "damage:magic 82.5/135/187.5/240/292.5 + 0.75 ap"
+ ],
+ "Nautilus.R": [
+  "damage:magic 150/275/400 + 0.8 ap"
+ ],
+ "Neeko.Q": [
+  "damage:magic 112.5/200/287.5/375/462.5 + 0.975 ap"
+ ],
+ "Neeko.E": [
+  "damage:magic 80/115/150/185/220 + 0.65 ap"
+ ],
+ "Neeko.R": [
+  "damage:magic 150/350/550 + 1.2 ap"
+ ],
+ "Neeko.P": [
+  "damage:magic 10..56.6667 + 0.2 ap"
+ ],
+ "Nidalee.Q": [
+  "damage:magic 148.75/191.25/233.75/276.25/318.75 + 1.0625 ap [share0.6]",
+  "damage:magic 7.5/7.5/45/45/82.5 + 1.125 ad + 0.6 ap"
+ ],
+ "Nidalee.W": [
+  "damage:magic 10/20/30/40/50 + 0.05 ap [/s,dur4,share0.3]",
+  "damage:magic 50/50/90/90/130 + 0.5 bonusAd + 0.3 ap"
+ ],
+ "Nidalee.E": [
+  "heal 75/112.5/150/187.5/225 + 0.525 ap [self]",
+  "damage:magic 70/70/130/130/190 + 0.7 bonusAd + 0.55 ap"
+ ],
+ "Nilah.Q": [
+  "damage:physical 0/3/6/9/12 + 0.3 ad",
+  "damage:physical 0/7/14/21/28 + 0.7 ad [crit]"
+ ],
+ "Nilah.E": [
+  "damage:physical 60/70/80/90/100 + 0.2 bonusAd"
+ ],
+ "Nilah.R": [
+  "damage:physical 60/100/140 + 0.4 bonusAd [dur1]",
+  "damage:physical 125/225/325 + 1 bonusAd"
+ ],
+ "Nocturne.Q": [
+  "damage:physical 65/105/145/185/225 + 0.85 bonusAd"
+ ],
+ "Nocturne.E": [
+  "damage:magic 80/125/170/215/260 + 1 ap [dur2]"
+ ],
+ "Nocturne.R": [
+  "damage:physical 150/275/400 + 1.2 bonusAd"
+ ],
+ "Nunu.Q": [
+  "damage:magic 60/100/140/180/220 + 0.05 bonusHealth + 0.65 ap",
+  "heal 39/57/75/93/111 + 0.06 bonusHealth + 0.54 ap [self]"
+ ],
+ "Nunu.W": [
+  "damage:magic 119.97/149.9625/179.955/209.9475/239.94 + 0.9998 ap"
+ ],
+ "Nunu.E": [
+  "damage:magic 135/202.5/270/337.5/405 + 1.08 ap [share0.6]",
+  "damage:magic 20/30/40/50/60 + 0.8 ap [share0.6]"
+ ],
+ "Nunu.R": [
+  "shield 65/75/85 + 0.3/0.4/0.5 bonusHealth + 1.5 ap [self]",
+  "damage:magic 750/1100/1450 + 3 ap [share0.5]"
+ ],
+ "Olaf.Q": [
+  "damage:physical 70/120/170/220/270 + 1 bonusAd"
+ ],
+ "Olaf.W": [
+  "shield 10/40/70/100/130 + 0.105 maxHealth [self]"
+ ],
+ "Olaf.E": [
+  "damage:true 70/115/160/205/250 + 0.5 ad"
+ ],
+ "Olaf.R": [
+  "damage:physical 10/20/30 + 0.25 ad [/s,dur6]"
+ ],
+ "Orianna.Q": [
+  "damage:magic 60/90/120/150/180 + 0.6 ap"
+ ],
+ "Orianna.W": [
+  "damage:magic 70/110/150/190/230 + 0.85 ap"
+ ],
+ "Orianna.E": [
+  "shield 55/90/125/160/195 + 0.45 ap [ally]",
+  "damage:magic 60/90/120/150/180 + 0.3 ap [share0.3]"
+ ],
+ "Orianna.R": [
+  "damage:magic 225/350/475 + 1.1 ap"
+ ],
+ "Ornn.Q": [
+  "damage:physical 20/45/70/95/120 + 1.1 ad"
+ ],
+ "Ornn.W": [
+  "damage:magic 0.12/0.13/0.14/0.15/0.16 targetMaxHealth [dur0.75]",
+  "damage:magic 0.09/0.1041/0.1182/0.1324/0.1465 targetMaxHealth [share0.6]"
+ ],
+ "Ornn.E": [
+  "damage:physical 80/125/170/215/260 + 0.4 bonusArmor + 0.4 bonusMr"
+ ],
+ "Ornn.R": [
+  "damage:magic 125/175/225 + 0.2 ap",
+  "damage:magic 125/175/225 + 0.2 ap [share0.7]"
+ ],
+ "Pantheon.Q": [
+  "damage:physical 70/100/130/160/190 + 1.15 bonusAd"
+ ],
+ "Pantheon.W": [
+  "damage:physical 0.06/0.065/0.07/0.075/0.08(+0/bonusHealth,0.0001/ap) targetMaxHealth"
+ ],
+ "Pantheon.E": [
+  "damage:physical 1 ad [dur1.5,share0.7]",
+  "damage:physical 55/105/155/205/255 + 1.5 bonusAd"
+ ],
+ "Pantheon.R": [
+  "damage:magic 300/500/700 + 1 ap [share0.6]"
+ ],
+ "Poppy.Q": [
+  "damage:physical 30/55/80/105/130 + 0.75 bonusAd + 0.07/0.075/0.08/0.085/0.09 targetMaxHealth",
+  "damage:physical 30/55/80/105/130 + 0.75 bonusAd + 0.07/0.075/0.08/0.085/0.09 targetMaxHealth [share0.7]"
+ ],
+ "Poppy.W": [
+  "damage:magic 70/110/150/190/230 + 0.7 ap"
+ ],
+ "Poppy.E": [
+  "damage:physical 40/60/80/100/120 + 0.6 bonusAd",
+  "damage:physical 40/60/80/100/120 + 0.6 bonusAd [share0.6]"
+ ],
+ "Poppy.R": [
+  "damage:physical 150/225/300 + 0.675 bonusAd"
+ ],
+ "Pyke.Q": [
+  "damage:physical 100/150/200/250/300 + 0.75 bonusAd"
+ ],
+ "Pyke.E": [
+  "damage:physical 100/150/200/250/300 + 1 bonusAd"
+ ],
+ "Pyke.R": [
+  "damage:physical 125/215/265 + 0.4 bonusAd + 0.75 lethality"
+ ],
+ "Qiyana.Q": [
+  "damage:physical 70/100/130/160/190 + 0.9 bonusAd"
+ ],
+ "Qiyana.E": [
+  "damage:physical 50/90/130/170/210 + 0.5 bonusAd"
+ ],
+ "Qiyana.R": [
+  "damage:physical 100/200/300 + 1.25 bonusAd + 0.1 targetMaxHealth [share0.8]"
+ ],
+ "Qiyana.P": [
+  "damage:magic 8..40 + 0.45 ap + 0.2 bonusAd"
+ ],
+ "Quinn.Q": [
+  "damage:physical 65/100/135/170/205 + 0.8/0.85/0.9/0.95/1 bonusAd + 0.5 ap"
+ ],
+ "Quinn.E": [
+  "damage:physical 40/65/90/115/140 + 0.2 bonusAd"
+ ],
+ "Quinn.R": [
+  "damage:physical 60/90/120 + 0.35 bonusAd"
+ ],
+ "Rakan.Q": [
+  "damage:magic 70/115/160/205/250 + 0.7 ap",
+  "heal 40/70/100/130/160 + 0.55 ap [ally]"
+ ],
+ "Rakan.W": [
+  "damage:magic 70/120/170/220/270 + 0.8 ap"
+ ],
+ "Rakan.E": [
+  "shield 75/112.5/150/187.5/225 + 1.05 ap [ally]"
+ ],
+ "Rakan.R": [
+  "damage:magic 100/200/300 + 0.5 ap"
+ ],
+ "Rammus.Q": [
+  "damage:magic 80/120/160/200/240 + 1 ap"
+ ],
+ "Rammus.W": [
+  "damage:magic 60 + 0.4 armor + 0.4 mr"
+ ],
+ "Rammus.R": [
+  "damage:magic 150/250/350 + 0.6 ap"
+ ],
+ "RekSai.Q": [
+  "damage:physical 0.9/1.05/1.2/1.35/1.5 ad"
+ ],
+ "RekSai.W": [
+  "damage:magic 30/55/80/105/130 + 0.8 ap [share0.7]"
+ ],
+ "RekSai.E": [
+  "damage:physical 77/104.5/132/159.5/187 + 0.66 bonusAd"
+ ],
+ "RekSai.R": [
+  "damage:physical 150/250/350 + 1 bonusAd + 0.15/0.2/0.25 targetMaxHealth"
+ ],
+ "Rell.Q": [
+  "damage:magic 60/100/140/180/220 + 0.6 ap"
+ ],
+ "Rell.W": [
+  "damage:magic 60/90/120/150/180 + 0.6 ap",
+  "shield 20/40/60/80/100 + 0.11 maxHealth [self]"
+ ],
+ "Rell.E": [
+  "damage:magic 0.05/0.055/0.06/0.065/0.07(+0.0003/ap) targetMaxHealth"
+ ],
+ "Rell.R": [
+  "damage:magic 150/250/350 + 1.1 ap [dur2]"
+ ],
+ "Renata.Q": [
+  "damage:magic 80/125/170/215/260 + 0.8 ap",
+  "damage:magic 80/125/170/215/260 + 0.8 ap [share0.6]"
+ ],
+ "Renata.W": [
+  "heal 0.2 maxHealth [share0.3,ally]"
+ ],
+ "Renata.E": [
+  "damage:magic 65/95/125/155/185 + 0.55 ap",
+  "shield 50/65/80/95/110 + 0.5 ap [ally]"
+ ],
+ "Renekton.Q": [
+  "damage:physical 72/108/144/180/216 + 1.16 bonusAd",
+  "heal 12/20/28/36/44 + 0.17 bonusAd [self]"
+ ],
+ "Renekton.W": [
+  "damage:physical 12.5/50/87.5/125/162.5 + 0.875 ad"
+ ],
+ "Renekton.E": [
+  "damage:physical 80/140/200/260/320 + 1.8 bonusAd [share0.85]"
+ ],
+ "Renekton.R": [
+  "damage:magic 60/150/240 + 0.1 ap + 0.1 bonusAd [/s,dur15,share0.6]",
+  "heal 300/500/700 [self]"
+ ],
+ "Rengar.Q": [
+  "damage:physical 20/55/90/125/160 + 0.05 ad"
+ ],
+ "Rengar.W": [
+  "damage:magic 50/80/110/140/170 + 0.8 ap"
+ ],
+ "Rengar.E": [
+  "damage:physical 55/100/145/190/235 + 0.8 bonusAd"
+ ],
+ "Riven.Q": [
+  "damage:physical 135/225/315/405/495 + 1.8/1.95/2.1/2.25/2.4 bonusAd [share0.85]"
+ ],
+ "Riven.W": [
+  "damage:physical 65/95/125/155/185 + 1 bonusAd"
+ ],
+ "Riven.E": [
+  "shield 70/95/120/145/170 + 1.1 bonusAd [self]"
+ ],
+ "Riven.R": [
+  "damage:physical 200/300/400 + 1.1 bonusAd"
+ ],
+ "Rumble.Q": [
+  "damage:magic 62.5/93.75/125/156.25/187.5 + 1.3125 ap + 0.075/0.0813/0.0875/0.0938/0.1 targetMaxHealth [dur3,share0.7]"
+ ],
+ "Rumble.W": [
+  "shield 31.25/68.75/106.25/143.75/181.25 + 0.375 ap + 0.05 maxHealth [self]"
+ ],
+ "Rumble.E": [
+  "damage:magic 68.75/100/131.25/162.5/193.75 + 0.625 ap"
+ ],
+ "Rumble.R": [
+  "damage:magic 120/200/280 + 0.4 ap [/s,dur4.5,share0.5]"
+ ],
+ "Ryze.Q": [
+  "damage:magic 75/95/115/135/155 + 0.55 ap + 0.02 bonusMana"
+ ],
+ "Ryze.W": [
+  "damage:magic 60/90/120/150/180 + 0.7 ap + 0.03 bonusMana"
+ ],
+ "Ryze.E": [
+  "damage:magic 60/90/120/150/180 + 0.5 ap + 0.02 bonusMana"
+ ],
+ "Samira.Q": [
+  "damage:physical 0/5/10/15/20 + 1.1 ad [crit]"
+ ],
+ "Samira.W": [
+  "damage:physical 40/70/100/130/160 + 1 bonusAd [share0.8]"
+ ],
+ "Samira.E": [
+  "damage:magic 50/60/70/80/90 + 0.2 bonusAd"
+ ],
+ "Samira.R": [
+  "damage:physical 200/400/600 + 3 ad [crit,share0.7]"
+ ],
+ "Sejuani.Q": [
+  "damage:magic 90/140/190/240/290 + 0.75 ap"
+ ],
+ "Sejuani.W": [
+  "damage:physical 7.5/37.5/67.5/97.5/127.5 + 0.9 ap + 0.12 maxHealth"
+ ],
+ "Sejuani.E": [
+  "damage:magic 55/105/155/205/255 + 0.7 ap"
+ ],
+ "Sejuani.R": [
+  "damage:magic 162.5/225/287.5 + 0.6 ap"
+ ],
+ "Senna.Q": [
+  "damage:physical 30/55/80/105/130 + 0.6 bonusAd",
+  "heal 40/60/80/100/120 + 0.35 ap + 0.4 bonusAd [ally]"
+ ],
+ "Senna.W": [
+  "damage:physical 70/110/150/190/230 + 0.9 bonusAd"
+ ],
+ "Senna.R": [
+  "damage:physical 250/400/550 + 0.7 ap + 1.15 bonusAd",
+  "shield 120/160/200 + 0.5 ap [ally]"
+ ],
+ "Seraphine.Q": [
+  "damage:magic 82.5/116.875/151.25/185.625/220 + 0.55 ap"
+ ],
+ "Seraphine.W": [
+  "shield 60/80/100/120/140 + 0.2 ap [ally]",
+  "heal 0.04/0.05/0.06/0.07/0.08 maxHealth [share0.5,ally]"
+ ],
+ "Seraphine.E": [
+  "damage:magic 70/100/130/160/190 + 0.5 ap"
+ ],
+ "Seraphine.R": [
+  "damage:magic 150/200/250 + 0.4 ap"
+ ],
+ "Sett.Q": [
+  "damage:physical 20/40/60/80/100 + 0.02(+0.0002/0.0003/0.0004/0.0005/0.0006/ad) targetMaxHealth"
+ ],
+ "Sett.W": [
+  "damage:true 80/100/120/140/160 + 0.0625(+0.0006/bonusAd) maxHealth [share0.7]",
+  "shield 0.125 maxHealth [self]"
+ ],
+ "Sett.E": [
+  "damage:physical 50/70/90/110/130 + 0.6 ad"
+ ],
+ "Sett.R": [
+  "damage:physical 200/300/400 + 1.2 bonusAd",
+  "damage:physical 0.16/0.2/0.24 targetMaxHealth"
+ ],
+ "Shaco.Q": [
+  "damage:physical 25/35/45/55/65 + 0.6 bonusAd"
+ ],
+ "Shaco.W": [
+  "damage:magic 125/200/275/350/425 + 0.9 ap [share0.4]"
+ ],
+ "Shaco.E": [
+  "damage:magic 87.5/118.75/150/181.25/212.5 + 1 bonusAd + 0.75 ap"
+ ],
+ "Shaco.R": [
+  "damage:magic 150/225/300 + 0.7 ap [share0.6]"
+ ],
+ "Shen.Q": [
+  "damage:magic 30/48/66/84/102 + 0.03/0.0375/0.045/0.0525/0.06(+0.0002/ap) targetMaxHealth + 0.075/0.0825/0.09/0.0975/0.105(+0.0003/ap) targetMaxHealth"
+ ],
+ "Shen.E": [
+  "damage:physical 60/85/110/135/160 + 0.11 bonusHealth"
+ ],
+ "Shen.R": [
+  "shield 156/286/416 + 0.195 bonusHealth + 1.755 ap [ally]"
+ ],
+ "Shyvana.Q": [
+  "damage:physical 20/30/40/50/60 + 0.2 ad + 0.6 ap"
+ ],
+ "Shyvana.W": [
+  "shield 78/104/130/156/182 + 0.156 bonusHealth [self]",
+  "damage:magic 80/100/120/140/160 + 0.65 ap"
+ ],
+ "Shyvana.E": [
+  "damage:magic 50/65/80/95/110 + 0.6/0.65/0.7/0.75/0.8 ap + 0.05 targetMaxHealth"
+ ],
+ "Shyvana.R": [
+  "damage:magic 150/250/350 + 1 ap"
+ ],
+ "Shyvana.P": [
+  "damage:magic 0.01(+0.0001/bonusAd) targetMaxHealth"
+ ],
+ "Singed.Q": [
+  "damage:magic 20/30/40/50/60 + 0.425 ap [/s]"
+ ],
+ "Singed.E": [
+  "damage:magic 50/60/70/80/90 + 0.55 ap + 0.06/0.065/0.07/0.075/0.08 targetMaxHealth"
+ ],
+ "Sion.Q": [
+  "damage:physical 60/100/140/180/220 + 0.8/1/1.2/1.4/1.6 ad"
+ ],
+ "Sion.W": [
+  "shield 60/75/90/105/120 + 0.4 ap + 0.08/0.1/0.12/0.14/0.16 maxHealth [self]",
+  "damage:magic 40/65/90/115/140 + 0.4 ap + 0.14 targetMaxHealth [share0.6]"
+ ],
+ "Sion.E": [
+  "damage:magic 65/100/135/170/205 + 0.55 ap"
+ ],
+ "Sion.R": [
+  "damage:physical 300/600/900 + 0.8 bonusAd [share0.7]"
+ ],
+ "Sivir.Q": [
+  "damage:physical 72/102/132/162/192 + 0.84 bonusAd + 0.72 ap [share0.75]",
+  "damage:physical 48/68/88/108/128 + 0.56 bonusAd + 0.48 ap [crit,share0.75]"
+ ],
+ "Sivir.E": [
+  "heal 0.6/0.65/0.7/0.75/0.8 ad + 0.5 ap [share0.5,self]"
+ ],
+ "Skarner.Q": [
+  "damage:physical 20/40/60/80/100 + 1.8 bonusAd + 0.06 bonusHealth",
+  "damage:physical 10/20/30/40/50 + 0.9 bonusAd + 0.03 bonusHealth + 0.11 targetMaxHealth"
+ ],
+ "Skarner.W": [
+  "shield 0.08 maxHealth [self]",
+  "damage:magic 50/70/90/110/130 + 0.8 ap"
+ ],
+ "Skarner.E": [
+  "damage:physical 30/60/90/120/150 + 1.2 bonusAd + 0.06 maxHealth [share0.7]"
+ ],
+ "Skarner.R": [
+  "damage:magic 150/250/350 + 1 ap"
+ ],
+ "Smolder.Q": [
+  "damage:physical 15/17.5/20/22.5/25 + 0.325 bonusAd",
+  "damage:physical 45/52.5/60/67.5/75 + 0.975 bonusAd [crit]"
+ ],
+ "Smolder.W": [
+  "damage:physical 60/70/80/90/100 + 0.6 bonusAd [onhit]",
+  "damage:physical 25/50/75/100/125 + 0.5 bonusAd + 0.8 ap [onhit]"
+ ],
+ "Smolder.E": [
+  "damage:physical 50/75/100/125/150 + 1.5 ad [share0.8]"
+ ],
+ "Smolder.R": [
+  "damage:physical 187.5/312.5/437.5 + 1.25 bonusAd + 1.25 ap",
+  "heal 100/175/250 + 0.75 bonusAd + 0.75 ap [share0.5,self]"
+ ],
+ "Sona.Q": [
+  "damage:magic 50/85/120/155/190 + 0.4 ap",
+  "damage:magic 10/15/20/25/30 + 0.1 ap"
+ ],
+ "Sona.W": [
+  "heal 30/45/60/75/90 + 0.3 ap [ally]",
+  "shield 25/45/65/85/105 + 0.25 ap [ally]"
+ ],
+ "Sona.R": [
+  "damage:magic 150/250/350 + 0.5 ap"
+ ],
+ "Sona.P": [
+  "damage:magic 6.6667..80 + 0.0667 ap"
+ ],
+ "Soraka.Q": [
+  "damage:magic 85/120/155/190/225 + 0.35 ap",
+  "heal 60/75/90/105/120 + 0.3 ap [dur2.5,self]"
+ ],
+ "Soraka.W": [
+  "heal 90/110/130/150/170 + 0.5 ap [ally]"
+ ],
+ "Soraka.E": [
+  "damage:magic 70/95/120/145/170 + 0.4 ap",
+  "damage:magic 70/95/120/145/170 + 0.4 ap [share0.5]"
+ ],
+ "Soraka.R": [
+  "heal 187.5/312.5/437.5 + 0.625 ap [ally]"
+ ],
+ "Swain.Q": [
+  "damage:magic 120/180/240/300/360 + 0.9 ap [share0.7]"
+ ],
+ "Swain.W": [
+  "damage:magic 70/115/160/205/250 + 0.6 ap [share0.6]"
+ ],
+ "Swain.E": [
+  "damage:magic 90/130/170/210/250 + 0.7 ap"
+ ],
+ "Swain.R": [
+  "damage:magic 15/25/35 + 0.04 ap [/s,dur12,share0.7]",
+  "heal 15/30/45 + 0.05 ap + 0.015 bonusHealth [/s,dur12,share0.7,self]",
+  "damage:magic 150/250/350 + 0.4 ap"
+ ],
+ "Sylas.Q": [
+  "damage:magic 40/60/80/100/120 + 0.4 ap",
+  "damage:magic 60/115/170/225/280 + 0.8 ap [share0.8]"
+ ],
+ "Sylas.W": [
+  "damage:magic 75/110/145/180/215 + 0.6 ap",
+  "heal 30/60/90/120/150 + 0.45 ap + 0.075 bonusHealth [self]"
+ ],
+ "Sylas.E": [
+  "damage:magic 80/130/180/230/280 + 0.8 ap"
+ ],
+ "Syndra.Q": [
+  "damage:magic 90/125/160/195/230 + 0.7 ap"
+ ],
+ "Syndra.W": [
+  "damage:magic 70/100/130/160/190 + 0.65 ap"
+ ],
+ "Syndra.E": [
+  "damage:magic 60/95/130/165/200 + 0.6 ap"
+ ],
+ "Syndra.R": [
+  "damage:magic 400/600/800 + 1 ap"
+ ],
+ "TahmKench.Q": [
+  "damage:magic 80/140/200/260/325 + 1 ap + 0.04 bonusHealth",
+  "heal 10/20/30/40/50 + 0.025/0.0275/0.03/0.0325/0.035 maxHealth [self]"
+ ],
+ "TahmKench.W": [
+  "damage:magic 100/135/170/205/240 + 1.5 ap [share0.6]"
+ ],
+ "TahmKench.R": [
+  "damage:magic 100/250/400 + 0.15(+0.0007/ap) targetMaxHealth [share0.5]",
+  "shield 650/800/950 + 1 ap [share0.5,ally]"
+ ],
+ "Taliyah.Q": [
+  "damage:magic 143/188.5/234/279.5/325 + 1.3 ap [share0.7]"
+ ],
+ "Taliyah.E": [
+  "damage:magic 70/115/160/205/250 + 0.7 ap",
+  "damage:magic 60/90/120/150/180 + 0.6 ap [share0.5]"
+ ],
+ "Talon.Q": [
+  "damage:physical 81.25/106.25/131.25/156.25/181.25 + 1.25 bonusAd"
+ ],
+ "Talon.W": [
+  "damage:physical 50/60/70/80/90 + 0.4 bonusAd",
+  "damage:physical 60/90/120/150/180 + 0.9 bonusAd [share0.7]"
+ ],
+ "Talon.R": [
+  "damage:physical 90/135/180 + 1 bonusAd",
+  "damage:physical 90/135/180 + 1 bonusAd [share0.7]"
+ ],
+ "Talon.P": [
+  "damage:physical 26.6667..93.3333 + 0.7 bonusAd [dur2]"
+ ],
+ "Taric.Q": [
+  "heal 25/50/75/100/125 + 0.15/0.3/0.45/0.6/0.75 ap + 0.01/0.02/0.03/0.04/0.05 maxHealth [ally]"
+ ],
+ "Taric.W": [
+  "shield 0.07/0.08/0.09/0.1/0.11 maxHealth [ally]"
+ ],
+ "Taric.E": [
+  "damage:magic 90/130/170/210/250 + 0.5 ap + 0.5 bonusArmor"
+ ],
+ "Teemo.Q": [
+  "damage:magic 80/125/170/215/260 + 0.7 ap"
+ ],
+ "Teemo.R": [
+  "damage:magic 200/325/450 + 0.5 ap [dur4,share0.75]"
+ ],
+ "Teemo.P": [
+  "damage:magic 9..65 + 0.3 ap + 0.05 bonusAd",
+  "damage:magic 8.4..42 + 0.14 ap + 0.035 bonusAd"
+ ],
+ "Thresh.Q": [
+  "damage:magic 100/150/200/250/300 + 0.9 ap"
+ ],
+ "Thresh.W": [
+  "shield 50/70/90/110/130 [ally]"
+ ],
+ "Thresh.E": [
+  "damage:magic 65/110/155/200/245 + 0.6 ap"
+ ],
+ "Thresh.R": [
+  "damage:magic 200/350/500 + 1 ap [share0.7]"
+ ],
+ "Tristana.W": [
+  "damage:magic 70/105/140/175/210 + 1 bonusAd + 0.5 ap"
+ ],
+ "Tristana.E": [
+  "damage:physical 61.2/86.7/112.2/137.7/163.2 + 0.816 bonusAd + 0.51 ap",
+  "damage:physical 40.8/57.8/74.8/91.8/108.8 + 0.544 bonusAd + 0.34 ap [crit]"
+ ],
+ "Tristana.R": [
+  "damage:magic 225/275/325 + 0.7 bonusAd + 1 ap"
+ ],
+ "Trundle.Q": [
+  "damage:physical 10/30/50/70/90 + 0.15/0.25/0.35/0.45/0.55 ad"
+ ],
+ "Trundle.R": [
+  "damage:magic 0.2/0.25/0.3(+0.0002/ap) targetMaxHealth",
+  "heal 0.12/0.15/0.18(+0.0001/ap) targetMaxHealth [self]"
+ ],
+ "Tryndamere.Q": [
+  "heal 55/87.5/120/152.5/185 + 0.9 ap [self]"
+ ],
+ "Tryndamere.E": [
+  "damage:physical 80/120/160/200/240 + 1 bonusAd + 0.8 ap"
+ ],
+ "TwistedFate.Q": [
+  "damage:magic 60/105/150/195/240 + 0.5 bonusAd + 0.85 ap"
+ ],
+ "TwistedFate.W": [
+  "damage:magic 25/37.5/50/62.5/75 + 0.675 ap"
+ ],
+ "TwistedFate.P": [
+  "damage:magic 16.25..41.25 + 0.05 bonusAd + 0.1 ap"
+ ],
+ "Twitch.E": [
+  "damage:physical 95/130/165/200/235 + 1.75 bonusAd",
+  "damage:magic 1.75 ap"
+ ],
+ "Twitch.R": [
+  "damage:physical 30/45/60 [/s,dur6,crit]"
+ ],
+ "Twitch.P": [
+  "damage:true 6..30 + 0.18 ap [share0.6]"
+ ],
+ "Udyr.Q": [
+  "damage:physical 0.06/0.08/0.1/0.12/0.14/0.16(+0.0007/bonusAd) targetMaxHealth"
+ ],
+ "Udyr.W": [
+  "shield 45/65/85/105/125/145 + 0.02/0.023/0.026/0.029/0.032/0.035 maxHealth + 0.4 ap + 0.5 bonusAd [self]"
+ ],
+ "Udyr.R": [
+  "damage:magic 20/36/52/68/84/100 + 0.35 ap [/s,dur4,share0.75]",
+  "damage:magic 20/30.5882/41.1765/51.7647/62.3529/72.9412 + 0.7 ap [share0.9]"
+ ],
+ "Udyr.P": [
+  "damage:physical 6..36 + 0.2 bonusAd + 0.01..0.02 bonusHealth [share0.4]"
+ ],
+ "Urgot.Q": [
+  "damage:physical 25/70/115/160/205 + 0.7 ad"
+ ],
+ "Urgot.W": [
+  "damage:physical 144 + 2.4/2.82/3.24/3.66/4.08 ad [onhit,share0.8]"
+ ],
+ "Urgot.E": [
+  "shield 55/75/95/115/135 + 1.35 bonusAd + 0.135 bonusHealth [self]",
+  "damage:physical 90/120/150/180/210 + 1 bonusAd"
+ ],
+ "Urgot.R": [
+  "damage:physical 100/225/350 + 0.5 bonusAd",
+  "damage:true 0.125 targetMaxHealth [share0.5]"
+ ],
+ "Urgot.P": [
+  "damage:physical 0.0267..0.8 ad",
+  "damage:physical 0.0013..0.048 targetMaxHealth"
+ ],
+ "Varus.Q": [
+  "damage:physical 74.5/149/223.5/298/372.5 + 1.192 bonusAd",
+  "damage:magic 0.075/0.09/0.105/0.12/0.135(+0.0004/ap) targetMaxHealth [share0.6]"
+ ],
+ "Varus.E": [
+  "damage:physical 60/90/120/150/180 + 0.9 bonusAd",
+  "damage:magic 0.075/0.09/0.105/0.12/0.135(+0.0004/ap) targetMaxHealth [share0.4]"
+ ],
+ "Varus.R": [
+  "damage:magic 150/250/350 + 1 ap",
+  "damage:magic 0.09/0.12/0.135(+0.0004/ap) targetMaxHealth [share0.6]"
+ ],
+ "Vayne.Q": [
+  "damage:physical 0.75/0.85/0.95/1.05/1.15 ad + 0.5 ap"
+ ],
+ "Vayne.E": [
+  "damage:physical 50/85/120/155/190 + 0.5 bonusAd",
+  "damage:physical 75/127.5/180/232.5/285 + 0.75 bonusAd [share0.4]"
+ ],
+ "Vayne.R": [
+  "damage:physical 28/50/65 [/s,dur10,crit]"
+ ],
+ "Vayne.P": [
+  "damage:true 0.0133..0.0333 targetMaxHealth"
+ ],
+ "Veigar.Q": [
+  "damage:magic 80/120/160/200/240 + 0.5/0.55/0.6/0.65/0.7 ap"
+ ],
+ "Veigar.W": [
+  "damage:magic 85/140/195/250/305 + 0.7/0.8/0.9/1/1.1 ap"
+ ],
+ "Veigar.R": [
+  "damage:magic 262.5/375/487.5 + 0.975/1.05/1.125 ap"
+ ],
+ "Velkoz.Q": [
+  "damage:magic 80/120/160/200/240 + 0.9 ap"
+ ],
+ "Velkoz.W": [
+  "damage:magic 30/50/70/90/110 + 0.2 ap",
+  "damage:magic 45/75/105/135/165 + 0.25 ap"
+ ],
+ "Velkoz.E": [
+  "damage:magic 70/100/130/160/190 + 0.3 ap"
+ ],
+ "Velkoz.R": [
+  "damage:magic 450/700/950 + 1.25 ap [dur2.5,share0.7]"
+ ],
+ "Velkoz.P": [
+  "damage:true 11.6667..68.3333 + 0.2167 ap"
+ ],
+ "Vex.Q": [
+  "damage:magic 70/115/160/205/250 + 0.7 ap"
+ ],
+ "Vex.W": [
+  "shield 50/75/100/125/150 + 0.75 ap [self]",
+  "damage:magic 80/120/160/200/240 + 0.3 ap"
+ ],
+ "Vex.E": [
+  "damage:magic 50/70/90/110/130 + 0.4/0.45/0.5/0.55/0.6 ap"
+ ],
+ "Vex.R": [
+  "damage:magic 75/125/175 + 0.2 ap",
+  "damage:magic 150/250/350 + 0.5 ap [share0.8]"
+ ],
+ "Vi.Q": [
+  "damage:physical 70/105/140/175/210 + 1.05 bonusAd"
+ ],
+ "Vi.E": [
+  "damage:physical 10/35/60/85/110 + 0.1 ad + 1 ap"
+ ],
+ "Vi.R": [
+  "damage:physical 150/250/350 + 0.9 bonusAd"
+ ],
+ "Vi.P": [
+  "damage:physical 0.0133..0.0267(+0.0001/bonusAd) targetMaxHealth"
+ ],
+ "Viego.Q": [
+  "damage:physical 10/16/22/28/34 + 0.28 ad",
+  "damage:physical 15/24/33/42/51 + 0.42 ad [crit]"
+ ],
+ "Viego.W": [
+  "damage:magic 80/135/190/245/300 + 1 ap"
+ ],
+ "Viego.R": [
+  "damage:physical 0.36 ad + 0.036/0.048/0.06(+0.0001/bonusAd) targetMissingHealth",
+  "damage:physical 0.84 ad + 0.084/0.112/0.14(+0.0004/bonusAd) targetMissingHealth [crit]"
+ ],
+ "Viego.P": [
+  "damage:physical 0.02..0.06 targetCurrentHealth"
+ ],
+ "Viktor.Q": [
+  "damage:magic 60/75/90/105/120 + 0.4 ap",
+  "damage:magic 20/45/70/95/120 + 0.5 ap",
+  "shield 30/47.6471/65.2941/82.9412/100.5882 + 0.2 ap [self]"
+ ],
+ "Viktor.E": [
+  "damage:magic 70/110/150/190/230 + 0.5 ap",
+  "damage:magic 20/50/80/110/140 + 0.8 ap"
+ ],
+ "Viktor.R": [
+  "damage:magic 100/175/250 + 0.6 ap",
+  "damage:magic 390/630/870 + 2.1 ap [dur6.5,share0.6]"
+ ],
+ "Vladimir.Q": [
+  "damage:magic 100.4/125.5/150.6/175.7/200.8 + 0.753 ap",
+  "heal 23/35.5/48/60.5/73 + 0.245 ap + 0.0075(+0.0001/ap) maxHealth [self]"
+ ],
+ "Vladimir.W": [
+  "damage:magic 80/135/190/245/300 + 0.15 bonusHealth",
+  "heal 24/40.5/57/73.5/90 + 0.045 bonusHealth [self]"
+ ],
+ "Vladimir.E": [
+  "damage:magic 45/67.5/90/112.5/135 + 0.0375 maxHealth + 0.575 ap"
+ ],
+ "Vladimir.R": [
+  "damage:magic 150/250/350 + 0.7 ap",
+  "heal 150/250/350 + 0.7 ap [self]"
+ ],
+ "Volibear.Q": [
+  "damage:physical 10/20/30/40/50 + 1.6 bonusAd"
+ ],
+ "Volibear.W": [
+  "damage:physical 5/30/55/80/105 + 1.1 ad + 0.06 bonusHealth [onhit]",
+  "heal 20/35/50/65/80 + 0.04/0.055/0.07/0.085/0.1 maxHealth [share0.5,self]"
+ ],
+ "Volibear.E": [
+  "damage:magic 80/110/140/170/200 + 0.7 ap + 0.11/0.12/0.13/0.14/0.15 targetMaxHealth",
+  "shield 0.75 ap + 0.14 maxHealth [share0.5,self]"
+ ],
+ "Volibear.R": [
+  "heal 175/350/525 [self]",
+  "damage:physical 300/500/700 + 1.25 ap + 2.5 bonusAd"
+ ],
+ "Warwick.Q": [
+  "damage:magic 1.2 ad + 1 ap + 0.06/0.07/0.08/0.09/0.1 targetMaxHealth"
+ ],
+ "Warwick.R": [
+  "damage:magic 175/350/525 + 1.67 bonusAd",
+  "heal 105/210/315 + 1.002 bonusAd [self]"
+ ],
+ "Warwick.P": [
+  "damage:magic 6..55 + 0.15 bonusAd + 0.1 ap"
+ ],
+ "Xayah.Q": [
+  "damage:physical 90/120/150/180/210 + 1 bonusAd [share0.8]"
+ ],
+ "Xayah.E": [
+  "damage:physical 100/130/160/190/220 + 0.8 bonusAd [share0.7]",
+  "damage:physical 100/130/160/190/220 + 0.8 bonusAd [crit,share0.7]"
+ ],
+ "Xayah.R": [
+  "damage:physical 200/300/400 + 1 bonusAd"
+ ],
+ "Xerath.Q": [
+  "damage:magic 70/110/150/190/230 + 0.9 ap"
+ ],
+ "Xerath.W": [
+  "damage:magic 66.675/113.3475/160.02/206.6925/253.365 + 0.8668 ap"
+ ],
+ "Xerath.E": [
+  "damage:magic 70/100/130/160/190 + 0.45 ap"
+ ],
+ "Xerath.R": [
+  "damage:magic 680/1100/1620 + 1.8/2.25/2.7 ap [share0.6]"
+ ],
+ "XinZhao.Q": [
+  "damage:physical 45/90/135/180/225 + 1.35 bonusAd"
+ ],
+ "XinZhao.W": [
+  "damage:physical 30/40/50/60/70 + 0.3 ad",
+  "damage:physical 50/85/120/155/190 + 0.9 ad + 0.65 ap [share0.8]"
+ ],
+ "XinZhao.E": [
+  "damage:magic 50/75/100/125/150 + 1.2 ap"
+ ],
+ "XinZhao.R": [
+  "damage:physical 75/175/275 + 1 bonusAd + 1.1 ap + 0.15 targetCurrentHealth"
+ ],
+ "Yasuo.Q": [
+  "damage:physical 20/45/70/95/120 + 1 ad [crit]"
+ ],
+ "Yasuo.E": [
+  "damage:magic 87.5/106.25/125/143.75/162.5 + 0.25 bonusAd + 0.75 ap"
+ ],
+ "Yasuo.R": [
+  "damage:physical 200/350/500 + 1.5 bonusAd"
+ ],
+ "Yone.Q": [
+  "damage:physical 25/50/75/100/125 + 1.05 ad [crit]"
+ ],
+ "Yone.W": [
+  "damage:physical 5/10/15/20/25",
+  "damage:physical 0.04/0.045/0.05/0.055/0.06 targetMaxHealth",
+  "damage:magic 5/10/15/20/25",
+  "damage:magic 0.04/0.045/0.05/0.055/0.06 targetMaxHealth",
+  "shield 40/48.8235/57.6471/66.4706/75.2941 + 0.65 bonusAd [self]"
+ ],
+ "Yone.R": [
+  "damage:physical 100/200/300 + 0.4 bonusAd",
+  "damage:magic 100/200/300 + 0.4 bonusAd"
+ ],
+ "Yorick.Q": [
+  "damage:physical 30/50/70/90/110 + 0.5 ad",
+  "heal 10/16/23/32/43 + 0.03/0.035/0.04/0.045/0.05 maxHealth [self]"
+ ],
+ "Yorick.E": [
+  "damage:magic 0.06/0.065/0.07/0.075/0.08(+0.0003/ap) targetMaxHealth"
+ ],
+ "Yorick.R": [
+  "damage:magic 300/450/600 + 1.8 bonusAd",
+  "damage:magic 0.1/0.125/0.15 targetMaxHealth"
+ ],
+ "Yunara.W": [
+  "damage:magic 55/95/135/175/215 + 0.85 bonusAd + 0.5 ap",
+  "damage:magic 33/57/81/105/129 + 0.51 bonusAd + 0.3 ap [/s,dur1]"
+ ],
+ "Yunara.R": [
+  "damage:magic 160/320/480 + 1.2 bonusAd + 0.75 ap [share0.7]"
+ ],
+ "Yunara.P": [
+  "damage:magic 3..23 + 0.2 ap",
+  "damage:magic 3..23 + 0.2 ap [share0.5]"
+ ],
+ "Yuumi.Q": [
+  "damage:magic 70/115/160/205/250/295 + 0.25 ap"
+ ],
+ "Yuumi.E": [
+  "shield 65/90/115/140/165 + 0.4 ap [ally]"
+ ],
+ "Yuumi.R": [
+  "damage:magic 150/250/350 + 0.5 ap [share0.7]",
+  "heal 150/250/350 + 0.6 ap [share0.8,ally]"
+ ],
+ "Zaahen.Q": [
+  "damage:physical 15/30/45/60/75 + 0.2/0.25/0.3/0.35/0.4 bonusAd",
+  "heal 0.05/0.06/0.07/0.08/0.09 maxHealth [self]",
+  "damage:physical 30/60/90/120/150 + 0.2/0.25/0.3/0.35/0.4 bonusAd"
+ ],
+ "Zaahen.W": [
+  "damage:physical 40/60/80/100/120 + 0.5 bonusAd",
+  "damage:physical 30/50/70/90/110 + 0.3 bonusAd"
+ ],
+ "Zaahen.E": [
+  "damage:physical 50/75/100/125/150 + 0.625 bonusAd",
+  "damage:magic 0.04/0.045/0.05/0.055/0.06 targetMaxHealth [share0.5]"
+ ],
+ "Zaahen.R": [
+  "damage:physical 250/400/550 + 2 bonusAd",
+  "heal 50/80/110 + 0.4 bonusAd [self]"
+ ],
+ "Zac.Q": [
+  "damage:magic 60/90/120/150/180 + 0.3 ap + 0.03 bonusHealth",
+  "damage:magic 60/90/120/150/180 + 0.3 ap + 0.03 bonusHealth [share0.7]"
+ ],
+ "Zac.W": [
+  "damage:magic 40/50/60/70/80 + 0.04/0.05/0.06/0.07/0.08(+0.0003/ap) targetMaxHealth"
+ ],
+ "Zac.E": [
+  "damage:magic 60/105/150/195/240 + 0.8 ap"
+ ],
+ "Zac.R": [
+  "damage:magic 300/475/650 + 1 ap [share0.7]"
+ ],
+ "Zed.Q": [
+  "damage:physical 80/120/160/200/240 + 1 bonusAd",
+  "damage:physical 48/72/96/120/144 + 0.6 bonusAd [share0.5]"
+ ],
+ "Zed.E": [
+  "damage:physical 70/92.5/115/137.5/160 + 0.7 bonusAd"
+ ],
+ "Zed.R": [
+  "damage:physical 1 ad",
+  "damage:physical 130/208/286 + 0.55/0.88/1.21 bonusAd + 0.75/1.2/1.65 ad"
+ ],
+ "Zeri.W": [
+  "damage:physical 30/70/110/150/190 + 1 ad + 0.5 ap [crit]"
+ ],
+ "Zeri.E": [
+  "damage:magic 132/144/156/168/180 + 1.2 ap [crit,share0.9]"
+ ],
+ "Zeri.R": [
+  "damage:magic 150/250/350 + 1.1 ap + 0.6 bonusAd"
+ ],
+ "Zeri.P": [
+  "damage:physical 22..38 + 0.02..0.1 ad [crit]"
+ ],
+ "Ziggs.Q": [
+  "damage:magic 80/130/180/230/280 + 0.6/0.65/0.7/0.75/0.8 ap"
+ ],
+ "Ziggs.W": [
+  "damage:magic 70/105/140/175/210 + 0.5 ap [share0.7]"
+ ],
+ "Ziggs.E": [
+  "damage:magic 54/126/198/270/342 + 0.45/0.54/0.63/0.72/0.81 ap [share0.6]"
+ ],
+ "Ziggs.R": [
+  "damage:magic 247.5/412.5/577.5 + 0.825 ap"
+ ],
+ "Zilean.Q": [
+  "damage:magic 75/115/165/230/300 + 0.9 ap"
+ ],
+ "Zilean.R": [
+  "heal 600/850/1100 + 2 ap [share0.5,ally]"
+ ],
+ "Zoe.Q": [
+  "damage:magic 91/154/217/281.75/350 + 1.05 ap"
+ ],
+ "Zoe.E": [
+  "damage:magic 70/110/150/190/230 + 0.45 ap",
+  "damage:true 70/110/150/190/230 + 0.45 ap [share0.5]"
+ ],
+ "Zyra.Q": [
+  "damage:magic 60/100/140/180/220 + 0.65 ap",
+  "damage:magic 60/102.353/144.7059/187.0588/229.4118 + 0.8 ap [share0.6]"
+ ],
+ "Zyra.E": [
+  "damage:magic 60/95/130/165/200 + 0.6 ap",
+  "damage:magic 60/102.353/144.7059/187.0588/229.4118 + 0.8 ap [share0.6]"
+ ],
+ "Zyra.R": [
+  "damage:magic 200/300/400 + 0.7 ap"
+ ]
+}

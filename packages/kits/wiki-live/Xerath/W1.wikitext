@@ -1,0 +1,27 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Eye of Destruction|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Xerath
+|skill        = W
+|icon         = Eye of Destruction.png
+|blurb        = {{sbc|Active:}} {{ci|Xerath}} casts down a blast of energy that strikes the target location after a brief delay, dealing {{as|magic damage}} and {{tip|slow|slowing}} enemies hit. The effects are increased against enemies in the epicenter.
+|description  = {{sbc|Active:}} '''Xerath''' casts down a blast of arcane energy that strikes the target location after {{rutngt|0.5}}, briefly granting {{tip|sight}} of the area and dealing {{as|magic damage}} to enemies hit and {{tip|slow|slowing}} them by 25% for {{fd|2.5}} seconds.
+|leveling     = {{st|Magic Damage|{{ap|50 to 190}} {{as|(+ 65% AP)}}}}
+|description2 = Enemies in the epicenter take {{fd|66.7}}% increased damage and are {{tip|slow|slowed}} by a greater amount, decaying to 25% over the duration.
+|leveling2    = {{st|Increased Damage|{{ap|50*1.667 to 190*1.667}} {{as|(+ {{ap|65*1.667}}% AP)}}}}
+{{st|Increased Slow|{{ap|60 to 80}}%}}
+|target range = 1000
+|effect radius= {{dv|{{tip|cr|icononly = true}} {{tt|275|Effect radius}}|{{tt|125|Inner radius}}|{{tip|sight|icononly=true}}{{tt|250|Sight radius}}}}
+|cast time    = {{fd|0.25}}
+|cooldown     = {{ap|14 to 10}}
+|cost         = {{ap|80 to 120}}
+|costtype     = mana
+|targeting    = Location
+|damagetype   = Magic
+|affects = Enemies
+|spelleffects = Area of effect
+|spellshield  = True
+|outofrange   = walk to location
+|notes= 
+* '''Xerath's''' location gets {{tip|sight|revealed}} to the enemy (400 radius for 4.5 seconds) if ''Eye of Destruction's'' cast location is within 100 units of a valid enemy at the start of the cast time due to something related to targeting types.{{bug}}
+* ''Eye of Destruction'''s [[targeting]] indicator appears on the player's minimap, despite the ability not having the longer range of others with this quality.
+* ''Eye of Destruction'' will not fire and deal damage if '''Xerath''' dies during the 0.25s cast time.{{bug|2}}
+}}

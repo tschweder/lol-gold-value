@@ -1,0 +1,30 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Requiem|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Karthus
+|skill        = R
+|icon         = Requiem.png
+|blurb        = {{sbc|Active:}} {{ci|Karthus}} {{tip|channel|channels}} for a short time, then deals {{as|magic damage}} to all targetable enemy champions upon completion.
+|description  = {{sbc|Active:}} '''Karthus''' {{tip|channel|channels}} for 3 seconds, then deals {{as|magic damage}} to all targetable enemy champions upon completion.
+|leveling     = {{st|Magic Damage|{{ap|200 to 500}} {{as|(+ 70% AP)}}}}
+|cooldown     = {{ap|200 to 160}}
+|cdstart      = on-cast
+|cost         = 100
+|cast time = {{fd|0.25}}
+|costtype     = Mana
+|effect radius= Global
+|targeting    = Auto
+|affects = Enemies
+|damagetype   = Magic
+|spelleffects = Aoe
+|spellshield  = True
+|outofrange   = False
+|targetwarning= Auto warning
+|silence      = true
+|notes  = 
+* ''Requiem's'' channel is telegraphed to all enemy champions by a beam of light that descends on all targets, including if they are {{tip|untargetable}} or even {{tip|death|dead}}.
+* ''Requiem'' will affect {{tip|clone|clones}}.
+* The damage will apply [[spell effects]] to targets in order of being spawned. Single target spell effects (such as {{ii|Luden's Echo}}) are thus triggered on the leftmost champion on the loading screen.
+* ''Requiem'' will not affect {{ci|Neeko}} if she's {{ai|I|Neeko|disguised}} as a non-champion if '''Karthus''' is affected by {{ai|Death Defied|Karthus}}.{{bug}}
+* The following table refers for interactions while '''Karthus''' is {{tip|channel|channeling}}:
+{{ct|channel|attack=false|cast=false|items=false,true|move=false|spells=true,interrupts,false,false,false}}
+|flavorsound  = {{sm2|Karthus_Original_R_3.ogg}} ''"Die!"''
+}}

@@ -1,0 +1,5611 @@
+{
+ "meta": {
+  "patch": "16.23.1",
+  "kitsGeneratedAt": "2026-12-05T00:42:25.799Z",
+  "scenario": "mid-bruiser",
+  "fightInterval": 90,
+  "fightDuration": 10,
+  "level": 11,
+  "note": "engine numbers are what packages/engine computes when this script is run (it is being changed by another agent); \"firstPass\" = the first-pass kits file (first-pass-kits.json.gz) run through the same engine in the same call"
+ },
+ "rows": [
+  {
+   "id": "Aatrox",
+   "archetype": "fighter",
+   "ultimate": "World Ender",
+   "cooldown": [
+    120,
+    100,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:physical 0.2/0.3/0.4 ad [/s,dur10]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 2205,
+    "cooldownAtLoadout": 88.7,
+    "availability": 0.504,
+    "ultimateShare": 0.074,
+    "ultimateHasteFit": 0.705,
+    "ultimateHasteFitUnclamped": 0.705
+   },
+   "firstPass": {
+    "offense": 2205,
+    "ultimateShare": 0.074,
+    "ultimateHasteFit": 1.073,
+    "availability": 0.504
+   }
+  },
+  {
+   "id": "Ahri",
+   "archetype": "mage",
+   "ultimate": "Spirit Rush",
+   "cooldown": [
+    140,
+    120,
+    100
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 75/125/175 + 0.35 ap [share0.8]"
+   ],
+   "utilityShare": 0.1,
+   "engine": {
+    "offense": 2237,
+    "cooldownAtLoadout": 100.8,
+    "availability": 0.472,
+    "ultimateShare": 0.128,
+    "ultimateHasteFit": 1.15,
+    "ultimateHasteFitUnclamped": 1.15
+   },
+   "firstPass": {
+    "offense": 2126,
+    "ultimateShare": 0.082,
+    "ultimateHasteFit": 1.069,
+    "availability": 0.472
+   }
+  },
+  {
+   "id": "Akali",
+   "archetype": "assassin",
+   "ultimate": "Perfect Execution",
+   "cooldown": [
+    120,
+    90,
+    60
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 110/220/330 + 0.5 bonusAd + 0.3 ap",
+    "damage:magic 70/140/210 + 0.3 ap",
+    "damage:magic 210/420/630 + 0.9 ap"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 2778,
+    "cooldownAtLoadout": 75.6,
+    "availability": 0.543,
+    "ultimateShare": 0.107,
+    "ultimateHasteFit": 1.229,
+    "ultimateHasteFitUnclamped": 1.229
+   },
+   "firstPass": {
+    "offense": 3342,
+    "ultimateShare": 0.067,
+    "ultimateHasteFit": 1.419,
+    "availability": 0.543
+   }
+  },
+  {
+   "id": "Akshan",
+   "archetype": "marksman",
+   "ultimate": "Comeuppance",
+   "cooldown": [
+    100,
+    85,
+    70
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "single",
+   "parts": [
+    "damage:physical 17.5/24.5/31.5 + 0.105 ad [share0.8]",
+    "damage:physical 52.5/73.5/94.5 + 0.315 ad [share0.8]",
+    "damage:physical 7.5/10.5/13.5 + 0.045 ad [crit,share0.8]",
+    "damage:physical 22.5/31.5/40.5 + 0.135 ad [crit,share0.8]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 2251,
+    "cooldownAtLoadout": 85,
+    "availability": 0.514,
+    "ultimateShare": 0.075,
+    "ultimateHasteFit": 0.489,
+    "ultimateHasteFitUnclamped": 0.483
+   },
+   "firstPass": {
+    "offense": 2251,
+    "ultimateShare": 0.075,
+    "ultimateHasteFit": 0.745,
+    "availability": 0.514
+   }
+  },
+  {
+   "id": "Alistar",
+   "archetype": "tank",
+   "ultimate": "Unbreakable Will",
+   "cooldown": [
+    120,
+    100,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "single",
+   "parts": [
+    "shield 0.308/0.364/0.42 maxHealth [self]"
+   ],
+   "utilityShare": 0.1,
+   "engine": {
+    "offense": 801,
+    "cooldownAtLoadout": 84,
+    "availability": 0.517,
+    "ultimateShare": 0.054,
+    "ultimateHasteFit": 1.271,
+    "ultimateHasteFitUnclamped": 1.271
+   },
+   "firstPass": {
+    "offense": 757,
+    "ultimateShare": 0,
+    "ultimateHasteFit": 1.598,
+    "availability": 0.517
+   }
+  },
+  {
+   "id": "Ambessa",
+   "archetype": "fighter",
+   "ultimate": "Public Execution",
+   "cooldown": [
+    130,
+    115,
+    100
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "single",
+   "parts": [
+    "damage:physical 150/250/350 + 0.8 bonusAd"
+   ],
+   "utilityShare": 0.1,
+   "engine": {
+    "offense": 1368,
+    "cooldownAtLoadout": 102,
+    "availability": 0.469,
+    "ultimateShare": 0.102,
+    "ultimateHasteFit": 0.647,
+    "ultimateHasteFitUnclamped": 0.647
+   },
+   "firstPass": {
+    "offense": 1300,
+    "ultimateShare": 0.055,
+    "ultimateHasteFit": 0.506,
+    "availability": 0.469
+   }
+  },
+  {
+   "id": "Amumu",
+   "archetype": "tank",
+   "ultimate": "Curse of the Sad Mummy",
+   "cooldown": [
+    150,
+    125,
+    100
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 200/300/400 + 0.8 ap"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 1213,
+    "cooldownAtLoadout": 105,
+    "availability": 0.462,
+    "ultimateShare": 0.192,
+    "ultimateHasteFit": 1.093,
+    "ultimateHasteFitUnclamped": 1.093
+   },
+   "firstPass": {
+    "offense": 1087,
+    "ultimateShare": 0.099,
+    "ultimateHasteFit": 0.767,
+    "availability": 0.462
+   }
+  },
+  {
+   "id": "Anivia",
+   "archetype": "mage",
+   "ultimate": "Glacial Storm",
+   "cooldown": [
+    4,
+    3,
+    2
+   ],
+   "isToggle": true,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 30/45/60 + 0.125 ap [/s]",
+    "damage:magic 90/135/180 + 0.375 ap [/s]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 2557,
+    "cooldownAtLoadout": 2.5,
+    "availability": 1,
+    "ultimateShare": 0.321,
+    "ultimateHasteFit": 0,
+    "ultimateHasteFitUnclamped": 0
+   },
+   "firstPass": {
+    "offense": 2557,
+    "ultimateShare": 0.321,
+    "ultimateHasteFit": 0,
+    "availability": 1
+   }
+  },
+  {
+   "id": "Annie",
+   "archetype": "mage",
+   "ultimate": "Summon: Tibbers",
+   "cooldown": [
+    130,
+    115,
+    100
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 150/275/400 + 0.75 ap",
+    "damage:magic 10/15/20 + 0.04 ap [/s,dur10,share0.6]",
+    "damage:magic 30/50/70 + 0.1 ap"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 2000,
+    "cooldownAtLoadout": 96.6,
+    "availability": 0.482,
+    "ultimateShare": 0.155,
+    "ultimateHasteFit": 1.025,
+    "ultimateHasteFitUnclamped": 1.025
+   },
+   "firstPass": {
+    "offense": 2001,
+    "ultimateShare": 0.108,
+    "ultimateHasteFit": 1.076,
+    "availability": 0.482
+   }
+  },
+  {
+   "id": "Aphelios",
+   "archetype": "marksman",
+   "ultimate": "Moonlight Vigil",
+   "cooldown": [
+    120,
+    110,
+    100
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:physical 125/175/225 + 0.2 bonusAd + 1 ap",
+    "damage:physical 1 ad [crit]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1465,
+    "cooldownAtLoadout": 110,
+    "availability": 0.45,
+    "ultimateShare": 0.082,
+    "ultimateHasteFit": 0.486,
+    "ultimateHasteFitUnclamped": 0.486
+   },
+   "firstPass": {
+    "offense": 1389,
+    "ultimateShare": 0.032,
+    "ultimateHasteFit": 0.275,
+    "availability": 0.45
+   }
+  },
+  {
+   "id": "Ashe",
+   "archetype": "marksman",
+   "ultimate": "Enchanted Crystal Arrow",
+   "cooldown": [
+    100,
+    80,
+    60
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "global(max 1)",
+   "parts": [
+    "damage:magic 200/400/600 + 1.2 ap"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 2347,
+    "cooldownAtLoadout": 80,
+    "availability": 0.529,
+    "ultimateShare": 0.171,
+    "ultimateHasteFit": 1.278,
+    "ultimateHasteFitUnclamped": 1.273
+   },
+   "firstPass": {
+    "offense": 1961,
+    "ultimateShare": 0.064,
+    "ultimateHasteFit": 0.49,
+    "availability": 0.529
+   }
+  },
+  {
+   "id": "AurelionSol",
+   "archetype": "mage",
+   "ultimate": "Falling Star / The Skies Descend",
+   "cooldown": [
+    120,
+    110,
+    100
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "global",
+   "parts": [
+    "damage:magic 150/250/350 + 0.75 ap"
+   ],
+   "utilityShare": 0.1,
+   "engine": {
+    "offense": 2262,
+    "cooldownAtLoadout": 92.4,
+    "availability": 0.493,
+    "ultimateShare": 0.121,
+    "ultimateHasteFit": 1.002,
+    "ultimateHasteFitUnclamped": 1.002
+   },
+   "firstPass": {
+    "offense": 3289,
+    "ultimateShare": 0.043,
+    "ultimateHasteFit": 0.71,
+    "availability": 0.493
+   }
+  },
+  {
+   "id": "Aurora",
+   "archetype": "mage",
+   "ultimate": "Between Worlds",
+   "cooldown": [
+    140,
+    120,
+    100
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 175/275/375 + 0.7 ap"
+   ],
+   "utilityShare": 0.1,
+   "engine": {
+    "offense": 1461,
+    "cooldownAtLoadout": 100.8,
+    "availability": 0.472,
+    "ultimateShare": 0.156,
+    "ultimateHasteFit": 0.913,
+    "ultimateHasteFitUnclamped": 0.913
+   },
+   "firstPass": {
+    "offense": 1389,
+    "ultimateShare": 0.112,
+    "ultimateHasteFit": 0.946,
+    "availability": 0.472
+   }
+  },
+  {
+   "id": "Azir",
+   "archetype": "mage",
+   "ultimate": "Emperor's Divide",
+   "cooldown": [
+    120,
+    105,
+    90
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 200/400/600 + 0.75 ap"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 2067,
+    "cooldownAtLoadout": 88.2,
+    "availability": 0.505,
+    "ultimateShare": 0.22,
+    "ultimateHasteFit": 1.753,
+    "ultimateHasteFitUnclamped": 1.753
+   },
+   "firstPass": {
+    "offense": 2210,
+    "ultimateShare": 0.101,
+    "ultimateHasteFit": 1.311,
+    "availability": 0.505
+   }
+  },
+  {
+   "id": "Bard",
+   "archetype": "enchanter",
+   "ultimate": "Tempered Fate",
+   "cooldown": [
+    110,
+    95,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "global",
+   "parts": [],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 783,
+    "cooldownAtLoadout": 77.3,
+    "availability": 0.538,
+    "ultimateShare": 0.119,
+    "ultimateHasteFit": 0.327,
+    "ultimateHasteFitUnclamped": 0.327
+   },
+   "firstPass": {
+    "offense": 690,
+    "ultimateShare": 0,
+    "ultimateHasteFit": 0,
+    "availability": 1
+   }
+  },
+  {
+   "id": "Belveth",
+   "archetype": "fighter",
+   "ultimate": "Endless Banquet",
+   "cooldown": [
+    60,
+    60,
+    60
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": true,
+   "targeting": "aoe",
+   "parts": [
+    "damage:true 150/200/250 + 1.5 ap + 0.2 targetMissingHealth [share0.5]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1933,
+    "cooldownAtLoadout": 60,
+    "availability": 0.6,
+    "ultimateShare": 0.084,
+    "ultimateHasteFit": 0,
+    "ultimateHasteFitUnclamped": 0
+   },
+   "firstPass": {
+    "offense": 1964,
+    "ultimateShare": 0.165,
+    "ultimateHasteFit": 0,
+    "availability": 0.6
+   }
+  },
+  {
+   "id": "Blitzcrank",
+   "archetype": "tank",
+   "ultimate": "Static Field",
+   "cooldown": [
+    60,
+    40,
+    20
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 275/400/525 + 1 ap"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 778,
+    "cooldownAtLoadout": 33.6,
+    "availability": 0.728,
+    "ultimateShare": 0.289,
+    "ultimateHasteFit": 0.79,
+    "ultimateHasteFitUnclamped": 0.79
+   },
+   "firstPass": {
+    "offense": 780,
+    "ultimateShare": 0.299,
+    "ultimateHasteFit": 1.237,
+    "availability": 0.728
+   }
+  },
+  {
+   "id": "Brand",
+   "archetype": "mage",
+   "ultimate": "Pyroclasm",
+   "cooldown": [
+    100,
+    90,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 100/175/250 + 0.3 ap"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1752,
+    "cooldownAtLoadout": 75.6,
+    "availability": 0.543,
+    "ultimateShare": 0.117,
+    "ultimateHasteFit": 0.675,
+    "ultimateHasteFitUnclamped": 0.675
+   },
+   "firstPass": {
+    "offense": 1752,
+    "ultimateShare": 0.117,
+    "ultimateHasteFit": 1.028,
+    "availability": 0.543
+   }
+  },
+  {
+   "id": "Braum",
+   "archetype": "tank",
+   "ultimate": "Glacial Fissure",
+   "cooldown": [
+    130,
+    115,
+    100
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 150/250/350 + 0.6 ap"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 850,
+    "cooldownAtLoadout": 96.6,
+    "availability": 0.482,
+    "ultimateShare": 0.213,
+    "ultimateHasteFit": 0.809,
+    "ultimateHasteFitUnclamped": 0.809
+   },
+   "firstPass": {
+    "offense": 758,
+    "ultimateShare": 0.118,
+    "ultimateHasteFit": 0.609,
+    "availability": 0.482
+   }
+  },
+  {
+   "id": "Briar",
+   "archetype": "fighter",
+   "ultimate": "Certain Death",
+   "cooldown": [
+    120,
+    100,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "global",
+   "parts": [
+    "damage:magic 150/250/350 + 1.3 ap"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1151,
+    "cooldownAtLoadout": 88.7,
+    "availability": 0.504,
+    "ultimateShare": 0.081,
+    "ultimateHasteFit": 0.405,
+    "ultimateHasteFitUnclamped": 0.337
+   },
+   "firstPass": {
+    "offense": 1175,
+    "ultimateShare": 0.08,
+    "ultimateHasteFit": 0.618,
+    "availability": 0.504
+   }
+  },
+  {
+   "id": "Caitlyn",
+   "archetype": "marksman",
+   "ultimate": "Ace in the Hole",
+   "cooldown": [
+    90,
+    90,
+    90
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "single",
+   "parts": [
+    "damage:physical 210/332.5/455 + 0.7 bonusAd",
+    "damage:physical 90/142.5/195 + 0.3 bonusAd [crit]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 2410,
+    "cooldownAtLoadout": 90,
+    "availability": 0.5,
+    "ultimateShare": 0.067,
+    "ultimateHasteFit": 0.483,
+    "ultimateHasteFitUnclamped": 0.477
+   },
+   "firstPass": {
+    "offense": 2410,
+    "ultimateShare": 0.067,
+    "ultimateHasteFit": 0.735,
+    "availability": 0.5
+   }
+  },
+  {
+   "id": "Camille",
+   "archetype": "fighter",
+   "ultimate": "The Hextech Ultimatum",
+   "cooldown": [
+    140,
+    115,
+    90
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe(max 1)",
+   "parts": [
+    "damage:magic 0.04/0.06/0.08 targetCurrentHealth"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 1327,
+    "cooldownAtLoadout": 102,
+    "availability": 0.469,
+    "ultimateShare": 0.163,
+    "ultimateHasteFit": 0.667,
+    "ultimateHasteFitUnclamped": 0.667
+   },
+   "firstPass": {
+    "offense": 1231,
+    "ultimateShare": 0.059,
+    "ultimateHasteFit": 0.513,
+    "availability": 0.469
+   }
+  },
+  {
+   "id": "Cassiopeia",
+   "archetype": "mage",
+   "ultimate": "Petrifying Gaze",
+   "cooldown": [
+    120,
+    100,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 125/225/325 + 0.75 ap"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 3408,
+    "cooldownAtLoadout": 84,
+    "availability": 0.517,
+    "ultimateShare": 0.16,
+    "ultimateHasteFit": 1.555,
+    "ultimateHasteFitUnclamped": 1.542
+   },
+   "firstPass": {
+    "offense": 3028,
+    "ultimateShare": 0.035,
+    "ultimateHasteFit": 0.396,
+    "availability": 0.517
+   }
+  },
+  {
+   "id": "Chogath",
+   "archetype": "tank",
+   "ultimate": "Feast",
+   "cooldown": [
+    80,
+    70,
+    60
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "single",
+   "parts": [
+    "damage:true 300/475/650 + 0.5 ap + 0.1 bonusHealth"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1653,
+    "cooldownAtLoadout": 58.8,
+    "availability": 0.605,
+    "ultimateShare": 0.208,
+    "ultimateHasteFit": 1.207,
+    "ultimateHasteFitUnclamped": 1.207
+   },
+   "firstPass": {
+    "offense": 2637,
+    "ultimateShare": 0.13,
+    "ultimateHasteFit": 1.777,
+    "availability": 0.605
+   }
+  },
+  {
+   "id": "Corki",
+   "archetype": "marksman",
+   "ultimate": "Missile Barrage",
+   "cooldown": [
+    2,
+    2,
+    2
+   ],
+   "isToggle": false,
+   "charges": {
+    "max": 4,
+    "recharge": [
+     20,
+     20,
+     20
+    ]
+   },
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:physical 100/190/280 + 0.9 bonusAd",
+    "damage:physical 200/380/560 + 1.8 bonusAd"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 2810,
+    "cooldownAtLoadout": 2,
+    "availability": 0.978,
+    "ultimateShare": 0.33,
+    "ultimateHasteFit": 0.509,
+    "ultimateHasteFitUnclamped": 0.498
+   },
+   "firstPass": {
+    "offense": 2810,
+    "ultimateShare": 0.33,
+    "ultimateHasteFit": 0.775,
+    "availability": 0.978
+   }
+  },
+  {
+   "id": "Darius",
+   "archetype": "fighter",
+   "ultimate": "Noxian Guillotine",
+   "cooldown": [
+    120,
+    100,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "single",
+   "parts": [
+    "damage:true 125/250/375 + 0.75 bonusAd",
+    "damage:true 250/500/750 + 1.5 bonusAd"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1798,
+    "cooldownAtLoadout": 88.7,
+    "availability": 0.504,
+    "ultimateShare": 0.152,
+    "ultimateHasteFit": 1.175,
+    "ultimateHasteFitUnclamped": 1.175
+   },
+   "firstPass": {
+    "offense": 1728,
+    "ultimateShare": 0.158,
+    "ultimateHasteFit": 1.678,
+    "availability": 0.504
+   }
+  },
+  {
+   "id": "Diana",
+   "archetype": "fighter",
+   "ultimate": "Moonfall",
+   "cooldown": [
+    100,
+    90,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 200/300/400 + 0.6 ap"
+   ],
+   "utilityShare": 0.1,
+   "engine": {
+    "offense": 1470,
+    "cooldownAtLoadout": 76.4,
+    "availability": 0.541,
+    "ultimateShare": 0.16,
+    "ultimateHasteFit": 0.856,
+    "ultimateHasteFitUnclamped": 0.856
+   },
+   "firstPass": {
+    "offense": 1387,
+    "ultimateShare": 0.109,
+    "ultimateHasteFit": 0.812,
+    "availability": 0.541
+   }
+  },
+  {
+   "id": "DrMundo",
+   "archetype": "tank",
+   "ultimate": "Maximum Dosage",
+   "cooldown": [
+    120,
+    120,
+    120
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "single",
+   "parts": [
+    "heal 0.075/0.1/0.125 maxHealth [self]",
+    "heal 0.2/0.4/0.6 maxHealth [self]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1329,
+    "cooldownAtLoadout": 100.8,
+    "availability": 0.472,
+    "ultimateShare": 0,
+    "ultimateHasteFit": 1.345,
+    "ultimateHasteFitUnclamped": 1.345
+   },
+   "firstPass": {
+    "offense": 1343,
+    "ultimateShare": 0,
+    "ultimateHasteFit": 1.965,
+    "availability": 0.472
+   }
+  },
+  {
+   "id": "Draven",
+   "archetype": "marksman",
+   "ultimate": "Whirling Death",
+   "cooldown": [
+    100,
+    90,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "global",
+   "parts": [
+    "damage:physical 200/300/400 + 1.1/1.3/1.5 bonusAd [share0.8]",
+    "damage:physical 100/150/200 + 0.55/0.65/0.75 bonusAd [share0.8]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 2340,
+    "cooldownAtLoadout": 90,
+    "availability": 0.5,
+    "ultimateShare": 0.068,
+    "ultimateHasteFit": 0.602,
+    "ultimateHasteFitUnclamped": 0.602
+   },
+   "firstPass": {
+    "offense": 2340,
+    "ultimateShare": 0.068,
+    "ultimateHasteFit": 0.917,
+    "availability": 0.5
+   }
+  },
+  {
+   "id": "Ekko",
+   "archetype": "assassin",
+   "ultimate": "Chronobreak",
+   "cooldown": [
+    110,
+    80,
+    50
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 200/350/500 + 1.75 ap",
+    "heal 100/150/200 + 0.6 ap [self]",
+    "heal 400/600/800 + 2.4 ap [self]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1854,
+    "cooldownAtLoadout": 67.2,
+    "availability": 0.573,
+    "ultimateShare": 0.168,
+    "ultimateHasteFit": 1.676,
+    "ultimateHasteFitUnclamped": 1.676
+   },
+   "firstPass": {
+    "offense": 1907,
+    "ultimateShare": 0.17,
+    "ultimateHasteFit": 2.5,
+    "availability": 0.567
+   }
+  },
+  {
+   "id": "Elise",
+   "archetype": "assassin",
+   "ultimate": "Spider Form",
+   "cooldown": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "single",
+   "parts": [],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1598,
+    "cooldownAtLoadout": 2.5,
+    "availability": 1,
+    "ultimateShare": 0,
+    "ultimateHasteFit": 0,
+    "ultimateHasteFitUnclamped": 0
+   },
+   "firstPass": {
+    "offense": 1624,
+    "ultimateShare": 0,
+    "ultimateHasteFit": 0,
+    "availability": 1
+   }
+  },
+  {
+   "id": "Evelynn",
+   "archetype": "assassin",
+   "ultimate": "Last Caress",
+   "cooldown": [
+    120,
+    100,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 125/250/375 + 0.75 ap",
+    "damage:magic 300/600/900 + 1.8 ap"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 2027,
+    "cooldownAtLoadout": 84,
+    "availability": 0.517,
+    "ultimateShare": 0.137,
+    "ultimateHasteFit": 0.998,
+    "ultimateHasteFitUnclamped": 0.998
+   },
+   "firstPass": {
+    "offense": 2381,
+    "ultimateShare": 0.12,
+    "ultimateHasteFit": 1.615,
+    "availability": 0.512
+   }
+  },
+  {
+   "id": "Ezreal",
+   "archetype": "marksman",
+   "ultimate": "Trueshot Barrage",
+   "cooldown": [
+    120,
+    105,
+    90
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "global",
+   "parts": [
+    "damage:magic 350/600/850 + 1.1 bonusAd + 1.2 ap"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1636,
+    "cooldownAtLoadout": 93.2,
+    "availability": 0.491,
+    "ultimateShare": 0.151,
+    "ultimateHasteFit": 1.033,
+    "ultimateHasteFitUnclamped": 1.033
+   },
+   "firstPass": {
+    "offense": 2103,
+    "ultimateShare": 0.113,
+    "ultimateHasteFit": 1.337,
+    "availability": 0.462
+   }
+  },
+  {
+   "id": "Fiddlesticks",
+   "archetype": "mage",
+   "ultimate": "Crowstorm",
+   "cooldown": [
+    140,
+    110,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 750/1250/1750 + 2.5 ap [dur5,share0.6]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 2070,
+    "cooldownAtLoadout": 92.4,
+    "availability": 0.493,
+    "ultimateShare": 0.2,
+    "ultimateHasteFit": 1.602,
+    "ultimateHasteFitUnclamped": 1.602
+   },
+   "firstPass": {
+    "offense": 2070,
+    "ultimateShare": 0.2,
+    "ultimateHasteFit": 2.44,
+    "availability": 0.493
+   }
+  },
+  {
+   "id": "Fiora",
+   "archetype": "fighter",
+   "ultimate": "Grand Challenge",
+   "cooldown": [
+    110,
+    90,
+    70
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "single",
+   "parts": [
+    "damage:true 0.03(+0.0004/bonusAd) targetMaxHealth [share0.75]",
+    "heal 80/105/130 + 0.7 bonusAd [/s,dur5,share0.5,self]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1513,
+    "cooldownAtLoadout": 79.9,
+    "availability": 0.53,
+    "ultimateShare": 0.14,
+    "ultimateHasteFit": 1.318,
+    "ultimateHasteFitUnclamped": 1.318
+   },
+   "firstPass": {
+    "offense": 1513,
+    "ultimateShare": 0.14,
+    "ultimateHasteFit": 1.981,
+    "availability": 0.53
+   }
+  },
+  {
+   "id": "Fizz",
+   "archetype": "assassin",
+   "ultimate": "Chum the Waters",
+   "cooldown": [
+    120,
+    100,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 180/300/420 + 0.6 ap",
+    "damage:magic 270/450/630 + 0.9 ap"
+   ],
+   "utilityShare": 0.1,
+   "engine": {
+    "offense": 1923,
+    "cooldownAtLoadout": 84,
+    "availability": 0.517,
+    "ultimateShare": 0.167,
+    "ultimateHasteFit": 1.188,
+    "ultimateHasteFitUnclamped": 1.188
+   },
+   "firstPass": {
+    "offense": 2487,
+    "ultimateShare": 0.089,
+    "ultimateHasteFit": 0.839,
+    "availability": 0.512
+   }
+  },
+  {
+   "id": "Galio",
+   "archetype": "tank",
+   "ultimate": "Hero's Entrance",
+   "cooldown": [
+    180,
+    160,
+    140
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "global(max 5)",
+   "parts": [
+    "damage:magic 150/250/350 + 0.7 ap + 1 bonusMr"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 1834,
+    "cooldownAtLoadout": 135.8,
+    "availability": 0.399,
+    "ultimateShare": 0.183,
+    "ultimateHasteFit": 1.703,
+    "ultimateHasteFitUnclamped": 1.703
+   },
+   "firstPass": {
+    "offense": 1230,
+    "ultimateShare": 0.126,
+    "ultimateHasteFit": 1.215,
+    "availability": 0.401
+   }
+  },
+  {
+   "id": "Gangplank",
+   "archetype": "fighter",
+   "ultimate": "Cannon Barrage",
+   "cooldown": [
+    160,
+    140,
+    120
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "global(max 5)",
+   "parts": [
+    "damage:magic 40/70/100 + 0.1 ap [share0.4]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1990,
+    "cooldownAtLoadout": 140,
+    "availability": 0.391,
+    "ultimateShare": 0.079,
+    "ultimateHasteFit": 0.741,
+    "ultimateHasteFitUnclamped": 0.741
+   },
+   "firstPass": {
+    "offense": 1269,
+    "ultimateShare": 0.132,
+    "ultimateHasteFit": 1.294,
+    "availability": 0.42
+   }
+  },
+  {
+   "id": "Garen",
+   "archetype": "fighter",
+   "ultimate": "Demacian Justice",
+   "cooldown": [
+    120,
+    100,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "single",
+   "parts": [
+    "damage:true 125/200/275 + 0.25/0.3/0.35 targetMissingHealth"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 2058,
+    "cooldownAtLoadout": 88.7,
+    "availability": 0.504,
+    "ultimateShare": 0.134,
+    "ultimateHasteFit": 1.196,
+    "ultimateHasteFitUnclamped": 1.196
+   },
+   "firstPass": {
+    "offense": 2058,
+    "ultimateShare": 0.134,
+    "ultimateHasteFit": 1.821,
+    "availability": 0.504
+   }
+  },
+  {
+   "id": "Gnar",
+   "archetype": "fighter",
+   "ultimate": "GNAR!",
+   "cooldown": [
+    90,
+    60,
+    30
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:physical 200/300/400 + 1 ap + 0.5 bonusAd",
+    "damage:physical 300/450/600 + 1.5 ap + 0.75 bonusAd"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 2012,
+    "cooldownAtLoadout": 53.2,
+    "availability": 0.628,
+    "ultimateShare": 0.218,
+    "ultimateHasteFit": 1.465,
+    "ultimateHasteFitUnclamped": 1.465
+   },
+   "firstPass": {
+    "offense": 1739,
+    "ultimateShare": 0.095,
+    "ultimateHasteFit": 0.883,
+    "availability": 0.628
+   }
+  },
+  {
+   "id": "Gragas",
+   "archetype": "fighter",
+   "ultimate": "Explosive Cask",
+   "cooldown": [
+    100,
+    85,
+    70
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 200/300/400 + 0.8 ap"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 2373,
+    "cooldownAtLoadout": 72.2,
+    "availability": 0.555,
+    "ultimateShare": 0.192,
+    "ultimateHasteFit": 1.679,
+    "ultimateHasteFitUnclamped": 1.679
+   },
+   "firstPass": {
+    "offense": 2077,
+    "ultimateShare": 0.08,
+    "ultimateHasteFit": 0.88,
+    "availability": 0.555
+   }
+  },
+  {
+   "id": "Graves",
+   "archetype": "marksman",
+   "ultimate": "Collateral Damage",
+   "cooldown": [
+    100,
+    80,
+    60
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:physical 275/425/575 + 1.5 bonusAd"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1898,
+    "cooldownAtLoadout": 80,
+    "availability": 0.529,
+    "ultimateShare": 0.099,
+    "ultimateHasteFit": 0.704,
+    "ultimateHasteFitUnclamped": 0.704
+   },
+   "firstPass": {
+    "offense": 1898,
+    "ultimateShare": 0.099,
+    "ultimateHasteFit": 1.072,
+    "availability": 0.529
+   }
+  },
+  {
+   "id": "Gwen",
+   "archetype": "fighter",
+   "ultimate": "Needlework",
+   "cooldown": [
+    120,
+    100,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 30/50/70 + 0.1 ap [share0.75]",
+    "damage:magic 30/50/70 + 0.1 ap [share0.75]",
+    "damage:magic 30/50/70 + 0.1 ap [share0.75]",
+    "damage:magic 0.01(+0.0001/ap) targetMaxHealth [share0.75]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1717,
+    "cooldownAtLoadout": 84.9,
+    "availability": 0.515,
+    "ultimateShare": 0.156,
+    "ultimateHasteFit": 1.093,
+    "ultimateHasteFitUnclamped": 1.093
+   },
+   "firstPass": {
+    "offense": 1691,
+    "ultimateShare": 0.158,
+    "ultimateHasteFit": 1.576,
+    "availability": 0.515
+   }
+  },
+  {
+   "id": "Hecarim",
+   "archetype": "fighter",
+   "ultimate": "Onslaught of Shadows",
+   "cooldown": [
+    140,
+    120,
+    100
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 150/250/350 + 1 ap"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 1412,
+    "cooldownAtLoadout": 106.5,
+    "availability": 0.458,
+    "ultimateShare": 0.163,
+    "ultimateHasteFit": 1.086,
+    "ultimateHasteFitUnclamped": 1.086
+   },
+   "firstPass": {
+    "offense": 1267,
+    "ultimateShare": 0.067,
+    "ultimateHasteFit": 0.611,
+    "availability": 0.458
+   }
+  },
+  {
+   "id": "Heimerdinger",
+   "archetype": "mage",
+   "ultimate": "UPGRADE!!!",
+   "cooldown": [
+    100,
+    85,
+    70
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 503/697.5/892 + 1.83 ap [share0.5]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1779,
+    "cooldownAtLoadout": 71.4,
+    "availability": 0.558,
+    "ultimateShare": 0.132,
+    "ultimateHasteFit": 0.803,
+    "ultimateHasteFitUnclamped": 0.803
+   },
+   "firstPass": {
+    "offense": 1896,
+    "ultimateShare": 0.124,
+    "ultimateHasteFit": 1.222,
+    "availability": 0.558
+   }
+  },
+  {
+   "id": "Hwei",
+   "archetype": "mage",
+   "ultimate": "Spiraling Despair",
+   "cooldown": [
+    120,
+    100,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "single",
+   "parts": [
+    "damage:magic 10/20/30 + 0.05 ap [/s,dur3]",
+    "damage:magic 200/325/450 + 0.8 ap"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1719,
+    "cooldownAtLoadout": 84,
+    "availability": 0.517,
+    "ultimateShare": 0.11,
+    "ultimateHasteFit": 0.777,
+    "ultimateHasteFitUnclamped": 0.777
+   },
+   "firstPass": {
+    "offense": 1719,
+    "ultimateShare": 0.11,
+    "ultimateHasteFit": 1.184,
+    "availability": 0.517
+   }
+  },
+  {
+   "id": "Illaoi",
+   "archetype": "fighter",
+   "ultimate": "Leap of Faith",
+   "cooldown": [
+    120,
+    95,
+    70
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:physical 150/250/350 + 0.5 bonusAd"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1432,
+    "cooldownAtLoadout": 84.3,
+    "availability": 0.516,
+    "ultimateShare": 0.064,
+    "ultimateHasteFit": 0.386,
+    "ultimateHasteFitUnclamped": 0.386
+   },
+   "firstPass": {
+    "offense": 1432,
+    "ultimateShare": 0.064,
+    "ultimateHasteFit": 0.588,
+    "availability": 0.516
+   }
+  },
+  {
+   "id": "Irelia",
+   "archetype": "fighter",
+   "ultimate": "Vanguard's Edge",
+   "cooldown": [
+    125,
+    105,
+    85
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 125/200/275 + 1 ap",
+    "damage:magic 125/200/275 + 1 ap [share0.5]"
+   ],
+   "utilityShare": 0.1,
+   "engine": {
+    "offense": 1476,
+    "cooldownAtLoadout": 93.2,
+    "availability": 0.491,
+    "ultimateShare": 0.126,
+    "ultimateHasteFit": 0.728,
+    "ultimateHasteFitUnclamped": 0.728
+   },
+   "firstPass": {
+    "offense": 1330,
+    "ultimateShare": 0.138,
+    "ultimateHasteFit": 1.081,
+    "availability": 0.502
+   }
+  },
+  {
+   "id": "Ivern",
+   "archetype": "enchanter",
+   "ultimate": "Daisy!",
+   "cooldown": [
+    140,
+    130,
+    120
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe(max 1)",
+   "parts": [
+    "damage:magic 90/140/190 + 0.5 ap",
+    "damage:physical 70/100/130 + 0.15 ap"
+   ],
+   "utilityShare": 0.1,
+   "engine": {
+    "offense": 1360,
+    "cooldownAtLoadout": 105.8,
+    "availability": 0.46,
+    "ultimateShare": 0.24,
+    "ultimateHasteFit": 1.349,
+    "ultimateHasteFitUnclamped": 1.349
+   },
+   "firstPass": {
+    "offense": 1785,
+    "ultimateShare": 0.144,
+    "ultimateHasteFit": 1.592,
+    "availability": 0.46
+   }
+  },
+  {
+   "id": "Janna",
+   "archetype": "enchanter",
+   "ultimate": "Monsoon",
+   "cooldown": [
+    130,
+    115,
+    100
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "heal 300/450/600 + 1.5 ap [dur3,share0.7,ally]"
+   ],
+   "utilityShare": 0.1,
+   "engine": {
+    "offense": 1083,
+    "cooldownAtLoadout": 93.6,
+    "availability": 0.49,
+    "ultimateShare": 0.293,
+    "ultimateHasteFit": 1.214,
+    "ultimateHasteFitUnclamped": 1.214
+   },
+   "firstPass": {
+    "offense": 1243,
+    "ultimateShare": 0.3,
+    "ultimateHasteFit": 2.168,
+    "availability": 0.49
+   }
+  },
+  {
+   "id": "JarvanIV",
+   "archetype": "fighter",
+   "ultimate": "Cataclysm",
+   "cooldown": [
+    120,
+    105,
+    90
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:physical 200/325/450 + 1.8 bonusAd"
+   ],
+   "utilityShare": 0.1,
+   "engine": {
+    "offense": 1398,
+    "cooldownAtLoadout": 93.2,
+    "availability": 0.491,
+    "ultimateShare": 0.15,
+    "ultimateHasteFit": 0.93,
+    "ultimateHasteFitUnclamped": 0.93
+   },
+   "firstPass": {
+    "offense": 1326,
+    "ultimateShare": 0.104,
+    "ultimateHasteFit": 0.929,
+    "availability": 0.491
+   }
+  },
+  {
+   "id": "Jax",
+   "archetype": "fighter",
+   "ultimate": "Grandmaster-at-Arms",
+   "cooldown": [
+    110,
+    100,
+    90
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 100/175/250 + 1 ap"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1779,
+    "cooldownAtLoadout": 88.7,
+    "availability": 0.504,
+    "ultimateShare": 0.037,
+    "ultimateHasteFit": 0.286,
+    "ultimateHasteFitUnclamped": 0.286
+   },
+   "firstPass": {
+    "offense": 1612,
+    "ultimateShare": 0.041,
+    "ultimateHasteFit": 0.276,
+    "availability": 0.504
+   }
+  },
+  {
+   "id": "Jayce",
+   "archetype": "fighter",
+   "ultimate": "Mercury Cannon / Mercury Hammer",
+   "cooldown": [
+    6
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "single",
+   "parts": [],
+   "utilityShare": null,
+   "engine": {
+    "offense": 2374,
+    "cooldownAtLoadout": 5.3,
+    "availability": 1,
+    "ultimateShare": 0,
+    "ultimateHasteFit": 0,
+    "ultimateHasteFitUnclamped": 0
+   },
+   "firstPass": {
+    "offense": 2374,
+    "ultimateShare": 0,
+    "ultimateHasteFit": 0,
+    "availability": 1
+   }
+  },
+  {
+   "id": "Jhin",
+   "archetype": "marksman",
+   "ultimate": "Curtain Call",
+   "cooldown": [
+    120,
+    105,
+    90
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe(max 1)",
+   "parts": [
+    "damage:physical 64/128/192 + 0.25 ad [share0.7]",
+    "damage:physical 256/512/768 + 1 ad [share0.7]",
+    "damage:physical 128/256/384 + 0.5 ad [share0.7]",
+    "damage:physical 512/1024/1536 + 2 ad [share0.7]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1960,
+    "cooldownAtLoadout": 105,
+    "availability": 0.462,
+    "ultimateShare": 0.186,
+    "ultimateHasteFit": 1.373,
+    "ultimateHasteFitUnclamped": 1.369
+   },
+   "firstPass": {
+    "offense": 2051,
+    "ultimateShare": 0.222,
+    "ultimateHasteFit": 2.5,
+    "availability": 0.462
+   }
+  },
+  {
+   "id": "Jinx",
+   "archetype": "marksman",
+   "ultimate": "Super Mega Death Rocket!",
+   "cooldown": [
+    85,
+    65,
+    45
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "global(max 1)",
+   "parts": [
+    "damage:physical 20/35/50 + 0.12 bonusAd",
+    "damage:physical 200/350/500 + 1.2 bonusAd",
+    "damage:physical 0.25/0.3/0.35 targetMissingHealth"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 2140,
+    "cooldownAtLoadout": 65,
+    "availability": 0.581,
+    "ultimateShare": 0.084,
+    "ultimateHasteFit": 0.534,
+    "ultimateHasteFitUnclamped": 0.534
+   },
+   "firstPass": {
+    "offense": 1870,
+    "ultimateShare": 0.096,
+    "ultimateHasteFit": 0.714,
+    "availability": 0.581
+   }
+  },
+  {
+   "id": "KSante",
+   "archetype": "tank",
+   "ultimate": "All Out",
+   "cooldown": [
+    120,
+    100,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "single",
+   "parts": [
+    "damage:physical 80/115/150",
+    "damage:physical 80/115/150 + 0.05 bonusHealth"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 1336,
+    "cooldownAtLoadout": 84,
+    "availability": 0.517,
+    "ultimateShare": 0.167,
+    "ultimateHasteFit": 0.93,
+    "ultimateHasteFitUnclamped": 0.93
+   },
+   "firstPass": {
+    "offense": 1183,
+    "ultimateShare": 0.059,
+    "ultimateHasteFit": 0.447,
+    "availability": 0.517
+   }
+  },
+  {
+   "id": "Kaisa",
+   "archetype": "marksman",
+   "ultimate": "Killer Instinct",
+   "cooldown": [
+    130,
+    100,
+    70
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "global",
+   "parts": [
+    "shield 100/150/200 + 0.9/1.35/1.8 ad + 1.2 ap [self]"
+   ],
+   "utilityShare": 0.1,
+   "engine": {
+    "offense": 2046,
+    "cooldownAtLoadout": 100,
+    "availability": 0.474,
+    "ultimateShare": 0.05,
+    "ultimateHasteFit": 0.53,
+    "ultimateHasteFitUnclamped": 0.53
+   },
+   "firstPass": {
+    "offense": 2090,
+    "ultimateShare": 0,
+    "ultimateHasteFit": 0.402,
+    "availability": 0.474
+   }
+  },
+  {
+   "id": "Kalista",
+   "archetype": "marksman",
+   "ultimate": "Fate's Call",
+   "cooldown": [
+    160,
+    140,
+    120
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "single",
+   "parts": [],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 2545,
+    "cooldownAtLoadout": 140,
+    "availability": 0.391,
+    "ultimateShare": 0.09,
+    "ultimateHasteFit": 0.94,
+    "ultimateHasteFitUnclamped": 0.934
+   },
+   "firstPass": {
+    "offense": 2421,
+    "ultimateShare": 0,
+    "ultimateHasteFit": 0,
+    "availability": 1
+   }
+  },
+  {
+   "id": "Karma",
+   "archetype": "mage",
+   "ultimate": "Mantra",
+   "cooldown": [
+    40,
+    38,
+    36,
+    34
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "single",
+   "parts": [
+    "damage:magic 40/100/160/220 + 0.3 ap",
+    "damage:magic 40/130/220/310 + 0.5 ap [share0.6]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1609,
+    "cooldownAtLoadout": 31.9,
+    "availability": 0.738,
+    "ultimateShare": 0.09,
+    "ultimateHasteFit": 0.45,
+    "ultimateHasteFitUnclamped": 0.45
+   },
+   "firstPass": {
+    "offense": 1878,
+    "ultimateShare": 0.077,
+    "ultimateHasteFit": 0.692,
+    "availability": 0.738
+   }
+  },
+  {
+   "id": "Karthus",
+   "archetype": "mage",
+   "ultimate": "Requiem",
+   "cooldown": [
+    200,
+    180,
+    160
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "global(max 5)",
+   "parts": [
+    "damage:magic 200/350/500 + 0.7 ap"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 2035,
+    "cooldownAtLoadout": 151.2,
+    "availability": 0.373,
+    "ultimateShare": 0.115,
+    "ultimateHasteFit": 0.984,
+    "ultimateHasteFitUnclamped": 0.984
+   },
+   "firstPass": {
+    "offense": 2359,
+    "ultimateShare": 0.099,
+    "ultimateHasteFit": 1.509,
+    "availability": 0.373
+   }
+  },
+  {
+   "id": "Kassadin",
+   "archetype": "assassin",
+   "ultimate": "Riftwalk",
+   "cooldown": [
+    5,
+    3.5,
+    2
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 115/162.5/238.3315 + 0.57/0.605/0.6633 ap + 0.03/0.035/0.0433 maxMana"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 2276,
+    "cooldownAtLoadout": 2.9,
+    "availability": 0.968,
+    "ultimateShare": 0.392,
+    "ultimateHasteFit": 2.5,
+    "ultimateHasteFitUnclamped": 4.507
+   },
+   "firstPass": {
+    "offense": 2301,
+    "ultimateShare": 0.384,
+    "ultimateHasteFit": 2.5,
+    "availability": 0.968
+   }
+  },
+  {
+   "id": "Katarina",
+   "archetype": "assassin",
+   "ultimate": "Death Lotus",
+   "cooldown": [
+    75,
+    60,
+    45
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 25/37.5/50 + 0.19 ap [share0.6]",
+    "damage:physical 0.16 bonusAd [share0.6]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1548,
+    "cooldownAtLoadout": 50.4,
+    "availability": 0.641,
+    "ultimateShare": 0.22,
+    "ultimateHasteFit": 1.168,
+    "ultimateHasteFitUnclamped": 1.168
+   },
+   "firstPass": {
+    "offense": 1586,
+    "ultimateShare": 0.223,
+    "ultimateHasteFit": 1.905,
+    "availability": 0.636
+   }
+  },
+  {
+   "id": "Kayle",
+   "archetype": "marksman",
+   "ultimate": "Divine Judgment",
+   "cooldown": [
+    140,
+    110,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 200/300/400 + 0.7 ap + 1 bonusAd"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 2083,
+    "cooldownAtLoadout": 97.6,
+    "availability": 0.48,
+    "ultimateShare": 0.183,
+    "ultimateHasteFit": 1.394,
+    "ultimateHasteFitUnclamped": 1.394
+   },
+   "firstPass": {
+    "offense": 1979,
+    "ultimateShare": 0.132,
+    "ultimateHasteFit": 1.347,
+    "availability": 0.45
+   }
+  },
+  {
+   "id": "Kayn",
+   "archetype": "fighter",
+   "ultimate": "Umbral Trespass",
+   "cooldown": [
+    120,
+    100,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:physical 150/250/350 + 1.5 bonusAd"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1572,
+    "cooldownAtLoadout": 88.7,
+    "availability": 0.504,
+    "ultimateShare": 0.071,
+    "ultimateHasteFit": 0.481,
+    "ultimateHasteFitUnclamped": 0.481
+   },
+   "firstPass": {
+    "offense": 1572,
+    "ultimateShare": 0.071,
+    "ultimateHasteFit": 0.733,
+    "availability": 0.504
+   }
+  },
+  {
+   "id": "Kennen",
+   "archetype": "mage",
+   "ultimate": "Slicing Maelstrom",
+   "cooldown": [
+    120,
+    120,
+    120
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 300/600/900 + 1.875 ap [share0.6]"
+   ],
+   "utilityShare": 0.1,
+   "engine": {
+    "offense": 2210,
+    "cooldownAtLoadout": 100.8,
+    "availability": 0.472,
+    "ultimateShare": 0.148,
+    "ultimateHasteFit": 1.301,
+    "ultimateHasteFitUnclamped": 1.301
+   },
+   "firstPass": {
+    "offense": 2100,
+    "ultimateShare": 0.104,
+    "ultimateHasteFit": 1.315,
+    "availability": 0.472
+   }
+  },
+  {
+   "id": "Khazix",
+   "archetype": "assassin",
+   "ultimate": "Void Assault",
+   "cooldown": [
+    100,
+    85,
+    70
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "single",
+   "parts": [
+    "damage:magic 57/92/127 + 0.5 bonusAd"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1993,
+    "cooldownAtLoadout": 71.4,
+    "availability": 0.558,
+    "ultimateShare": 0.049,
+    "ultimateHasteFit": 0.318,
+    "ultimateHasteFitUnclamped": 0.318
+   },
+   "firstPass": {
+    "offense": 1993,
+    "ultimateShare": 0.049,
+    "ultimateHasteFit": 0.484,
+    "availability": 0.558
+   }
+  },
+  {
+   "id": "Kindred",
+   "archetype": "marksman",
+   "ultimate": "Lamb's Respite",
+   "cooldown": [
+    160,
+    140,
+    120
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "heal 225/300/375 [ally]"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 2288,
+    "cooldownAtLoadout": 140,
+    "availability": 0.391,
+    "ultimateShare": 0.141,
+    "ultimateHasteFit": 1.388,
+    "ultimateHasteFitUnclamped": 1.383
+   },
+   "firstPass": {
+    "offense": 2016,
+    "ultimateShare": 0.058,
+    "ultimateHasteFit": 0.652,
+    "availability": 0.391
+   }
+  },
+  {
+   "id": "Kled",
+   "archetype": "fighter",
+   "ultimate": "Chaaaaaaaarge!!!",
+   "cooldown": [
+    140,
+    125,
+    110
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "single",
+   "parts": [
+    "shield 200/300/400 + 3 bonusAd [share0.5,self]",
+    "damage:magic 0.04/0.06/0.08(+0.0003/bonusAd) targetMaxHealth",
+    "damage:magic 0.12/0.18/0.24(+0.0009/bonusAd) targetMaxHealth"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 1552,
+    "cooldownAtLoadout": 110.9,
+    "availability": 0.448,
+    "ultimateShare": 0.165,
+    "ultimateHasteFit": 1.498,
+    "ultimateHasteFitUnclamped": 1.498
+   },
+   "firstPass": {
+    "offense": 1396,
+    "ultimateShare": 0.072,
+    "ultimateHasteFit": 1.149,
+    "availability": 0.448
+   }
+  },
+  {
+   "id": "KogMaw",
+   "archetype": "marksman",
+   "ultimate": "Living Artillery",
+   "cooldown": [
+    2,
+    1.5,
+    1
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 100.8333/140.8333/180.8333 + 0.35/0.4/0.45 ap + 0.75 bonusAd [share0.6]",
+    "damage:magic 200/280/360 + 0.7/0.8/0.9 ap + 1.5 bonusAd [share0.6]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1963,
+    "cooldownAtLoadout": 1.5,
+    "availability": 0.984,
+    "ultimateShare": 0.148,
+    "ultimateHasteFit": 0,
+    "ultimateHasteFitUnclamped": 0
+   },
+   "firstPass": {
+    "offense": 2297,
+    "ultimateShare": 0.415,
+    "ultimateHasteFit": 2.5,
+    "availability": 0.984
+   }
+  },
+  {
+   "id": "Leblanc",
+   "archetype": "assassin",
+   "ultimate": "Mimic",
+   "cooldown": [
+    45,
+    35,
+    25
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "global",
+   "parts": [
+    "damage:magic 150/315/480 + 0.9 ap"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1787,
+    "cooldownAtLoadout": 29.4,
+    "availability": 0.754,
+    "ultimateShare": 0.175,
+    "ultimateHasteFit": 0.997,
+    "ultimateHasteFitUnclamped": 0.997
+   },
+   "firstPass": {
+    "offense": 1816,
+    "ultimateShare": 0.166,
+    "ultimateHasteFit": 0,
+    "availability": 0.72
+   }
+  },
+  {
+   "id": "LeeSin",
+   "archetype": "fighter",
+   "ultimate": "Dragon's Rage",
+   "cooldown": [
+    110,
+    85,
+    60
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:physical 150/350/550 + 2 bonusAd"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 1887,
+    "cooldownAtLoadout": 75.4,
+    "availability": 0.544,
+    "ultimateShare": 0.208,
+    "ultimateHasteFit": 1.558,
+    "ultimateHasteFitUnclamped": 1.558
+   },
+   "firstPass": {
+    "offense": 1661,
+    "ultimateShare": 0.1,
+    "ultimateHasteFit": 1.01,
+    "availability": 0.544
+   }
+  },
+  {
+   "id": "Leona",
+   "archetype": "tank",
+   "ultimate": "Solar Flare",
+   "cooldown": [
+    90,
+    75,
+    60
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 150/225/300 + 0.8 ap"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 886,
+    "cooldownAtLoadout": 63,
+    "availability": 0.588,
+    "ultimateShare": 0.246,
+    "ultimateHasteFit": 0.741,
+    "ultimateHasteFitUnclamped": 0.741
+   },
+   "firstPass": {
+    "offense": 773,
+    "ultimateShare": 0.135,
+    "ultimateHasteFit": 0.517,
+    "availability": 0.588
+   }
+  },
+  {
+   "id": "Lillia",
+   "archetype": "fighter",
+   "ultimate": "Lilting Lullaby",
+   "cooldown": [
+    150,
+    130,
+    110
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 100/150/200 + 0.4 ap"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 2419,
+    "cooldownAtLoadout": 110.4,
+    "availability": 0.449,
+    "ultimateShare": 0.129,
+    "ultimateHasteFit": 1.573,
+    "ultimateHasteFitUnclamped": 1.573
+   },
+   "firstPass": {
+    "offense": 2175,
+    "ultimateShare": 0.031,
+    "ultimateHasteFit": 0.698,
+    "availability": 0.449
+   }
+  },
+  {
+   "id": "Lissandra",
+   "archetype": "mage",
+   "ultimate": "Frozen Tomb",
+   "cooldown": [
+    120,
+    100,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "heal 100/150/200 + 0.55 ap [share0.3,self]",
+    "damage:magic 150/250/350 + 0.75 ap"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 2325,
+    "cooldownAtLoadout": 84,
+    "availability": 0.517,
+    "ultimateShare": 0.185,
+    "ultimateHasteFit": 1.405,
+    "ultimateHasteFitUnclamped": 1.405
+   },
+   "firstPass": {
+    "offense": 2063,
+    "ultimateShare": 0.071,
+    "ultimateHasteFit": 0.734,
+    "availability": 0.517
+   }
+  },
+  {
+   "id": "Locke",
+   "archetype": "assassin",
+   "ultimate": "Purgatory",
+   "cooldown": [
+    120,
+    100,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 150/225/300 + 0.6 ap"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1969,
+    "cooldownAtLoadout": 84,
+    "availability": 0.517,
+    "ultimateShare": 0.072,
+    "ultimateHasteFit": 0.513,
+    "ultimateHasteFitUnclamped": 0.513
+   },
+   "firstPass": {
+    "offense": 2029,
+    "ultimateShare": 0.071,
+    "ultimateHasteFit": 0.83,
+    "availability": 0.512
+   }
+  },
+  {
+   "id": "Lucian",
+   "archetype": "marksman",
+   "ultimate": "The Culling",
+   "cooldown": [
+    110,
+    100,
+    90
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe(max 1)",
+   "parts": [
+    "damage:physical 15/30/45 + 0.25 ad + 0.15 ap [crit,share0.6]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 2364,
+    "cooldownAtLoadout": 100,
+    "availability": 0.474,
+    "ultimateShare": 0.138,
+    "ultimateHasteFit": 1.336,
+    "ultimateHasteFitUnclamped": 1.331
+   },
+   "firstPass": {
+    "offense": 2446,
+    "ultimateShare": 0.167,
+    "ultimateHasteFit": 2.5,
+    "availability": 0.474
+   }
+  },
+  {
+   "id": "Lulu",
+   "archetype": "enchanter",
+   "ultimate": "Wild Growth",
+   "cooldown": [
+    120,
+    100,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "single",
+   "parts": [
+    "heal 275/425/575 + 0.55 ap [ally]"
+   ],
+   "utilityShare": 0.1,
+   "engine": {
+    "offense": 1312,
+    "cooldownAtLoadout": 81.4,
+    "availability": 0.525,
+    "ultimateShare": 0.178,
+    "ultimateHasteFit": 0.856,
+    "ultimateHasteFitUnclamped": 0.856
+   },
+   "firstPass": {
+    "offense": 1400,
+    "ultimateShare": 0.23,
+    "ultimateHasteFit": 1.793,
+    "availability": 0.525
+   }
+  },
+  {
+   "id": "Lux",
+   "archetype": "mage",
+   "ultimate": "Final Spark",
+   "cooldown": [
+    60,
+    50,
+    40
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 300/400/500 + 1.2 ap"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 2066,
+    "cooldownAtLoadout": 42,
+    "availability": 0.682,
+    "ultimateShare": 0.17,
+    "ultimateHasteFit": 1.136,
+    "ultimateHasteFitUnclamped": 1.136
+   },
+   "firstPass": {
+    "offense": 2066,
+    "ultimateShare": 0.17,
+    "ultimateHasteFit": 1.73,
+    "availability": 0.682
+   }
+  },
+  {
+   "id": "Malphite",
+   "archetype": "tank",
+   "ultimate": "Unstoppable Force",
+   "cooldown": [
+    130,
+    115,
+    100
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 200/300/400 + 0.9 ap"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 1344,
+    "cooldownAtLoadout": 96.6,
+    "availability": 0.482,
+    "ultimateShare": 0.192,
+    "ultimateHasteFit": 1.04,
+    "ultimateHasteFitUnclamped": 1.04
+   },
+   "firstPass": {
+    "offense": 1222,
+    "ultimateShare": 0.092,
+    "ultimateHasteFit": 0.594,
+    "availability": 0.482
+   }
+  },
+  {
+   "id": "Malzahar",
+   "archetype": "mage",
+   "ultimate": "Nether Grasp",
+   "cooldown": [
+    140,
+    110,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 125/200/275 + 0.8 ap [dur2.5]",
+    "damage:magic 0.1/0.15/0.2(+0.0003/ap) targetMaxHealth [dur5,share0.5]"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 2140,
+    "cooldownAtLoadout": 92.4,
+    "availability": 0.493,
+    "ultimateShare": 0.218,
+    "ultimateHasteFit": 1.754,
+    "ultimateHasteFitUnclamped": 1.754
+   },
+   "firstPass": {
+    "offense": 1905,
+    "ultimateShare": 0.121,
+    "ultimateHasteFit": 1.322,
+    "availability": 0.493
+   }
+  },
+  {
+   "id": "Maokai",
+   "archetype": "tank",
+   "ultimate": "Nature's Grasp",
+   "cooldown": [
+    130,
+    110,
+    90
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 150/225/300 + 0.75 ap"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 1547,
+    "cooldownAtLoadout": 92.4,
+    "availability": 0.493,
+    "ultimateShare": 0.166,
+    "ultimateHasteFit": 1.118,
+    "ultimateHasteFitUnclamped": 1.118
+   },
+   "firstPass": {
+    "offense": 1377,
+    "ultimateShare": 0.063,
+    "ultimateHasteFit": 0.576,
+    "availability": 0.493
+   }
+  },
+  {
+   "id": "MasterYi",
+   "archetype": "fighter",
+   "ultimate": "Highlander",
+   "cooldown": [
+    85,
+    85,
+    85
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "single",
+   "parts": [
+    "damage:physical 0.17/0.306/0.442 ad [/s,dur7,crit]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 2035,
+    "cooldownAtLoadout": 85,
+    "availability": 0.514,
+    "ultimateShare": 0.066,
+    "ultimateHasteFit": 0.501,
+    "ultimateHasteFitUnclamped": 0.501
+   },
+   "firstPass": {
+    "offense": 1134,
+    "ultimateShare": 0.08,
+    "ultimateHasteFit": 0.548,
+    "availability": 0.544
+   }
+  },
+  {
+   "id": "Mel",
+   "archetype": "mage",
+   "ultimate": "Golden Eclipse",
+   "cooldown": [
+    120,
+    90,
+    60
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 145/235/325 + 0.5 ap"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1632,
+    "cooldownAtLoadout": 75.6,
+    "availability": 0.543,
+    "ultimateShare": 0.089,
+    "ultimateHasteFit": 0.506,
+    "ultimateHasteFitUnclamped": 0.506
+   },
+   "firstPass": {
+    "offense": 1632,
+    "ultimateShare": 0.089,
+    "ultimateHasteFit": 0.77,
+    "availability": 0.543
+   }
+  },
+  {
+   "id": "Milio",
+   "archetype": "enchanter",
+   "ultimate": "Breath of Life",
+   "cooldown": [
+    160,
+    145,
+    130
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "heal 150/250/350 + 0.5 ap [ally]"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 1283,
+    "cooldownAtLoadout": 118,
+    "availability": 0.433,
+    "ultimateShare": 0.227,
+    "ultimateHasteFit": 1.278,
+    "ultimateHasteFitUnclamped": 1.278
+   },
+   "firstPass": {
+    "offense": 1157,
+    "ultimateShare": 0.143,
+    "ultimateHasteFit": 1.103,
+    "availability": 0.433
+   }
+  },
+  {
+   "id": "MissFortune",
+   "archetype": "marksman",
+   "ultimate": "Bullet Time",
+   "cooldown": [
+    120,
+    110,
+    100
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:physical 20/30/40 + 0.6 ad + 0.25 ap [crit,share0.5]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 2424,
+    "cooldownAtLoadout": 110,
+    "availability": 0.45,
+    "ultimateShare": 0.168,
+    "ultimateHasteFit": 1.631,
+    "ultimateHasteFitUnclamped": 1.626
+   },
+   "firstPass": {
+    "offense": 2424,
+    "ultimateShare": 0.168,
+    "ultimateHasteFit": 2.484,
+    "availability": 0.45
+   }
+  },
+  {
+   "id": "MonkeyKing",
+   "archetype": "fighter",
+   "ultimate": "Cyclone",
+   "cooldown": [
+    130,
+    110,
+    90
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:physical 2.75 ad + 0.08/0.12/0.16 targetMaxHealth [dur2,share0.8]"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 1435,
+    "cooldownAtLoadout": 97.6,
+    "availability": 0.48,
+    "ultimateShare": 0.291,
+    "ultimateHasteFit": 1.902,
+    "ultimateHasteFitUnclamped": 1.902
+   },
+   "firstPass": {
+    "offense": 1282,
+    "ultimateShare": 0.206,
+    "ultimateHasteFit": 1.829,
+    "availability": 0.48
+   }
+  },
+  {
+   "id": "Mordekaiser",
+   "archetype": "fighter",
+   "ultimate": "Realm of Death",
+   "cooldown": [
+    120,
+    110,
+    100
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "single",
+   "parts": [],
+   "utilityShare": 0.3,
+   "engine": {
+    "offense": 2623,
+    "cooldownAtLoadout": 93.4,
+    "availability": 0.491,
+    "ultimateShare": 0.174,
+    "ultimateHasteFit": 1.95,
+    "ultimateHasteFitUnclamped": 1.95
+   },
+   "firstPass": {
+    "offense": 1904,
+    "ultimateShare": 0,
+    "ultimateHasteFit": 0,
+    "availability": 1
+   }
+  },
+  {
+   "id": "Morgana",
+   "archetype": "mage",
+   "ultimate": "Soul Shackles",
+   "cooldown": [
+    120,
+    110,
+    100
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 200/275/350 + 0.8 ap",
+    "damage:magic 200/275/350 + 0.8 ap [share0.5]"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 1663,
+    "cooldownAtLoadout": 92.4,
+    "availability": 0.493,
+    "ultimateShare": 0.263,
+    "ultimateHasteFit": 1.704,
+    "ultimateHasteFitUnclamped": 1.704
+   },
+   "firstPass": {
+    "offense": 1480,
+    "ultimateShare": 0.172,
+    "ultimateHasteFit": 1.509,
+    "availability": 0.493
+   }
+  },
+  {
+   "id": "Naafiri",
+   "archetype": "assassin",
+   "ultimate": "Hounds' Pursuit",
+   "cooldown": [
+    110,
+    95,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "single",
+   "parts": [
+    "damage:physical 125/200/275 + 1 bonusAd",
+    "shield 100/150/200 + 1.5 bonusAd [self]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1717,
+    "cooldownAtLoadout": 79.8,
+    "availability": 0.53,
+    "ultimateShare": 0.059,
+    "ultimateHasteFit": 0.654,
+    "ultimateHasteFitUnclamped": 0.654
+   },
+   "firstPass": {
+    "offense": 1717,
+    "ultimateShare": 0.059,
+    "ultimateHasteFit": 0.978,
+    "availability": 0.53
+   }
+  },
+  {
+   "id": "Nami",
+   "archetype": "enchanter",
+   "ultimate": "Tidal Wave",
+   "cooldown": [
+    120,
+    110,
+    100
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 150/250/350 + 0.6 ap"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 1598,
+    "cooldownAtLoadout": 89.5,
+    "availability": 0.501,
+    "ultimateShare": 0.183,
+    "ultimateHasteFit": 1.118,
+    "ultimateHasteFitUnclamped": 1.118
+   },
+   "firstPass": {
+    "offense": 1420,
+    "ultimateShare": 0.081,
+    "ultimateHasteFit": 0.666,
+    "availability": 0.501
+   }
+  },
+  {
+   "id": "Nasus",
+   "archetype": "fighter",
+   "ultimate": "Fury of the Sands",
+   "cooldown": [
+    120,
+    100,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "heal 300/450/600 [self]",
+    "damage:magic 0.03/0.04/0.05(+0.0001/ap) targetMaxHealth [/s,dur15,share0.6]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1421,
+    "cooldownAtLoadout": 84,
+    "availability": 0.517,
+    "ultimateShare": 0.151,
+    "ultimateHasteFit": 1.439,
+    "ultimateHasteFitUnclamped": 1.439
+   },
+   "firstPass": {
+    "offense": 1594,
+    "ultimateShare": 0.131,
+    "ultimateHasteFit": 2.129,
+    "availability": 0.504
+   }
+  },
+  {
+   "id": "Nautilus",
+   "archetype": "tank",
+   "ultimate": "Depth Charge",
+   "cooldown": [
+    120,
+    100,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 150/275/400 + 0.8 ap"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 1283,
+    "cooldownAtLoadout": 84,
+    "availability": 0.517,
+    "ultimateShare": 0.201,
+    "ultimateHasteFit": 1.029,
+    "ultimateHasteFitUnclamped": 1.029
+   },
+   "firstPass": {
+    "offense": 1162,
+    "ultimateShare": 0.095,
+    "ultimateHasteFit": 0.624,
+    "availability": 0.517
+   }
+  },
+  {
+   "id": "Neeko",
+   "archetype": "mage",
+   "ultimate": "Pop Blossom",
+   "cooldown": [
+    120,
+    105,
+    90
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 150/350/550 + 1.2 ap"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 2026,
+    "cooldownAtLoadout": 88.2,
+    "availability": 0.505,
+    "ultimateShare": 0.228,
+    "ultimateHasteFit": 1.746,
+    "ultimateHasteFitUnclamped": 1.746
+   },
+   "firstPass": {
+    "offense": 1799,
+    "ultimateShare": 0.13,
+    "ultimateHasteFit": 1.349,
+    "availability": 0.505
+   }
+  },
+  {
+   "id": "Nidalee",
+   "archetype": "assassin",
+   "ultimate": "Aspect Of The Cougar",
+   "cooldown": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "single",
+   "parts": [],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1514,
+    "cooldownAtLoadout": 2.5,
+    "availability": 1,
+    "ultimateShare": 0,
+    "ultimateHasteFit": 0,
+    "ultimateHasteFitUnclamped": 0
+   },
+   "firstPass": {
+    "offense": 1548,
+    "ultimateShare": 0,
+    "ultimateHasteFit": 0,
+    "availability": 1
+   }
+  },
+  {
+   "id": "Nilah",
+   "archetype": "fighter",
+   "ultimate": "Apotheosis",
+   "cooldown": [
+    110,
+    95,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:physical 60/100/140 + 0.4 bonusAd [dur1]",
+    "damage:physical 125/225/325 + 1 bonusAd"
+   ],
+   "utilityShare": 0.1,
+   "engine": {
+    "offense": 1653,
+    "cooldownAtLoadout": 95,
+    "availability": 0.486,
+    "ultimateShare": 0.135,
+    "ultimateHasteFit": 0.876,
+    "ultimateHasteFitUnclamped": 0.876
+   },
+   "firstPass": {
+    "offense": 1034,
+    "ultimateShare": 0.132,
+    "ultimateHasteFit": 0.866,
+    "availability": 0.516
+   }
+  },
+  {
+   "id": "Nocturne",
+   "archetype": "fighter",
+   "ultimate": "Paranoia",
+   "cooldown": [
+    160,
+    130,
+    100
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "single",
+   "parts": [
+    "damage:physical 150/275/400 + 1.2 bonusAd"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 1196,
+    "cooldownAtLoadout": 115.4,
+    "availability": 0.438,
+    "ultimateShare": 0.164,
+    "ultimateHasteFit": 0.96,
+    "ultimateHasteFitUnclamped": 0.96
+   },
+   "firstPass": {
+    "offense": 1078,
+    "ultimateShare": 0.073,
+    "ultimateHasteFit": 0.583,
+    "availability": 0.438
+   }
+  },
+  {
+   "id": "Nunu",
+   "archetype": "tank",
+   "ultimate": "Absolute Zero",
+   "cooldown": [
+    110,
+    100,
+    90
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "shield 65/75/85 + 0.3/0.4/0.5 bonusHealth + 1.5 ap [self]",
+    "damage:magic 750/1100/1450 + 3 ap [share0.5]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1075,
+    "cooldownAtLoadout": 84,
+    "availability": 0.517,
+    "ultimateShare": 0.206,
+    "ultimateHasteFit": 1.378,
+    "ultimateHasteFitUnclamped": 1.378
+   },
+   "firstPass": {
+    "offense": 1075,
+    "ultimateShare": 0.206,
+    "ultimateHasteFit": 2.071,
+    "availability": 0.517
+   }
+  },
+  {
+   "id": "Olaf",
+   "archetype": "fighter",
+   "ultimate": "Ragnarok",
+   "cooldown": [
+    100,
+    90,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "single",
+   "parts": [
+    "damage:physical 10/20/30 + 0.25 ad [/s,dur6]"
+   ],
+   "utilityShare": 0.1,
+   "engine": {
+    "offense": 1779,
+    "cooldownAtLoadout": 79.9,
+    "availability": 0.53,
+    "ultimateShare": 0.113,
+    "ultimateHasteFit": 0.829,
+    "ultimateHasteFitUnclamped": 0.829
+   },
+   "firstPass": {
+    "offense": 1680,
+    "ultimateShare": 0.061,
+    "ultimateHasteFit": 0.645,
+    "availability": 0.53
+   }
+  },
+  {
+   "id": "Orianna",
+   "archetype": "mage",
+   "ultimate": "Command: Shockwave",
+   "cooldown": [
+    110,
+    95,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 225/350/475 + 1.1 ap"
+   ],
+   "utilityShare": 0.1,
+   "engine": {
+    "offense": 2221,
+    "cooldownAtLoadout": 79.8,
+    "availability": 0.53,
+    "ultimateShare": 0.163,
+    "ultimateHasteFit": 1.255,
+    "ultimateHasteFitUnclamped": 1.255
+   },
+   "firstPass": {
+    "offense": 2246,
+    "ultimateShare": 0.106,
+    "ultimateHasteFit": 1.266,
+    "availability": 0.53
+   }
+  },
+  {
+   "id": "Ornn",
+   "archetype": "tank",
+   "ultimate": "Call of the Forge God",
+   "cooldown": [
+    140,
+    120,
+    100
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 125/175/225 + 0.2 ap",
+    "damage:magic 125/175/225 + 0.2 ap [share0.7]"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 1605,
+    "cooldownAtLoadout": 100.8,
+    "availability": 0.472,
+    "ultimateShare": 0.171,
+    "ultimateHasteFit": 1.252,
+    "ultimateHasteFitUnclamped": 1.252
+   },
+   "firstPass": {
+    "offense": 1435,
+    "ultimateShare": 0.073,
+    "ultimateHasteFit": 0.727,
+    "availability": 0.472
+   }
+  },
+  {
+   "id": "Pantheon",
+   "archetype": "fighter",
+   "ultimate": "Grand Starfall",
+   "cooldown": [
+    180,
+    165,
+    150
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "global",
+   "parts": [
+    "damage:magic 300/500/700 + 1 ap [share0.6]"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 1465,
+    "cooldownAtLoadout": 146.4,
+    "availability": 0.381,
+    "ultimateShare": 0.145,
+    "ultimateHasteFit": 1.163,
+    "ultimateHasteFitUnclamped": 1.163
+   },
+   "firstPass": {
+    "offense": 1338,
+    "ultimateShare": 0.064,
+    "ultimateHasteFit": 0.708,
+    "availability": 0.381
+   }
+  },
+  {
+   "id": "Poppy",
+   "archetype": "tank",
+   "ultimate": "Keeper's Verdict",
+   "cooldown": [
+    140,
+    120,
+    100
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:physical 200/300/400 + 0.9 bonusAd",
+    "damage:physical 100/150/200 + 0.45 bonusAd"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 1978,
+    "cooldownAtLoadout": 100.8,
+    "availability": 0.472,
+    "ultimateShare": 0.14,
+    "ultimateHasteFit": 1.246,
+    "ultimateHasteFitUnclamped": 1.246
+   },
+   "firstPass": {
+    "offense": 1770,
+    "ultimateShare": 0.039,
+    "ultimateHasteFit": 0.426,
+    "availability": 0.472
+   }
+  },
+  {
+   "id": "Pyke",
+   "archetype": "assassin",
+   "ultimate": "Death From Below",
+   "cooldown": [
+    100,
+    85,
+    70
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:physical 125/215/265 + 0.4 bonusAd + 0.75 lethality"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1401,
+    "cooldownAtLoadout": 71.4,
+    "availability": 0.558,
+    "ultimateShare": 0.088,
+    "ultimateHasteFit": 0.416,
+    "ultimateHasteFitUnclamped": 0.416
+   },
+   "firstPass": {
+    "offense": 1401,
+    "ultimateShare": 0.088,
+    "ultimateHasteFit": 0.634,
+    "availability": 0.558
+   }
+  },
+  {
+   "id": "Qiyana",
+   "archetype": "assassin",
+   "ultimate": "Supreme Display of Talent",
+   "cooldown": [
+    120,
+    120,
+    120
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:physical 100/200/300 + 1.25 bonusAd + 0.1 targetMaxHealth [share0.8]"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 1807,
+    "cooldownAtLoadout": 100.8,
+    "availability": 0.472,
+    "ultimateShare": 0.197,
+    "ultimateHasteFit": 1.422,
+    "ultimateHasteFitUnclamped": 1.422
+   },
+   "firstPass": {
+    "offense": 1616,
+    "ultimateShare": 0.102,
+    "ultimateHasteFit": 1.004,
+    "availability": 0.472
+   }
+  },
+  {
+   "id": "Quinn",
+   "archetype": "marksman",
+   "ultimate": "Behind Enemy Lines",
+   "cooldown": [
+    30,
+    30,
+    30
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": true,
+   "targeting": "global",
+   "parts": [
+    "damage:physical 60/90/120 + 0.35 bonusAd"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1642,
+    "cooldownAtLoadout": 30,
+    "availability": 0.75,
+    "ultimateShare": 0.037,
+    "ultimateHasteFit": 0,
+    "ultimateHasteFitUnclamped": 0
+   },
+   "firstPass": {
+    "offense": 1664,
+    "ultimateShare": 0.173,
+    "ultimateHasteFit": 0.165,
+    "availability": 0.968
+   }
+  },
+  {
+   "id": "Rakan",
+   "archetype": "enchanter",
+   "ultimate": "The Quickness",
+   "cooldown": [
+    130,
+    110,
+    90
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 100/200/300 + 0.5 ap"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 1581,
+    "cooldownAtLoadout": 89.5,
+    "availability": 0.501,
+    "ultimateShare": 0.17,
+    "ultimateHasteFit": 1.002,
+    "ultimateHasteFitUnclamped": 1.002
+   },
+   "firstPass": {
+    "offense": 1404,
+    "ultimateShare": 0.066,
+    "ultimateHasteFit": 0.524,
+    "availability": 0.501
+   }
+  },
+  {
+   "id": "Rammus",
+   "archetype": "tank",
+   "ultimate": "Soaring Slam",
+   "cooldown": [
+    120,
+    105,
+    90
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 150/250/350 + 0.6 ap"
+   ],
+   "utilityShare": 0.1,
+   "engine": {
+    "offense": 1099,
+    "cooldownAtLoadout": 88.2,
+    "availability": 0.505,
+    "ultimateShare": 0.142,
+    "ultimateHasteFit": 0.642,
+    "ultimateHasteFitUnclamped": 0.642
+   },
+   "firstPass": {
+    "offense": 1041,
+    "ultimateShare": 0.094,
+    "ultimateHasteFit": 0.611,
+    "availability": 0.505
+   }
+  },
+  {
+   "id": "RekSai",
+   "archetype": "fighter",
+   "ultimate": "Void Rush",
+   "cooldown": [
+    120,
+    100,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "single",
+   "parts": [
+    "damage:physical 150/250/350 + 1 bonusAd + 0.15/0.2/0.25 targetMaxHealth"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1199,
+    "cooldownAtLoadout": 88.7,
+    "availability": 0.504,
+    "ultimateShare": 0.164,
+    "ultimateHasteFit": 0.845,
+    "ultimateHasteFitUnclamped": 0.845
+   },
+   "firstPass": {
+    "offense": 1699,
+    "ultimateShare": 0.116,
+    "ultimateHasteFit": 1.191,
+    "availability": 0.504
+   }
+  },
+  {
+   "id": "Rell",
+   "archetype": "tank",
+   "ultimate": "Magnet Storm",
+   "cooldown": [
+    120,
+    100,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 150/250/350 + 1.1 ap [dur2]"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 994,
+    "cooldownAtLoadout": 84,
+    "availability": 0.517,
+    "ultimateShare": 0.218,
+    "ultimateHasteFit": 0.899,
+    "ultimateHasteFitUnclamped": 0.899
+   },
+   "firstPass": {
+    "offense": 881,
+    "ultimateShare": 0.117,
+    "ultimateHasteFit": 0.65,
+    "availability": 0.517
+   }
+  },
+  {
+   "id": "Renata",
+   "archetype": "enchanter",
+   "ultimate": "Hostile Takeover",
+   "cooldown": [
+    150,
+    130,
+    110
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [],
+   "utilityShare": 0.3,
+   "engine": {
+    "offense": 1466,
+    "cooldownAtLoadout": 105.8,
+    "availability": 0.46,
+    "ultimateShare": 0.165,
+    "ultimateHasteFit": 0.991,
+    "ultimateHasteFitUnclamped": 0.991
+   },
+   "firstPass": {
+    "offense": 1224,
+    "ultimateShare": 0,
+    "ultimateHasteFit": 0,
+    "availability": 1
+   }
+  },
+  {
+   "id": "Renekton",
+   "archetype": "fighter",
+   "ultimate": "Dominus",
+   "cooldown": [
+    120,
+    100,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 60/150/240 + 0.1 ap + 0.1 bonusAd [/s,dur15,share0.6]",
+    "heal 300/500/700 [self]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1690,
+    "cooldownAtLoadout": 88.7,
+    "availability": 0.504,
+    "ultimateShare": 0.209,
+    "ultimateHasteFit": 2.092,
+    "ultimateHasteFitUnclamped": 2.092
+   },
+   "firstPass": {
+    "offense": 1373,
+    "ultimateShare": 0.026,
+    "ultimateHasteFit": 1.061,
+    "availability": 0.504
+   }
+  },
+  {
+   "id": "Rengar",
+   "archetype": "assassin",
+   "ultimate": "Thrill of the Hunt",
+   "cooldown": [
+    100,
+    90,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 1303,
+    "cooldownAtLoadout": 75.6,
+    "availability": 0.543,
+    "ultimateShare": 0.12,
+    "ultimateHasteFit": 0.541,
+    "ultimateHasteFitUnclamped": 0.541
+   },
+   "firstPass": {
+    "offense": 1147,
+    "ultimateShare": 0,
+    "ultimateHasteFit": 0,
+    "availability": 1
+   }
+  },
+  {
+   "id": "Riven",
+   "archetype": "fighter",
+   "ultimate": "Blade of the Exile",
+   "cooldown": [
+    120,
+    90,
+    60
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:physical 100/150/200 + 0.55 bonusAd",
+    "damage:physical 300/450/600 + 1.65 bonusAd"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1330,
+    "cooldownAtLoadout": 79.9,
+    "availability": 0.53,
+    "ultimateShare": 0.094,
+    "ultimateHasteFit": 0.514,
+    "ultimateHasteFitUnclamped": 0.514
+   },
+   "firstPass": {
+    "offense": 1330,
+    "ultimateShare": 0.094,
+    "ultimateHasteFit": 0.782,
+    "availability": 0.53
+   }
+  },
+  {
+   "id": "Rumble",
+   "archetype": "fighter",
+   "ultimate": "The Equalizer",
+   "cooldown": [
+    130,
+    105,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 120/200/280 + 0.4 ap [/s,dur4.5,share0.5]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1605,
+    "cooldownAtLoadout": 89.1,
+    "availability": 0.502,
+    "ultimateShare": 0.131,
+    "ultimateHasteFit": 0.836,
+    "ultimateHasteFitUnclamped": 0.836
+   },
+   "firstPass": {
+    "offense": 1605,
+    "ultimateShare": 0.131,
+    "ultimateHasteFit": 1.274,
+    "availability": 0.502
+   }
+  },
+  {
+   "id": "Ryze",
+   "archetype": "mage",
+   "ultimate": "Realm Warp",
+   "cooldown": [
+    180,
+    160,
+    140
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "global",
+   "parts": [],
+   "utilityShare": 0.1,
+   "engine": {
+    "offense": 1956,
+    "cooldownAtLoadout": 134.4,
+    "availability": 0.401,
+    "ultimateShare": 0.032,
+    "ultimateHasteFit": 0.28,
+    "ultimateHasteFitUnclamped": 0.28
+   },
+   "firstPass": {
+    "offense": 1892,
+    "ultimateShare": 0,
+    "ultimateHasteFit": 0,
+    "availability": 1
+   }
+  },
+  {
+   "id": "Samira",
+   "archetype": "marksman",
+   "ultimate": "Inferno Trigger",
+   "cooldown": [
+    15,
+    15,
+    15
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": true,
+   "targeting": "aoe",
+   "parts": [
+    "damage:physical 20/40/60 + 0.3 ad [crit,share0.7]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 2609,
+    "cooldownAtLoadout": 15,
+    "availability": 0.857,
+    "ultimateShare": 0.24,
+    "ultimateHasteFit": 0,
+    "ultimateHasteFitUnclamped": 0
+   },
+   "firstPass": {
+    "offense": 3259,
+    "ultimateShare": 0.42,
+    "ultimateHasteFit": 0,
+    "availability": 0.947
+   }
+  },
+  {
+   "id": "Sejuani",
+   "archetype": "tank",
+   "ultimate": "Glacial Prison",
+   "cooldown": [
+    120,
+    105,
+    90
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 125/150/175 + 0.4 ap",
+    "damage:magic 200/300/400 + 0.8 ap"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 1585,
+    "cooldownAtLoadout": 88.2,
+    "availability": 0.505,
+    "ultimateShare": 0.168,
+    "ultimateHasteFit": 1.081,
+    "ultimateHasteFitUnclamped": 1.081
+   },
+   "firstPass": {
+    "offense": 1458,
+    "ultimateShare": 0.06,
+    "ultimateHasteFit": 0.546,
+    "availability": 0.505
+   }
+  },
+  {
+   "id": "Senna",
+   "archetype": "marksman",
+   "ultimate": "Dawning Shadow",
+   "cooldown": [
+    140,
+    120,
+    100
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "global",
+   "parts": [
+    "damage:physical 250/400/550 + 0.7 ap + 1.15 bonusAd",
+    "shield 120/160/200 + 0.5 ap [ally]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1465,
+    "cooldownAtLoadout": 120,
+    "availability": 0.429,
+    "ultimateShare": 0.141,
+    "ultimateHasteFit": 0.833,
+    "ultimateHasteFitUnclamped": 0.83
+   },
+   "firstPass": {
+    "offense": 1591,
+    "ultimateShare": 0.182,
+    "ultimateHasteFit": 1.844,
+    "availability": 0.429
+   }
+  },
+  {
+   "id": "Seraphine",
+   "archetype": "enchanter",
+   "ultimate": "Encore",
+   "cooldown": [
+    160,
+    140,
+    120
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 150/200/250 + 0.4 ap"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 1408,
+    "cooldownAtLoadout": 117.6,
+    "availability": 0.434,
+    "ultimateShare": 0.167,
+    "ultimateHasteFit": 1.02,
+    "ultimateHasteFitUnclamped": 1.02
+   },
+   "firstPass": {
+    "offense": 1086,
+    "ultimateShare": 0.072,
+    "ultimateHasteFit": 0.52,
+    "availability": 0.441
+   }
+  },
+  {
+   "id": "Sett",
+   "archetype": "fighter",
+   "ultimate": "The Show Stopper",
+   "cooldown": [
+    120,
+    100,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:physical 200/300/400 + 1.2 bonusAd",
+    "damage:physical 0.16/0.2/0.24 targetMaxHealth"
+   ],
+   "utilityShare": 0.1,
+   "engine": {
+    "offense": 1868,
+    "cooldownAtLoadout": 88.7,
+    "availability": 0.504,
+    "ultimateShare": 0.196,
+    "ultimateHasteFit": 1.461,
+    "ultimateHasteFitUnclamped": 1.461
+   },
+   "firstPass": {
+    "offense": 1670,
+    "ultimateShare": 0.16,
+    "ultimateHasteFit": 1.76,
+    "availability": 0.504
+   }
+  },
+  {
+   "id": "Shaco",
+   "archetype": "assassin",
+   "ultimate": "Hallucinate",
+   "cooldown": [
+    100,
+    90,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 150/225/300 + 0.7 ap [share0.6]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1116,
+    "cooldownAtLoadout": 75.6,
+    "availability": 0.543,
+    "ultimateShare": 0.04,
+    "ultimateHasteFit": 0.146,
+    "ultimateHasteFitUnclamped": 0.146
+   },
+   "firstPass": {
+    "offense": 1116,
+    "ultimateShare": 0.04,
+    "ultimateHasteFit": 0.223,
+    "availability": 0.543
+   }
+  },
+  {
+   "id": "Shen",
+   "archetype": "tank",
+   "ultimate": "Stand United",
+   "cooldown": [
+    200,
+    180,
+    160
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "global(max 1)",
+   "parts": [
+    "shield 120/220/320 + 0.15 bonusHealth + 1.35 ap [ally]",
+    "shield 192/352/512 + 0.24 bonusHealth + 2.16 ap [ally]"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 1027,
+    "cooldownAtLoadout": 151.2,
+    "availability": 0.373,
+    "ultimateShare": 0.167,
+    "ultimateHasteFit": 0.907,
+    "ultimateHasteFitUnclamped": 0.907
+   },
+   "firstPass": {
+    "offense": 1572,
+    "ultimateShare": 0.057,
+    "ultimateHasteFit": 0.726,
+    "availability": 0.373
+   }
+  },
+  {
+   "id": "Shyvana",
+   "archetype": "fighter",
+   "ultimate": "Dragon's Descent",
+   "cooldown": [
+    60,
+    60,
+    60
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 150/250/350 + 1 ap"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1306,
+    "cooldownAtLoadout": 53.2,
+    "availability": 0.628,
+    "ultimateShare": 0.09,
+    "ultimateHasteFit": 0.404,
+    "ultimateHasteFitUnclamped": 0.404
+   },
+   "firstPass": {
+    "offense": 1322,
+    "ultimateShare": 0.136,
+    "ultimateHasteFit": 0.826,
+    "availability": 0.639
+   }
+  },
+  {
+   "id": "Singed",
+   "archetype": "tank",
+   "ultimate": "Insanity Potion",
+   "cooldown": [
+    100,
+    100,
+    100
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "single",
+   "parts": [],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 1261,
+    "cooldownAtLoadout": 84.9,
+    "availability": 0.515,
+    "ultimateShare": 0.114,
+    "ultimateHasteFit": 0.613,
+    "ultimateHasteFitUnclamped": 0.613
+   },
+   "firstPass": {
+    "offense": 805,
+    "ultimateShare": 0,
+    "ultimateHasteFit": 0,
+    "availability": 1
+   }
+  },
+  {
+   "id": "Sion",
+   "archetype": "tank",
+   "ultimate": "Unstoppable Onslaught",
+   "cooldown": [
+    140,
+    100,
+    60
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:physical 150/300/450 + 0.4 bonusAd [share0.7]",
+    "damage:physical 450/900/1350 + 1.2 bonusAd [share0.7]"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 1508,
+    "cooldownAtLoadout": 84,
+    "availability": 0.517,
+    "ultimateShare": 0.206,
+    "ultimateHasteFit": 1.308,
+    "ultimateHasteFitUnclamped": 1.308
+   },
+   "firstPass": {
+    "offense": 1335,
+    "ultimateShare": 0.103,
+    "ultimateHasteFit": 0.884,
+    "availability": 0.517
+   }
+  },
+  {
+   "id": "Sivir",
+   "archetype": "marksman",
+   "ultimate": "On The Hunt",
+   "cooldown": [
+    120,
+    100,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 1661,
+    "cooldownAtLoadout": 100,
+    "availability": 0.474,
+    "ultimateShare": 0.106,
+    "ultimateHasteFit": 0.69,
+    "ultimateHasteFitUnclamped": 0.622
+   },
+   "firstPass": {
+    "offense": 1485,
+    "ultimateShare": 0,
+    "ultimateHasteFit": 0,
+    "availability": 1
+   }
+  },
+  {
+   "id": "Skarner",
+   "archetype": "tank",
+   "ultimate": "Impale",
+   "cooldown": [
+    120,
+    105,
+    90
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 150/250/350 + 1 ap"
+   ],
+   "utilityShare": 0.3,
+   "engine": {
+    "offense": 1179,
+    "cooldownAtLoadout": 88.2,
+    "availability": 0.505,
+    "ultimateShare": 0.258,
+    "ultimateHasteFit": 1.325,
+    "ultimateHasteFitUnclamped": 1.325
+   },
+   "firstPass": {
+    "offense": 1937,
+    "ultimateShare": 0.048,
+    "ultimateHasteFit": 0.584,
+    "availability": 0.505
+   }
+  },
+  {
+   "id": "Smolder",
+   "archetype": "marksman",
+   "ultimate": "MMOOOMMMM!",
+   "cooldown": [
+    120,
+    110,
+    100
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:physical 150/250/350 + 1 bonusAd + 1 ap",
+    "damage:physical 225/375/525 + 1.5 bonusAd + 1.5 ap",
+    "heal 100/175/250 + 0.75 bonusAd + 0.75 ap [share0.5,self]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 2041,
+    "cooldownAtLoadout": 110,
+    "availability": 0.45,
+    "ultimateShare": 0.059,
+    "ultimateHasteFit": 0.464,
+    "ultimateHasteFitUnclamped": 0.464
+   },
+   "firstPass": {
+    "offense": 2041,
+    "ultimateShare": 0.059,
+    "ultimateHasteFit": 0.703,
+    "availability": 0.45
+   }
+  },
+  {
+   "id": "Sona",
+   "archetype": "enchanter",
+   "ultimate": "Crescendo",
+   "cooldown": [
+    140,
+    120,
+    100
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 150/250/350 + 0.5 ap"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 1255,
+    "cooldownAtLoadout": 97.7,
+    "availability": 0.48,
+    "ultimateShare": 0.192,
+    "ultimateHasteFit": 0.993,
+    "ultimateHasteFitUnclamped": 0.993
+   },
+   "firstPass": {
+    "offense": 1119,
+    "ultimateShare": 0.095,
+    "ultimateHasteFit": 0.714,
+    "availability": 0.48
+   }
+  },
+  {
+   "id": "Soraka",
+   "archetype": "enchanter",
+   "ultimate": "Wish",
+   "cooldown": [
+    150,
+    135,
+    120
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "global(max 5)",
+   "parts": [
+    "heal 150/250/350 + 0.5 ap [ally]",
+    "heal 225/375/525 + 0.75 ap [ally]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1539,
+    "cooldownAtLoadout": 109.9,
+    "availability": 0.45,
+    "ultimateShare": 0.14,
+    "ultimateHasteFit": 0.853,
+    "ultimateHasteFitUnclamped": 0.853
+   },
+   "firstPass": {
+    "offense": 1728,
+    "ultimateShare": 0.124,
+    "ultimateHasteFit": 1.241,
+    "availability": 0.45
+   }
+  },
+  {
+   "id": "Swain",
+   "archetype": "mage",
+   "ultimate": "Demonic Ascension",
+   "cooldown": [
+    120,
+    120,
+    120
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 15/25/35 + 0.04 ap [/s,dur12,share0.7]",
+    "heal 15/30/45 + 0.05 ap + 0.015 bonusHealth [/s,dur12,share0.7,self]",
+    "damage:magic 150/250/350 + 0.4 ap"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 2147,
+    "cooldownAtLoadout": 100.8,
+    "availability": 0.472,
+    "ultimateShare": 0.099,
+    "ultimateHasteFit": 1.137,
+    "ultimateHasteFitUnclamped": 1.137
+   },
+   "firstPass": {
+    "offense": 2147,
+    "ultimateShare": 0.099,
+    "ultimateHasteFit": 1.714,
+    "availability": 0.472
+   }
+  },
+  {
+   "id": "Sylas",
+   "archetype": "mage",
+   "ultimate": "Hijack",
+   "cooldown": [
+    80,
+    55,
+    30
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "single",
+   "parts": [],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 2055,
+    "cooldownAtLoadout": 46.2,
+    "availability": 0.661,
+    "ultimateShare": 0.142,
+    "ultimateHasteFit": 0.731,
+    "ultimateHasteFitUnclamped": 0.731
+   },
+   "firstPass": {
+    "offense": 1763,
+    "ultimateShare": 0,
+    "ultimateHasteFit": 0,
+    "availability": 1
+   }
+  },
+  {
+   "id": "Syndra",
+   "archetype": "mage",
+   "ultimate": "Unleashed Power",
+   "cooldown": [
+    120,
+    100,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "single",
+   "parts": [
+    "damage:magic 80/120/160 + 0.2 ap"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1524,
+    "cooldownAtLoadout": 84,
+    "availability": 0.517,
+    "ultimateShare": 0.175,
+    "ultimateHasteFit": 0.97,
+    "ultimateHasteFitUnclamped": 0.97
+   },
+   "firstPass": {
+    "offense": 1524,
+    "ultimateShare": 0.175,
+    "ultimateHasteFit": 1.477,
+    "availability": 0.517
+   }
+  },
+  {
+   "id": "TahmKench",
+   "archetype": "tank",
+   "ultimate": "Devour",
+   "cooldown": [
+    120,
+    100,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "single",
+   "parts": [
+    "damage:magic 100/250/400 + 0.15(+0.0007/ap) targetMaxHealth [share0.5]",
+    "shield 650/800/950 + 1 ap [share0.5,ally]"
+   ],
+   "utilityShare": 0.1,
+   "engine": {
+    "offense": 1194,
+    "cooldownAtLoadout": 84,
+    "availability": 0.517,
+    "ultimateShare": 0.224,
+    "ultimateHasteFit": 1.082,
+    "ultimateHasteFitUnclamped": 1.082
+   },
+   "firstPass": {
+    "offense": 1107,
+    "ultimateShare": 0.182,
+    "ultimateHasteFit": 1.246,
+    "availability": 0.517
+   }
+  },
+  {
+   "id": "Taliyah",
+   "archetype": "mage",
+   "ultimate": "Weaver's Wall",
+   "cooldown": [
+    180,
+    150,
+    120
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "global",
+   "parts": [],
+   "utilityShare": 0.1,
+   "engine": {
+    "offense": 2086,
+    "cooldownAtLoadout": 126,
+    "availability": 0.417,
+    "ultimateShare": 0.044,
+    "ultimateHasteFit": 0.389,
+    "ultimateHasteFitUnclamped": 0.389
+   },
+   "firstPass": {
+    "offense": 1994,
+    "ultimateShare": 0,
+    "ultimateHasteFit": 0,
+    "availability": 1
+   }
+  },
+  {
+   "id": "Talon",
+   "archetype": "assassin",
+   "ultimate": "Shadow Assault",
+   "cooldown": [
+    100,
+    80,
+    60
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:physical 90/135/180 + 1 bonusAd",
+    "damage:physical 90/135/180 + 1 bonusAd [share0.7]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 2015,
+    "cooldownAtLoadout": 67.2,
+    "availability": 0.573,
+    "ultimateShare": 0.091,
+    "ultimateHasteFit": 0.738,
+    "ultimateHasteFitUnclamped": 0.738
+   },
+   "firstPass": {
+    "offense": 2015,
+    "ultimateShare": 0.091,
+    "ultimateHasteFit": 1.123,
+    "availability": 0.573
+   }
+  },
+  {
+   "id": "Taric",
+   "archetype": "enchanter",
+   "ultimate": "Cosmic Radiance",
+   "cooldown": [
+    180,
+    150,
+    120
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [],
+   "utilityShare": 0.3,
+   "engine": {
+    "offense": 833,
+    "cooldownAtLoadout": 126,
+    "availability": 0.417,
+    "ultimateShare": 0.152,
+    "ultimateHasteFit": 0.633,
+    "ultimateHasteFitUnclamped": 0.633
+   },
+   "firstPass": {
+    "offense": 900,
+    "ultimateShare": 0.218,
+    "ultimateHasteFit": 1.351,
+    "availability": 0.424
+   }
+  },
+  {
+   "id": "Teemo",
+   "archetype": "marksman",
+   "ultimate": "Noxious Trap",
+   "cooldown": [
+    35,
+    30,
+    25
+   ],
+   "isToggle": false,
+   "charges": {
+    "max": 5,
+    "recharge": [
+     35,
+     30,
+     25
+    ]
+   },
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 200/325/450 + 0.5 ap [dur4,share0.75]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1903,
+    "cooldownAtLoadout": 25.2,
+    "availability": 0.781,
+    "ultimateShare": 0.115,
+    "ultimateHasteFit": 0.584,
+    "ultimateHasteFitUnclamped": 0.584
+   },
+   "firstPass": {
+    "offense": 2163,
+    "ultimateShare": 0,
+    "ultimateHasteFit": 0,
+    "availability": 0.998
+   }
+  },
+  {
+   "id": "Thresh",
+   "archetype": "tank",
+   "ultimate": "The Box",
+   "cooldown": [
+    120,
+    100,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 200/350/500 + 1 ap [share0.7]"
+   ],
+   "utilityShare": 0.1,
+   "engine": {
+    "offense": 909,
+    "cooldownAtLoadout": 84,
+    "availability": 0.517,
+    "ultimateShare": 0.163,
+    "ultimateHasteFit": 0.616,
+    "ultimateHasteFitUnclamped": 0.616
+   },
+   "firstPass": {
+    "offense": 859,
+    "ultimateShare": 0.115,
+    "ultimateHasteFit": 0.626,
+    "availability": 0.517
+   }
+  },
+  {
+   "id": "Tristana",
+   "archetype": "marksman",
+   "ultimate": "Buster Shot",
+   "cooldown": [
+    100,
+    100,
+    100
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "single",
+   "parts": [
+    "damage:magic 225/275/325 + 0.7 bonusAd + 1 ap"
+   ],
+   "utilityShare": 0.1,
+   "engine": {
+    "offense": 1935,
+    "cooldownAtLoadout": 100,
+    "availability": 0.474,
+    "ultimateShare": 0.098,
+    "ultimateHasteFit": 0.632,
+    "ultimateHasteFitUnclamped": 0.627
+   },
+   "firstPass": {
+    "offense": 1838,
+    "ultimateShare": 0.051,
+    "ultimateHasteFit": 0.378,
+    "availability": 0.474
+   }
+  },
+  {
+   "id": "Trundle",
+   "archetype": "fighter",
+   "ultimate": "Subjugate",
+   "cooldown": [
+    120,
+    100,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "single(max 1)",
+   "parts": [
+    "damage:magic 0.2/0.25/0.3(+0.0002/ap) targetMaxHealth",
+    "heal 0.12/0.15/0.18(+0.0001/ap) targetMaxHealth [self]"
+   ],
+   "utilityShare": 0.1,
+   "engine": {
+    "offense": 1124,
+    "cooldownAtLoadout": 88.7,
+    "availability": 0.504,
+    "ultimateShare": 0.208,
+    "ultimateHasteFit": 1.399,
+    "ultimateHasteFitUnclamped": 1.399
+   },
+   "firstPass": {
+    "offense": 1065,
+    "ultimateShare": 0.163,
+    "ultimateHasteFit": 2.104,
+    "availability": 0.504
+   }
+  },
+  {
+   "id": "Tryndamere",
+   "archetype": "fighter",
+   "ultimate": "Undying Rage",
+   "cooldown": [
+    120,
+    100,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "single",
+   "parts": [],
+   "utilityShare": 0.3,
+   "engine": {
+    "offense": 1790,
+    "cooldownAtLoadout": 100,
+    "availability": 0.474,
+    "ultimateShare": 0.169,
+    "ultimateHasteFit": 1.193,
+    "ultimateHasteFitUnclamped": 1.193
+   },
+   "firstPass": {
+    "offense": 945,
+    "ultimateShare": 0,
+    "ultimateHasteFit": 1.584,
+    "availability": 0.504
+   }
+  },
+  {
+   "id": "TwistedFate",
+   "archetype": "mage",
+   "ultimate": "Destiny",
+   "cooldown": [
+    170,
+    140,
+    110
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "global",
+   "parts": [],
+   "utilityShare": 0.3,
+   "engine": {
+    "offense": 1678,
+    "cooldownAtLoadout": 117.6,
+    "availability": 0.434,
+    "ultimateShare": 0.157,
+    "ultimateHasteFit": 1.086,
+    "ultimateHasteFitUnclamped": 1.086
+   },
+   "firstPass": {
+    "offense": 1485,
+    "ultimateShare": 0,
+    "ultimateHasteFit": 0,
+    "availability": 1
+   }
+  },
+  {
+   "id": "Twitch",
+   "archetype": "marksman",
+   "ultimate": "Spray and Pray",
+   "cooldown": [
+    90,
+    90,
+    90
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:physical 30/45/60 [/s,dur6,crit]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1916,
+    "cooldownAtLoadout": 90,
+    "availability": 0.5,
+    "ultimateShare": 0.064,
+    "ultimateHasteFit": 0.466,
+    "ultimateHasteFitUnclamped": 0.466
+   },
+   "firstPass": {
+    "offense": 1916,
+    "ultimateShare": 0.064,
+    "ultimateHasteFit": 0.709,
+    "availability": 0.5
+   }
+  },
+  {
+   "id": "Udyr",
+   "archetype": "fighter",
+   "ultimate": "Wingborne Storm",
+   "cooldown": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 20/36/52/68/84/100 + 0.35 ap [/s,dur4,share0.75]",
+    "damage:magic 10/15.2941/20.5882/25.8824/31.1765/36.4706 + 0.35 ap [share0.9]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1102,
+    "cooldownAtLoadout": 5,
+    "availability": 0.947,
+    "ultimateShare": 0.217,
+    "ultimateHasteFit": 0.267,
+    "ultimateHasteFitUnclamped": 0.267
+   },
+   "firstPass": {
+    "offense": 1466,
+    "ultimateShare": 0.125,
+    "ultimateHasteFit": 0.501,
+    "availability": 0.944
+   }
+  },
+  {
+   "id": "Urgot",
+   "archetype": "fighter",
+   "ultimate": "Fear Beyond Death",
+   "cooldown": [
+    100,
+    85,
+    70
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe(max 1)",
+   "parts": [
+    "damage:physical 100/225/350 + 0.5 bonusAd",
+    "damage:true 0.125 targetMaxHealth [share0.5]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 2819,
+    "cooldownAtLoadout": 75.4,
+    "availability": 0.544,
+    "ultimateShare": 0.053,
+    "ultimateHasteFit": 0.601,
+    "ultimateHasteFitUnclamped": 0.601
+   },
+   "firstPass": {
+    "offense": 2826,
+    "ultimateShare": 0.031,
+    "ultimateHasteFit": 0.412,
+    "availability": 0.544
+   }
+  },
+  {
+   "id": "Varus",
+   "archetype": "marksman",
+   "ultimate": "Chain of Corruption",
+   "cooldown": [
+    100,
+    80,
+    60
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 150/250/350 + 1 ap",
+    "damage:magic 0.09/0.12/0.135(+0.0004/ap) targetMaxHealth [share0.6]"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 2277,
+    "cooldownAtLoadout": 80,
+    "availability": 0.529,
+    "ultimateShare": 0.189,
+    "ultimateHasteFit": 1.57,
+    "ultimateHasteFitUnclamped": 1.566
+   },
+   "firstPass": {
+    "offense": 2300,
+    "ultimateShare": 0.071,
+    "ultimateHasteFit": 0.68,
+    "availability": 0.529
+   }
+  },
+  {
+   "id": "Vayne",
+   "archetype": "marksman",
+   "ultimate": "Final Hour",
+   "cooldown": [
+    100,
+    85,
+    70
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "single",
+   "parts": [
+    "damage:physical 28/50/65 [/s,dur10,crit]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 2810,
+    "cooldownAtLoadout": 85,
+    "availability": 0.514,
+    "ultimateShare": 0.066,
+    "ultimateHasteFit": 0.67,
+    "ultimateHasteFitUnclamped": 0.67
+   },
+   "firstPass": {
+    "offense": 2387,
+    "ultimateShare": 0.078,
+    "ultimateHasteFit": 0.837,
+    "availability": 0.514
+   }
+  },
+  {
+   "id": "Veigar",
+   "archetype": "mage",
+   "ultimate": "Primordial Burst",
+   "cooldown": [
+    120,
+    90,
+    60
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "single",
+   "parts": [
+    "damage:magic 175/250/325 + 0.65/0.7/0.75 ap",
+    "damage:magic 350/500/650 + 1.3/1.4/1.5 ap"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1924,
+    "cooldownAtLoadout": 75.6,
+    "availability": 0.543,
+    "ultimateShare": 0.105,
+    "ultimateHasteFit": 0.692,
+    "ultimateHasteFitUnclamped": 0.692
+   },
+   "firstPass": {
+    "offense": 1924,
+    "ultimateShare": 0.105,
+    "ultimateHasteFit": 1.053,
+    "availability": 0.543
+   }
+  },
+  {
+   "id": "Velkoz",
+   "archetype": "mage",
+   "ultimate": "Life Form Disintegration Ray",
+   "cooldown": [
+    100,
+    90,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 450/700/950 + 1.25 ap [dur2.5,share0.7]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 2400,
+    "cooldownAtLoadout": 75.6,
+    "availability": 0.543,
+    "ultimateShare": 0.121,
+    "ultimateHasteFit": 1.197,
+    "ultimateHasteFitUnclamped": 1.197
+   },
+   "firstPass": {
+    "offense": 2400,
+    "ultimateShare": 0.121,
+    "ultimateHasteFit": 1.822,
+    "availability": 0.543
+   }
+  },
+  {
+   "id": "Vex",
+   "archetype": "mage",
+   "ultimate": "Shadow Surge",
+   "cooldown": [
+    140,
+    120,
+    100
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "single",
+   "parts": [
+    "damage:magic 75/125/175 + 0.2 ap",
+    "damage:magic 150/250/350 + 0.5 ap [share0.8]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1694,
+    "cooldownAtLoadout": 100.8,
+    "availability": 0.472,
+    "ultimateShare": 0.079,
+    "ultimateHasteFit": 0.46,
+    "ultimateHasteFitUnclamped": 0.46
+   },
+   "firstPass": {
+    "offense": 1694,
+    "ultimateShare": 0.079,
+    "ultimateHasteFit": 0.701,
+    "availability": 0.472
+   }
+  },
+  {
+   "id": "Vi",
+   "archetype": "fighter",
+   "ultimate": "Cease and Desist",
+   "cooldown": [
+    140,
+    115,
+    90
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:physical 150/250/350 + 0.9 bonusAd"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 1477,
+    "cooldownAtLoadout": 102,
+    "availability": 0.469,
+    "ultimateShare": 0.167,
+    "ultimateHasteFit": 1.133,
+    "ultimateHasteFitUnclamped": 1.133
+   },
+   "firstPass": {
+    "offense": 1296,
+    "ultimateShare": 0.071,
+    "ultimateHasteFit": 0.488,
+    "availability": 0.469
+   }
+  },
+  {
+   "id": "Viego",
+   "archetype": "fighter",
+   "ultimate": "Heartbreaker",
+   "cooldown": [
+    120,
+    100,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:physical 0.36 ad + 0.036/0.048/0.06(+0.0001/bonusAd) targetMissingHealth",
+    "damage:physical 0.84 ad + 0.084/0.112/0.14(+0.0004/bonusAd) targetMissingHealth [crit]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1956,
+    "cooldownAtLoadout": 100,
+    "availability": 0.474,
+    "ultimateShare": 0.063,
+    "ultimateHasteFit": 0.391,
+    "ultimateHasteFitUnclamped": 0.385
+   },
+   "firstPass": {
+    "offense": 1549,
+    "ultimateShare": 0.085,
+    "ultimateHasteFit": 0.716,
+    "availability": 0.504
+   }
+  },
+  {
+   "id": "Viktor",
+   "archetype": "mage",
+   "ultimate": "Arcane Storm",
+   "cooldown": [
+    120,
+    100,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 100/175/250 + 0.6 ap",
+    "damage:magic 65/105/145 + 0.35 ap [dur6.5,share0.6]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1891,
+    "cooldownAtLoadout": 84,
+    "availability": 0.517,
+    "ultimateShare": 0.199,
+    "ultimateHasteFit": 1.364,
+    "ultimateHasteFitUnclamped": 1.364
+   },
+   "firstPass": {
+    "offense": 1891,
+    "ultimateShare": 0.199,
+    "ultimateHasteFit": 2.077,
+    "availability": 0.517
+   }
+  },
+  {
+   "id": "Vladimir",
+   "archetype": "mage",
+   "ultimate": "Hemoplague",
+   "cooldown": [
+    120,
+    120,
+    120
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 150/250/350 + 0.7 ap",
+    "heal 150/250/350 + 0.7 ap [self]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1402,
+    "cooldownAtLoadout": 100.8,
+    "availability": 0.472,
+    "ultimateShare": 0.104,
+    "ultimateHasteFit": 0.923,
+    "ultimateHasteFitUnclamped": 0.923
+   },
+   "firstPass": {
+    "offense": 1402,
+    "ultimateShare": 0.104,
+    "ultimateHasteFit": 1.387,
+    "availability": 0.472
+   }
+  },
+  {
+   "id": "Volibear",
+   "archetype": "fighter",
+   "ultimate": "Stormbringer",
+   "cooldown": [
+    160,
+    135,
+    110
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "heal 175/350/525 [self]",
+    "damage:physical 300/500/700 + 1.25 ap + 2.5 bonusAd"
+   ],
+   "utilityShare": 0.1,
+   "engine": {
+    "offense": 1319,
+    "cooldownAtLoadout": 113.4,
+    "availability": 0.442,
+    "ultimateShare": 0.156,
+    "ultimateHasteFit": 1.37,
+    "ultimateHasteFitUnclamped": 1.37
+   },
+   "firstPass": {
+    "offense": 1626,
+    "ultimateShare": 0.111,
+    "ultimateHasteFit": 1.937,
+    "availability": 0.429
+   }
+  },
+  {
+   "id": "Warwick",
+   "archetype": "fighter",
+   "ultimate": "Infinite Duress",
+   "cooldown": [
+    110,
+    90,
+    70
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "single(max 1)",
+   "parts": [
+    "damage:magic 175/350/525 + 1.67 bonusAd",
+    "heal 105/210/315 + 1.002 bonusAd [self]"
+   ],
+   "utilityShare": 0.1,
+   "engine": {
+    "offense": 1500,
+    "cooldownAtLoadout": 79.9,
+    "availability": 0.53,
+    "ultimateShare": 0.153,
+    "ultimateHasteFit": 1.25,
+    "ultimateHasteFitUnclamped": 1.25
+   },
+   "firstPass": {
+    "offense": 1417,
+    "ultimateShare": 0.104,
+    "ultimateHasteFit": 1.674,
+    "availability": 0.53
+   }
+  },
+  {
+   "id": "Xayah",
+   "archetype": "marksman",
+   "ultimate": "Featherstorm",
+   "cooldown": [
+    140,
+    120,
+    100
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:physical 200/300/400 + 1 bonusAd"
+   ],
+   "utilityShare": 0.1,
+   "engine": {
+    "offense": 2198,
+    "cooldownAtLoadout": 120,
+    "availability": 0.429,
+    "ultimateShare": 0.094,
+    "ultimateHasteFit": 0.769,
+    "ultimateHasteFitUnclamped": 0.764
+   },
+   "firstPass": {
+    "offense": 2098,
+    "ultimateShare": 0.051,
+    "ultimateHasteFit": 0.497,
+    "availability": 0.429
+   }
+  },
+  {
+   "id": "Xerath",
+   "archetype": "mage",
+   "ultimate": "Rite of the Arcane",
+   "cooldown": [
+    130,
+    115,
+    100
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "global",
+   "parts": [
+    "damage:magic 170/220/270 + 0.45 ap [share0.6]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1825,
+    "cooldownAtLoadout": 96.6,
+    "availability": 0.482,
+    "ultimateShare": 0.197,
+    "ultimateHasteFit": 1.121,
+    "ultimateHasteFitUnclamped": 1.121
+   },
+   "firstPass": {
+    "offense": 1825,
+    "ultimateShare": 0.197,
+    "ultimateHasteFit": 1.706,
+    "availability": 0.482
+   }
+  },
+  {
+   "id": "XinZhao",
+   "archetype": "fighter",
+   "ultimate": "Crescent Guard",
+   "cooldown": [
+    120,
+    110,
+    100
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:physical 75/175/275 + 1 bonusAd + 1.1 ap + 0.15 targetCurrentHealth"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 1525,
+    "cooldownAtLoadout": 97.6,
+    "availability": 0.48,
+    "ultimateShare": 0.189,
+    "ultimateHasteFit": 1.305,
+    "ultimateHasteFitUnclamped": 1.305
+   },
+   "firstPass": {
+    "offense": 1428,
+    "ultimateShare": 0.088,
+    "ultimateHasteFit": 0.865,
+    "availability": 0.48
+   }
+  },
+  {
+   "id": "Yasuo",
+   "archetype": "fighter",
+   "ultimate": "Last Breath",
+   "cooldown": [
+    70,
+    50,
+    30
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:physical 200/350/500 + 1.5 bonusAd"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 2096,
+    "cooldownAtLoadout": 50,
+    "availability": 0.643,
+    "ultimateShare": 0.095,
+    "ultimateHasteFit": 0.612,
+    "ultimateHasteFitUnclamped": 0.612
+   },
+   "firstPass": {
+    "offense": 1405,
+    "ultimateShare": 0.137,
+    "ultimateHasteFit": 0.989,
+    "availability": 0.67
+   }
+  },
+  {
+   "id": "Yone",
+   "archetype": "fighter",
+   "ultimate": "Fate Sealed",
+   "cooldown": [
+    120,
+    100,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:physical 100/200/300 + 0.4 bonusAd",
+    "damage:magic 100/200/300 + 0.4 bonusAd"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 2314,
+    "cooldownAtLoadout": 100,
+    "availability": 0.474,
+    "ultimateShare": 0.172,
+    "ultimateHasteFit": 1.63,
+    "ultimateHasteFitUnclamped": 1.63
+   },
+   "firstPass": {
+    "offense": 1368,
+    "ultimateShare": 0.115,
+    "ultimateHasteFit": 1.053,
+    "availability": 0.504
+   }
+  },
+  {
+   "id": "Yorick",
+   "archetype": "fighter",
+   "ultimate": "Eulogy of the Isles",
+   "cooldown": [
+    160,
+    130,
+    100
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "single",
+   "parts": [
+    "damage:magic 50/75/100 + 0.3 bonusAd",
+    "damage:magic 0.02/0.025/0.03 targetMaxHealth"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1233,
+    "cooldownAtLoadout": 115.4,
+    "availability": 0.438,
+    "ultimateShare": 0.183,
+    "ultimateHasteFit": 1.103,
+    "ultimateHasteFitUnclamped": 1.103
+   },
+   "firstPass": {
+    "offense": 1233,
+    "ultimateShare": 0.183,
+    "ultimateHasteFit": 1.68,
+    "availability": 0.438
+   }
+  },
+  {
+   "id": "Yunara",
+   "archetype": "marksman",
+   "ultimate": "Transcend One's Self",
+   "cooldown": [
+    100,
+    90,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "single",
+   "parts": [
+    "damage:magic 160/320/480 + 1.2 bonusAd + 0.75 ap [share0.7]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1940,
+    "cooldownAtLoadout": 90,
+    "availability": 0.5,
+    "ultimateShare": 0.045,
+    "ultimateHasteFit": 0.19,
+    "ultimateHasteFitUnclamped": 0.185
+   },
+   "firstPass": {
+    "offense": 2027,
+    "ultimateShare": 0.086,
+    "ultimateHasteFit": 0.795,
+    "availability": 0.5
+   }
+  },
+  {
+   "id": "Yuumi",
+   "archetype": "enchanter",
+   "ultimate": "Final Chapter",
+   "cooldown": [
+    120,
+    110,
+    100
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 75/125/175 + 0.25 ap [share0.7]",
+    "heal 30/50/70 + 0.12 ap [share0.8,ally]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 872,
+    "cooldownAtLoadout": 89.5,
+    "availability": 0.501,
+    "ultimateShare": 0.271,
+    "ultimateHasteFit": 0.893,
+    "ultimateHasteFitUnclamped": 0.893
+   },
+   "firstPass": {
+    "offense": 871,
+    "ultimateShare": 0.271,
+    "ultimateHasteFit": 1.358,
+    "availability": 0.501
+   }
+  },
+  {
+   "id": "Zaahen",
+   "archetype": "fighter",
+   "ultimate": "Grim Deliverance",
+   "cooldown": [
+    110,
+    95,
+    80
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:physical 250/400/550 + 2 bonusAd",
+    "heal 50/80/110 + 0.4 bonusAd [self]"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1329,
+    "cooldownAtLoadout": 84.3,
+    "availability": 0.516,
+    "ultimateShare": 0.131,
+    "ultimateHasteFit": 0.856,
+    "ultimateHasteFitUnclamped": 0.856
+   },
+   "firstPass": {
+    "offense": 1329,
+    "ultimateShare": 0.131,
+    "ultimateHasteFit": 1.411,
+    "availability": 0.516
+   }
+  },
+  {
+   "id": "Zac",
+   "archetype": "tank",
+   "ultimate": "Let's Bounce!",
+   "cooldown": [
+    120,
+    105,
+    90
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 120/190/260 + 0.4 ap [share0.7]",
+    "damage:magic 60/95/130 + 0.2 ap [share0.7]"
+   ],
+   "utilityShare": 0.1,
+   "engine": {
+    "offense": 1456,
+    "cooldownAtLoadout": 88.2,
+    "availability": 0.505,
+    "ultimateShare": 0.142,
+    "ultimateHasteFit": 0.864,
+    "ultimateHasteFitUnclamped": 0.864
+   },
+   "firstPass": {
+    "offense": 1378,
+    "ultimateShare": 0.094,
+    "ultimateHasteFit": 0.823,
+    "availability": 0.505
+   }
+  },
+  {
+   "id": "Zed",
+   "archetype": "assassin",
+   "ultimate": "Death Mark",
+   "cooldown": [
+    120,
+    110,
+    100
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "single",
+   "parts": [
+    "damage:physical 1 ad",
+    "damage:physical 130/208/286 + 0.55/0.88/1.21 bonusAd + 0.75/1.2/1.65 ad"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 2183,
+    "cooldownAtLoadout": 92.4,
+    "availability": 0.493,
+    "ultimateShare": 0.104,
+    "ultimateHasteFit": 0.845,
+    "ultimateHasteFitUnclamped": 0.845
+   },
+   "firstPass": {
+    "offense": 2199,
+    "ultimateShare": 0.104,
+    "ultimateHasteFit": 1.282,
+    "availability": 0.493
+   }
+  },
+  {
+   "id": "Zeri",
+   "archetype": "marksman",
+   "ultimate": "Lightning Crash",
+   "cooldown": [
+    80,
+    75,
+    70
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 150/250/350 + 1.1 ap + 0.6 bonusAd"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 2111,
+    "cooldownAtLoadout": 75,
+    "availability": 0.545,
+    "ultimateShare": 0.058,
+    "ultimateHasteFit": 0.271,
+    "ultimateHasteFitUnclamped": 0.266
+   },
+   "firstPass": {
+    "offense": 2091,
+    "ultimateShare": 0.058,
+    "ultimateHasteFit": 0.412,
+    "availability": 0.545
+   }
+  },
+  {
+   "id": "Ziggs",
+   "archetype": "mage",
+   "ultimate": "Mega Inferno Bomb",
+   "cooldown": [
+    120,
+    95,
+    70
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "global",
+   "parts": [
+    "damage:magic 300/500/700 + 1 ap",
+    "damage:magic 195/325/455 + 0.65 ap"
+   ],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1860,
+    "cooldownAtLoadout": 79.8,
+    "availability": 0.53,
+    "ultimateShare": 0.132,
+    "ultimateHasteFit": 0.806,
+    "ultimateHasteFitUnclamped": 0.806
+   },
+   "firstPass": {
+    "offense": 1860,
+    "ultimateShare": 0.132,
+    "ultimateHasteFit": 1.227,
+    "availability": 0.53
+   }
+  },
+  {
+   "id": "Zilean",
+   "archetype": "mage",
+   "ultimate": "Chronoshift",
+   "cooldown": [
+    120,
+    90,
+    60
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "single",
+   "parts": [
+    "heal 600/850/1100 + 2 ap [share0.5,ally]"
+   ],
+   "utilityShare": 0.2,
+   "engine": {
+    "offense": 1153,
+    "cooldownAtLoadout": 75.6,
+    "availability": 0.543,
+    "ultimateShare": 0.262,
+    "ultimateHasteFit": 1.055,
+    "ultimateHasteFitUnclamped": 1.055
+   },
+   "firstPass": {
+    "offense": 1015,
+    "ultimateShare": 0.161,
+    "ultimateHasteFit": 0.872,
+    "availability": 0.543
+   }
+  },
+  {
+   "id": "Zoe",
+   "archetype": "mage",
+   "ultimate": "Portal Jump",
+   "cooldown": [
+    11,
+    8,
+    5
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "single",
+   "parts": [],
+   "utilityShare": null,
+   "engine": {
+    "offense": 1499,
+    "cooldownAtLoadout": 6.7,
+    "availability": 1,
+    "ultimateShare": 0,
+    "ultimateHasteFit": 0,
+    "ultimateHasteFitUnclamped": 0
+   },
+   "firstPass": {
+    "offense": 1499,
+    "ultimateShare": 0,
+    "ultimateHasteFit": 0,
+    "availability": 1
+   }
+  },
+  {
+   "id": "Zyra",
+   "archetype": "mage",
+   "ultimate": "Stranglethorns",
+   "cooldown": [
+    110,
+    100,
+    90
+   ],
+   "isToggle": false,
+   "charges": null,
+   "cooldownIgnoresHaste": false,
+   "targeting": "aoe",
+   "parts": [
+    "damage:magic 200/300/400 + 0.7 ap"
+   ],
+   "utilityShare": 0.1,
+   "engine": {
+    "offense": 2288,
+    "cooldownAtLoadout": 84,
+    "availability": 0.517,
+    "ultimateShare": 0.134,
+    "ultimateHasteFit": 1.106,
+    "ultimateHasteFitUnclamped": 1.106
+   },
+   "firstPass": {
+    "offense": 2164,
+    "ultimateShare": 0.084,
+    "ultimateHasteFit": 1,
+    "availability": 0.517
+   }
+  }
+ ]
+}

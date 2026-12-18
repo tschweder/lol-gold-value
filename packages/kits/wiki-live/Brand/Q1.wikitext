@@ -1,0 +1,30 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Sear|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Brand
+|skill        = Q
+|icon         = Sear.png
+|blurbicon    = Sear.png
+|blurb        = {{sbc|Active:}} {{ci|Brand}} launches a fireball in the target direction that deals {{as|magic damage}} to the first enemy hit.
+|blurb2       = {{sbc|{{ai|Blaze|Brand|Ablaze}} Bonus:}} An ''Ablaze'' target hit will also be briefly {{tip|stun|stunned}}.
+|description  = {{sbc|Active:}} '''Brand''' launches a fireball in the target direction that deals {{as|magic damage}} to the first enemy hit.
+|description2 = {{sbc|{{ai|Blaze|Brand|Ablaze}} Bonus:}} The target is {{tip|stun|stunned}} for {{fd|1.75}} seconds.
+|leveling     = {{st|Magic Damage|{{ap|70 to 190}} {{as|(+ 65% AP)}}}}
+|cast time    = {{fd|0.25}}
+|range        = {{dv|{{tip|cr|icononly=true}} 1100|{{tip|er|icononly=true}} 1040}}
+|width        = {{tip|er|icononly=true}} 120
+|speed        = 1600
+|cooldown     = {{ap|8 to 6}}
+|cost         = 70
+|costtype     = mana
+|targeting    = Direction
+|affects      = Enemies
+|damagetype   = Magic
+|spellshield  = True
+|spelleffects = spell
+|projectile   = True
+|grounded     = 
+|knockdown    = 
+|notes        = 
+* With an ability haste value of {{ap|(<!--cooldown-->(8 to 6)/(<!--passive duration-->4-<!--cast time-->0.25+<!--range-->1100/<!--speed-->1600)-1)*100|round=ceil}}<!--minimum is reached when first hit is from maximum range and second from minimum--> to {{ap|((8 to 6)/(4-0.25-1100/1600)-1)*100|round=ceil}}<!--when first is at minimum and second at maximum--> based on the ranges of applications from the target, it is possible to apply the stun without having to use other abilities. ''Sear'' will apply before the duration of the pre-applied {{ai|Blaze|Brand}} times out.
+** The needed ability haste value if you remained at the same range from the target for both casts would be {{ap|((8 to 6)/(4-0.25)-1)*100|round=ceil}}.
+{{Effect at cast time end}}
+}}

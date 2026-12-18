@@ -1,0 +1,25 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Blade of the Exile|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Riven
+|skill        = R
+|icon         = Blade of the Exile.png
+|blurb        = {{sbc|Active:}} {{ci|Riven}} empowers her blade for some time, gaining {{sti|ad|{{as|'''bonus''' attack damage}}}} and increased {{sti|range}} on her {{tip|basic attacks}}, ''{{ai|Broken Wings|Riven}}'' and ''{{ai|Ki Burst|Riven}}''.
+|blurb2      = During this time, '''Riven''' can cast ''{{ai|Wind Slash|Riven}}''.
+|post-blurb = Riven/Wind Slash
+|description  = {{sbc|Active:}} '''Riven''' empowers her blade for 15 seconds, gaining {{as|20% AD}} {{sti|ad|{{as|'''bonus''' attack damage}}}}, {{sti|range|75 '''bonus''' attack range}}, and increased range on ''{{ai|Broken Wings|Riven}}'' and ''{{ai|Ki Burst|Riven}}''.<br/><br/> After {{fd|0.5}} seconds, she can cast ''{{ai|Wind Slash|Riven}}'' within the duration.
+|cooldown     = {{ap|120 to 60}}
+|cdstart      = post-effect
+|targeting    = Auto
+|affects      = Self
+|damagetype   = 
+|projectile   = 
+|cast time = {{fd|0.25}}
+|spelleffects = 
+|onhiteffects = 
+|spellshield  = 
+|notes        = 
+* All bonuses are gained after {{fd|0.5}} seconds of the ability starting its cast.
+** The {{as|'''bonus''' attack damage}} amount is factored upon cast, and does not change.
+* If '''Riven''' has a basic attack buffered before the end of ''Blade of the Exile's'' cast time, the buffered basic attack will start {{fd|0.33}} seconds after the end of the cast time.
+** The delay will not apply to basic attack commands input after ''Blade of the Exile's'' cast time.
+|flavorsound  = {{sm2|Riven_Original_R_0.ogg}} ''"I am awakened."''
+}}

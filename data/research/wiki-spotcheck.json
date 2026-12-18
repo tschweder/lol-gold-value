@@ -1,0 +1,1250 @@
+{
+  "meta": {
+    "generatedBy": "scripts/recon/wiki-spotcheck.mjs",
+    "generatedAt": "2026-12-04T15:52:25.026Z",
+    "source": "https://wiki.leagueoflegends.com/en-us/<Item_Name> rendered pages saved in data/raw/wiki/pages",
+    "itemsChecked": 28,
+    "itemsAllMatch": 27,
+    "checks": 111,
+    "checksMatching": 109,
+    "byClass": {
+      "boots": 5,
+      "basic": 2,
+      "starter": 3,
+      "consumable": 2,
+      "legendary": 11,
+      "epic": 2,
+      "trinket": 1,
+      "support-quest": 2
+    }
+  },
+  "results": [
+    {
+      "id": 1001,
+      "name": "Boots",
+      "class": "boots",
+      "wikiPageHasMatchingId": true,
+      "checks": [
+        {
+          "field": "cost.total",
+          "ours": 300,
+          "wiki": 300,
+          "match": true
+        },
+        {
+          "field": "cost.sell",
+          "ours": 210,
+          "wiki": 210,
+          "match": true
+        },
+        {
+          "field": "stats.moveSpeedFlat",
+          "ours": 25,
+          "wiki": 25,
+          "match": true
+        }
+      ],
+      "wikiStats": {
+        "moveSpeedFlat": 25
+      },
+      "availabilityOnWiki": [
+        "SR 5v5",
+        "ARAM",
+        "Nexus Blitz",
+        "Builds into",
+        "Berserker's Greaves",
+        "Boots of Swiftness",
+        "Gluttonous Greaves",
+        "Ionian Boots of Lucidity",
+        "Mercury's Treads",
+        "Plated Steelcaps",
+        "Sorcerer's Shoes"
+      ],
+      "allMatch": true
+    },
+    {
+      "id": 1036,
+      "name": "Long Sword",
+      "class": "basic",
+      "wikiPageHasMatchingId": true,
+      "checks": [
+        {
+          "field": "cost.total",
+          "ours": 350,
+          "wiki": 350,
+          "match": true
+        },
+        {
+          "field": "cost.sell",
+          "ours": 245,
+          "wiki": 245,
+          "match": true
+        },
+        {
+          "field": "stats.attackDamage",
+          "ours": 10,
+          "wiki": 10,
+          "match": true
+        }
+      ],
+      "wikiStats": {
+        "attackDamage": 10
+      },
+      "availabilityOnWiki": [
+        "SR 5v5",
+        "ARAM",
+        "Nexus Blitz",
+        "Builds into",
+        "Caulfield's Warhammer",
+        "Eclipse",
+        "Endless Hunger",
+        "Executioner's Calling",
+        "Hearthbound Axe",
+        "Hexdrinker",
+        "Hexoptics C44",
+        "Last Whisper",
+        "Lifeline",
+        "Manamune",
+        "Noonquiver",
+        "Phage",
+        "Rectrix",
+        "Serrated Dirk",
+        "Steel Sigil",
+        "Tiamat",
+        "Tunneler",
+        "Vampiric Scepter",
+        "Voltaic Cyclosword",
+        "Youmuu's Ghostblade",
+        "Yun Tal Wildarrows"
+      ],
+      "allMatch": true
+    },
+    {
+      "id": 1038,
+      "name": "B. F. Sword",
+      "class": "basic",
+      "wikiPageHasMatchingId": true,
+      "checks": [
+        {
+          "field": "cost.total",
+          "ours": 1300,
+          "wiki": 1300,
+          "match": true
+        },
+        {
+          "field": "cost.sell",
+          "ours": 910,
+          "wiki": 910,
+          "match": true
+        },
+        {
+          "field": "stats.attackDamage",
+          "ours": 40,
+          "wiki": 40,
+          "match": true
+        }
+      ],
+      "wikiStats": {
+        "attackDamage": 40
+      },
+      "availabilityOnWiki": [
+        "SR 5v5",
+        "ARAM",
+        "Nexus Blitz",
+        "Builds into",
+        "Bloodthirster",
+        "Guardian Angel",
+        "Infinity Edge",
+        "Stormrazor",
+        "Yun Tal Wildarrows"
+      ],
+      "allMatch": true
+    },
+    {
+      "id": 1055,
+      "name": "Doran's Blade",
+      "class": "starter",
+      "wikiPageHasMatchingId": true,
+      "checks": [
+        {
+          "field": "cost.total",
+          "ours": 450,
+          "wiki": 450,
+          "match": true
+        },
+        {
+          "field": "cost.sell",
+          "ours": 180,
+          "wiki": 180,
+          "match": true
+        },
+        {
+          "field": "stats.health",
+          "ours": 80,
+          "wiki": 80,
+          "match": true
+        },
+        {
+          "field": "stats.attackDamage",
+          "ours": 10,
+          "wiki": 10,
+          "match": true
+        },
+        {
+          "field": "stats.omnivampPercent",
+          "ours": 2.5,
+          "wiki": 2.5,
+          "match": true
+        }
+      ],
+      "wikiStats": {
+        "attackDamage": 10,
+        "health": 80,
+        "omnivampPercent": 2.5
+      },
+      "availabilityOnWiki": [
+        "SR 5v5",
+        "Nexus Blitz"
+      ],
+      "allMatch": true
+    },
+    {
+      "id": 1101,
+      "name": "Scorchclaw Pup",
+      "class": "starter",
+      "wikiPageHasMatchingId": true,
+      "checks": [
+        {
+          "field": "cost.total",
+          "ours": 450,
+          "wiki": 450,
+          "match": true
+        },
+        {
+          "field": "cost.sell",
+          "ours": 0,
+          "wiki": "No Sell",
+          "match": true
+        }
+      ],
+      "wikiStats": {},
+      "availabilityOnWiki": [
+        "SR 5v5",
+        "Nexus Blitz"
+      ],
+      "allMatch": true
+    },
+    {
+      "id": 2003,
+      "name": "Health Potion",
+      "class": "consumable",
+      "wikiPageHasMatchingId": true,
+      "checks": [
+        {
+          "field": "cost.total",
+          "ours": 50,
+          "wiki": 50,
+          "match": true
+        },
+        {
+          "field": "cost.sell",
+          "ours": 20,
+          "wiki": 20,
+          "match": true
+        }
+      ],
+      "wikiStats": {},
+      "availabilityOnWiki": [
+        "SR 5v5",
+        "ARAM",
+        "Nexus Blitz"
+      ],
+      "allMatch": true
+    },
+    {
+      "id": 2140,
+      "name": "Elixir of Wrath",
+      "class": "consumable",
+      "wikiPageHasMatchingId": true,
+      "checks": [
+        {
+          "field": "cost.total",
+          "ours": 500,
+          "wiki": 500,
+          "match": true
+        },
+        {
+          "field": "cost.sell",
+          "ours": 200,
+          "wiki": 200,
+          "match": true
+        }
+      ],
+      "wikiStats": {},
+      "availabilityOnWiki": [
+        "SR 5v5",
+        "ARAM",
+        "Nexus Blitz"
+      ],
+      "allMatch": true
+    },
+    {
+      "id": 2512,
+      "name": "Fiendhunter Bolts",
+      "class": "legendary",
+      "wikiPageHasMatchingId": true,
+      "checks": [
+        {
+          "field": "cost.total",
+          "ours": 2650,
+          "wiki": 2650,
+          "match": true
+        },
+        {
+          "field": "cost.sell",
+          "ours": 1855,
+          "wiki": 1855,
+          "match": true
+        },
+        {
+          "field": "stats.attackSpeedPercent",
+          "ours": 45,
+          "wiki": 45,
+          "match": true
+        },
+        {
+          "field": "stats.critChancePercent",
+          "ours": 25,
+          "wiki": 25,
+          "match": true
+        },
+        {
+          "field": "stats.moveSpeedPercent",
+          "ours": 4,
+          "wiki": 4,
+          "match": true
+        }
+      ],
+      "wikiStats": {
+        "attackSpeedPercent": 45,
+        "critChancePercent": 25,
+        "moveSpeedPercent": 4
+      },
+      "availabilityOnWiki": [
+        "SR 5v5",
+        "ARAM",
+        "Nexus Blitz",
+        "Arena"
+      ],
+      "allMatch": true
+    },
+    {
+      "id": 2520,
+      "name": "Bastionbreaker",
+      "class": "legendary",
+      "wikiPageHasMatchingId": true,
+      "checks": [
+        {
+          "field": "cost.total",
+          "ours": 3000,
+          "wiki": 3000,
+          "match": true
+        },
+        {
+          "field": "cost.sell",
+          "ours": 2100,
+          "wiki": 2100,
+          "match": true
+        },
+        {
+          "field": "stats.attackDamage",
+          "ours": 55,
+          "wiki": 55,
+          "match": true
+        },
+        {
+          "field": "stats.abilityHaste",
+          "ours": 15,
+          "wiki": 15,
+          "match": true
+        },
+        {
+          "field": "stats.lethality",
+          "ours": 18,
+          "wiki": 18,
+          "match": true
+        }
+      ],
+      "wikiStats": {
+        "attackDamage": 55,
+        "abilityHaste": 15,
+        "lethality": 18
+      },
+      "availabilityOnWiki": [
+        "SR 5v5",
+        "Nexus Blitz"
+      ],
+      "allMatch": true
+    },
+    {
+      "id": 3009,
+      "name": "Boots of Swiftness",
+      "class": "boots",
+      "wikiPageHasMatchingId": true,
+      "checks": [
+        {
+          "field": "cost.total",
+          "ours": 1000,
+          "wiki": 1000,
+          "match": true
+        },
+        {
+          "field": "cost.sell",
+          "ours": 700,
+          "wiki": 700,
+          "match": true
+        },
+        {
+          "field": "stats.moveSpeedFlat",
+          "ours": 55,
+          "wiki": 55,
+          "match": true
+        }
+      ],
+      "wikiStats": {
+        "moveSpeedFlat": 55
+      },
+      "availabilityOnWiki": [
+        "SR 5v5",
+        "ARAM",
+        "Nexus Blitz",
+        "Arena",
+        "Builds into",
+        "Swiftmarch"
+      ],
+      "allMatch": true
+    },
+    {
+      "id": 3031,
+      "name": "Infinity Edge",
+      "class": "legendary",
+      "wikiPageHasMatchingId": true,
+      "checks": [
+        {
+          "field": "cost.total",
+          "ours": 3500,
+          "wiki": 3500,
+          "match": true
+        },
+        {
+          "field": "cost.sell",
+          "ours": 2450,
+          "wiki": 2450,
+          "match": true
+        },
+        {
+          "field": "stats.attackDamage",
+          "ours": 75,
+          "wiki": 75,
+          "match": true
+        },
+        {
+          "field": "stats.critChancePercent",
+          "ours": 25,
+          "wiki": 25,
+          "match": true
+        },
+        {
+          "field": "stats.critDamagePercent",
+          "ours": 30,
+          "wiki": 30,
+          "match": true
+        }
+      ],
+      "wikiStats": {
+        "attackDamage": 75,
+        "critChancePercent": 25,
+        "critDamagePercent": 30
+      },
+      "availabilityOnWiki": [
+        "SR 5v5",
+        "ARAM",
+        "Nexus Blitz",
+        "Arena"
+      ],
+      "allMatch": true
+    },
+    {
+      "id": 3042,
+      "name": "Muramana",
+      "class": "legendary",
+      "wikiPageHasMatchingId": true,
+      "checks": [
+        {
+          "field": "cost.total",
+          "ours": 2900,
+          "wiki": 2900,
+          "match": true
+        },
+        {
+          "field": "cost.sell",
+          "ours": 2030,
+          "wiki": 2030,
+          "match": true
+        },
+        {
+          "field": "stats.mana",
+          "ours": 1000,
+          "wiki": 1000,
+          "match": true
+        },
+        {
+          "field": "stats.attackDamage",
+          "ours": 35,
+          "wiki": 35,
+          "match": true
+        },
+        {
+          "field": "stats.abilityHaste",
+          "ours": 15,
+          "wiki": 15,
+          "match": true
+        }
+      ],
+      "wikiStats": {
+        "attackDamage": 35,
+        "abilityHaste": 15,
+        "mana": 1000
+      },
+      "availabilityOnWiki": [
+        "SR 5v5",
+        "ARAM",
+        "Nexus Blitz",
+        "Arena"
+      ],
+      "allMatch": true
+    },
+    {
+      "id": 3046,
+      "name": "Phantom Dancer",
+      "class": "legendary",
+      "wikiPageHasMatchingId": true,
+      "checks": [
+        {
+          "field": "cost.total",
+          "ours": 2650,
+          "wiki": 2650,
+          "match": true
+        },
+        {
+          "field": "cost.sell",
+          "ours": 1855,
+          "wiki": 1855,
+          "match": true
+        },
+        {
+          "field": "stats.attackSpeedPercent",
+          "ours": 65,
+          "wiki": 65,
+          "match": true
+        },
+        {
+          "field": "stats.critChancePercent",
+          "ours": 25,
+          "wiki": 25,
+          "match": true
+        },
+        {
+          "field": "stats.moveSpeedPercent",
+          "ours": 10,
+          "wiki": 10,
+          "match": true
+        }
+      ],
+      "wikiStats": {
+        "attackSpeedPercent": 65,
+        "critChancePercent": 25,
+        "moveSpeedPercent": 10
+      },
+      "availabilityOnWiki": [
+        "SR 5v5",
+        "ARAM",
+        "Nexus Blitz",
+        "Arena"
+      ],
+      "allMatch": true
+    },
+    {
+      "id": 3057,
+      "name": "Sheen",
+      "class": "epic",
+      "wikiPageHasMatchingId": true,
+      "checks": [
+        {
+          "field": "cost.total",
+          "ours": 900,
+          "wiki": 900,
+          "match": true
+        },
+        {
+          "field": "cost.sell",
+          "ours": 630,
+          "wiki": 630,
+          "match": true
+        },
+        {
+          "field": "stats.abilityHaste",
+          "ours": 10,
+          "wiki": 10,
+          "match": true
+        }
+      ],
+      "wikiStats": {
+        "abilityHaste": 10
+      },
+      "availabilityOnWiki": [
+        "SR 5v5",
+        "ARAM",
+        "Nexus Blitz",
+        "Builds into",
+        "Dusk and Dawn",
+        "Essence Reaver",
+        "Iceborn Gauntlet",
+        "Lich Bane",
+        "Trinity Force"
+      ],
+      "allMatch": true
+    },
+    {
+      "id": 3070,
+      "name": "Tear of the Goddess",
+      "class": "starter",
+      "wikiPageHasMatchingId": true,
+      "checks": [
+        {
+          "field": "cost.total",
+          "ours": 400,
+          "wiki": 400,
+          "match": true
+        },
+        {
+          "field": "cost.sell",
+          "ours": 280,
+          "wiki": 280,
+          "match": true
+        },
+        {
+          "field": "stats.mana",
+          "ours": 240,
+          "wiki": 240,
+          "match": true
+        }
+      ],
+      "wikiStats": {
+        "mana": 240
+      },
+      "availabilityOnWiki": [
+        "SR 5v5",
+        "ARAM",
+        "Nexus Blitz",
+        "Builds into",
+        "Archangel's Staff",
+        "Manamune",
+        "Whispering Circlet",
+        "Winter's Approach"
+      ],
+      "allMatch": true
+    },
+    {
+      "id": 3078,
+      "name": "Trinity Force",
+      "class": "legendary",
+      "wikiPageHasMatchingId": true,
+      "checks": [
+        {
+          "field": "cost.total",
+          "ours": 3333,
+          "wiki": 3333,
+          "match": true
+        },
+        {
+          "field": "cost.sell",
+          "ours": 2333,
+          "wiki": 2333,
+          "match": true
+        },
+        {
+          "field": "stats.health",
+          "ours": 333,
+          "wiki": 333,
+          "match": true
+        },
+        {
+          "field": "stats.attackDamage",
+          "ours": 36,
+          "wiki": 36,
+          "match": true
+        },
+        {
+          "field": "stats.attackSpeedPercent",
+          "ours": 30,
+          "wiki": 30,
+          "match": true
+        },
+        {
+          "field": "stats.abilityHaste",
+          "ours": 15,
+          "wiki": 15,
+          "match": true
+        }
+      ],
+      "wikiStats": {
+        "attackDamage": 36,
+        "abilityHaste": 15,
+        "attackSpeedPercent": 30,
+        "health": 333
+      },
+      "availabilityOnWiki": [
+        "SR 5v5",
+        "ARAM",
+        "Nexus Blitz",
+        "Arena"
+      ],
+      "allMatch": true
+    },
+    {
+      "id": 3084,
+      "name": "Heartsteel",
+      "class": "legendary",
+      "wikiPageHasMatchingId": true,
+      "checks": [
+        {
+          "field": "cost.total",
+          "ours": 3000,
+          "wiki": 3000,
+          "match": true
+        },
+        {
+          "field": "cost.sell",
+          "ours": 2100,
+          "wiki": 2100,
+          "match": true
+        },
+        {
+          "field": "stats.health",
+          "ours": 900,
+          "wiki": 900,
+          "match": true
+        },
+        {
+          "field": "stats.baseHealthRegenPercent",
+          "ours": 100,
+          "wiki": 100,
+          "match": true
+        }
+      ],
+      "wikiStats": {
+        "health": 900,
+        "baseHealthRegenPercent": 100
+      },
+      "availabilityOnWiki": [
+        "SR 5v5",
+        "ARAM",
+        "Nexus Blitz",
+        "Arena"
+      ],
+      "allMatch": true
+    },
+    {
+      "id": 3089,
+      "name": "Rabadon's Deathcap",
+      "class": "legendary",
+      "wikiPageHasMatchingId": true,
+      "checks": [
+        {
+          "field": "cost.total",
+          "ours": 3500,
+          "wiki": 3500,
+          "match": true
+        },
+        {
+          "field": "cost.sell",
+          "ours": 2450,
+          "wiki": 2450,
+          "match": true
+        },
+        {
+          "field": "stats.abilityPower",
+          "ours": 130,
+          "wiki": 130,
+          "match": true
+        }
+      ],
+      "wikiStats": {
+        "abilityPower": 130
+      },
+      "availabilityOnWiki": [
+        "SR 5v5",
+        "ARAM",
+        "Nexus Blitz",
+        "Arena"
+      ],
+      "allMatch": true
+    },
+    {
+      "id": 3107,
+      "name": "Redemption",
+      "class": "legendary",
+      "wikiPageHasMatchingId": true,
+      "checks": [
+        {
+          "field": "cost.total",
+          "ours": 2300,
+          "wiki": 2250,
+          "match": false
+        },
+        {
+          "field": "cost.sell",
+          "ours": 1610,
+          "wiki": 1575,
+          "match": false
+        },
+        {
+          "field": "stats.abilityPower",
+          "ours": 30,
+          "wiki": 30,
+          "match": true
+        },
+        {
+          "field": "stats.abilityHaste",
+          "ours": 15,
+          "wiki": 15,
+          "match": true
+        },
+        {
+          "field": "stats.baseManaRegenPercent",
+          "ours": 100,
+          "wiki": 100,
+          "match": true
+        },
+        {
+          "field": "stats.healShieldPowerPercent",
+          "ours": 10,
+          "wiki": 10,
+          "match": true
+        }
+      ],
+      "wikiStats": {
+        "abilityPower": 30,
+        "abilityHaste": 15,
+        "baseManaRegenPercent": 100,
+        "healShieldPowerPercent": 10
+      },
+      "availabilityOnWiki": [
+        "SR 5v5",
+        "ARAM",
+        "Nexus Blitz",
+        "Arena"
+      ],
+      "allMatch": false
+    },
+    {
+      "id": 3111,
+      "name": "Mercury's Treads",
+      "class": "boots",
+      "wikiPageHasMatchingId": true,
+      "checks": [
+        {
+          "field": "cost.total",
+          "ours": 1250,
+          "wiki": 1250,
+          "match": true
+        },
+        {
+          "field": "cost.sell",
+          "ours": 875,
+          "wiki": 875,
+          "match": true
+        },
+        {
+          "field": "stats.magicResist",
+          "ours": 20,
+          "wiki": 20,
+          "match": true
+        },
+        {
+          "field": "stats.moveSpeedFlat",
+          "ours": 45,
+          "wiki": 45,
+          "match": true
+        },
+        {
+          "field": "stats.tenacityPercent",
+          "ours": 30,
+          "wiki": 30,
+          "match": true
+        }
+      ],
+      "wikiStats": {
+        "magicResist": 20,
+        "moveSpeedFlat": 45,
+        "tenacityPercent": 30
+      },
+      "availabilityOnWiki": [
+        "SR 5v5",
+        "ARAM",
+        "Nexus Blitz",
+        "Arena",
+        "Builds into",
+        "Chainlaced Crushers"
+      ],
+      "allMatch": true
+    },
+    {
+      "id": 3134,
+      "name": "Serrated Dirk",
+      "class": "epic",
+      "wikiPageHasMatchingId": true,
+      "checks": [
+        {
+          "field": "cost.total",
+          "ours": 1000,
+          "wiki": 1000,
+          "match": true
+        },
+        {
+          "field": "cost.sell",
+          "ours": 700,
+          "wiki": 700,
+          "match": true
+        },
+        {
+          "field": "stats.attackDamage",
+          "ours": 20,
+          "wiki": 20,
+          "match": true
+        },
+        {
+          "field": "stats.lethality",
+          "ours": 10,
+          "wiki": 10,
+          "match": true
+        }
+      ],
+      "wikiStats": {
+        "attackDamage": 20,
+        "lethality": 10
+      },
+      "availabilityOnWiki": [
+        "SR 5v5",
+        "ARAM",
+        "Nexus Blitz",
+        "Builds into",
+        "Bastionbreaker",
+        "Edge of Night",
+        "Hubris",
+        "Serpent's Fang",
+        "Spectral Cutlass",
+        "The Collector",
+        "Umbral Glaive",
+        "Youmuu's Ghostblade"
+      ],
+      "allMatch": true
+    },
+    {
+      "id": 3157,
+      "name": "Zhonya's Hourglass",
+      "class": "legendary",
+      "wikiPageHasMatchingId": true,
+      "checks": [
+        {
+          "field": "cost.total",
+          "ours": 3250,
+          "wiki": 3250,
+          "match": true
+        },
+        {
+          "field": "cost.sell",
+          "ours": 2275,
+          "wiki": 2275,
+          "match": true
+        },
+        {
+          "field": "stats.abilityPower",
+          "ours": 105,
+          "wiki": 105,
+          "match": true
+        },
+        {
+          "field": "stats.armor",
+          "ours": 50,
+          "wiki": 50,
+          "match": true
+        }
+      ],
+      "wikiStats": {
+        "abilityPower": 105,
+        "armor": 50
+      },
+      "availabilityOnWiki": [
+        "SR 5v5",
+        "ARAM",
+        "Nexus Blitz",
+        "Arena"
+      ],
+      "allMatch": true
+    },
+    {
+      "id": 3168,
+      "name": "Immortal Path",
+      "class": "boots",
+      "wikiPageHasMatchingId": true,
+      "checks": [
+        {
+          "field": "cost.total",
+          "ours": 1100,
+          "wiki": 1100,
+          "match": true
+        },
+        {
+          "field": "cost.sell",
+          "ours": 770,
+          "wiki": 770,
+          "match": true
+        },
+        {
+          "field": "stats.moveSpeedFlat",
+          "ours": 45,
+          "wiki": 45,
+          "match": true
+        },
+        {
+          "field": "stats.omnivampPercent",
+          "ours": 4,
+          "wiki": 4,
+          "match": true
+        }
+      ],
+      "wikiStats": {
+        "moveSpeedFlat": 45,
+        "omnivampPercent": 4
+      },
+      "availabilityOnWiki": [
+        "SR 5v5"
+      ],
+      "allMatch": true
+    },
+    {
+      "id": 3170,
+      "name": "Swiftmarch",
+      "class": "boots",
+      "wikiPageHasMatchingId": true,
+      "checks": [
+        {
+          "field": "cost.total",
+          "ours": 1000,
+          "wiki": 1000,
+          "match": true
+        },
+        {
+          "field": "cost.sell",
+          "ours": 700,
+          "wiki": 700,
+          "match": true
+        },
+        {
+          "field": "stats.moveSpeedFlat",
+          "ours": 65,
+          "wiki": 65,
+          "match": true
+        }
+      ],
+      "wikiStats": {
+        "moveSpeedFlat": 65
+      },
+      "availabilityOnWiki": [
+        "SR 5v5"
+      ],
+      "allMatch": true
+    },
+    {
+      "id": 3340,
+      "name": "Stealth Ward",
+      "class": "trinket",
+      "wikiPageHasMatchingId": true,
+      "checks": [
+        {
+          "field": "cost.total",
+          "ours": 0,
+          "wiki": 0,
+          "match": true
+        },
+        {
+          "field": "cost.sell",
+          "ours": 0,
+          "wiki": 0,
+          "match": true
+        }
+      ],
+      "wikiStats": {},
+      "availabilityOnWiki": [
+        "SR 5v5",
+        "Nexus Blitz"
+      ],
+      "allMatch": true
+    },
+    {
+      "id": 3865,
+      "name": "World Atlas",
+      "class": "support-quest",
+      "wikiPageHasMatchingId": true,
+      "checks": [
+        {
+          "field": "cost.total",
+          "ours": 400,
+          "wiki": 400,
+          "match": true
+        },
+        {
+          "field": "cost.sell",
+          "ours": 0,
+          "wiki": "No Sell",
+          "match": true
+        },
+        {
+          "field": "stats.baseHealthRegenPercent",
+          "ours": 50,
+          "wiki": 50,
+          "match": true
+        },
+        {
+          "field": "stats.baseManaRegenPercent",
+          "ours": 25,
+          "wiki": 25,
+          "match": true
+        },
+        {
+          "field": "stats.goldPer10",
+          "ours": 3,
+          "wiki": 3,
+          "match": true
+        }
+      ],
+      "wikiStats": {
+        "goldPer10": 3,
+        "baseHealthRegenPercent": 50,
+        "baseManaRegenPercent": 25
+      },
+      "availabilityOnWiki": [
+        "SR 5v5",
+        "Builds into",
+        "Runic Compass"
+      ],
+      "allMatch": true
+    },
+    {
+      "id": 3877,
+      "name": "Bloodsong",
+      "class": "support-quest",
+      "wikiPageHasMatchingId": true,
+      "checks": [
+        {
+          "field": "cost.total",
+          "ours": 400,
+          "wiki": 400,
+          "match": true
+        },
+        {
+          "field": "cost.sell",
+          "ours": 160,
+          "wiki": 160,
+          "match": true
+        },
+        {
+          "field": "stats.health",
+          "ours": 200,
+          "wiki": 200,
+          "match": true
+        },
+        {
+          "field": "stats.baseHealthRegenPercent",
+          "ours": 75,
+          "wiki": 75,
+          "match": true
+        },
+        {
+          "field": "stats.baseManaRegenPercent",
+          "ours": 75,
+          "wiki": 75,
+          "match": true
+        },
+        {
+          "field": "stats.goldPer10",
+          "ours": 9,
+          "wiki": 9,
+          "match": true
+        }
+      ],
+      "wikiStats": {
+        "goldPer10": 9,
+        "health": 200,
+        "baseHealthRegenPercent": 75,
+        "baseManaRegenPercent": 75
+      },
+      "availabilityOnWiki": [
+        "SR 5v5"
+      ],
+      "allMatch": true
+    },
+    {
+      "id": 6657,
+      "name": "Rod of Ages",
+      "class": "legendary",
+      "wikiPageHasMatchingId": true,
+      "checks": [
+        {
+          "field": "cost.total",
+          "ours": 2600,
+          "wiki": 2600,
+          "match": true
+        },
+        {
+          "field": "cost.sell",
+          "ours": 1820,
+          "wiki": 1820,
+          "match": true
+        },
+        {
+          "field": "stats.health",
+          "ours": 350,
+          "wiki": 350,
+          "match": true
+        },
+        {
+          "field": "stats.mana",
+          "ours": 500,
+          "wiki": 500,
+          "match": true
+        },
+        {
+          "field": "stats.abilityPower",
+          "ours": 45,
+          "wiki": 45,
+          "match": true
+        }
+      ],
+      "wikiStats": {
+        "abilityPower": 45,
+        "health": 350,
+        "mana": 500
+      },
+      "availabilityOnWiki": [
+        "SR 5v5",
+        "ARAM",
+        "Nexus Blitz",
+        "Arena"
+      ],
+      "allMatch": true
+    }
+  ]
+}

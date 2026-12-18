@@ -1,0 +1,5130 @@
+{
+  "meta": {
+    "generatedBy": "scripts/recon/build-sr-items.mjs",
+    "generatedAt": "2026-12-04T15:52:24.618Z",
+    "count": 374,
+    "byField": {
+      "cost.sell": 185,
+      "passives.text": 100,
+      "passives": 32,
+      "cost.total": 10,
+      "buildsInto": 1,
+      "stats.*": 37,
+      "meraki": 6,
+      "description": 1,
+      "wiki": 1,
+      "passives[].cooldown": 1
+    }
+  },
+  "discrepancies": [
+    {
+      "id": 1001,
+      "name": "Boots",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 210,
+        "binComputed": 210,
+        "meraki": 120,
+        "wiki": null
+      },
+      "chosen": 210,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 1004,
+      "name": "Faerie Charm",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 140,
+        "binComputed": 140,
+        "meraki": 80,
+        "wiki": null
+      },
+      "chosen": 140,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 1011,
+      "name": "Giant's Belt",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 630,
+        "binComputed": 630,
+        "meraki": 360,
+        "wiki": null
+      },
+      "chosen": 630,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 1018,
+      "name": "Cloak of Agility",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 420,
+        "binComputed": 420,
+        "meraki": 240,
+        "wiki": null
+      },
+      "chosen": 420,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 1026,
+      "name": "Blasting Wand",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 595,
+        "binComputed": 595,
+        "meraki": 340,
+        "wiki": null
+      },
+      "chosen": 595,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 1027,
+      "name": "Sapphire Crystal",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 210,
+        "binComputed": 210,
+        "meraki": 120,
+        "wiki": null
+      },
+      "chosen": 210,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 1028,
+      "name": "Ruby Crystal",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 280,
+        "binComputed": 280,
+        "meraki": 160,
+        "wiki": null
+      },
+      "chosen": 280,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 1029,
+      "name": "Cloth Armor",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 210,
+        "binComputed": 210,
+        "meraki": 120,
+        "wiki": null
+      },
+      "chosen": 210,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 1031,
+      "name": "Chain Vest",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 560,
+        "binComputed": 560,
+        "meraki": 320,
+        "wiki": null
+      },
+      "chosen": 560,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 1033,
+      "name": "Null-Magic Mantle",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 280,
+        "binComputed": 280,
+        "meraki": 160,
+        "wiki": null
+      },
+      "chosen": 280,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 1036,
+      "name": "Long Sword",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 245,
+        "binComputed": 245,
+        "meraki": 140,
+        "wiki": null
+      },
+      "chosen": 245,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 1037,
+      "name": "Pickaxe",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 613,
+        "binComputed": 612,
+        "meraki": 350,
+        "wiki": null
+      },
+      "chosen": 613,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 1038,
+      "name": "B. F. Sword",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 910,
+        "binComputed": 910,
+        "meraki": 520,
+        "wiki": null
+      },
+      "chosen": 910,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 1042,
+      "name": "Dagger",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 175,
+        "binComputed": 175,
+        "meraki": 100,
+        "wiki": null
+      },
+      "chosen": 175,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 1043,
+      "name": "Recurve Bow",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 490,
+        "binComputed": 490,
+        "meraki": 280,
+        "wiki": null
+      },
+      "chosen": 490,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 1052,
+      "name": "Amplifying Tome",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 280,
+        "binComputed": 280,
+        "meraki": 160,
+        "wiki": null
+      },
+      "chosen": 280,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 1053,
+      "name": "Vampiric Scepter",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 630,
+        "binComputed": 630,
+        "meraki": 360,
+        "wiki": null
+      },
+      "chosen": 630,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 1057,
+      "name": "Negatron Cloak",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 595,
+        "binComputed": 595,
+        "meraki": 340,
+        "wiki": null
+      },
+      "chosen": 595,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 1058,
+      "name": "Needlessly Large Rod",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 840,
+        "binComputed": 840,
+        "meraki": 480,
+        "wiki": null
+      },
+      "chosen": 840,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 6695,
+      "name": "Serpent's Fang",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1750,
+        "binComputed": 1750,
+        "meraki": 1000,
+        "wiki": null
+      },
+      "chosen": 1750,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 6695,
+      "name": "Serpent's Fang",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          50,
+          35
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 6662,
+      "name": "Iceborn Gauntlet",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2030,
+        "binComputed": 2030,
+        "meraki": 1160,
+        "wiki": null
+      },
+      "chosen": 2030,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 6662,
+      "name": "Iceborn Gauntlet",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          1.5,
+          25,
+          12.5
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 2031,
+      "name": "Refillable Potion",
+      "field": "passives",
+      "values": {
+        "tooltipNames": [
+          "Active"
+        ],
+        "wikiOnly": [
+          "pass"
+        ]
+      },
+      "chosen": "tooltip",
+      "note": "wiki lists effects that have no separately named entry in the in-game tooltip (often merged or hidden mechanics)"
+    },
+    {
+      "id": 6609,
+      "name": "Chempunk Chainsword",
+      "field": "cost.total",
+      "values": {
+        "bin": 3000,
+        "ddragon": 3000,
+        "cdragon": 3000,
+        "meraki": 3100,
+        "wiki": 3000
+      },
+      "chosen": 3000,
+      "note": "ddragon/bin (current patch) preferred; Meraki is a stale wiki scrape"
+    },
+    {
+      "id": 6609,
+      "name": "Chempunk Chainsword",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2100,
+        "binComputed": 2100,
+        "meraki": 1240,
+        "wiki": null
+      },
+      "chosen": 2100,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 6664,
+      "name": "Hollow Radiance",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1960,
+        "binComputed": 1960,
+        "meraki": 1120,
+        "wiki": null
+      },
+      "chosen": 1960,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 6664,
+      "name": "Hollow Radiance",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          15,
+          0.01,
+          30,
+          0.02
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 6694,
+      "name": "Serylda's Grudge",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2100,
+        "binComputed": 2100,
+        "meraki": 1200,
+        "wiki": null
+      },
+      "chosen": 2100,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 2065,
+      "name": "Shurelya's Battlesong",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1540,
+        "binComputed": 1540,
+        "meraki": 880,
+        "wiki": null
+      },
+      "chosen": 1540,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 2065,
+      "name": "Shurelya's Battlesong",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          75
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 6676,
+      "name": "The Collector",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2100,
+        "binComputed": 2100,
+        "meraki": 1200,
+        "wiki": null
+      },
+      "chosen": 2100,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 6675,
+      "name": "Navori Flickerblade",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1855,
+        "binComputed": 1855,
+        "meraki": 1060,
+        "wiki": null
+      },
+      "chosen": 1855,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 2421,
+      "name": "Shattered Armguard",
+      "field": "buildsInto",
+      "values": {
+        "bin": [],
+        "ddragon": [
+          3157
+        ]
+      },
+      "chosen": [],
+      "note": "bin recipe inversion (SR shop items only) vs ddragon into"
+    },
+    {
+      "id": 6660,
+      "name": "Bami's Cinder",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 630,
+        "binComputed": 630,
+        "meraki": 360,
+        "wiki": null
+      },
+      "chosen": 630,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 6660,
+      "name": "Bami's Cinder",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          15
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3003,
+      "name": "Archangel's Staff",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2030,
+        "binComputed": 2030,
+        "meraki": 1160,
+        "wiki": null
+      },
+      "chosen": 2030,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3003,
+      "name": "Archangel's Staff",
+      "field": "passives",
+      "values": {
+        "tooltipNames": [
+          "Awe",
+          "Manaflow"
+        ],
+        "wikiOnly": [
+          "pass3"
+        ]
+      },
+      "chosen": "tooltip",
+      "note": "wiki lists effects that have no separately named entry in the in-game tooltip (often merged or hidden mechanics)"
+    },
+    {
+      "id": 3006,
+      "name": "Berserker's Greaves",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 770,
+        "binComputed": 770,
+        "meraki": 440,
+        "wiki": null
+      },
+      "chosen": 770,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3006,
+      "name": "Berserker's Greaves",
+      "field": "stats.attackSpeedPercent",
+      "values": {
+        "current": 30,
+        "meraki": 25
+      },
+      "chosen": 30,
+      "note": "Meraki item data is a wiki scrape from ~patch 16.3; current bin/ddragon value kept"
+    },
+    {
+      "id": 3009,
+      "name": "Boots of Swiftness",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 700,
+        "binComputed": 700,
+        "meraki": 400,
+        "wiki": null
+      },
+      "chosen": 700,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3020,
+      "name": "Sorcerer's Shoes",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 770,
+        "binComputed": 770,
+        "meraki": 440,
+        "wiki": null
+      },
+      "chosen": 770,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3024,
+      "name": "Glacial Buckler",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 630,
+        "binComputed": 630,
+        "meraki": 360,
+        "wiki": null
+      },
+      "chosen": 630,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3031,
+      "name": "Infinity Edge",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2450,
+        "binComputed": 2450,
+        "meraki": 1400,
+        "wiki": null
+      },
+      "chosen": 2450,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3033,
+      "name": "Mortal Reminder",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2100,
+        "binComputed": 2100,
+        "meraki": 1200,
+        "wiki": null
+      },
+      "chosen": 2100,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3035,
+      "name": "Last Whisper",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1015,
+        "binComputed": 1015,
+        "meraki": 580,
+        "wiki": null
+      },
+      "chosen": 1015,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3036,
+      "name": "Lord Dominik's Regards",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2310,
+        "binComputed": 2310,
+        "meraki": 1320,
+        "wiki": null
+      },
+      "chosen": 2310,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 6655,
+      "name": "Luden's Echo",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1925,
+        "binComputed": 1925,
+        "meraki": 1100,
+        "wiki": null
+      },
+      "chosen": 1925,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 6655,
+      "name": "Luden's Echo",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          12,
+          75,
+          0.05,
+          150,
+          0.1
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 6653,
+      "name": "Liandry's Torment",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2100,
+        "binComputed": 2100,
+        "meraki": 1200,
+        "wiki": null
+      },
+      "chosen": 2100,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3044,
+      "name": "Phage",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 770,
+        "binComputed": 770,
+        "meraki": 440,
+        "wiki": null
+      },
+      "chosen": 770,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3044,
+      "name": "Phage",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          20,
+          10
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3046,
+      "name": "Phantom Dancer",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1855,
+        "binComputed": 1855,
+        "meraki": 1060,
+        "wiki": null
+      },
+      "chosen": 1855,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3047,
+      "name": "Plated Steelcaps",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 840,
+        "binComputed": 840,
+        "meraki": 480,
+        "wiki": null
+      },
+      "chosen": 840,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3050,
+      "name": "Zeke's Convergence",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1540,
+        "binComputed": 1540,
+        "meraki": 880,
+        "wiki": null
+      },
+      "chosen": 1540,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3050,
+      "name": "Zeke's Convergence",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          15,
+          45
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3051,
+      "name": "Hearthbound Axe",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 840,
+        "binComputed": 840,
+        "meraki": 480,
+        "wiki": null
+      },
+      "chosen": 840,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3053,
+      "name": "Sterak's Gage",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2240,
+        "binComputed": 2240,
+        "meraki": 1280,
+        "wiki": null
+      },
+      "chosen": 2240,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3053,
+      "name": "Sterak's Gage",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          0.5,
+          90,
+          0.6
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3057,
+      "name": "Sheen",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 630,
+        "binComputed": 630,
+        "meraki": 360,
+        "wiki": null
+      },
+      "chosen": 630,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3057,
+      "name": "Sheen",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          1.5,
+          1
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3065,
+      "name": "Spirit Visage",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1890,
+        "binComputed": 1890,
+        "meraki": 1080,
+        "wiki": null
+      },
+      "chosen": 1890,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3066,
+      "name": "Winged Moonplate",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 560,
+        "binComputed": 560,
+        "meraki": 320,
+        "wiki": null
+      },
+      "chosen": 560,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3067,
+      "name": "Kindlegem",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 560,
+        "binComputed": 560,
+        "meraki": 320,
+        "wiki": null
+      },
+      "chosen": 560,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3068,
+      "name": "Sunfire Aegis",
+      "field": "cost.total",
+      "values": {
+        "bin": 2800,
+        "ddragon": 2800,
+        "cdragon": 2800,
+        "meraki": 2700,
+        "wiki": 2800
+      },
+      "chosen": 2800,
+      "note": "ddragon/bin (current patch) preferred; Meraki is a stale wiki scrape"
+    },
+    {
+      "id": 3068,
+      "name": "Sunfire Aegis",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1960,
+        "binComputed": 1960,
+        "meraki": 1080,
+        "wiki": null
+      },
+      "chosen": 1960,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3068,
+      "name": "Sunfire Aegis",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          20,
+          0.015
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3070,
+      "name": "Tear of the Goddess",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 280,
+        "binComputed": 280,
+        "meraki": 160,
+        "wiki": null
+      },
+      "chosen": 280,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3071,
+      "name": "Black Cleaver",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2100,
+        "binComputed": 2100,
+        "meraki": 1200,
+        "wiki": null
+      },
+      "chosen": 2100,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3071,
+      "name": "Black Cleaver",
+      "field": "stats.attackDamage",
+      "values": {
+        "current": 45,
+        "meraki": 40
+      },
+      "chosen": 45,
+      "note": "Meraki item data is a wiki scrape from ~patch 16.3; current bin/ddragon value kept"
+    },
+    {
+      "id": 3071,
+      "name": "Black Cleaver",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          20,
+          10
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3072,
+      "name": "Bloodthirster",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2380,
+        "binComputed": 2380,
+        "meraki": 1360,
+        "wiki": null
+      },
+      "chosen": 2380,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3072,
+      "name": "Bloodthirster",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          165,
+          315,
+          1,
+          18
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3074,
+      "name": "Ravenous Hydra",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2310,
+        "binComputed": 2310,
+        "meraki": 1320,
+        "wiki": null
+      },
+      "chosen": 2310,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3074,
+      "name": "Ravenous Hydra",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          0.4,
+          0.2,
+          10,
+          0.8
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3075,
+      "name": "Thornmail",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1715,
+        "binComputed": 1715,
+        "meraki": 980,
+        "wiki": null
+      },
+      "chosen": 1715,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3075,
+      "name": "Thornmail",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          20,
+          0.1
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3076,
+      "name": "Bramble Vest",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 560,
+        "binComputed": 560,
+        "meraki": 320,
+        "wiki": null
+      },
+      "chosen": 560,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3076,
+      "name": "Bramble Vest",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          10
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3077,
+      "name": "Tiamat",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 840,
+        "binComputed": 840,
+        "meraki": 480,
+        "wiki": null
+      },
+      "chosen": 840,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3077,
+      "name": "Tiamat",
+      "field": "stats.attackDamage",
+      "values": {
+        "current": 25,
+        "meraki": 20
+      },
+      "chosen": 25,
+      "note": "Meraki item data is a wiki scrape from ~patch 16.3; current bin/ddragon value kept"
+    },
+    {
+      "id": 3077,
+      "name": "Tiamat",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          0.4,
+          0.2,
+          10,
+          0.75
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3078,
+      "name": "Trinity Force",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2333,
+        "binComputed": 2333,
+        "meraki": 1333,
+        "wiki": null
+      },
+      "chosen": 2333,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3078,
+      "name": "Trinity Force",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          1.5
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3082,
+      "name": "Warden's Mail",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 700,
+        "binComputed": 700,
+        "meraki": 400,
+        "wiki": null
+      },
+      "chosen": 700,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3082,
+      "name": "Warden's Mail",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          15
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3083,
+      "name": "Warmog's Armor",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2170,
+        "binComputed": 2170,
+        "meraki": 1240,
+        "wiki": null
+      },
+      "chosen": 2170,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3083,
+      "name": "Warmog's Armor",
+      "field": "passives",
+      "values": {
+        "tooltipNames": [
+          "Warmog's Heart",
+          "Warmog's Vitality"
+        ],
+        "wikiOnly": [
+          "pass"
+        ]
+      },
+      "chosen": "tooltip",
+      "note": "wiki lists effects that have no separately named entry in the in-game tooltip (often merged or hidden mechanics)"
+    },
+    {
+      "id": 3083,
+      "name": "Warmog's Armor",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          0.03
+        ],
+        "ddragonOnly": [
+          0
+        ]
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3085,
+      "name": "Runaan's Hurricane",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1855,
+        "binComputed": 1855,
+        "meraki": 1060,
+        "wiki": null
+      },
+      "chosen": 1855,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3085,
+      "name": "Runaan's Hurricane",
+      "field": "stats.moveSpeedPercent",
+      "values": {
+        "current": 5,
+        "meraki": 4
+      },
+      "chosen": 5,
+      "note": "Meraki item data is a wiki scrape from ~patch 16.3; current bin/ddragon value kept"
+    },
+    {
+      "id": 3085,
+      "name": "Runaan's Hurricane",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          0.6
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3086,
+      "name": "Zeal",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 840,
+        "binComputed": 840,
+        "meraki": 480,
+        "wiki": null
+      },
+      "chosen": 840,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3089,
+      "name": "Rabadon's Deathcap",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2450,
+        "binComputed": 2450,
+        "meraki": 1400,
+        "wiki": null
+      },
+      "chosen": 2450,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3091,
+      "name": "Wit's End",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1960,
+        "binComputed": 1960,
+        "meraki": 1120,
+        "wiki": null
+      },
+      "chosen": 1960,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3091,
+      "name": "Wit's End",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          45
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3094,
+      "name": "Rapid Firecannon",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1855,
+        "binComputed": 1855,
+        "meraki": 1060,
+        "wiki": null
+      },
+      "chosen": 1855,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3094,
+      "name": "Rapid Firecannon",
+      "field": "passives",
+      "values": {
+        "tooltipNames": [
+          "Sharpshooter"
+        ],
+        "wikiOnly": [
+          "Energized"
+        ]
+      },
+      "chosen": "tooltip",
+      "note": "wiki lists effects that have no separately named entry in the in-game tooltip (often merged or hidden mechanics)"
+    },
+    {
+      "id": 3094,
+      "name": "Rapid Firecannon",
+      "field": "passives",
+      "values": {
+        "current": [
+          "Sharpshooter"
+        ],
+        "merakiOnly": [
+          "Energized"
+        ]
+      },
+      "chosen": "tooltip",
+      "note": "Meraki (stale) lists passive names not present in the current tooltip"
+    },
+    {
+      "id": 3100,
+      "name": "Lich Bane",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2030,
+        "binComputed": 2030,
+        "meraki": 1160,
+        "wiki": null
+      },
+      "chosen": 2030,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3100,
+      "name": "Lich Bane",
+      "field": "stats.moveSpeedPercent",
+      "values": {
+        "current": 6,
+        "meraki": 4
+      },
+      "chosen": 6,
+      "note": "Meraki item data is a wiki scrape from ~patch 16.3; current bin/ddragon value kept"
+    },
+    {
+      "id": 3100,
+      "name": "Lich Bane",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          1.5,
+          10,
+          50,
+          0.75,
+          0.45
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3102,
+      "name": "Banshee's Veil",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2100,
+        "binComputed": 2100,
+        "meraki": 1200,
+        "wiki": null
+      },
+      "chosen": 2100,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3102,
+      "name": "Banshee's Veil",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          40
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3107,
+      "name": "Redemption",
+      "field": "cost.total",
+      "values": {
+        "bin": 2300,
+        "ddragon": 2300,
+        "cdragon": 2300,
+        "meraki": 2250,
+        "wiki": 2250
+      },
+      "chosen": 2300,
+      "note": "ddragon/bin (current patch) preferred; Meraki is a stale wiki scrape"
+    },
+    {
+      "id": 3107,
+      "name": "Redemption",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1610,
+        "binComputed": 1610,
+        "meraki": 900,
+        "wiki": null
+      },
+      "chosen": 1610,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3107,
+      "name": "Redemption",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          90
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3108,
+      "name": "Fiendish Codex",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 595,
+        "binComputed": 595,
+        "meraki": 340,
+        "wiki": null
+      },
+      "chosen": 595,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3109,
+      "name": "Knight's Vow",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1610,
+        "binComputed": 1610,
+        "meraki": 920,
+        "wiki": null
+      },
+      "chosen": 1610,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3109,
+      "name": "Knight's Vow",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          60
+        ],
+        "ddragonOnly": [
+          0
+        ]
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3110,
+      "name": "Frozen Heart",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1750,
+        "binComputed": 1750,
+        "meraki": 1000,
+        "wiki": null
+      },
+      "chosen": 1750,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3111,
+      "name": "Mercury's Treads",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 875,
+        "binComputed": 875,
+        "meraki": 500,
+        "wiki": null
+      },
+      "chosen": 875,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3113,
+      "name": "Aether Wisp",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 630,
+        "binComputed": 630,
+        "meraki": 360,
+        "wiki": null
+      },
+      "chosen": 630,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3114,
+      "name": "Forbidden Idol",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 420,
+        "binComputed": 420,
+        "meraki": 240,
+        "wiki": null
+      },
+      "chosen": 420,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3115,
+      "name": "Nashor's Tooth",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2030,
+        "binComputed": 2030,
+        "meraki": 1160,
+        "wiki": null
+      },
+      "chosen": 2030,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3115,
+      "name": "Nashor's Tooth",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          15,
+          0.15
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3116,
+      "name": "Rylai's Crystal Scepter",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1820,
+        "binComputed": 1820,
+        "meraki": 1040,
+        "wiki": null
+      },
+      "chosen": 1820,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3123,
+      "name": "Executioner's Calling",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 560,
+        "binComputed": 560,
+        "meraki": 320,
+        "wiki": null
+      },
+      "chosen": 560,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3124,
+      "name": "Guinsoo's Rageblade",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2100,
+        "binComputed": 2100,
+        "meraki": 1200,
+        "wiki": null
+      },
+      "chosen": 2100,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3133,
+      "name": "Caulfield's Warhammer",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 735,
+        "binComputed": 735,
+        "meraki": 420,
+        "wiki": null
+      },
+      "chosen": 735,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3134,
+      "name": "Serrated Dirk",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 700,
+        "binComputed": 700,
+        "meraki": 400,
+        "wiki": null
+      },
+      "chosen": 700,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3135,
+      "name": "Void Staff",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2100,
+        "binComputed": 2100,
+        "meraki": 1200,
+        "wiki": null
+      },
+      "chosen": 2100,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3139,
+      "name": "Mercurial Scimitar",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2240,
+        "binComputed": 2240,
+        "meraki": 1280,
+        "wiki": null
+      },
+      "chosen": 2240,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3139,
+      "name": "Mercurial Scimitar",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          90,
+          50,
+          2
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3140,
+      "name": "Quicksilver Sash",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 910,
+        "binComputed": 910,
+        "meraki": 520,
+        "wiki": null
+      },
+      "chosen": 910,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3140,
+      "name": "Quicksilver Sash",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          90
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3142,
+      "name": "Youmuu's Ghostblade",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1960,
+        "binComputed": 1960,
+        "meraki": 1120,
+        "wiki": null
+      },
+      "chosen": 1960,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3142,
+      "name": "Youmuu's Ghostblade",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          20,
+          10,
+          45,
+          15,
+          6,
+          4.002
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3143,
+      "name": "Randuin's Omen",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1890,
+        "binComputed": 1890,
+        "meraki": 1080,
+        "wiki": null
+      },
+      "chosen": 1890,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3143,
+      "name": "Randuin's Omen",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          90
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3145,
+      "name": "Hextech Alternator",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 770,
+        "binComputed": 770,
+        "meraki": 440,
+        "wiki": null
+      },
+      "chosen": 770,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3145,
+      "name": "Hextech Alternator",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          40,
+          65
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3152,
+      "name": "Hextech Rocketbelt",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1855,
+        "binComputed": 1855,
+        "meraki": 1060,
+        "wiki": null
+      },
+      "chosen": 1855,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3152,
+      "name": "Hextech Rocketbelt",
+      "field": "stats.abilityPower",
+      "values": {
+        "current": 60,
+        "meraki": 70
+      },
+      "chosen": 60,
+      "note": "Meraki item data is a wiki scrape from ~patch 16.3; current bin/ddragon value kept"
+    },
+    {
+      "id": 3152,
+      "name": "Hextech Rocketbelt",
+      "field": "stats.health",
+      "values": {
+        "current": 350,
+        "meraki": 300
+      },
+      "chosen": 350,
+      "note": "Meraki item data is a wiki scrape from ~patch 16.3; current bin/ddragon value kept"
+    },
+    {
+      "id": 3152,
+      "name": "Hextech Rocketbelt",
+      "field": "stats.abilityHaste",
+      "values": {
+        "current": 10,
+        "meraki": 20
+      },
+      "chosen": 10,
+      "note": "Meraki item data is a wiki scrape from ~patch 16.3; current bin/ddragon value kept"
+    },
+    {
+      "id": 3152,
+      "name": "Hextech Rocketbelt",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          50,
+          135,
+          0.15
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3153,
+      "name": "Blade of The Ruined King",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2240,
+        "binComputed": 2240,
+        "meraki": 1280,
+        "wiki": null
+      },
+      "chosen": 2240,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3153,
+      "name": "Blade of The Ruined King",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          9,
+          6,
+          15
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3155,
+      "name": "Hexdrinker",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 910,
+        "binComputed": 910,
+        "meraki": 520,
+        "wiki": null
+      },
+      "chosen": 910,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3155,
+      "name": "Hexdrinker",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          90,
+          110,
+          280,
+          1,
+          18,
+          82.5,
+          210
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3156,
+      "name": "Maw of Malmortius",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2170,
+        "binComputed": 2170,
+        "meraki": 1240,
+        "wiki": null
+      },
+      "chosen": 2170,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3156,
+      "name": "Maw of Malmortius",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          90,
+          200,
+          1.5,
+          150,
+          1.125
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3157,
+      "name": "Zhonya's Hourglass",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2275,
+        "binComputed": 2275,
+        "meraki": 1300,
+        "wiki": null
+      },
+      "chosen": 2275,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3157,
+      "name": "Zhonya's Hourglass",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          120
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3158,
+      "name": "Ionian Boots of Lucidity",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 630,
+        "binComputed": 630,
+        "meraki": 360,
+        "wiki": null
+      },
+      "chosen": 630,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3165,
+      "name": "Morellonomicon",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1995,
+        "binComputed": 1995,
+        "meraki": 1140,
+        "wiki": null
+      },
+      "chosen": 1995,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3179,
+      "name": "Umbral Glaive",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1960,
+        "binComputed": 1960,
+        "meraki": 1120,
+        "wiki": null
+      },
+      "chosen": 1960,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3179,
+      "name": "Umbral Glaive",
+      "field": "passives",
+      "values": {
+        "tooltipNames": [
+          "Nightstalker",
+          "Blackout"
+        ],
+        "wikiOnly": [
+          "Blackout"
+        ]
+      },
+      "chosen": "tooltip",
+      "note": "wiki lists effects that have no separately named entry in the in-game tooltip (often merged or hidden mechanics)"
+    },
+    {
+      "id": 3179,
+      "name": "Umbral Glaive",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          1,
+          50,
+          1.5,
+          90,
+          8,
+          3,
+          2.001
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 6333,
+      "name": "Death's Dance",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2310,
+        "binComputed": 2310,
+        "meraki": 1320,
+        "wiki": null
+      },
+      "chosen": 2310,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 6333,
+      "name": "Death's Dance",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          30,
+          10,
+          0.75
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3190,
+      "name": "Locket of the Iron Solari",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1540,
+        "binComputed": 1540,
+        "meraki": 880,
+        "wiki": null
+      },
+      "chosen": 1540,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3190,
+      "name": "Locket of the Iron Solari",
+      "field": "stats.armor",
+      "values": {
+        "current": 30,
+        "meraki": 25
+      },
+      "chosen": 30,
+      "note": "Meraki item data is a wiki scrape from ~patch 16.3; current bin/ddragon value kept"
+    },
+    {
+      "id": 3190,
+      "name": "Locket of the Iron Solari",
+      "field": "stats.magicResist",
+      "values": {
+        "current": 30,
+        "meraki": 25
+      },
+      "chosen": 30,
+      "note": "Meraki item data is a wiki scrape from ~patch 16.3; current bin/ddragon value kept"
+    },
+    {
+      "id": 3190,
+      "name": "Locket of the Iron Solari",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          90
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3211,
+      "name": "Spectre's Cowl",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 875,
+        "binComputed": 875,
+        "meraki": 500,
+        "wiki": null
+      },
+      "chosen": 875,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3222,
+      "name": "Mikael's Blessing",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1610,
+        "binComputed": 1610,
+        "meraki": 920,
+        "wiki": null
+      },
+      "chosen": 1610,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3222,
+      "name": "Mikael's Blessing",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          120
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 6631,
+      "name": "Stridebreaker",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2310,
+        "binComputed": 2310,
+        "meraki": 1320,
+        "wiki": null
+      },
+      "chosen": 2310,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 6631,
+      "name": "Stridebreaker",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          0.4,
+          0.2,
+          15,
+          0.8
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 6692,
+      "name": "Eclipse",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2030,
+        "binComputed": 2030,
+        "meraki": 1160,
+        "wiki": null
+      },
+      "chosen": 2030,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 6692,
+      "name": "Eclipse",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          6,
+          8,
+          5,
+          150,
+          0.4,
+          75,
+          0.2
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3504,
+      "name": "Ardent Censer",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1540,
+        "binComputed": 1540,
+        "meraki": 880,
+        "wiki": null
+      },
+      "chosen": 1540,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3508,
+      "name": "Essence Reaver",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2135,
+        "binComputed": 2135,
+        "meraki": 1220,
+        "wiki": null
+      },
+      "chosen": 2135,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3508,
+      "name": "Essence Reaver",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          1.5,
+          1.25,
+          50,
+          0.625,
+          25
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3742,
+      "name": "Dead Man's Plate",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2030,
+        "binComputed": 2030,
+        "meraki": 1160,
+        "wiki": null
+      },
+      "chosen": 2030,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3742,
+      "name": "Dead Man's Plate",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          40,
+          1
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3748,
+      "name": "Titanic Hydra",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2310,
+        "binComputed": 2310,
+        "meraki": 1320,
+        "wiki": null
+      },
+      "chosen": 2310,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3748,
+      "name": "Titanic Hydra",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          0.01,
+          0.005,
+          0.03,
+          0.015,
+          10,
+          0.04,
+          0.02,
+          0.09,
+          0.045
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3801,
+      "name": "Crystalline Bracer",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 560,
+        "binComputed": 560,
+        "meraki": 320,
+        "wiki": null
+      },
+      "chosen": 560,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3802,
+      "name": "Lost Chapter",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 840,
+        "binComputed": 840,
+        "meraki": 480,
+        "wiki": null
+      },
+      "chosen": 840,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3814,
+      "name": "Edge of Night",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2100,
+        "binComputed": 2100,
+        "meraki": 1200,
+        "wiki": null
+      },
+      "chosen": 2100,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3814,
+      "name": "Edge of Night",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          40
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3004,
+      "name": "Manamune",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2030,
+        "binComputed": 2030,
+        "meraki": 1160,
+        "wiki": null
+      },
+      "chosen": 2030,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3004,
+      "name": "Manamune",
+      "field": "passives",
+      "values": {
+        "tooltipNames": [
+          "Awe",
+          "Manaflow"
+        ],
+        "wikiOnly": [
+          "pass3"
+        ]
+      },
+      "chosen": "tooltip",
+      "note": "wiki lists effects that have no separately named entry in the in-game tooltip (often merged or hidden mechanics)"
+    },
+    {
+      "id": 3004,
+      "name": "Manamune",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          0.02
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 6673,
+      "name": "Immortal Shieldbow",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2100,
+        "binComputed": 2100,
+        "meraki": 1200,
+        "wiki": null
+      },
+      "chosen": 2100,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 6673,
+      "name": "Immortal Shieldbow",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          90,
+          400,
+          700,
+          1,
+          18,
+          320,
+          560
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 6672,
+      "name": "Kraken Slayer",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2100,
+        "binComputed": 2100,
+        "meraki": 1200,
+        "wiki": null
+      },
+      "chosen": 2100,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 6672,
+      "name": "Kraken Slayer",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          150,
+          200,
+          1,
+          18,
+          120,
+          160,
+          262.5,
+          350,
+          210,
+          280
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3916,
+      "name": "Oblivion Orb",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 560,
+        "binComputed": 560,
+        "meraki": 320,
+        "wiki": null
+      },
+      "chosen": 560,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 4005,
+      "name": "Imperial Mandate",
+      "field": "cost.total",
+      "values": {
+        "bin": 2400,
+        "ddragon": 2400,
+        "cdragon": 2400,
+        "meraki": 2250,
+        "wiki": 2400
+      },
+      "chosen": 2400,
+      "note": "ddragon/bin (current patch) preferred; Meraki is a stale wiki scrape"
+    },
+    {
+      "id": 4005,
+      "name": "Imperial Mandate",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1680,
+        "binComputed": 1680,
+        "meraki": 900,
+        "wiki": null
+      },
+      "chosen": 1680,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 4005,
+      "name": "Imperial Mandate",
+      "field": "stats.abilityHaste",
+      "values": {
+        "current": 15,
+        "meraki": 20
+      },
+      "chosen": 15,
+      "note": "Meraki item data is a wiki scrape from ~patch 16.3; current bin/ddragon value kept"
+    },
+    {
+      "id": 4005,
+      "name": "Imperial Mandate",
+      "field": "stats.baseManaRegenPercent",
+      "values": {
+        "current": 150,
+        "meraki": 125
+      },
+      "chosen": 150,
+      "note": "Meraki item data is a wiki scrape from ~patch 16.3; current bin/ddragon value kept"
+    },
+    {
+      "id": 4005,
+      "name": "Imperial Mandate",
+      "field": "passives",
+      "values": {
+        "current": [
+          "Control",
+          "Command"
+        ],
+        "merakiOnly": [
+          "Coordinated Fire"
+        ]
+      },
+      "chosen": "tooltip",
+      "note": "Meraki (stale) lists passive names not present in the current tooltip"
+    },
+    {
+      "id": 4401,
+      "name": "Force of Nature",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1960,
+        "binComputed": 1960,
+        "meraki": 1120,
+        "wiki": null
+      },
+      "chosen": 1960,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 4628,
+      "name": "Horizon Focus",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1890,
+        "binComputed": 1890,
+        "meraki": 1080,
+        "wiki": null
+      },
+      "chosen": 1890,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 4628,
+      "name": "Horizon Focus",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          10,
+          30
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 4629,
+      "name": "Cosmic Drive",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2100,
+        "binComputed": 2100,
+        "meraki": 1200,
+        "wiki": null
+      },
+      "chosen": 2100,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 4629,
+      "name": "Cosmic Drive",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          20
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 4630,
+      "name": "Blighting Jewel",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 770,
+        "binComputed": 770,
+        "meraki": 440,
+        "wiki": null
+      },
+      "chosen": 770,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 4632,
+      "name": "Verdant Barrier",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1120,
+        "binComputed": 1120,
+        "meraki": 640,
+        "wiki": null
+      },
+      "chosen": 1120,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 4632,
+      "name": "Verdant Barrier",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          60
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 4633,
+      "name": "Riftmaker",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2170,
+        "binComputed": 2170,
+        "meraki": 1240,
+        "wiki": null
+      },
+      "chosen": 2170,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 4633,
+      "name": "Riftmaker",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          10,
+          6
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 4642,
+      "name": "Bandleglass Mirror",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 630,
+        "binComputed": 630,
+        "meraki": 360,
+        "wiki": null
+      },
+      "chosen": 630,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 6616,
+      "name": "Staff of Flowing Water",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1575,
+        "binComputed": 1575,
+        "meraki": 900,
+        "wiki": null
+      },
+      "chosen": 1575,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 6616,
+      "name": "Staff of Flowing Water",
+      "field": "stats.abilityHaste",
+      "values": {
+        "current": 10,
+        "meraki": 15
+      },
+      "chosen": 10,
+      "note": "Meraki item data is a wiki scrape from ~patch 16.3; current bin/ddragon value kept"
+    },
+    {
+      "id": 6617,
+      "name": "Moonstone Renewer",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1540,
+        "binComputed": 1540,
+        "meraki": 880,
+        "wiki": null
+      },
+      "chosen": 1540,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 6696,
+      "name": "Axiom Arc",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1925,
+        "binComputed": 1925,
+        "meraki": 1100,
+        "wiki": null
+      },
+      "chosen": 1925,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 6696,
+      "name": "Axiom Arc",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          10,
+          0.25
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3119,
+      "name": "Winter's Approach",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1680,
+        "binComputed": 1680,
+        "meraki": 960,
+        "wiki": null
+      },
+      "chosen": 1680,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3119,
+      "name": "Winter's Approach",
+      "field": "passives",
+      "values": {
+        "tooltipNames": [
+          "Awe",
+          "Manaflow"
+        ],
+        "wikiOnly": [
+          "pass3"
+        ]
+      },
+      "chosen": "tooltip",
+      "note": "wiki lists effects that have no separately named entry in the in-game tooltip (often merged or hidden mechanics)"
+    },
+    {
+      "id": 3119,
+      "name": "Winter's Approach",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          0.15
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3121,
+      "name": "Fimbulwinter",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1680,
+        "binComputed": 1680,
+        "meraki": 960,
+        "wiki": null
+      },
+      "chosen": 1680,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3121,
+      "name": "Fimbulwinter",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          0.15,
+          8,
+          100,
+          4.5
+        ],
+        "ddragonOnly": [
+          0
+        ]
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 8020,
+      "name": "Abyssal Mask",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1855,
+        "binComputed": 1855,
+        "meraki": 1060,
+        "wiki": null
+      },
+      "chosen": 1855,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 4645,
+      "name": "Shadowflame",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2240,
+        "binComputed": 2240,
+        "meraki": 1280,
+        "wiki": null
+      },
+      "chosen": 2240,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 6665,
+      "name": "Jak'Sho, The Protean",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2240,
+        "binComputed": 2240,
+        "meraki": 1280,
+        "wiki": null
+      },
+      "chosen": 2240,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3161,
+      "name": "Spear of Shojin",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2170,
+        "binComputed": 2170,
+        "meraki": 1240,
+        "wiki": null
+      },
+      "chosen": 2170,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3803,
+      "name": "Catalyst of Aeons",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 910,
+        "binComputed": 910,
+        "meraki": 520,
+        "wiki": null
+      },
+      "chosen": 910,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 6657,
+      "name": "Rod of Ages",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1820,
+        "binComputed": 1820,
+        "meraki": 1040,
+        "wiki": null
+      },
+      "chosen": 1820,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 6620,
+      "name": "Echoes of Helia",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1540,
+        "binComputed": 1540,
+        "meraki": 880,
+        "wiki": null
+      },
+      "chosen": 1540,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 6620,
+      "name": "Echoes of Helia",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          80,
+          250,
+          1,
+          18,
+          100
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 2019,
+      "name": "Steel Sigil",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 770,
+        "binComputed": 770,
+        "meraki": 440,
+        "wiki": null
+      },
+      "chosen": 770,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3147,
+      "name": "Haunting Guise",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 910,
+        "binComputed": 910,
+        "meraki": 520,
+        "wiki": null
+      },
+      "chosen": 910,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3118,
+      "name": "Malignance",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1890,
+        "binComputed": 1890,
+        "meraki": 1080,
+        "wiki": null
+      },
+      "chosen": 1890,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3118,
+      "name": "Malignance",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          60,
+          0.05,
+          10
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 4646,
+      "name": "Stormsurge",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1960,
+        "binComputed": 1960,
+        "meraki": 1120,
+        "wiki": null
+      },
+      "chosen": 1960,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 4646,
+      "name": "Stormsurge",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          30,
+          125,
+          0.1
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3137,
+      "name": "Cryptbloom",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2100,
+        "binComputed": 2100,
+        "meraki": 1200,
+        "wiki": null
+      },
+      "chosen": 2100,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3137,
+      "name": "Cryptbloom",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          60,
+          100,
+          0.2
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 6690,
+      "name": "Rectrix",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 543,
+        "binComputed": 542,
+        "meraki": 310,
+        "wiki": null
+      },
+      "chosen": 543,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 6698,
+      "name": "Profane Hydra",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1995,
+        "binComputed": 1995,
+        "meraki": 1140,
+        "wiki": null
+      },
+      "chosen": 1995,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 6698,
+      "name": "Profane Hydra",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          0.4,
+          0.2,
+          10,
+          0.8
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 6699,
+      "name": "Voltaic Cyclosword",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2100,
+        "binComputed": 2100,
+        "meraki": 1200,
+        "wiki": null
+      },
+      "chosen": 2100,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 6699,
+      "name": "Voltaic Cyclosword",
+      "field": "stats.lethality",
+      "values": {
+        "current": 10,
+        "meraki": 18
+      },
+      "chosen": 10,
+      "note": "Meraki item data is a wiki scrape from ~patch 16.3; current bin/ddragon value kept"
+    },
+    {
+      "id": 6699,
+      "name": "Voltaic Cyclosword",
+      "field": "passives",
+      "values": {
+        "tooltipNames": [
+          "Galvanize",
+          "Firmament"
+        ],
+        "wikiOnly": [
+          "Energized"
+        ]
+      },
+      "chosen": "tooltip",
+      "note": "wiki lists effects that have no separately named entry in the in-game tooltip (often merged or hidden mechanics)"
+    },
+    {
+      "id": 6699,
+      "name": "Voltaic Cyclosword",
+      "field": "passives",
+      "values": {
+        "current": [
+          "Galvanize",
+          "Firmament"
+        ],
+        "merakiOnly": [
+          "Energized"
+        ]
+      },
+      "chosen": "tooltip",
+      "note": "Meraki (stale) lists passive names not present in the current tooltip"
+    },
+    {
+      "id": 6699,
+      "name": "Voltaic Cyclosword",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          8,
+          6,
+          15,
+          12
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3073,
+      "name": "Experimental Hexplate",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2100,
+        "binComputed": 2100,
+        "meraki": 1200,
+        "wiki": null
+      },
+      "chosen": 2100,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3073,
+      "name": "Experimental Hexplate",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          50,
+          25,
+          20,
+          10
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3302,
+      "name": "Terminus",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2100,
+        "binComputed": 2100,
+        "meraki": 1200,
+        "wiki": null
+      },
+      "chosen": 2100,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3302,
+      "name": "Terminus",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          30,
+          0.1,
+          6,
+          8,
+          1,
+          18,
+          24
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 2502,
+      "name": "Unending Despair",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1960,
+        "binComputed": 1960,
+        "meraki": 1120,
+        "wiki": null
+      },
+      "chosen": 1960,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 2502,
+      "name": "Unending Despair",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          0.03
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 2504,
+      "name": "Kaenic Rookern",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2030,
+        "binComputed": 2030,
+        "meraki": 1160,
+        "wiki": null
+      },
+      "chosen": 2030,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 2504,
+      "name": "Kaenic Rookern",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          0.15
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 6621,
+      "name": "Dawncore",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1750,
+        "binComputed": 1750,
+        "meraki": 1000,
+        "wiki": null
+      },
+      "chosen": 1750,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 6610,
+      "name": "Sundered Sky",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2170,
+        "binComputed": 2170,
+        "meraki": 1240,
+        "wiki": null
+      },
+      "chosen": 2170,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 6610,
+      "name": "Sundered Sky",
+      "field": "stats.attackDamage",
+      "values": {
+        "current": 40,
+        "meraki": 45
+      },
+      "chosen": 40,
+      "note": "Meraki item data is a wiki scrape from ~patch 16.3; current bin/ddragon value kept"
+    },
+    {
+      "id": 6610,
+      "name": "Sundered Sky",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          10,
+          80,
+          0.9,
+          0.45,
+          4
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 2020,
+      "name": "The Brutalizer",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 936,
+        "binComputed": 935,
+        "meraki": 534,
+        "wiki": null
+      },
+      "chosen": 936,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 2021,
+      "name": "Tunneler",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 805,
+        "binComputed": 805,
+        "meraki": 460,
+        "wiki": null
+      },
+      "chosen": 805,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 2022,
+      "name": "Glowing Mote",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 175,
+        "binComputed": 175,
+        "meraki": 100,
+        "wiki": null
+      },
+      "chosen": 175,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 2501,
+      "name": "Overlord's Bloodmail",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2310,
+        "binComputed": 2310,
+        "meraki": 1320,
+        "wiki": null
+      },
+      "chosen": 2310,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 2501,
+      "name": "Overlord's Bloodmail",
+      "field": "stats.attackDamage",
+      "values": {
+        "current": 40,
+        "meraki": 30
+      },
+      "chosen": 40,
+      "note": "Meraki item data is a wiki scrape from ~patch 16.3; current bin/ddragon value kept"
+    },
+    {
+      "id": 2503,
+      "name": "Blackfire Torch",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1960,
+        "binComputed": 1960,
+        "meraki": 1120,
+        "wiki": null
+      },
+      "chosen": 1960,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 2503,
+      "name": "Blackfire Torch",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          20,
+          0.02
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 2508,
+      "name": "Fated Ashes",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 630,
+        "binComputed": 630,
+        "meraki": 360,
+        "wiki": null
+      },
+      "chosen": 630,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3144,
+      "name": "Scout's Slingshot",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 420,
+        "binComputed": 420,
+        "meraki": 240,
+        "wiki": null
+      },
+      "chosen": 420,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3144,
+      "name": "Scout's Slingshot",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          40
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 6670,
+      "name": "Noonquiver",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 910,
+        "binComputed": 910,
+        "meraki": 520,
+        "wiki": null
+      },
+      "chosen": 910,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3032,
+      "name": "Yun Tal Wildarrows",
+      "field": "cost.total",
+      "values": {
+        "bin": 3000,
+        "ddragon": 3000,
+        "cdragon": 3000,
+        "meraki": 3100,
+        "wiki": 3000
+      },
+      "chosen": 3000,
+      "note": "ddragon/bin (current patch) preferred; Meraki is a stale wiki scrape"
+    },
+    {
+      "id": 3032,
+      "name": "Yun Tal Wildarrows",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2100,
+        "binComputed": 2100,
+        "meraki": 1240,
+        "wiki": null
+      },
+      "chosen": 2100,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3032,
+      "name": "Yun Tal Wildarrows",
+      "field": "stats.attackSpeedPercent",
+      "values": {
+        "current": 45,
+        "meraki": 40
+      },
+      "chosen": 45,
+      "note": "Meraki item data is a wiki scrape from ~patch 16.3; current bin/ddragon value kept"
+    },
+    {
+      "id": 3032,
+      "name": "Yun Tal Wildarrows",
+      "field": "stats.critChancePercent",
+      "values": {
+        "current": 0,
+        "meraki": null
+      },
+      "chosen": 0,
+      "note": "Meraki item data is a wiki scrape from ~patch 16.3; current bin/ddragon value kept"
+    },
+    {
+      "id": 3032,
+      "name": "Yun Tal Wildarrows",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          0.4,
+          0.2
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3181,
+      "name": "Hullbreaker",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2100,
+        "binComputed": 2100,
+        "meraki": 1200,
+        "wiki": null
+      },
+      "chosen": 2100,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3181,
+      "name": "Hullbreaker",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          1.2,
+          0.05,
+          0.84,
+          0.035,
+          3,
+          0.1,
+          2.1,
+          0.07,
+          70,
+          130,
+          1,
+          18
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 8010,
+      "name": "Bloodletter's Curse",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2030,
+        "binComputed": 2030,
+        "meraki": 1160,
+        "wiki": null
+      },
+      "chosen": 2030,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3084,
+      "name": "Heartsteel",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2100,
+        "binComputed": 2100,
+        "meraki": 1200,
+        "wiki": null
+      },
+      "chosen": 2100,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3084,
+      "name": "Heartsteel",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [],
+        "ddragonOnly": [
+          0
+        ]
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 2510,
+      "name": "Dusk and Dawn",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2170,
+        "binComputed": 2170,
+        "meraki": 1240,
+        "wiki": null
+      },
+      "chosen": 2170,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 2510,
+      "name": "Dusk and Dawn",
+      "field": "stats.health",
+      "values": {
+        "current": 300,
+        "meraki": 350
+      },
+      "chosen": 300,
+      "note": "Meraki item data is a wiki scrape from ~patch 16.3; current bin/ddragon value kept"
+    },
+    {
+      "id": 2510,
+      "name": "Dusk and Dawn",
+      "field": "stats.abilityPower",
+      "values": {
+        "current": 60,
+        "meraki": 70
+      },
+      "chosen": 60,
+      "note": "Meraki item data is a wiki scrape from ~patch 16.3; current bin/ddragon value kept"
+    },
+    {
+      "id": 2510,
+      "name": "Dusk and Dawn",
+      "field": "stats.attackSpeedPercent",
+      "values": {
+        "current": 20,
+        "meraki": 25
+      },
+      "chosen": 20,
+      "note": "Meraki item data is a wiki scrape from ~patch 16.3; current bin/ddragon value kept"
+    },
+    {
+      "id": 2510,
+      "name": "Dusk and Dawn",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          1.5,
+          0.75,
+          0.1,
+          0.03
+        ],
+        "ddragonOnly": [
+          0
+        ]
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 2512,
+      "name": "Fiendhunter Bolts",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1855,
+        "binComputed": 1855,
+        "meraki": 1060,
+        "wiki": null
+      },
+      "chosen": 1855,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 2512,
+      "name": "Fiendhunter Bolts",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          45
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 2517,
+      "name": "Endless Hunger",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2170,
+        "binComputed": 2170,
+        "meraki": 1240,
+        "wiki": null
+      },
+      "chosen": 2170,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 2517,
+      "name": "Endless Hunger",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          5,
+          0.13,
+          0.1,
+          3,
+          15,
+          8
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 2522,
+      "name": "Actualizer",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1960,
+        "binComputed": 1960,
+        "meraki": 1120,
+        "wiki": null
+      },
+      "chosen": 1960,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 2522,
+      "name": "Actualizer",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          60,
+          15,
+          0.005
+        ],
+        "ddragonOnly": [
+          0
+        ]
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 2523,
+      "name": "Hexoptics C44",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1960,
+        "binComputed": 1960,
+        "meraki": 1120,
+        "wiki": null
+      },
+      "chosen": 1960,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 2524,
+      "name": "Bandlepipes",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1610,
+        "binComputed": 1610,
+        "meraki": 920,
+        "wiki": null
+      },
+      "chosen": 1610,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 2524,
+      "name": "Bandlepipes",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          8,
+          4,
+          30,
+          20.01
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 2525,
+      "name": "Protoplasm Harness",
+      "field": "cost.total",
+      "values": {
+        "bin": 2600,
+        "ddragon": 2600,
+        "cdragon": 2600,
+        "meraki": 2500,
+        "wiki": 2600
+      },
+      "chosen": 2600,
+      "note": "ddragon/bin (current patch) preferred; Meraki is a stale wiki scrape"
+    },
+    {
+      "id": 2525,
+      "name": "Protoplasm Harness",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1820,
+        "binComputed": 1820,
+        "meraki": 1000,
+        "wiki": null
+      },
+      "chosen": 1820,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 2525,
+      "name": "Protoplasm Harness",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          90,
+          100,
+          300,
+          1,
+          18,
+          400,
+          1.75
+        ],
+        "ddragonOnly": [
+          0
+        ]
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 2526,
+      "name": "Whispering Circlet",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1575,
+        "binComputed": 1575,
+        "meraki": 900,
+        "wiki": null
+      },
+      "chosen": 1575,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 2526,
+      "name": "Whispering Circlet",
+      "field": "passives",
+      "values": {
+        "tooltipNames": [
+          "Harmony",
+          "Manaflow"
+        ],
+        "wikiOnly": [
+          "pass3"
+        ]
+      },
+      "chosen": "tooltip",
+      "note": "wiki lists effects that have no separately named entry in the in-game tooltip (often merged or hidden mechanics)"
+    },
+    {
+      "id": 2526,
+      "name": "Whispering Circlet",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          0.005
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3087,
+      "name": "Statikk Shiv",
+      "field": "cost.total",
+      "values": {
+        "bin": 3000,
+        "ddragon": 3000,
+        "cdragon": 3000,
+        "meraki": 2700,
+        "wiki": 3000
+      },
+      "chosen": 3000,
+      "note": "ddragon/bin (current patch) preferred; Meraki is a stale wiki scrape"
+    },
+    {
+      "id": 3087,
+      "name": "Statikk Shiv",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2100,
+        "binComputed": 2100,
+        "meraki": 1080,
+        "wiki": null
+      },
+      "chosen": 2100,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3087,
+      "name": "Statikk Shiv",
+      "field": "stats.abilityPower",
+      "values": {
+        "current": 45,
+        "meraki": null
+      },
+      "chosen": 45,
+      "note": "Meraki item data is a wiki scrape from ~patch 16.3; current bin/ddragon value kept"
+    },
+    {
+      "id": 3087,
+      "name": "Statikk Shiv",
+      "field": "passives",
+      "values": {
+        "tooltipNames": [
+          "Electrospark",
+          "Electroshock"
+        ],
+        "wikiOnly": [
+          "Energized"
+        ]
+      },
+      "chosen": "tooltip",
+      "note": "wiki lists effects that have no separately named entry in the in-game tooltip (often merged or hidden mechanics)"
+    },
+    {
+      "id": 3087,
+      "name": "Statikk Shiv",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          60,
+          4,
+          7,
+          1,
+          18,
+          90,
+          9
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3095,
+      "name": "Stormrazor",
+      "field": "meraki",
+      "values": {
+        "meraki": "missing"
+      },
+      "chosen": null,
+      "note": "item absent from Meraki items.json (added after its last refresh, or never covered)"
+    },
+    {
+      "id": 3095,
+      "name": "Stormrazor",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          100
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3146,
+      "name": "Hextech Gunblade",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2100,
+        "binComputed": 2100,
+        "meraki": 1200,
+        "wiki": null
+      },
+      "chosen": 2100,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3146,
+      "name": "Hextech Gunblade",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          60,
+          175,
+          253,
+          1,
+          18,
+          0.3
+        ],
+        "ddragonOnly": [
+          0
+        ]
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3008,
+      "name": "Gluttonous Greaves",
+      "field": "meraki",
+      "values": {
+        "meraki": "missing"
+      },
+      "chosen": null,
+      "note": "item absent from Meraki items.json (added after its last refresh, or never covered)"
+    },
+    {
+      "id": 3340,
+      "name": "Stealth Ward",
+      "field": "passives",
+      "values": {
+        "current": [
+          "Active"
+        ],
+        "merakiOnly": [
+          "Trinket"
+        ]
+      },
+      "chosen": "tooltip",
+      "note": "Meraki (stale) lists passive names not present in the current tooltip"
+    },
+    {
+      "id": 3363,
+      "name": "Farsight Alteration",
+      "field": "passives",
+      "values": {
+        "current": [
+          "Active"
+        ],
+        "merakiOnly": [
+          "Trinket"
+        ]
+      },
+      "chosen": "tooltip",
+      "note": "Meraki (stale) lists passive names not present in the current tooltip"
+    },
+    {
+      "id": 1054,
+      "name": "Doran's Shield",
+      "field": "stats.healthRegenFlatPer5",
+      "values": {
+        "current": null,
+        "meraki": 4
+      },
+      "chosen": null,
+      "note": "Meraki item data is a wiki scrape from ~patch 16.3; current bin/ddragon value kept"
+    },
+    {
+      "id": 1054,
+      "name": "Doran's Shield",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          40,
+          30
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 1086,
+      "name": "Doran's Bow",
+      "field": "meraki",
+      "values": {
+        "meraki": "missing"
+      },
+      "chosen": null,
+      "note": "item absent from Meraki items.json (added after its last refresh, or never covered)"
+    },
+    {
+      "id": 1120,
+      "name": "Doran's Helm",
+      "field": "meraki",
+      "values": {
+        "meraki": "missing"
+      },
+      "chosen": null,
+      "note": "item absent from Meraki items.json (added after its last refresh, or never covered)"
+    },
+    {
+      "id": 1101,
+      "name": "Scorchclaw Pup",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 0,
+        "binComputed": 0,
+        "meraki": 180,
+        "wiki": "No Sell"
+      },
+      "chosen": 0,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 1101,
+      "name": "Scorchclaw Pup",
+      "field": "passives",
+      "values": {
+        "tooltipNames": [
+          "Jungle Companions"
+        ],
+        "wikiOnly": [
+          "Scorchclaw's Slash"
+        ]
+      },
+      "chosen": "tooltip",
+      "note": "wiki lists effects that have no separately named entry in the in-game tooltip (often merged or hidden mechanics)"
+    },
+    {
+      "id": 1101,
+      "name": "Scorchclaw Pup",
+      "field": "passives",
+      "values": {
+        "current": [
+          "Jungle Companions"
+        ],
+        "merakiOnly": [
+          "Scorchclaw's Slash"
+        ]
+      },
+      "chosen": "tooltip",
+      "note": "Meraki (stale) lists passive names not present in the current tooltip"
+    },
+    {
+      "id": 1102,
+      "name": "Gustwalker Hatchling",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 0,
+        "binComputed": 0,
+        "meraki": 180,
+        "wiki": "No Sell"
+      },
+      "chosen": 0,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 1102,
+      "name": "Gustwalker Hatchling",
+      "field": "passives",
+      "values": {
+        "tooltipNames": [
+          "Jungle Companions"
+        ],
+        "wikiOnly": [
+          "Gustwalker's Gait"
+        ]
+      },
+      "chosen": "tooltip",
+      "note": "wiki lists effects that have no separately named entry in the in-game tooltip (often merged or hidden mechanics)"
+    },
+    {
+      "id": 1102,
+      "name": "Gustwalker Hatchling",
+      "field": "passives",
+      "values": {
+        "current": [
+          "Jungle Companions"
+        ],
+        "merakiOnly": [
+          "Gustwalker's Gait"
+        ]
+      },
+      "chosen": "tooltip",
+      "note": "Meraki (stale) lists passive names not present in the current tooltip"
+    },
+    {
+      "id": 1103,
+      "name": "Mosstomper Seedling",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 0,
+        "binComputed": 0,
+        "meraki": 180,
+        "wiki": "No Sell"
+      },
+      "chosen": 0,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 1103,
+      "name": "Mosstomper Seedling",
+      "field": "passives",
+      "values": {
+        "tooltipNames": [
+          "Jungle Companions"
+        ],
+        "wikiOnly": [
+          "Mosstomper's Courage"
+        ]
+      },
+      "chosen": "tooltip",
+      "note": "wiki lists effects that have no separately named entry in the in-game tooltip (often merged or hidden mechanics)"
+    },
+    {
+      "id": 1103,
+      "name": "Mosstomper Seedling",
+      "field": "passives",
+      "values": {
+        "current": [
+          "Jungle Companions"
+        ],
+        "merakiOnly": [
+          "Mosstomper's Courage"
+        ]
+      },
+      "chosen": "tooltip",
+      "note": "Meraki (stale) lists passive names not present in the current tooltip"
+    },
+    {
+      "id": 3865,
+      "name": "World Atlas",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 160,
+        "binComputed": 0,
+        "meraki": 160,
+        "wiki": "No Sell"
+      },
+      "chosen": 0,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3865,
+      "name": "World Atlas",
+      "field": "description",
+      "values": {
+        "ddragon": "(empty string)",
+        "cdragon": "(empty string)"
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon ship an empty description for this item; tooltip rebuilt from the string table and bin constants"
+    },
+    {
+      "id": 3865,
+      "name": "World Atlas",
+      "field": "stats.baseHealthRegenPercent",
+      "values": {
+        "current": 50,
+        "meraki": 25
+      },
+      "chosen": 50,
+      "note": "Meraki item data is a wiki scrape from ~patch 16.3; current bin/ddragon value kept"
+    },
+    {
+      "id": 3865,
+      "name": "World Atlas",
+      "field": "stats.health",
+      "values": {
+        "current": null,
+        "meraki": 30
+      },
+      "chosen": null,
+      "note": "Meraki item data is a wiki scrape from ~patch 16.3; current bin/ddragon value kept"
+    },
+    {
+      "id": 3866,
+      "name": "Runic Compass",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 160,
+        "binComputed": 0,
+        "meraki": 160,
+        "wiki": "No Sell"
+      },
+      "chosen": 0,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3866,
+      "name": "Runic Compass",
+      "field": "stats.health",
+      "values": {
+        "current": 60,
+        "meraki": 100
+      },
+      "chosen": 60,
+      "note": "Meraki item data is a wiki scrape from ~patch 16.3; current bin/ddragon value kept"
+    },
+    {
+      "id": 3866,
+      "name": "Runic Compass",
+      "field": "stats.baseHealthRegenPercent",
+      "values": {
+        "current": 75,
+        "meraki": 50
+      },
+      "chosen": 75,
+      "note": "Meraki item data is a wiki scrape from ~patch 16.3; current bin/ddragon value kept"
+    },
+    {
+      "id": 3866,
+      "name": "Runic Compass",
+      "field": "passives",
+      "values": {
+        "current": [
+          "Support Quest",
+          "Shared Riches",
+          "Active"
+        ],
+        "merakiOnly": [
+          "Ward"
+        ]
+      },
+      "chosen": "tooltip",
+      "note": "Meraki (stale) lists passive names not present in the current tooltip"
+    },
+    {
+      "id": 3866,
+      "name": "Runic Compass",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          800,
+          20
+        ],
+        "ddragonOnly": [
+          0
+        ]
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3867,
+      "name": "Bounty of Worlds",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 160,
+        "binComputed": 0,
+        "meraki": 160,
+        "wiki": "No Sell"
+      },
+      "chosen": 0,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3867,
+      "name": "Bounty of Worlds",
+      "field": "passives",
+      "values": {
+        "current": [
+          "Upgrade",
+          "Active"
+        ],
+        "merakiOnly": [
+          "Ward"
+        ]
+      },
+      "chosen": "tooltip",
+      "note": "Meraki (stale) lists passive names not present in the current tooltip"
+    },
+    {
+      "id": 3869,
+      "name": "Celestial Opposition",
+      "field": "passives",
+      "values": {
+        "current": [
+          "Blessing of the Mountain",
+          "Active"
+        ],
+        "merakiOnly": [
+          "Ward"
+        ]
+      },
+      "chosen": "tooltip",
+      "note": "Meraki (stale) lists passive names not present in the current tooltip"
+    },
+    {
+      "id": 3869,
+      "name": "Celestial Opposition",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          18,
+          35,
+          25
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3870,
+      "name": "Dream Maker",
+      "field": "passives",
+      "values": {
+        "current": [
+          "Dream Maker",
+          "Active"
+        ],
+        "merakiOnly": [
+          "Ward"
+        ]
+      },
+      "chosen": "tooltip",
+      "note": "Meraki (stale) lists passive names not present in the current tooltip"
+    },
+    {
+      "id": 3870,
+      "name": "Dream Maker",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          8,
+          40,
+          160,
+          1,
+          18,
+          50,
+          194
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3871,
+      "name": "Zaz'Zak's Realmspike",
+      "field": "passives",
+      "values": {
+        "current": [
+          "Void Explosion",
+          "Active"
+        ],
+        "merakiOnly": [
+          "Ward"
+        ]
+      },
+      "chosen": "tooltip",
+      "note": "Meraki (stale) lists passive names not present in the current tooltip"
+    },
+    {
+      "id": 3871,
+      "name": "Zaz'Zak's Realmspike",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          10,
+          0.15,
+          3
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3876,
+      "name": "Solstice Sleigh",
+      "field": "passives",
+      "values": {
+        "current": [
+          "Going Sledding",
+          "Active"
+        ],
+        "merakiOnly": [
+          "Ward"
+        ]
+      },
+      "chosen": "tooltip",
+      "note": "Meraki (stale) lists passive names not present in the current tooltip"
+    },
+    {
+      "id": 3876,
+      "name": "Solstice Sleigh",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          30,
+          50,
+          230,
+          1,
+          18
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3877,
+      "name": "Bloodsong",
+      "field": "passives",
+      "values": {
+        "current": [
+          "Spellblade",
+          "Active"
+        ],
+        "merakiOnly": [
+          "Ward"
+        ]
+      },
+      "chosen": "tooltip",
+      "note": "Meraki (stale) lists passive names not present in the current tooltip"
+    },
+    {
+      "id": 3877,
+      "name": "Bloodsong",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          1.5,
+          1,
+          8,
+          5
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3600,
+      "name": "Kalista's Black Spear",
+      "field": "meraki",
+      "values": {
+        "meraki": "missing"
+      },
+      "chosen": null,
+      "note": "item absent from Meraki items.json (added after its last refresh, or never covered)"
+    },
+    {
+      "id": 3600,
+      "name": "Kalista's Black Spear",
+      "field": "wiki",
+      "values": {
+        "wiki": "missing"
+      },
+      "chosen": null,
+      "note": "item id absent from wiki Module:ItemData/data"
+    },
+    {
+      "id": 3599,
+      "name": "Kalista's Black Spear",
+      "field": "passives",
+      "values": {
+        "current": [
+          "Active - Consume"
+        ],
+        "merakiOnly": [
+          "Oathsworn Bond"
+        ]
+      },
+      "chosen": "tooltip",
+      "note": "Meraki (stale) lists passive names not present in the current tooltip"
+    },
+    {
+      "id": 3040,
+      "name": "Seraph's Embrace",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2030,
+        "binComputed": 2030,
+        "meraki": 1160,
+        "wiki": null
+      },
+      "chosen": 2030,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3040,
+      "name": "Seraph's Embrace",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          0.02,
+          90,
+          0.18
+        ],
+        "ddragonOnly": [
+          0
+        ]
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3042,
+      "name": "Muramana",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2030,
+        "binComputed": 2030,
+        "meraki": 1160,
+        "wiki": null
+      },
+      "chosen": 2030,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3042,
+      "name": "Muramana",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          0.02,
+          0.012,
+          0.04,
+          0.03
+        ],
+        "ddragonOnly": [
+          2,
+          1.2,
+          3,
+          4
+        ]
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3330,
+      "name": "Scarecrow Effigy",
+      "field": "passives",
+      "values": {
+        "current": [
+          "Active - Trinket"
+        ],
+        "merakiOnly": [
+          "Trinket"
+        ]
+      },
+      "chosen": "tooltip",
+      "note": "Meraki (stale) lists passive names not present in the current tooltip"
+    },
+    {
+      "id": 3330,
+      "name": "Scarecrow Effigy",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          130,
+          300,
+          1,
+          18,
+          115,
+          30
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 2530,
+      "name": "Diadem of Songs",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1575,
+        "binComputed": 1575,
+        "meraki": 900,
+        "wiki": null
+      },
+      "chosen": 1575,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 2530,
+      "name": "Diadem of Songs",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          0.005,
+          0.008
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3041,
+      "name": "Mejai's Soulstealer",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1050,
+        "binComputed": 1050,
+        "meraki": 600,
+        "wiki": null
+      },
+      "chosen": 1050,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3026,
+      "name": "Guardian Angel",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          300
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 6697,
+      "name": "Hubris",
+      "field": "cost.total",
+      "values": {
+        "bin": 2800,
+        "ddragon": 2800,
+        "cdragon": 2800,
+        "meraki": 3000,
+        "wiki": 2800
+      },
+      "chosen": 2800,
+      "note": "ddragon/bin (current patch) preferred; Meraki is a stale wiki scrape"
+    },
+    {
+      "id": 6697,
+      "name": "Hubris",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 1960,
+        "binComputed": 1960,
+        "meraki": 1200,
+        "wiki": null
+      },
+      "chosen": 1960,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 6697,
+      "name": "Hubris",
+      "field": "stats.attackDamage",
+      "values": {
+        "current": 55,
+        "meraki": 60
+      },
+      "chosen": 55,
+      "note": "Meraki item data is a wiki scrape from ~patch 16.3; current bin/ddragon value kept"
+    },
+    {
+      "id": 6697,
+      "name": "Hubris",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          15,
+          10.005,
+          2.001
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 2520,
+      "name": "Bastionbreaker",
+      "field": "cost.total",
+      "values": {
+        "bin": 3000,
+        "ddragon": 3000,
+        "cdragon": 3000,
+        "meraki": 3200,
+        "wiki": 3000
+      },
+      "chosen": 3000,
+      "note": "ddragon/bin (current patch) preferred; Meraki is a stale wiki scrape"
+    },
+    {
+      "id": 2520,
+      "name": "Bastionbreaker",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 2100,
+        "binComputed": 2100,
+        "meraki": 1280,
+        "wiki": null
+      },
+      "chosen": 2100,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 2520,
+      "name": "Bastionbreaker",
+      "field": "stats.lethality",
+      "values": {
+        "current": 18,
+        "meraki": 22
+      },
+      "chosen": 18,
+      "note": "Meraki item data is a wiki scrape from ~patch 16.3; current bin/ddragon value kept"
+    },
+    {
+      "id": 2520,
+      "name": "Bastionbreaker",
+      "field": "passives[Shaped Charge].cooldown",
+      "values": {
+        "current": 20,
+        "meraki": 45
+      },
+      "chosen": 20,
+      "note": "Meraki (stale) cooldown differs from current value"
+    },
+    {
+      "id": 2520,
+      "name": "Bastionbreaker",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          20,
+          40,
+          1.5,
+          0.75,
+          300,
+          25,
+          240
+        ],
+        "ddragonOnly": [
+          0
+        ]
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3170,
+      "name": "Swiftmarch",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 700,
+        "binComputed": 700,
+        "meraki": 400,
+        "wiki": null
+      },
+      "chosen": 700,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3171,
+      "name": "Crimson Lucidity",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 630,
+        "binComputed": 630,
+        "meraki": 360,
+        "wiki": null
+      },
+      "chosen": 630,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3171,
+      "name": "Crimson Lucidity",
+      "field": "passives",
+      "values": {
+        "current": [
+          "Ionian Insight",
+          "Noxian Haste"
+        ],
+        "merakiOnly": [
+          "Ionian Lucidity"
+        ]
+      },
+      "chosen": "tooltip",
+      "note": "Meraki (stale) lists passive names not present in the current tooltip"
+    },
+    {
+      "id": 3171,
+      "name": "Crimson Lucidity",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          10,
+          8
+        ],
+        "ddragonOnly": []
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3172,
+      "name": "Gunmetal Greaves",
+      "field": "cost.total",
+      "values": {
+        "bin": 1100,
+        "ddragon": 1100,
+        "cdragon": 1100,
+        "meraki": 2500,
+        "wiki": 1100
+      },
+      "chosen": 1100,
+      "note": "ddragon/bin (current patch) preferred; Meraki is a stale wiki scrape"
+    },
+    {
+      "id": 3172,
+      "name": "Gunmetal Greaves",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 770,
+        "binComputed": 770,
+        "meraki": 1000,
+        "wiki": null
+      },
+      "chosen": 770,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3172,
+      "name": "Gunmetal Greaves",
+      "field": "stats.attackSpeedPercent",
+      "values": {
+        "current": 45,
+        "meraki": 50
+      },
+      "chosen": 45,
+      "note": "Meraki item data is a wiki scrape from ~patch 16.3; current bin/ddragon value kept"
+    },
+    {
+      "id": 3172,
+      "name": "Gunmetal Greaves",
+      "field": "stats.moveSpeedFlat",
+      "values": {
+        "current": 45,
+        "meraki": null
+      },
+      "chosen": 45,
+      "note": "Meraki item data is a wiki scrape from ~patch 16.3; current bin/ddragon value kept"
+    },
+    {
+      "id": 3172,
+      "name": "Gunmetal Greaves",
+      "field": "stats.lifeStealPercent",
+      "values": {
+        "current": 5,
+        "meraki": null
+      },
+      "chosen": 5,
+      "note": "Meraki item data is a wiki scrape from ~patch 16.3; current bin/ddragon value kept"
+    },
+    {
+      "id": 3172,
+      "name": "Gunmetal Greaves",
+      "field": "stats.moveSpeedPercent",
+      "values": {
+        "current": null,
+        "meraki": 10
+      },
+      "chosen": null,
+      "note": "Meraki item data is a wiki scrape from ~patch 16.3; current bin/ddragon value kept"
+    },
+    {
+      "id": 3172,
+      "name": "Gunmetal Greaves",
+      "field": "stats.abilityHaste",
+      "values": {
+        "current": null,
+        "meraki": 30
+      },
+      "chosen": null,
+      "note": "Meraki item data is a wiki scrape from ~patch 16.3; current bin/ddragon value kept"
+    },
+    {
+      "id": 3172,
+      "name": "Gunmetal Greaves",
+      "field": "stats.tenacityPercent",
+      "values": {
+        "current": null,
+        "meraki": 20
+      },
+      "chosen": null,
+      "note": "Meraki item data is a wiki scrape from ~patch 16.3; current bin/ddragon value kept"
+    },
+    {
+      "id": 3172,
+      "name": "Gunmetal Greaves",
+      "field": "passives",
+      "values": {
+        "current": [],
+        "merakiOnly": [
+          "Like the Wind"
+        ]
+      },
+      "chosen": "tooltip",
+      "note": "Meraki (stale) lists passive names not present in the current tooltip"
+    },
+    {
+      "id": 3173,
+      "name": "Chainlaced Crushers",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 875,
+        "binComputed": 875,
+        "meraki": 500,
+        "wiki": null
+      },
+      "chosen": 875,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3173,
+      "name": "Chainlaced Crushers",
+      "field": "stats.magicResist",
+      "values": {
+        "current": 25,
+        "meraki": 30
+      },
+      "chosen": 25,
+      "note": "Meraki item data is a wiki scrape from ~patch 16.3; current bin/ddragon value kept"
+    },
+    {
+      "id": 3173,
+      "name": "Chainlaced Crushers",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          15,
+          90,
+          190,
+          1,
+          18,
+          0.08
+        ],
+        "ddragonOnly": [
+          0
+        ]
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3174,
+      "name": "Armored Advance",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 840,
+        "binComputed": 840,
+        "meraki": 480,
+        "wiki": null
+      },
+      "chosen": 840,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3174,
+      "name": "Armored Advance",
+      "field": "passives.text",
+      "values": {
+        "resolvedOnly": [
+          15,
+          90,
+          190,
+          1,
+          18,
+          0.08
+        ],
+        "ddragonOnly": [
+          0
+        ]
+      },
+      "chosen": "stringtable+bin",
+      "note": "ddragon/cdragon rendered descriptions drop calculated values (blank or 0) and print raw internal constants; numbers re-derived from bin"
+    },
+    {
+      "id": 3175,
+      "name": "Spellslinger's Shoes",
+      "field": "cost.sell",
+      "values": {
+        "ddragon": 770,
+        "binComputed": 770,
+        "meraki": 440,
+        "wiki": null
+      },
+      "chosen": 770,
+      "note": "ddragon gold.sell preferred (matches bin total x sellBackModifier); Meraki sell values are computed with a flat 40% and are wrong for most items"
+    },
+    {
+      "id": 3175,
+      "name": "Spellslinger's Shoes",
+      "field": "stats.magicPenFlat",
+      "values": {
+        "current": 20,
+        "meraki": 18
+      },
+      "chosen": 20,
+      "note": "Meraki item data is a wiki scrape from ~patch 16.3; current bin/ddragon value kept"
+    },
+    {
+      "id": 3168,
+      "name": "Immortal Path",
+      "field": "meraki",
+      "values": {
+        "meraki": "missing"
+      },
+      "chosen": null,
+      "note": "item absent from Meraki items.json (added after its last refresh, or never covered)"
+    }
+  ]
+}

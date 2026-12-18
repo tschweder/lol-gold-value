@@ -1,0 +1,4 @@
+Original work created for Gold Value (lol.stragas.com) on 2026-12-05 by tools/make_original_dummy.py.
+No third-party art was used: every pixel is placed by code (geometric shapes + hand-typed ASCII icons).
+The project owner may license it under the project's licence or dedicate it to the public domain (CC0 1.0).
+No attribution required.

@@ -1,0 +1,567 @@
+## account-v1.AccountDto
+  puuid: string  # Encrypted PUUID. Exact length of 78 characters.
+  gameName: string (optional)  # This field may be excluded from the response if the account doesn't have a gameName.
+  tagLine: string (optional)  # This field may be excluded from the response if the account doesn't have a tagLine.
+
+## account-v1.AccountRegionDTO  -- Account region
+  puuid: string  # Player Universal Unique Identifier. Exact length of 78 characters. (Encrypted)
+  game: string  # Game to lookup active region
+  region: string  # Player active region
+
+## account-v1.ActiveShardDto
+  puuid: string
+  game: string
+  activeShard: string
+
+## match-v5.BanDto
+  championId: integer(int32)
+  pickTurn: integer(int32)
+
+## match-v5.ChallengesDto  -- Challenges DTO
+  12AssistStreakCount: integer(int32) (optional)
+  baronBuffGoldAdvantageOverThreshold: integer(int32) (optional)
+  controlWardTimeCoverageInRiverOrEnemyHalf: number(float) (optional)
+  earliestBaron: number(double) (optional)
+  earliestDragonTakedown: number(double) (optional)
+  earliestElderDragon: number(double) (optional)
+  earlyLaningPhaseGoldExpAdvantage: number(double) (optional)
+  fasterSupportQuestCompletion: integer(int32) (optional) enum=[0, 1]
+  fastestLegendary: number(double) (optional)
+  hadAfkTeammate: integer(int32) (optional) enum=[0, 1]
+  highestChampionDamage: integer(int32) (optional)
+  highestCrowdControlScore: integer(int32) (optional) enum=[0, 1]
+  highestWardKills: integer(int32) (optional) enum=[0, 1]
+  junglerKillsEarlyJungle: integer(int32) (optional)
+  killsOnLanersEarlyJungleAsJungler: integer(int32) (optional)
+  laningPhaseGoldExpAdvantage: integer(int32) (optional) enum=[0, 1]
+  legendaryCount: integer(int32) (optional)
+  maxCsAdvantageOnLaneOpponent: number(float) (optional)
+  maxLevelLeadLaneOpponent: integer(int32) (optional)
+  mostWardsDestroyedOneSweeper: integer(int32) (optional)
+  mythicItemUsed: integer(int32) (optional)
+  playedChampSelectPosition: integer(int32) (optional) enum=[0, 1]
+  soloTurretsLategame: integer(int32) (optional)
+  takedownsFirst25Minutes: integer(int32) (optional)
+  teleportTakedowns: integer(int32) (optional)
+  thirdInhibitorDestroyedTime: number(double) (optional)
+  threeWardsOneSweeperCount: integer(int32) (optional)
+  visionScoreAdvantageLaneOpponent: number(float) (optional)
+  InfernalScalePickup: integer(int32) (optional)
+  fistBumpParticipation: integer(int32) (optional)
+  voidMonsterKill: integer(int32) (optional)
+  abilityUses: integer(int32) (optional)
+  acesBefore15Minutes: integer(int32) (optional)
+  alliedJungleMonsterKills: number(float) (optional)
+  baronTakedowns: integer(int32) (optional)
+  blastConeOppositeOpponentCount: integer(int32) (optional)
+  bountyGold: number(double) (optional)
+  buffsStolen: integer(int32) (optional)
+  completeSupportQuestInTime: integer(int32) (optional)
+  controlWardsPlaced: integer(int32) (optional)
+  damagePerMinute: number(float) (optional)
+  damageTakenOnTeamPercentage: number(float) (optional)
+  dancedWithRiftHerald: integer(int32) (optional)
+  deathsByEnemyChamps: integer(int32) (optional)
+  dodgeSkillShotsSmallWindow: integer(int32) (optional)
+  doubleAces: integer(int32) (optional)
+  dragonTakedowns: integer(int32) (optional)
+  legendaryItemUsed: List[integer(int32)] (optional)
+  effectiveHealAndShielding: number(float) (optional)
+  elderDragonKillsWithOpposingSoul: integer(int32) (optional)
+  elderDragonMultikills: integer(int32) (optional)
+  enemyChampionImmobilizations: integer(int32) (optional)
+  enemyJungleMonsterKills: number(float) (optional)
+  epicMonsterKillsNearEnemyJungler: integer(int32) (optional)
+  epicMonsterKillsWithin30SecondsOfSpawn: integer(int32) (optional)
+  epicMonsterSteals: integer(int32) (optional)
+  epicMonsterStolenWithoutSmite: integer(int32) (optional)
+  firstTurretKilled: number(double) (optional)
+  firstTurretKilledTime: number(float) (optional)
+  flawlessAces: integer(int32) (optional)
+  fullTeamTakedown: integer(int32) (optional)
+  gameLength: number(float) (optional)
+  getTakedownsInAllLanesEarlyJungleAsLaner: integer(int32) (optional)
+  goldPerMinute: number(float) (optional)
+  hadOpenNexus: integer(int32) (optional)
+  immobilizeAndKillWithAlly: integer(int32) (optional)
+  initialBuffCount: integer(int32) (optional)
+  initialCrabCount: integer(int32) (optional)
+  jungleCsBefore10Minutes: number(float) (optional)
+  junglerTakedownsNearDamagedEpicMonster: integer(int32) (optional)
+  kda: number(float) (optional)
+  killAfterHiddenWithAlly: integer(int32) (optional)
+  killedChampTookFullTeamDamageSurvived: integer(int32) (optional)
+  killingSprees: integer(int32) (optional)
+  killParticipation: number(float) (optional)
+  killsNearEnemyTurret: integer(int32) (optional)
+  killsOnOtherLanesEarlyJungleAsLaner: integer(int32) (optional)
+  killsOnRecentlyHealedByAramPack: integer(int32) (optional)
+  killsUnderOwnTurret: integer(int32) (optional)
+  killsWithHelpFromEpicMonster: integer(int32) (optional)
+  knockEnemyIntoTeamAndKill: integer(int32) (optional)
+  kTurretsDestroyedBeforePlatesFall: integer(int32) (optional)
+  landSkillShotsEarlyGame: integer(int32) (optional)
+  laneMinionsFirst10Minutes: integer(int32) (optional)
+  lostAnInhibitor: integer(int32) (optional)
+  maxKillDeficit: integer(int32) (optional)
+  mejaisFullStackInTime: integer(int32) (optional)
+  moreEnemyJungleThanOpponent: number(float) (optional)
+  multiKillOneSpell: integer(int32) (optional)  # This is an offshoot of the OneStone challenge. The code checks if a spell with the same instance ID does the final point of damage to at least 2 Champions. It doesn't matter if they're enemies, but you cannot hurt your friends.
+  multikills: integer(int32) (optional)
+  multikillsAfterAggressiveFlash: integer(int32) (optional)
+  multiTurretRiftHeraldCount: integer(int32) (optional)
+  outerTurretExecutesBefore10Minutes: integer(int32) (optional)
+  outnumberedKills: integer(int32) (optional)
+  outnumberedNexusKill: integer(int32) (optional)
+  perfectDragonSoulsTaken: integer(int32) (optional)
+  perfectGame: integer(int32) (optional)
+  pickKillWithAlly: integer(int32) (optional)
+  poroExplosions: integer(int32) (optional)
+  quickCleanse: integer(int32) (optional)
+  quickFirstTurret: integer(int32) (optional)
+  quickSoloKills: integer(int32) (optional)
+  riftHeraldTakedowns: integer(int32) (optional)
+  saveAllyFromDeath: integer(int32) (optional)
+  scuttleCrabKills: integer(int32) (optional)
+  shortestTimeToAceFromFirstTakedown: number(float) (optional)
+  skillshotsDodged: integer(int32) (optional)
+  skillshotsHit: integer(int32) (optional)
+  snowballsHit: integer(int32) (optional)
+  soloBaronKills: integer(int32) (optional)
+  SWARM_DefeatAatrox: integer(int32) (optional)
+  SWARM_DefeatBriar: integer(int32) (optional)
+  SWARM_DefeatMiniBosses: integer(int32) (optional)
+  SWARM_EvolveWeapon: integer(int32) (optional)
+  SWARM_Have3Passives: integer(int32) (optional)
+  SWARM_KillEnemy: integer(int32) (optional)
+  SWARM_PickupGold: number(float) (optional)
+  SWARM_ReachLevel50: integer(int32) (optional)
+  SWARM_Survive15Min: integer(int32) (optional)
+  SWARM_WinWith5EvolvedWeapons: integer(int32) (optional)
+  soloKills: integer(int32) (optional)
+  stealthWardsPlaced: integer(int32) (optional)
+  survivedSingleDigitHpCount: integer(int32) (optional)
+  survivedThreeImmobilizesInFight: integer(int32) (optional)
+  takedownOnFirstTurret: integer(int32) (optional)
+  takedowns: integer(int32) (optional)
+  takedownsAfterGainingLevelAdvantage: integer(int32) (optional)
+  takedownsBeforeJungleMinionSpawn: integer(int32) (optional)
+  takedownsFirstXMinutes: integer(int32) (optional)
+  takedownsInAlcove: integer(int32) (optional)
+  takedownsInEnemyFountain: integer(int32) (optional)
+  teamBaronKills: integer(int32) (optional)
+  teamDamagePercentage: number(float) (optional)
+  teamElderDragonKills: integer(int32) (optional)
+  teamRiftHeraldKills: integer(int32) (optional)
+  tookLargeDamageSurvived: integer(int32) (optional)
+  turretPlatesTaken: integer(int32) (optional)
+  turretsTakenWithRiftHerald: integer(int32) (optional)  # Any player who damages a tower that is destroyed within 30 seconds of a Rift Herald charge will receive credit. A player who does not damage the tower will not receive credit.
+  turretTakedowns: integer(int32) (optional)
+  twentyMinionsIn3SecondsCount: integer(int32) (optional)
+  twoWardsOneSweeperCount: integer(int32) (optional)
+  unseenRecalls: integer(int32) (optional)
+  visionScorePerMinute: number(float) (optional)
+  wardsGuarded: integer(int32) (optional)
+  wardTakedowns: integer(int32) (optional)
+  wardTakedownsBefore20M: integer(int32) (optional)
+  HealFromMapSources: number(double) (optional)
+
+## match-v5.ChampionStatsDto
+  abilityHaste: integer(int32) (optional)
+  abilityPower: integer(int32)
+  armor: integer(int32)
+  armorPen: integer(int32)
+  armorPenPercent: integer(int32)
+  attackDamage: integer(int32)
+  attackSpeed: integer(int32)
+  bonusArmorPenPercent: integer(int32)
+  bonusMagicPenPercent: integer(int32)
+  ccReduction: integer(int32)
+  cooldownReduction: integer(int32)
+  health: integer(int32)
+  healthMax: integer(int32)
+  healthRegen: integer(int32)
+  lifesteal: integer(int32)
+  magicPen: integer(int32)
+  magicPenPercent: integer(int32)
+  magicResist: integer(int32)
+  movementSpeed: integer(int32)
+  omnivamp: integer(int32) (optional)
+  physicalVamp: integer(int32) (optional)
+  power: integer(int32)
+  powerMax: integer(int32)
+  powerRegen: integer(int32)
+  spellVamp: integer(int32)
+
+## match-v5.DamageStatsDto
+  magicDamageDone: integer(int32)
+  magicDamageDoneToChampions: integer(int32)
+  magicDamageTaken: integer(int32)
+  physicalDamageDone: integer(int32)
+  physicalDamageDoneToChampions: integer(int32)
+  physicalDamageTaken: integer(int32)
+  totalDamageDone: integer(int32)
+  totalDamageDoneToChampions: integer(int32)
+  totalDamageTaken: integer(int32)
+  trueDamageDone: integer(int32)
+  trueDamageDoneToChampions: integer(int32)
+  trueDamageTaken: integer(int32)
+
+## match-v5.EventsTimeLineDto
+  timestamp: integer(int64)
+  realTimestamp: integer(int64) (optional)
+  type: string
+  itemId: integer(int32) (optional)
+  participantId: integer(int32) (optional)
+  levelUpType: string (optional)
+  skillSlot: integer(int32) (optional)
+  creatorId: integer(int32) (optional)
+  wardType: string (optional)
+  level: integer(int32) (optional)
+  assistingParticipantIds: List[integer(int32)] (optional)
+  bounty: integer(int32) (optional)
+  killStreakLength: integer(int32) (optional)
+  killerId: integer(int32) (optional)
+  position: match-v5.PositionDto (optional)
+  victimDamageDealt: List[match-v5.MatchTimelineVictimDamage] (optional)
+  victimDamageReceived: List[match-v5.MatchTimelineVictimDamage] (optional)
+  victimId: integer(int32) (optional)
+  killType: string (optional)
+  laneType: string (optional)
+  teamId: integer(int32) (optional)
+  multiKillLength: integer(int32) (optional)
+  killerTeamId: integer(int32) (optional)
+  monsterType: string (optional)
+  monsterSubType: string (optional)
+  buildingType: string (optional)
+  towerType: string (optional)
+  afterId: integer(int32) (optional)
+  beforeId: integer(int32) (optional)
+  goldGain: integer(int32) (optional)
+  gameId: integer(int64) (optional)
+  winningTeam: integer(int32) (optional)
+  transformType: string (optional)
+  name: string (optional)
+  shutdownBounty: integer(int32) (optional)
+  actualStartTime: integer(int64) (optional)
+  featType: integer(int32) (optional)
+  featValue: integer(int32) (optional)
+  victimTeamfightDamageDealt: List[match-v5.MatchTimelineVictimDamage] (optional)
+  victimTeamfightDamageReceived: List[match-v5.MatchTimelineVictimDamage] (optional)
+
+## match-v5.FeatDto
+  featState: integer(int32) (optional)
+
+## match-v5.FeatsDto
+  EPIC_MONSTER_KILL: match-v5.FeatDto (optional)
+  FIRST_BLOOD: match-v5.FeatDto (optional)
+  FIRST_TURRET: match-v5.FeatDto (optional)
+
+## match-v5.FramesTimeLineDto
+  events: List[match-v5.EventsTimeLineDto]
+  participantFrames: Map[string,match-v5.ParticipantFrameDto] (optional)
+  timestamp: integer(int32)
+
+## match-v5.InfoDto
+  endOfGameResult: string (optional)  # Refer to indicate if the game ended in termination.
+  gameCreation: integer(int64)  # Unix timestamp for when the game is created on the game server (i.e., the loading screen).
+  gameDuration: integer(int64)  # Prior to patch 11.20, this field returns the game length in milliseconds calculated from gameEndTimestamp - gameStartTimestamp. Post patch 11.20, this field returns the max timePlayed of any participant in the game in seconds, which makes the behavior of this field consistent with that of match-v4. The best way to handling the change in this field is to treat the value as milliseconds if the gameEndTimestamp field isn't in the response and to treat the value as seconds if gameEndTimestamp is in the response.
+  gameEndTimestamp: integer(int64) (optional)  # Unix timestamp for when match ends on the game server. This timestamp can occasionally be significantly longer than when the match "ends". The most reliable way of determining the timestamp for the end of the match would be to add the max time played of any participant to the gameStartTimestamp. This field was added to match-v5 in patch 11.20 on Oct 5th, 2021.
+  gameId: integer(int64)
+  gameMode: string  # Refer to the Game Constants documentation.
+  gameName: string
+  gameStartTimestamp: integer(int64)  # Unix timestamp for when match starts on the game server.
+  gameType: string
+  gameVersion: string  # The first two parts can be used to determine the patch a game was played on.
+  mapId: integer(int32)  # Refer to the Game Constants documentation.
+  participants: List[match-v5.ParticipantDto]
+  platformId: string  # Platform where the match was played.
+  queueId: integer(int32)  # Refer to the Game Constants documentation.
+  teams: List[match-v5.TeamDto]
+  tournamentCode: string (optional)  # Tournament code used to generate the match. This field was added to match-v5 in patch 11.13 on June 23rd, 2021.
+  gameModeMutators: List[string] (optional)
+
+## match-v5.InfoTimeLineDto
+  endOfGameResult: string (optional)  # Refer to indicate if the game ended in termination.
+  frameInterval: integer(int64)
+  gameId: integer(int64) (optional)
+  participants: List[match-v5.ParticipantTimeLineDto] (optional)
+  frames: List[match-v5.FramesTimeLineDto]
+
+## match-v5.MatchDto
+  metadata: match-v5.MetadataDto  # Match metadata.
+  info: match-v5.InfoDto  # Match info.
+
+## match-v5.MatchTimelineVictimDamage
+  basic: boolean
+  magicDamage: integer(int32)
+  name: string
+  participantId: integer(int32)
+  physicalDamage: integer(int32)
+  spellName: string
+  spellSlot: integer(int32)
+  trueDamage: integer(int32)
+  type: string
+
+## match-v5.MetadataDto
+  dataVersion: string  # Match data version.
+  matchId: string  # Match id.
+  participants: List[string]  # A list of participant PUUIDs.
+
+## match-v5.MetadataTimeLineDto
+  dataVersion: string  # Match data version.
+  matchId: string  # Match id.
+  participants: List[string]  # A list of participant PUUIDs.
+
+## match-v5.MissionsDto  -- Missions DTO
+  playerScore0: number(float) (optional)
+  playerScore1: number(float) (optional)
+  playerScore2: number(float) (optional)
+  playerScore3: number(float) (optional)
+  playerScore4: number(float) (optional)
+  playerScore5: number(float) (optional)
+  playerScore6: number(float) (optional)
+  playerScore7: number(float) (optional)
+  playerScore8: number(float) (optional)
+  playerScore9: number(float) (optional)
+  playerScore10: number(float) (optional)
+  playerScore11: number(float) (optional)
+
+## match-v5.ObjectiveDto
+  first: boolean
+  kills: integer(int32)
+
+## match-v5.ObjectivesDto
+  baron: match-v5.ObjectiveDto
+  champion: match-v5.ObjectiveDto
+  dragon: match-v5.ObjectiveDto
+  horde: match-v5.ObjectiveDto (optional)
+  inhibitor: match-v5.ObjectiveDto
+  riftHerald: match-v5.ObjectiveDto
+  tower: match-v5.ObjectiveDto
+  atakhan: match-v5.ObjectiveDto (optional)
+
+## match-v5.ParticipantDto
+  allInPings: integer(int32) (optional)  # Yellow crossed swords
+  assistMePings: integer(int32) (optional)  # Green flag
+  assists: integer(int32)
+  baronKills: integer(int32)
+  bountyLevel: integer(int32) (optional)
+  champExperience: integer(int32)
+  champLevel: integer(int32)
+  championId: integer(int32)  # Prior to patch 11.4, on Feb 18th, 2021, this field returned invalid championIds. We recommend determining the champion based on the championName field for matches played prior to patch 11.4.
+  championName: string
+  commandPings: integer(int32) (optional)  # Blue generic ping (ALT+click)
+  championTransform: integer(int32)  # This field is currently only utilized for Kayn's transformations. (Legal values: 0 - None, 1 - Slayer, 2 - Assassin)
+  consumablesPurchased: integer(int32)
+  challenges: match-v5.ChallengesDto (optional)
+  damageDealtToBuildings: integer(int32) (optional)
+  damageDealtToObjectives: integer(int32)
+  damageDealtToTurrets: integer(int32)
+  damageSelfMitigated: integer(int32)
+  deaths: integer(int32)
+  detectorWardsPlaced: integer(int32)
+  doubleKills: integer(int32)
+  dragonKills: integer(int32)
+  eligibleForProgression: boolean (optional)
+  enemyMissingPings: integer(int32) (optional)  # Yellow questionmark
+  enemyVisionPings: integer(int32) (optional)  # Red eyeball
+  firstBloodAssist: boolean
+  firstBloodKill: boolean
+  firstTowerAssist: boolean
+  firstTowerKill: boolean
+  gameEndedInEarlySurrender: boolean  # This is an offshoot of the OneStone challenge. The code checks if a spell with the same instance ID does the final point of damage to at least 2 Champions. It doesn't matter if they're enemies, but you cannot hurt your friends.
+  gameEndedInSurrender: boolean
+  holdPings: integer(int32) (optional)
+  getBackPings: integer(int32) (optional)  # Yellow circle with horizontal line
+  goldEarned: integer(int32)
+  goldSpent: integer(int32)
+  individualPosition: string  # Both individualPosition and teamPosition are computed by the game server and are different versions of the most likely position played by a player. The individualPosition is the best guess for which position the player actually played in isolation of anything else. The teamPosition is the best guess for which position the player actually played if we add the constraint that each team must have one top player, one jungle, one middle, etc. Generally the recommendation is to use the teamPosition field over the individualPosition field.
+  inhibitorKills: integer(int32)
+  inhibitorTakedowns: integer(int32) (optional)
+  inhibitorsLost: integer(int32) (optional)
+  item0: integer(int32)
+  item1: integer(int32)
+  item2: integer(int32)
+  item3: integer(int32)
+  item4: integer(int32)
+  item5: integer(int32)
+  item6: integer(int32)
+  itemsPurchased: integer(int32)
+  killingSprees: integer(int32)
+  kills: integer(int32)
+  lane: string
+  largestCriticalStrike: integer(int32)
+  largestKillingSpree: integer(int32)
+  largestMultiKill: integer(int32)
+  longestTimeSpentLiving: integer(int32)
+  magicDamageDealt: integer(int32)
+  magicDamageDealtToChampions: integer(int32)
+  magicDamageTaken: integer(int32)
+  missions: match-v5.MissionsDto (optional)
+  neutralMinionsKilled: integer(int32)  # neutralMinionsKilled = mNeutralMinionsKilled, which is incremented on kills of kPet and kJungleMonster
+  needVisionPings: integer(int32) (optional)  # Green ward
+  nexusKills: integer(int32)
+  nexusTakedowns: integer(int32) (optional)
+  nexusLost: integer(int32) (optional)
+  objectivesStolen: integer(int32)
+  objectivesStolenAssists: integer(int32)
+  onMyWayPings: integer(int32) (optional)  # Blue arrow pointing at ground
+  participantId: integer(int32)
+  playerScore0: number(float) (optional)
+  playerScore1: number(float) (optional)
+  playerScore2: number(float) (optional)
+  playerScore3: number(float) (optional)
+  playerScore4: number(float) (optional)
+  playerScore5: number(float) (optional)
+  playerScore6: number(float) (optional)
+  playerScore7: number(float) (optional)
+  playerScore8: number(float) (optional)
+  playerScore9: number(float) (optional)
+  playerScore10: number(float) (optional)
+  playerScore11: number(float) (optional)
+  pentaKills: integer(int32)
+  perks: match-v5.PerksDto
+  physicalDamageDealt: integer(int32)
+  physicalDamageDealtToChampions: integer(int32)
+  physicalDamageTaken: integer(int32)
+  placement: integer(int32) (optional)
+  playerAugment1: integer(int32) (optional)
+  playerAugment2: integer(int32) (optional)
+  playerAugment3: integer(int32) (optional)
+  playerAugment4: integer(int32) (optional)
+  playerSubteamId: integer(int32) (optional)
+  pushPings: integer(int32) (optional)  # Green minion
+  profileIcon: integer(int32)
+  puuid: string
+  quadraKills: integer(int32)
+  riotIdGameName: string (optional)
+  riotIdTagline: string (optional)
+  role: string
+  sightWardsBoughtInGame: integer(int32)
+  spell1Casts: integer(int32)
+  spell2Casts: integer(int32)
+  spell3Casts: integer(int32)
+  spell4Casts: integer(int32)
+  subteamPlacement: integer(int32) (optional)
+  summoner1Casts: integer(int32)
+  summoner1Id: integer(int32)
+  summoner2Casts: integer(int32)
+  summoner2Id: integer(int32)
+  summonerId: string
+  summonerLevel: integer(int32)
+  summonerName: string
+  teamEarlySurrendered: boolean
+  teamId: integer(int32)
+  teamPosition: string  # Both individualPosition and teamPosition are computed by the game server and are different versions of the most likely position played by a player. The individualPosition is the best guess for which position the player actually played in isolation of anything else. The teamPosition is the best guess for which position the player actually played if we add the constraint that each team must have one top player, one jungle, one middle, etc. Generally the recommendation is to use the teamPosition field over the individualPosition field.
+  timeCCingOthers: integer(int32)
+  timePlayed: integer(int32)
+  totalAllyJungleMinionsKilled: integer(int32) (optional)
+  totalDamageDealt: integer(int32)
+  totalDamageDealtToChampions: integer(int32)
+  totalDamageShieldedOnTeammates: integer(int32)
+  totalDamageTaken: integer(int32)
+  totalEnemyJungleMinionsKilled: integer(int32) (optional)
+  totalHeal: integer(int32)  # Whenever positive health is applied (which translates to all heals in the game but not things like regeneration), totalHeal is incremented by the amount of health received. This includes healing enemies, jungle monsters, yourself, etc
+  totalHealsOnTeammates: integer(int32)  # Whenever positive health is applied (which translates to all heals in the game but not things like regeneration), totalHealsOnTeammates is incremented by the amount of health received.  This is post modified, so if you heal someone missing 5 health for 100 you will get +5 totalHealsOnTeammates
+  totalMinionsKilled: integer(int32)  # totalMillionsKilled = mMinionsKilled, which is only incremented on kills of kTeamMinion, kMeleeLaneMinion, kSuperLaneMinion, kRangedLaneMinion and kSiegeLaneMinion
+  totalTimeCCDealt: integer(int32)
+  totalTimeSpentDead: integer(int32)
+  totalUnitsHealed: integer(int32)
+  tripleKills: integer(int32)
+  trueDamageDealt: integer(int32)
+  trueDamageDealtToChampions: integer(int32)
+  trueDamageTaken: integer(int32)
+  turretKills: integer(int32)
+  turretTakedowns: integer(int32) (optional)
+  turretsLost: integer(int32) (optional)
+  unrealKills: integer(int32)
+  visionScore: integer(int32)
+  visionClearedPings: integer(int32) (optional)
+  visionWardsBoughtInGame: integer(int32)
+  wardsKilled: integer(int32)
+  wardsPlaced: integer(int32)
+  win: boolean
+  baitPings: integer(int32) (optional)
+  dangerPings: integer(int32) (optional)  # https://github.com/RiotGames/developer-relations/issues/870
+  basicPings: integer(int32) (optional)  # https://github.com/RiotGames/developer-relations/issues/814
+  playerAugment5: integer(int32) (optional)
+  playerAugment6: integer(int32) (optional)
+  riotIdName: string (optional)  # Deprecated, use `riotIdGameName`. This field name was briefly used instead of `riotIdGameName`, prior to patch 14.5.
+  retreatPings: integer(int32) (optional)  # https://github.com/RiotGames/developer-relations/issues/814
+  championSkinId: integer(int32) (optional)
+  damageDealtToEpicMonsters: integer(int32) (optional)
+  roleBoundItem: integer(int32) (optional)
+  PlayerBehavior: match-v5.ParticipantPlayerBehaviorDto (optional)  # https://github.com/RiotGames/developer-relations/issues/754#issuecomment-3940157820
+  causedGameEndFromIGNBSurrender: boolean (optional)
+  gameEndedInIGNBSurrender: boolean (optional)
+  positionAssignedByMatchmaking: string (optional)
+  selectedRolePreferences: string (optional)
+  teamIGNBSurrendered: boolean (optional)
+  wasPremadeWithIGNBGameEndCauser: boolean (optional)
+  wasPremadeWithSevereTransgressor: boolean (optional)
+  wasSevereTransgressor: boolean (optional)
+
+## match-v5.ParticipantFrameDto
+  championStats: match-v5.ChampionStatsDto
+  currentGold: integer(int32)
+  damageStats: match-v5.DamageStatsDto
+  goldPerSecond: integer(int32)
+  jungleMinionsKilled: integer(int32)
+  level: integer(int32)
+  minionsKilled: integer(int32)
+  participantId: integer(int32)
+  position: match-v5.PositionDto
+  timeEnemySpentControlled: integer(int32)
+  totalGold: integer(int32)
+  xp: integer(int32)
+
+## match-v5.ParticipantFramesDto
+  1-9: match-v5.ParticipantFrameDto  # Key value mapping for each participant
+
+## match-v5.ParticipantPlayerBehaviorDto
+  PlayerBehavior_IsHeroInCombat: integer(int32) (optional)
+
+## match-v5.ParticipantTimeLineDto
+  participantId: integer(int32)
+  puuid: string
+
+## match-v5.PerkStatsDto
+  defense: integer(int32)
+  flex: integer(int32)
+  offense: integer(int32)
+
+## match-v5.PerkStyleDto
+  description: string
+  selections: List[match-v5.PerkStyleSelectionDto]
+  style: integer(int32)
+
+## match-v5.PerkStyleSelectionDto
+  perk: integer(int32)
+  var1: integer(int32)
+  var2: integer(int32)
+  var3: integer(int32)
+
+## match-v5.PerksDto
+  statPerks: match-v5.PerkStatsDto
+  styles: List[match-v5.PerkStyleDto]
+
+## match-v5.PositionDto
+  x: integer(int32)
+  y: integer(int32)
+
+## match-v5.ReplayDTO
+  total: integer(int32)  # Total of replay files
+  matchFileURLs: List[string]
+
+## match-v5.TeamDto
+  bans: List[match-v5.BanDto]
+  objectives: match-v5.ObjectivesDto
+  teamId: integer(int32)
+  win: boolean
+  feats: match-v5.FeatsDto (optional)
+
+## match-v5.TimelineDto
+  metadata: match-v5.MetadataTimeLineDto  # Match metadata.
+  info: match-v5.InfoTimeLineDto  # Match info.
+

@@ -1,0 +1,47 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Force of Will|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Syndra
+|skill        = W
+|icon         = Force of Will.png
+|blurb        = {{sbc|Active:}} {{ci|Syndra}} grabs the nearest ''{{ai|Dark Sphere|Syndra}}'', enemy {{tip|minion}} or non-epic {{tip|monster}} from the target location, and holds it for a few seconds.
+|blurb2      = ''Force of Will'' can be recast while the target is grabbed.
+|blurb3      = {{sbc|Recast:}} '''Syndra''' tosses the grabbed target to the target location, which deals {{as|magic damage}} and briefly {{tip|slows}} them and nearby enemies.
+|blurb4      = {{sbc|{{ai|Transcendent|Syndra}} Bonus:}} ''Force of Will'' deals {{as|'''bonus''' true damage}}.
+|description  = {{sbc|Active:}} '''Syndra''' telekinetically grabs the nearest ''{{ai|Dark Sphere|Syndra}}'', enemy {{tip|minion}} or non-epic {{tip|monster}} within 500 units from the target location, and holds the target near her for 5 seconds. If a ''Dark Sphere'' is grabbed, its duration is refreshed; if a minion or monster is grabbed, it is put in {{tip|stasis}}. She prioritizes grabbing the nearest unit, then ''{{ai|Dark Sphere|Syndra|Dark Spheres}}''.
+|description2 = ''Force of Will'' can be recast while the target is being held.
+|icon3        = Force of Will 2.png
+|description3 = {{sbc|Recast:}} '''Syndra''' throws the grabbed target towards the target location, granting {{tip|sight}} of their surroundings as they fall and dealing {{as|magic damage}} to them and nearby enemies once they land. All targets hit are {{tip|slow|slowed}} by 25% for {{fd|1.5}} seconds.
+|leveling3    = {{st|Magic Damage|{{ap|70 to 190}} {{as|(+ 65% AP)}}}}
+|icon4        = Force of Will 4.png
+|description4 = {{sbc|{{ai|Transcendent|Syndra}} Bonus:}} Collecting {{as|60 Splinters of Wrath|buzzword}} enhances ''Force of Will'' to deal {{sti|true damage|{{as|12%|true damage}}}} {{as|(+ 2% per 100 AP)}} {{as|'''bonus''' true damage}}.
+|leveling4    = {{st|Bonus True Damage|{{ap|70*0.12 to 190*0.12|round=1}} {{as|(+ {{ap|70*0.02+65*0.12 to 190*0.02+65*0.12|round=1}}% AP)}} {{as|'''(+ {{fd|1.14}}% AP)<sup>2</sup>'''}}|Total Mixed Damage|{{ap|70*1.12 to 190*1.12|round=1}} {{as|(+ {{ap|70*0.02+65*1.12 to 190*0.02+65*1.12|round=1}}% AP)}} {{as|'''(+ {{fd|1.14}}% AP)<sup>2</sup>'''}}}}
+|cooldown     = {{ap|13 to 9}}
+|cdstart      = post-effect
+|cost         = {{ap|60 to 100}}
+|costtype     = Mana
+|target range = {{dv|{{tip|cr|icononly = true}} {{tt|925|Grab range}}|{{tt|950|Throw range}}|{{tt|500|Nearest target grab range}}}}
+|effect radius= {{tip|cr|icononly = true}} 225
+|targeting    = {{dv|[[Unit-targeted|Unit]]|[[Location-targeted|Location]]}}
+|cast time = none
+|affects      = Enemies
+|damagetype   = magic
+|spelleffects = Aoe
+|projectile = false
+|onhiteffects = 
+|spellshield  = True
+|outofrange   = Walk in range of the target unit to cast (first cast)<br><br>Walk in range of the target location to cast (recast)
+|notes        = 
+* The initial cast does not count as an ability activation for the purposes of on-cast effects such as {{tip|Spellblade}} and triggering {{ais|Force Pulse|Kassadin}} passive.
+**Detonating the ability manually does.
+* If the ability is not recast within the duration, '''Syndra''' will release the unit or ''Dark Sphere'' that she is holding.
+* ''Force of Will'' does not destroy in-flight {{tip|projectile|projectiles}} for the {{tip|minion}} or {{tip|monster}} grabbed.
+* ''Force of Will'' {{tip|cleanse|cleanses}} the target {{tip|minion}} or {{tip|monster}} grabbed from all {{tip|crowd control}}.
+* ''Force of Will'' prevents non-sphere targets from dying when picking them up.
+* If the the thrown target was a {{tip|monster}}, it is {{tip|taunt|taunted}} for {{fd|0.25}} seconds after landing.
+* '''Syndra''' can grab {{tip|pet|pets}}, such as {{cai|Jack in the Box|Shaco}}.
+* Casting {{si|Teleport}} or {{si|Recall}}, or switching realms ({{cai|Realm of Death|Mordekaiser}}) will cause '''Syndra''' to cancel ''Force of Will'' autonomously and drop anything she is holding.
+* Grabbing prioritizes ''Dark Spheres''.
+* Enemy {{tip|pet|pets}} that passively have an effect on their surroundings will continue to affect the area around them while they are being held. For example, {{cai|Summon: Tibbers|Annie|Tibbers}} will continue to inflict burn damage on surrounding units while being held.
+* Grabbing a {{ai|Dark Sphere|Syndra}} will cause the duration on it to refresh, but only on the first cast, not when it is thrown.
+* ''Force of Will'' has additional effects when targeting the {{ui|Blue Sentinel}} and {{ui|Red Brambleback}}. Throwing the former will refund 10 {{tip|mana}} to '''Syndra''' upon cast and will reduce the {{sti|cooldown}} of ''Force of Will'' by 1 second, while throwing the latter will apply the {{bi|Crest of Cinders}} burn to any affected units in the [[area of effect]].
+* ''Force of Will's'' first cast uses a [[File:Force of Will 3.png|20px|link=]] modified icon while it has the {{ai|Transcendent|Syndra}} bonus.
+}}

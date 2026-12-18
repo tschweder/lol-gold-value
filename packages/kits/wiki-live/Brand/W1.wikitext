@@ -1,0 +1,28 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Pillar of Flame|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Brand
+|skill        = W
+|icon         = Pillar of Flame.png
+|blurb        = {{sbc|Active:}} After a brief delay, {{ci|Brand}} erupts a pillar of flame at the target location that deals {{as|magic damage}} to enemies hit.
+|blurb2       = {{sbc|{{ai|Blaze|Brand|Ablaze}} Bonus:}} An ''Ablaze'' target hit will take bonus damage.
+|description  = {{sbc|Active:}} After a {{rutngt|0.625}} delay, '''Brand''' erupts a pillar of flame at the target location that deals {{as|magic damage}} to enemies hit.
+|leveling     = {{st|Magic Damage|{{ap|75 to 255}} {{as|(+ 70% AP)}}}}
+|description2 = {{sbc|{{ai|Blaze|Brand|Ablaze}} Bonus:}} The target takes 25% increased damage.
+|leveling2    = {{st|Increased Damage|{{ap|75*1.25 to 255*1.25}} {{as|(+ {{ap|70*1.25}}% AP)}}}}
+|target range = 900
+|effect radius= {{tip|cr|icononly=true}} 260
+|cooldown     = {{ap|10 to 8}}
+|cast time    = {{fd|0.25}}
+|cost         = {{ap|60 to 100}}
+|costtype     = mana
+|targeting    = Location
+|affects      = Enemies
+|damagetype   = Magic
+|spellshield  = True
+|spelleffects = spellaoe
+|projectile   = 
+|grounded     = 
+|knockdown    = 
+|outofrange   = walk to location
+|notes        = 
+* The delay before the eruption does not include the cast time. The delay would be a total of {{rutngt|0.889}} if it included the cast time.
+}}

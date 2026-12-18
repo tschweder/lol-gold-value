@@ -1,0 +1,82 @@
+# STEP 2 of 2 — /etc/nginx/sites-available/lol.stragas.com (final vhost; replaces the step-1 file once
+# `certbot --nginx -d lol.stragas.com --redirect` has created the certificate).
+#
+#   sudo cp nginx.conf.example /etc/nginx/sites-available/lol.stragas.com
+#   sudo nginx -t && sudo systemctl reload nginx
+#
+# The site is static files only (apps/web/dist → /var/www/lol.stragas.com). Everything the app needs
+# from the server is in this file; `npm run e2e` runs the same build under the same Content-Security-Policy.
+# The four ssl_* / include lines are exactly what certbot writes; `certbot renew` keeps working with them.
+
+# Cache policy by path (http-level; the variable name is unique to this vhost).
+#   /assets/  content-hashed by the build      → cache for a year, immutable
+#   /img/ and the brand images: stable names   → one day
+#   everything else (HTML shells, /data/*.json, robots.txt, sitemap.xml): stable names that change with
+#   every deploy → always revalidate (cheap 304s via ETag / Last-Modified)
+map $uri $lol_stragas_cache_control {
+    default                                             "no-cache";
+    ~^/assets/                                          "public, max-age=31536000, immutable";
+    ~^/img/                                             "public, max-age=86400";
+    ~^/(favicon\.svg|apple-touch-icon\.png|og\.png)$    "public, max-age=86400";
+}
+
+server {
+    listen 80;
+    listen [::]:80;
+    server_name lol.stragas.com;
+
+    return 301 https://$host$request_uri;
+}
+
+server {
+    listen 443 ssl;
+    listen [::]:443 ssl;
+    server_name lol.stragas.com;
+
+    ssl_certificate /etc/letsencrypt/live/lol.stragas.com/fullchain.pem;      # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/lol.stragas.com/privkey.pem;    # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf;                           # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem;                             # managed by Certbot
+
+    root /var/www/lol.stragas.com;
+    index index.html;
+    charset utf-8;
+
+    # nginx compresses only text/html unless told otherwise; the app's weight is JS, CSS and JSON.
+    gzip on;
+    gzip_comp_level 6;
+    gzip_min_length 1024;
+    gzip_vary on;
+    gzip_types text/css application/javascript application/json image/svg+xml application/xml text/xml text/plain;
+
+    # Headers for every response of this vhost. (No location below adds its own header: an add_header
+    # inside a location would silently drop all of these.)
+    add_header Cache-Control $lol_stragas_cache_control;
+    # The app needs exactly this: same-origin scripts, styles, images, fonts and fetches.
+    # 'unsafe-inline' is for STYLE ATTRIBUTES (bar widths, slider fills) and the one-line background style
+    # in index.html. No inline scripts, no eval, no data: URLs, no workers, no frames, no third parties.
+    add_header Content-Security-Policy "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'" always;
+    add_header X-Content-Type-Options "nosniff" always;
+    add_header X-Frame-Options "DENY" always;
+    add_header Referrer-Policy "strict-origin-when-cross-origin" always;
+    add_header Permissions-Policy "geolocation=(), microphone=(), camera=(), payment=()" always;
+    add_header Strict-Transport-Security "max-age=31536000" always;
+
+    # Real files only: a missing asset, data file or icon is a 404, never the app shell.
+    location /assets/ { try_files $uri =404; }
+    location /data/   { try_files $uri =404; }
+    location /img/    { try_files $uri =404; }
+
+    # Old addresses (2026-12 redesign): permanent redirects with their query string. The app redirects them
+    # too (and /dummy, /champions/<id>/damage), but a 301 tells search engines. The browser keeps the #hash.
+    location = /build       { return 301 /$is_args$args; }
+    location = /methodology { return 301 /guide$is_args$args; }
+
+    # HTML: index.html, the per-route shells written by the build (/items → items.html,
+    # /items/3118 → items/3118.html, /champions/Jinx → champions/Jinx.html), and for any other path the
+    # app itself, which renders its own "not found" page. Do NOT add `$uri/` here: /items and /champions
+    # are directories and nginx would answer with a redirect to a trailing slash.
+    location / {
+        try_files $uri $uri.html /index.html;
+    }
+}

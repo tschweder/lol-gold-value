@@ -1,0 +1,29 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Crippling Strike|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Darius
+|skill        = W
+|icon         = Crippling Strike.png
+|blurb        = {{sbc|Active:}} {{cis|Darius}} next {{tip|basic attack}} within a few seconds deals increased {{as|physical damage}} and {{tip|slow|slows}} the target.
+|blurb2       = If the empowered attack kills the target, the cooldown is {{sti|ah|reduced}} and the {{as|{{sti|mana cost}}}} is refunded.
+|description  = {{sbc|Active:}} '''Darius''' empowers his next {{tip|basic attack}} within 4 seconds to have an {{tip|uncancellable windup}}, gain {{sti|range|25 '''bonus''' range}}, deal {{as|'''bonus''' physical damage}} and {{tip|slow}} the target by 90% for 1 second. This damage is affected by {{tip|critical strike}} modifiers.
+|leveling     = {{st|Bonus Physical Damage|{{as|{{ap|40 to 60}}% AD}}}}
+|description2 = If this attack kills the target, half of ''Crippling Strike's'' {{sti|cooldown}} is reduced and its {{as|{{sti|mana cost}}}} is refunded.
+|description3 = ''Crippling Strike {{tip|basic attack reset|resets}} '''Darius' ''' basic attack timer.''
+|cooldown     = 5
+|cdstart      = post-effect
+|cost         = 40
+|costtype     = mana
+|cast time    = none 
+|targeting    = Auto
+|affects      = Enemies, Structures
+|damagetype   = Physical
+|spellshield  = true
+|spelleffects = Special
+|projectile   = 
+|parry        = true
+|notes        = 
+* ''Crippling Strike'' deals {{tip|basic damage}} but will also trigger {{tip|spell effects}} by also being tagged as {{tip|spell damage}}.
+** This includes the {{tip|basic attack}} itself.
+* {{tip|Spell shield|Spell shields}} will negate all effects of ''Crippling Strike'', including the damage of the basic attack itself.{{bug|2}}
+* The attack's animation can be cancelled by casting {{ai|Decimate|Darius}}, but the attack will still land.
+* The cooldown reduction and mana refund will not trigger when killing [[jungle plants]].
+}}

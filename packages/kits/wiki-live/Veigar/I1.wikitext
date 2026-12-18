@@ -1,0 +1,15 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Phenomenal Evil Power|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Veigar
+|skill        = I
+|icon         = false
+|icon2        = Phenomenal Evil Power.png
+|blurb        = {{sbc|Innate:}} {{ci|Veigar}} generates a {{tip|stack}} of ''Phenomenal Evil'' for each enemy {{tip|champion}} hit by his {{tip|abilities}}, and more stacks when he scores an enemy champion {{tip|takedown}}.
+|blurb4      = {{sbc|Phenomenal Evil:}} For each stack, '''Veigar''' gains {{as|{{sti|ability power}}}}.
+|description  = {{sbc|Innate:}} '''Veigar''' generates a {{tip|stack}} of ''Phenomenal Evil'' for each enemy {{tip|champion}} hit by his {{tip|abilities}}, and 5 stacks whenever he scores an enemy champion {{tip|takedown}}.
+|description2 = {{sbc|Phenomenal Evil:}} For each stack, '''Veigar''' gains {{sti|AP|{{as|1 ability power}}}}.
+|targeting    = Passive
+|affects      = Self
+|notes        =
+* The two effects stack, granting 6 stacks for each enemy champion taken down by an ability, 7 with {{ai|Baleful Strike|Veigar}}.
+* '''Veigar's''' abilities do not have to deal damage nor affect their targets to grant a stack.
+}}

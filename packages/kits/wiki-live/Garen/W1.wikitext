@@ -1,0 +1,35 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Courage|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Garen
+|skill        = W
+|icon         = false
+|blurb        = {{sbc|Passive:}} {{ci|Garen}} permanently gains '''bonus''' {{as|{{sti|armor}}}} and {{sti|magic resistance|{{as|magic resist}}}} by killing enemies, up to a cap. Upon reaching the cap, he gains another permanent boost to these defenses.
+|blurb2       = {{sbc|Active:}} '''Garen''' reduces incoming damage for a few seconds. He also briefly gains a {{tip|shield}} and increased {{tip|tenacity}}.
+|description  = {{sbc|Passive:}} Whenever '''Garen''' kills an enemy, he generates a {{tip|stack}} of ''Courage'', stacking up to 150 times.
+|description2 = {{sbc|Courage:}} For each stack, '''Garen''' gains {{sti|armor|{{as|{{fd|0.2}} '''bonus''' armor}}}} and {{sti|mr|{{as|{{fd|0.2}} '''bonus''' magic resistance}}}}, up to a maximum of 30 '''bonus''' resistances each.
+|icon3        = Courage.png
+|description3 = {{sbc|Active:}} '''Garen''' reduces incoming damage for 4 seconds. For the first {{fd|0.75}} seconds, '''Garen''' additionally grants himself a {{tip|shield}} and 60% {{tip|tenacity}}.
+|leveling3    = {{st|Damage Reduction|{{ap|25 to 41}}%}}
+{{st|Shield Strength|{{ap|65 to 145}} {{as|(+ 18% '''bonus''' health)}}}}
+|cooldown     = {{ap|22 to 12}}
+|cdstart      = on-cast
+|cast time    = none
+|targeting    = Auto
+|affects      = Self 
+|notes        = 
+* ''Courage's'' '''bonus''' resistances can be obtained by any of '''Garen's''' damage sources (basic attacks, abilities, summoner spells, runes, item actives).
+** This does not include ''last hits'' transferred to '''Garen''' artificially.
+* The kills on these enemy unit types count towards ''Courage'' stacks:
+** {{tip|champion|Champions}} (Only [[kill]]s, [[assist]]s don't grant stacks)
+** All {{tip|minions}} and {{tip|monster|monsters}}
+** [[Champion summoned units]] (e.g. {{ai|Noxious Trap|Teemo}}, {{ai|Powder Keg|Gangplank}})
+** All {{tip|pet|pets}} and {{tip|clone|clones}}.
+*** The bonus is equal for all these units; ''large'' units do not grant a larger bonus.
+* The kills on these enemy unit types do '''not''' count towards ''Courage'' stacks:
+** {{tip|Wards}}.
+** {{tip|Turrets}} (including {{ai|Shurima's Legacy|Azir|Sun Disk}}) and other {{tip|structures}}
+** [[Jungle plants]].
+** Units destroyed by 'trampling' such as {{cai|Rampant Growth|Zyra|seeds}}, {{cai|Cell Division|Zac|goo}} or {{cai|Tunnel|Rek'Sai|tunnels}}.
+** {{cai|I|Illaoi|Tentacles}} and {{cai|Dark Procession|Yorick}}
+* ''Courage'' will only grant bonus resistances from units killed by '''Garen''' himself. {{ii|Eye of the Herald}} does not count.
+* The {{tip|Tenacity}} increase {{tip|stacks additively}} with the ''tenacity reduction'' from {{tip|Brittle}}, but multiplicatively with other sources.
+}}

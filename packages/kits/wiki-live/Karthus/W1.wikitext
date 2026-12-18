@@ -1,0 +1,21 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Wall of Pain|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Karthus
+|skill        = W
+|icon         = Wall of Pain.png
+|blurb        = {{sbc|Active:}} {{ci|Karthus}} erects a wall of pain at the target location that lasts a few seconds, enemies that touch it suffer reduced {{sti|magic penetration|{{as|magic resistance}}}} and become {{tip|slow|slowed}} for a few seconds.
+|description  = {{sbc|Active:}} '''Karthus''' erects a wall of pain at the target location perpendicular to his facing that lasts 5 seconds, granting {{tip|sight}} around its pillars and center.
+|leveling     = {{st|Wall Length|{{ap|800 to 1200}} units}}
+|description2 = Enemies that touch the wall are inflicted with {{sti|magic penetration|{{as|25% magic resistance reduction}}}} and become {{tip|slow|slowed}} for 5 seconds, decaying over the duration. This can affect enemies only once per cast.
+|leveling2    = {{st|Slow|{{ap|40 to 80}}%|Reduced Slow|{{ap|40/2 to 80/2}}%}}
+|cast time    = {{fd|0.25}}
+|cooldown     = 15
+|cost         = 70
+|costtype     = Mana
+|target range = 1000
+|targeting    = Location
+|affects      = Enemies
+|spelleffects = 
+|spellshield  = False
+|outofrange   = walk to location
+|notes        = 
+}}

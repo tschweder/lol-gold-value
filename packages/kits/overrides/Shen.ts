@@ -1,0 +1,4 @@
+import type { ChampionOverride } from '../src/lib/override.ts';
+// Evidence: wiki Shen/Twilight Assault (next 3 attacks), Stand United (global ally shield, 3 s channel; grows with missing health).
+// QA round 2 (audit B3 / release-fixlist D6): wiki Shadow Dash passive: "Dealing damage with Twilight Assault or Shadow Dash restores 30 to 50 energy" (levels 1/4/12).
+export default { id: 'Shen', resourceRefundPerSecond: 8, resourceRefundWhy: 'damage with Twilight Assault or Shadow Dash restores 40 energy at level 11; one of each per 10 s fight', abilities: { Q: { mix: [{ of: [[0, 3]] }], maxTargets: 1, notes: ['bonus damage on Shen\'s next three attacks: one target (QA: the area tag belongs to the blade pull and multiplied the damage by the targets hit)'] }, R: { trusted: true, maxTargets: 1 } } } satisfies ChampionOverride;

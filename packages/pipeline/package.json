@@ -1,0 +1,8 @@
+{
+  "name": "@lolgv/pipeline",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Gold Value item pipeline: raw snapshot -> data/generated/items.json, icons, model inputs, validation",
+  "engines": { "node": ">=24" }
+}

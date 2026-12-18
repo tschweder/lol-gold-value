@@ -1,0 +1,35 @@
+<!-- The following values are defined as parameters.
+-->{{#vardefine:e_ad|1.1}}<!-- Total AD ratio of the attack as a DECIMAL
+-->{{{{{1<noinclude>|Ability data</noinclude>}}}|Relentless Force|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Vi
+|skill        = E
+|icon         = Relentless Force 2.png
+|blurbicon = Relentless Force.png
+|blurb        = {{sbc|Active:}} {{cis|Vi}} next basic attack gains {{sti|range|'''bonus''' range}} and deals {{as|'''modified''' physical damage}} to enemies hit in a cone.
+|blurb2      = '''Vi''' periodically stocks a charge of ''Relentless Force'', up to a maximum of 2.
+|description  = {{sbc|Active:}} '''Vi''' empowers her next basic attack within 6 seconds to have an {{tip|uncancellable windup}}, gain {{sti|range|50 '''bonus''' range}} and trigger a blast in the target's direction that deals {{as|'''modified''' physical damage}} to enemies hit in a cone.<br><br>''Relentless Force'' can {{tip|critically strike}} for {{as|{{critical damage|{{ccd|Vi|crit_base}}|100|base=100}}|critical damage}} {{as|AD}} {{as|'''bonus''' physical damage}} against the primary target. Secondary targets take the same damage but do not count as being critically struck.
+|leveling     = {{st|Physical Damage|{{ap|10 to 110}} {{as|(+ {{#expr:{{#var:e_ad}}*100}}% AD)}} {{as|(+ 100% AP)}}}}
+|icon2        = Relentless Force.png
+|description2 = '''Vi''' periodically [[stock]]s a ''Relentless Force'' charge, up to a maximum of 2.
+|description3 = ''Relentless Force {{tip|basic attack reset|resets}} '''Vi's''' basic attack timer.''
+|static       = 1
+|cdstart      = post-effect
+|recharge     = {{ap|12 to 8}}
+|cost         = {{ap|26 to 50}}
+|costtype     = Mana + 1 charge
+|effect radius= {{tip|er|icononly = true}} 600
+|angle        = <!--{{tip|er|icononly = true}} X{{degree}}-->
+|targeting    = Auto
+|cast time = none
+|affects      = Enemies
+|damagetype   = physical
+|spelleffects = special
+|parry        = true
+|spellshield  = special
+|notes        = 
+* Applies {{tip|spell damage}} to the primary target, applies {{tip|basic damage}} required effects on the primary target, and applies {{tip|area damage}} to secondary targets.
+* The empowered attack has the same windup time as '''Vi's''' basic attacks.
+* {{tip|Spell shield}} will block damage to secondary targets, but not to the primary target.
+* ''Relentless Force'' will only apply a stack of {{ai|Denting Blows|Vi}} to the primary target.
+* If the ''Relentless Force'' buff is about to run out as '''Vi''' starts the attack windup, the duration will be updated and extended to allow '''Vi''' to still sucessfully attack.
+}}

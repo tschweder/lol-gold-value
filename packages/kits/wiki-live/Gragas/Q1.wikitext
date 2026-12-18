@@ -1,0 +1,41 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Barrel Roll|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Gragas
+|skill        = Q
+|icon         = Barrel Roll.png
+|blurbicon    = Barrel Roll.png
+|blurb        = {{sbc|Active:}} {{ci|Gragas}} rolls a cask to the target location that lingers for a short time before exploding. ''Barrel Roll'' can be recast within the duration once it fully travels.
+|blurb2       = {{sbc|Recast:}} '''Gragas''' detonates the cast, dealing {{as|magic damage}} and {{tip|slow|slowing}} nearby enemies. The effects are increased based on how long the cask lingered.
+|description  = {{sbc|Active:}} '''Gragas''' rolls a cask to the target location, remaining there for 4 seconds and granting {{tip|sight}} of the area. Upon arrival, the cask starts to ferment over the first 2 seconds of its duration to increase its {{ccs|damage|magic}} and the effectiveness of its {{tip|slow}}, up to a maximum of 150% of their initial values. ''Barrel Roll'' can be recast at any time within its duration after the cask has fully travelled, and does so automatically after its duration ends.
+|icon2        = Barrel Roll 2.png
+|description2 = {{sbc|Recast:}} '''Gragas''' detonates the cask, dealing {{as|magic damage}} to nearby enemies, reduced by 30% against {{tip|minion|minions}}, and {{tip|slow|slowing}} them for 2 seconds.
+|leveling2    = {{st|Minimum Magic Damage|{{ap|80 to 240}} {{as|(+ 80% AP)}}|Maximum Magic Damage|{{ap|80*1.5 to 240*1.5}} {{as|(+ 120% AP)}}}}
+{{st|Minimum Minion Damage|{{ap|80*0.7 to 240*0.7}} {{as|(+ 56% AP)}}|Maximum Minion Damage|{{ap|80*1.5*0.7 to 240*1.5*0.7}} {{as|(+ 84% AP)}}}}
+{{st|Minimum Slow|{{ap|40 to 60}}%|Maximum Slow|{{ap|40*1.5 to 60*1.5}}%}}
+|cooldown     = {{ap|10 to 6}}
+|cdstart      = on-cast
+|cast time    = {{fd|0.25}}
+|cost         = 80
+|costtype     = Mana
+|target range = 850
+|effect radius= 250
+|speed        = 1000
+|targeting    = [[Location-targeted|Location]] / [[Auto-targeted|Auto]]
+|affects      = Enemies
+|damagetype   = Magic
+|spellshield  = True
+|spelleffects = Area of effect
+|projectile   = True
+|grounded     = 
+|knockdown    = 
+|outofrange   = Walk in range of the target location to cast (first cast)
+|notes        = 
+*The initial cast counts as an ability activation for the purposes of on-cast effects such as {{tip|Spellblade}} and triggering {{ais|Force Pulse|Kassadin}} passive.
+**Deactivating the ability manually does not.
+* The cask ignores unit and terrain collision therefore it will only stop once it reaches the target location.
+** On arrival the cask will begin to glow ever brighter as it ferments until it turns bright red.
+* ''Barrel Roll'' has an internal cooldown while traveling so that '''Gragas''' may only make it explode on arrival.
+* The charge-up countdown will only start once the cask stops rolling.
+{{Effect at cast time end}}
+* The ability will not preserve the caster's facing direction when using {{si|Flash}} and similar effects.
+
+}}

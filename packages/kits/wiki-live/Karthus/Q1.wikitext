@@ -1,0 +1,27 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Lay Waste|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Karthus
+|skill        = Q
+|icon         = Lay Waste.png
+|blurb        = {{sbc|Active:}} {{ci|Karthus}} conjures a delayed blast at the target location that deals {{as|magic damage}} to all enemies within, {{ccs|doubled|magic}} when only one target is struck.
+|description  = {{sbc|Active:}} '''Karthus''' conjures a blast at the target location that detonates after {{tt|{{rutngt|0.5}}{{minus}}{{rutngt|0.75}}|See notes}}, granting {{tip|sight}} of the area and dealing {{as|magic damage}} to all enemies within, {{ccs|doubled|magic}} when only one target is struck.
+|leveling     = {{st|Magic Damage|{{ap|40 to 116}} {{as|(+ 35% AP)}}}}
+{{st|Isolated Enhanced Damage|{{ap|40*2 to 116*2}} {{as|(+ {{ap|35*2}}% AP)}}}}
+|cooldown     = 1
+|cast time    = {{fd|0.25}}
+|cost         = {{ap|20 to 40}}
+|costtype     = Mana
+|target range = 875
+|effect radius= {{tip|cr|icononly = true}} 160
+|targeting    = Location
+|affects      = Enemies
+|damagetype   = Magic
+|spelleffects = Special
+|spellshield  = True
+|outofrange   = Walk in range of the target location to cast<br><br>During ''{{ai|Death Defied|Karthus}}'', target at maximum range (clamped)
+|notes  = 
+{{always quickcast}}
+* The delay between the cast and the detonation is inconsistent, but always matches up with the VFX.{{bug}}
+** {{ais|Defile|Karthus}} ticks beyond the first has a similar issue.
+* Applies {{tip|spell damage}} if it hits a single target and {{tip|area damage}} if it hits multiple targets.
+** ''Lay Waste'' also plays a different sound effect when it only hits one target.
+}}

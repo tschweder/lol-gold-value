@@ -1,0 +1,1229 @@
+{
+ "note": "Hand-written verdicts for scripts/plausibility.ts (second QA pass, 2026-12-04). verdict: fixed = a real error that was corrected at its source (the flag is no longer raised); false-positive = the flagged number is right; accepted-approximation = a modelling choice that the reviewer left in place and explains.",
+ "verdicts": {
+  "Akali.Q:cost-decreases": {
+   "verdict": "false-positive",
+   "note": "The ability really gets cheaper with rank.",
+   "evidence": "Data Dragon cost array = wiki cost per rank (wiki-crosscheck.json: cost \"match\"); bin mana array agrees"
+  },
+  "Akshan.W:cost-decreases": {
+   "verdict": "false-positive",
+   "note": "The ability really gets cheaper with rank.",
+   "evidence": "Data Dragon cost array = wiki cost per rank (wiki-crosscheck.json: cost \"match\"); bin mana array agrees"
+  },
+  "Ashe.W:cost-decreases": {
+   "verdict": "false-positive",
+   "note": "The ability really gets cheaper with rank.",
+   "evidence": "Data Dragon cost array = wiki cost per rank (wiki-crosscheck.json: cost \"match\"); bin mana array agrees"
+  },
+  "Azir.W:cost-decreases": {
+   "verdict": "false-positive",
+   "note": "The ability really gets cheaper with rank.",
+   "evidence": "Data Dragon cost array = wiki cost per rank (wiki-crosscheck.json: cost \"match\"); bin mana array agrees"
+  },
+  "Darius.E:cost-decreases": {
+   "verdict": "false-positive",
+   "note": "The ability really gets cheaper with rank.",
+   "evidence": "Data Dragon cost array = wiki cost per rank (wiki-crosscheck.json: cost \"match\"); bin mana array agrees"
+  },
+  "Darius.R:cost-decreases": {
+   "verdict": "false-positive",
+   "note": "The ability really gets cheaper with rank.",
+   "evidence": "Data Dragon cost array = wiki cost per rank (wiki-crosscheck.json: cost \"match\"); bin mana array agrees"
+  },
+  "Draven.W:cost-decreases": {
+   "verdict": "false-positive",
+   "note": "The ability really gets cheaper with rank.",
+   "evidence": "Data Dragon cost array = wiki cost per rank (wiki-crosscheck.json: cost \"match\"); bin mana array agrees"
+  },
+  "Gangplank.Q:cost-decreases": {
+   "verdict": "false-positive",
+   "note": "The ability really gets cheaper with rank.",
+   "evidence": "Data Dragon cost array = wiki cost per rank (wiki-crosscheck.json: cost \"match\"); bin mana array agrees"
+  },
+  "Hecarim.Q:cost-decreases": {
+   "verdict": "false-positive",
+   "note": "The ability really gets cheaper with rank.",
+   "evidence": "Data Dragon cost array = wiki cost per rank (wiki-crosscheck.json: cost \"match\"); bin mana array agrees"
+  },
+  "Kayle.R:cost-decreases": {
+   "verdict": "false-positive",
+   "note": "The ability really gets cheaper with rank.",
+   "evidence": "Data Dragon cost array = wiki cost per rank (wiki-crosscheck.json: cost \"match\"); bin mana array agrees"
+  },
+  "Kennen.Q:cost-decreases": {
+   "verdict": "false-positive",
+   "note": "The ability really gets cheaper with rank.",
+   "evidence": "Data Dragon cost array = wiki cost per rank (wiki-crosscheck.json: cost \"match\"); bin mana array agrees"
+  },
+  "Lucian.E:cost-decreases": {
+   "verdict": "false-positive",
+   "note": "The ability really gets cheaper with rank.",
+   "evidence": "Data Dragon cost array = wiki cost per rank (wiki-crosscheck.json: cost \"match\"); bin mana array agrees"
+  },
+  "Mel.W:cost-decreases": {
+   "verdict": "false-positive",
+   "note": "The ability really gets cheaper with rank.",
+   "evidence": "Data Dragon cost array = wiki cost per rank (wiki-crosscheck.json: cost \"match\"); bin mana array agrees"
+  },
+  "MonkeyKing.W:cost-decreases": {
+   "verdict": "false-positive",
+   "note": "The ability really gets cheaper with rank.",
+   "evidence": "Data Dragon cost array = wiki cost per rank (wiki-crosscheck.json: cost \"match\"); bin mana array agrees"
+  },
+  "Nilah.W:cost-decreases": {
+   "verdict": "false-positive",
+   "note": "The ability really gets cheaper with rank.",
+   "evidence": "Data Dragon cost array = wiki cost per rank (wiki-crosscheck.json: cost \"match\"); bin mana array agrees"
+  },
+  "Quinn.R:cost-decreases": {
+   "verdict": "false-positive",
+   "note": "The ability really gets cheaper with rank.",
+   "evidence": "Data Dragon cost array = wiki cost per rank (wiki-crosscheck.json: cost \"match\"); bin mana array agrees"
+  },
+  "Ryze.Q:cost-decreases": {
+   "verdict": "false-positive",
+   "note": "The ability really gets cheaper with rank.",
+   "evidence": "Data Dragon cost array = wiki cost per rank (wiki-crosscheck.json: cost \"match\"); bin mana array agrees"
+  },
+  "Shaco.W:cost-decreases": {
+   "verdict": "false-positive",
+   "note": "The ability really gets cheaper with rank.",
+   "evidence": "Data Dragon cost array = wiki cost per rank (wiki-crosscheck.json: cost \"match\"); bin mana array agrees"
+  },
+  "Shen.Q:cost-decreases": {
+   "verdict": "false-positive",
+   "note": "The ability really gets cheaper with rank.",
+   "evidence": "Data Dragon cost array = wiki cost per rank (wiki-crosscheck.json: cost \"match\"); bin mana array agrees"
+  },
+  "TahmKench.Q:cost-decreases": {
+   "verdict": "false-positive",
+   "note": "The ability really gets cheaper with rank.",
+   "evidence": "Data Dragon cost array = wiki cost per rank (wiki-crosscheck.json: cost \"match\"); bin mana array agrees"
+  },
+  "Taliyah.W:cost-decreases": {
+   "verdict": "false-positive",
+   "note": "The ability really gets cheaper with rank.",
+   "evidence": "Data Dragon cost array = wiki cost per rank (wiki-crosscheck.json: cost \"match\"); bin mana array agrees"
+  },
+  "Teemo.R:cost-decreases": {
+   "verdict": "false-positive",
+   "note": "The ability really gets cheaper with rank.",
+   "evidence": "Data Dragon cost array = wiki cost per rank (wiki-crosscheck.json: cost \"match\"); bin mana array agrees"
+  },
+  "Urgot.W:cost-decreases": {
+   "verdict": "false-positive",
+   "note": "The ability really gets cheaper with rank.",
+   "evidence": "Data Dragon cost array = wiki cost per rank (wiki-crosscheck.json: cost \"match\"); bin mana array agrees"
+  },
+  "Xayah.W:cost-decreases": {
+   "verdict": "false-positive",
+   "note": "The ability really gets cheaper with rank.",
+   "evidence": "Data Dragon cost array = wiki cost per rank (wiki-crosscheck.json: cost \"match\"); bin mana array agrees"
+  },
+  "Zed.Q:cost-decreases": {
+   "verdict": "false-positive",
+   "note": "The ability really gets cheaper with rank.",
+   "evidence": "Data Dragon cost array = wiki cost per rank (wiki-crosscheck.json: cost \"match\"); bin mana array agrees"
+  },
+  "Zed.W:cost-decreases": {
+   "verdict": "false-positive",
+   "note": "The ability really gets cheaper with rank.",
+   "evidence": "Data Dragon cost array = wiki cost per rank (wiki-crosscheck.json: cost \"match\"); bin mana array agrees"
+  },
+  "Zeri.E:cost-decreases": {
+   "verdict": "false-positive",
+   "note": "The ability really gets cheaper with rank.",
+   "evidence": "Data Dragon cost array = wiki cost per rank (wiki-crosscheck.json: cost \"match\"); bin mana array agrees"
+  },
+  "Amumu.R:cost-high": {
+   "verdict": "false-positive",
+   "note": "Real cost 100/150/200 mana.",
+   "evidence": "Data Dragon = wiki (wiki-crosscheck cost \"match\")"
+  },
+  "Zilean.R:cost-high": {
+   "verdict": "false-positive",
+   "note": "Real cost 125/150/175 mana.",
+   "evidence": "Data Dragon = wiki (wiki-crosscheck cost \"match\")"
+  },
+  "Shen.E:cost-high": {
+   "verdict": "false-positive",
+   "note": "150 Energy of a 400 Energy pool (the threshold was written for mana).",
+   "evidence": "Data Dragon = wiki (cost \"match\")"
+  },
+  "Shen.Q:cost-high": {
+   "verdict": "false-positive",
+   "note": "140-100 Energy of a 400 Energy pool.",
+   "evidence": "Data Dragon = wiki (cost \"match\")"
+  },
+  "Kassadin.R:cost-high": {
+   "verdict": "accepted-approximation",
+   "note": "New in the second pass: the cost is the average of a Riftwalk chain cast on cooldown through a 10 s fight (40 x 2^stacks: 93.3 / 150 / 313.3 by rank). The base cost in the game data is 40.",
+   "evidence": "wiki Riftwalk cost 40 x 2^stacks (max 4 stacks, 15 s); bin RBaseCost 40, RStackDuration 15, MaxStacks 4"
+  },
+  "KogMaw.R:cost-high": {
+   "verdict": "accepted-approximation",
+   "note": "New in the second pass: the cost is the average of a chain cast on cooldown through a 10 s fight (+40 per stack within 8 s, max 400: 140 / 180 / 236 by rank). The base cost in the game data is 40.",
+   "evidence": "wiki Living Artillery cost 40 to 400 by stacks; bin BaseCost 40, ManaCostCap 400, ManaCostDuration 8"
+  },
+  "Lucian.R.parts[0]:damage-high": {
+   "verdict": "false-positive",
+   "note": "Total of all 22 shots (before hitShare 0.6). Second pass: maxTargets 1 added (each shot stops at the first enemy).",
+   "evidence": "bin TotalDamage"
+  },
+  "MissFortune.R.parts[0]:damage-high": {
+   "verdict": "false-positive",
+   "note": "Total of all waves (before hitShare 0.5).",
+   "evidence": "bin TotalPhysicalDamage"
+  },
+  "MonkeyKing.R.parts[0]:damage-high": {
+   "verdict": "false-positive",
+   "note": "Same 1.5-cast total.",
+   "evidence": "wiki Cyclone \"Maximum Total Physical Damage\""
+  },
+  "DrMundo.R.parts[1]:coeff-maxHealth": {
+   "verdict": "false-positive",
+   "note": "A fraction, not a percent slip: Maximum Dosage regenerates 20/40/60% of his max health over 10 s.",
+   "evidence": "bin MaxHealthHoT 0.2/0.4/0.6, Duration 10; tooltip \"regenerating {maxhealthhot*100}% max Health over {duration} seconds\""
+  },
+  "DrMundo.R.parts[1]:heal-high": {
+   "verdict": "false-positive",
+   "note": "60% of max health over 10 s at rank 3 is the real value (it is a self heal: counted on the defensive side).",
+   "evidence": "bin MaxHealthHoT"
+  },
+  "Fiddlesticks.R.parts[0]:damage-high": {
+   "verdict": "false-positive",
+   "note": "Total of the 5 s Crowstorm (before hitShare 0.6).",
+   "evidence": "bin TotalDamage = 750..1750 + 2.5 AP over Duration 5"
+  },
+  "Heimerdinger.R.parts[0]:damage-high": {
+   "verdict": "false-positive",
+   "note": "Maximum of the upgraded rocket barrage (before hitShare 0.5).",
+   "evidence": "bin WUltTotalDamage = 503..892 + 1.83 AP"
+  },
+  "Katarina.R.parts[0]:damage-high": {
+   "verdict": "false-positive",
+   "note": "15 daggers over 2.5 s (before hitShare 0.6).",
+   "evidence": "bin TotalDamageCalc = 375..750 + 2.85 AP"
+  },
+  "Kennen.R.parts[0]:damage-high": {
+   "verdict": "false-positive",
+   "note": "Single-target total of the storm: 7.5 x one bolt (before hitShare 0.6).",
+   "evidence": "wiki Slicing Maelstrom \"Total Single-Target Damage\" 40-120 x 7.5 (+187.5% AP)"
+  },
+  "Nasus.R.parts[1]:damage-high": {
+   "verdict": "false-positive",
+   "note": "3/4/5% (+1% per 100 AP) of max health per second for the 15 s of the ultimate (before hitShare 0.6); the engine caps it at the fight length.",
+   "evidence": "bin DamageCalc 0.03..0.05 + 0.0001 AP per second, Duration 15"
+  },
+  "Nunu.R.parts[1]:damage-high": {
+   "verdict": "false-positive",
+   "note": "Fully channelled Absolute Zero (before hitShare 0.5).",
+   "evidence": "bin MaximumDamage = 750..1450 + 3 AP"
+  },
+  "Renekton.R.parts[0]:damage-high": {
+   "verdict": "false-positive",
+   "note": "New after the fix: 60/150/240 (+10% AP +10% bonus AD) per second for the full 15 s (before hitShare 0.6); the engine caps per-second parts at the fight length. Before the fix the same number was counted once.",
+   "evidence": "wiki Dominus \"Total Magic Damage\" 30-120 x 30 ticks (+150% bonus AD)(+150% AP)"
+  },
+  "Rumble.R.parts[0]:damage-high": {
+   "verdict": "false-positive",
+   "note": "4.5 s of the burning trail (before hitShare 0.5).",
+   "evidence": "bin DamagePerSecond 120..280 + 0.4 AP, TrailDuration 4.5; TotalDamage 540..1260 + 1.8 AP"
+  },
+  "Viktor.R.parts[1]:damage-high": {
+   "verdict": "false-positive",
+   "note": "Six storm ticks over 6.5 s (before hitShare 0.6).",
+   "evidence": "wiki Arcane Storm \"Total Magic Damage\" 100+65x6 to 250+145x6"
+  },
+  "Xerath.R.parts[0]:damage-high": {
+   "verdict": "false-positive",
+   "note": "4/5/6 shots (before hitShare 0.6).",
+   "evidence": "wiki Rite of the Arcane \"Total Magic Damage\" 170x4 | 220x5 | 270x6 (+45% AP per shot)"
+  },
+  "AurelionSol.Q:fight-total-high": {
+   "verdict": "accepted-approximation",
+   "note": "Breath of Light is a continuous beam (unlimited channel at rank 5): damage per second + a burst every second. Second pass: cooldownStartsOnEnd and maxTargets 1 added (the first pass let it run on 1.5 targets with no gap: 3521 of his 4094 offense).",
+   "evidence": "wiki Breath of Light: 45-105 (+55% AP) per second, burst 60-100 (+30% AP) each full second"
+  },
+  "Azir.passive.parts[0]:fight-total-high": {
+   "verdict": "accepted-approximation",
+   "note": "Sand Soldier stabs are his basic attack. Second pass: the part now carries -100% AD because the stab replaces his own attack.",
+   "evidence": "wiki Arise!: 0-72 by level + 50-110 by rank (+35-65% AP) per stab"
+  },
+  "Cassiopeia.E:fight-total-high": {
+   "verdict": "false-positive",
+   "note": "Twin Fang really has a 0.75 s cooldown; the engine limits casts to one per second and by mana.",
+   "evidence": "bin Cooldown 0.75 = wiki; 50-99 by level (+20% AP) + 20-120 (+45% AP) on poisoned targets"
+  },
+  "Draven.passive.parts[0]:fight-total-high": {
+   "verdict": "false-positive",
+   "note": "Spinning Axe bonus on 75% of his attacks: that is where his damage comes from.",
+   "evidence": "wiki Spinning Axe: 40-60 (+75-115% bonus AD) per axe attack"
+  },
+  "Teemo.passive.parts[0]:fight-total-high": {
+   "verdict": "false-positive",
+   "note": "Toxic Shot impact on every attack (9-65 + 30% AP) at 1.7 attacks per second with the AP loadout.",
+   "evidence": "bin ImpactCalculatedDamage 9..65 + 0.3 AP + 0.05 bonus AD"
+  },
+  "Urgot.passive.parts[0]:fight-total-high": {
+   "verdict": "accepted-approximation",
+   "note": "Echoing Flames per leg: 40-100% AD + 2-6% max health; two of the six legs kept cycling on the target (per-leg cooldown 30-2.5 s). The number of legs used is a judgment call of the first pass.",
+   "evidence": "bin passive ADDamage, PercentHPRatio, PerLegCD"
+  },
+  "Belveth.passive.parts[0]:damage-low": {
+   "verdict": "fixed",
+   "note": "REAL ERROR. The R passive on-hit true damage stacks: every hit on the marked target adds a stack that increases the damage by the same value. The tooltip heuristic counted one stack on every hit.",
+   "before": "0..6 + 0..0.03 bonusAd per hit (level 18)",
+   "after": "x5 (average of the 1st-9th hit of a fight): 10/20/30 + 15% bonus AD by R rank",
+   "evidence": "wiki Endless Banquet: \"Every attack on-hit against the marked target deals bonus true damage and generates a stack ... that increases this damage by the same value\"; bin FinalOnHitDamage 2/4/6 + 3% bonus AD"
+  },
+  "Gnar.passive.parts[0]:damage-low": {
+   "verdict": "false-positive",
+   "note": "Hyper flat part is 0/10/20/30/40 (+100% AP) every third hit, i.e. 0-13 per hit: tiny at W rank 1-2 by design; the %-max-health part (6-14% every third hit) is the second part.",
+   "evidence": "wiki Hyper: 0-40 (+100% AP) + 6-14% of max health"
+  },
+  "Sona.Q.parts[1]:damage-low": {
+   "verdict": "false-positive",
+   "note": "The Hymn of Valor aura on-hit bonus for allies (10-30 + 10% AP) is a small number by design.",
+   "evidence": "bin TotalOnHitDamage 10..30 + 0.1 AP"
+  },
+  "Yone.W.parts[0]:damage-low": {
+   "verdict": "false-positive",
+   "note": "Spirit Cleave deals 10-50 flat damage split evenly into a physical and a magic half (5-25 each); the %-max-health halves are separate parts.",
+   "evidence": "bin BaseDamage 10..50, MaxHealthDamage 0.08..0.12 (wiki: 4-6% per damage type)"
+  },
+  "Yone.W.parts[2]:damage-low": {
+   "verdict": "false-positive",
+   "note": "Magic half of the same 10-50 flat damage.",
+   "evidence": "bin BaseDamage"
+  },
+  "TahmKench.R.parts[1]:shield-high": {
+   "verdict": "false-positive",
+   "note": "Devour on an ally: 650/800/950 (+100% AP) shield is the real value (compared here with Tahm Kench's own level-6 health); counted on half of the casts.",
+   "evidence": "wiki Devour \"Shield Strength 650 to 950 (+100% AP)\"; bin TotalShield"
+  },
+  "Zilean.R.parts[0]:heal-high": {
+   "verdict": "false-positive",
+   "note": "Chronoshift revive heal 600/850/1100 (+200% AP) is the real value; counted on half of the casts.",
+   "evidence": "wiki Chronoshift; bin RTotalHeal"
+  },
+  "Kassadin.R:ultimate-short-cooldown": {
+   "verdict": "false-positive",
+   "note": "Riftwalk really has a 5/3.5/2 s cooldown; it is limited by its doubling mana cost, which the second pass now models (see Kassadin.R:cost-high).",
+   "evidence": "bin Cooldown = wiki"
+  },
+  "KogMaw.R:ultimate-short-cooldown": {
+   "verdict": "false-positive",
+   "note": "Living Artillery really has a 2/1.5/1 s cooldown; limited by its stacking mana cost, now modelled (see KogMaw.R:cost-high).",
+   "evidence": "bin Cooldown = wiki"
+  },
+  "Samira.R:ultimate-short-cooldown": {
+   "verdict": "accepted-approximation",
+   "note": "15 s is a modelling value set in the second pass (game: 5 s static, gated by an S Style rank). With 5 s the engine fired it three times per fight.",
+   "evidence": "wiki Inferno Trigger: static cooldown 5, cost \"6 Style\""
+  },
+  "Udyr.R:ultimate-short-cooldown": {
+   "verdict": "false-positive",
+   "note": "Udyr has no ultimate: R is a basic stance on a 6 s cooldown.",
+   "evidence": "wiki Wingborne Storm cooldown 6; 6 ranks"
+  },
+  "Cassiopeia.E:basic-very-short-cooldown": {
+   "verdict": "false-positive",
+   "note": "Real 0.75 s cooldown.",
+   "evidence": "bin = wiki"
+  },
+  "Taric.Q:cooldown-increases": {
+   "verdict": "accepted-approximation",
+   "note": "New in the second pass: the part is the full-stack heal (1-5 stacks by rank) and the cooldown the time to recharge all stacks (15 s each). The game cooldown is 3 s with 15 s per stack.",
+   "evidence": "bin StackCooldown 15, MaxCharges 1-5, MaxStackHealing"
+  },
+  "Azir.passive.parts[0]:negative-coeff-ad": {
+   "verdict": "accepted-approximation",
+   "note": "Deliberate (second pass): the soldier stab replaces Azir's own basic attack, so the on-hit part is entered relative to it (-100% AD), as Zeri's Burst Fire already was.",
+   "evidence": "overrides/Azir.ts"
+  },
+  "Alistar.E.parts[0]:duration-total": {
+   "verdict": "false-positive",
+   "note": "The base is the total over the duration, not a per-second value.",
+   "evidence": "bin TotalDamage 80..200 + 0.7 AP \"over {duration} seconds\" (5 s)"
+  },
+  "Briar.E.parts[2]:duration-total": {
+   "verdict": "false-positive",
+   "note": "The base is the total over the duration, not a per-second value.",
+   "evidence": "bin PercentMaxHPHeal 10-16% max health \"over 1 second\""
+  },
+  "Cassiopeia.Q.parts[0]:duration-total": {
+   "verdict": "false-positive",
+   "note": "The base is the total over the duration, not a per-second value.",
+   "evidence": "bin TooltipTotalDamage 65..205 + 0.75 AP over 3 s"
+  },
+  "Corki.E.parts[0]:duration-total": {
+   "verdict": "false-positive",
+   "note": "The base is the total over the duration, not a per-second value.",
+   "evidence": "bin TotalDamage 80..280 + 2.4 bonus AD over 4 s"
+  },
+  "Fiddlesticks.R.parts[0]:duration-total": {
+   "verdict": "false-positive",
+   "note": "The base is the total over the duration, not a per-second value.",
+   "evidence": "bin TotalDamage 750..1750 + 2.5 AP over 5 s (DamagePerSecond 150..350 is a different value)"
+  },
+  "Galio.Q.parts[1]:duration-total": {
+   "verdict": "false-positive",
+   "note": "The base is the total over the duration, not a per-second value.",
+   "evidence": "bin PercentSuperQDamageTT 8% (+4% per 100 AP) of max health over 2 s"
+  },
+  "Hecarim.W.parts[0]:duration-total": {
+   "verdict": "false-positive",
+   "note": "The base is the total over the duration, not a per-second value.",
+   "evidence": "bin TotalDamage 80..240 + 0.8 AP over 4 s"
+  },
+  "Janna.R.parts[0]:duration-total": {
+   "verdict": "false-positive",
+   "note": "The base is the total over the duration, not a per-second value.",
+   "evidence": "bin TotalHeal 300..600 + 1.5 AP over 3 s (HealPerSecond 100..200 + 0.5 AP is a different value)"
+  },
+  "Malzahar.E.parts[0]:duration-total": {
+   "verdict": "false-positive",
+   "note": "The base is the total over the duration, not a per-second value.",
+   "evidence": "bin TotalDamage 80..220 + 0.8 AP over 4 s"
+  },
+  "Malzahar.R.parts[0]:duration-total": {
+   "verdict": "false-positive",
+   "note": "The base is the total over the duration, not a per-second value.",
+   "evidence": "bin TotalDamageTooltip 125..275 + 0.8 AP over 2.5 s"
+  },
+  "Malzahar.R.parts[1]:duration-total": {
+   "verdict": "false-positive",
+   "note": "The base is the total over the duration, not a per-second value.",
+   "evidence": "bin ZoneDamageTooltip 10-20% (+3% per 100 AP) of max health over 5 s"
+  },
+  "MasterYi.W.parts[0]:duration-total": {
+   "verdict": "false-positive",
+   "note": "The base is the total over the duration, not a per-second value.",
+   "evidence": "bin TotalHeal 120..440 + 1 AP over 4 s"
+  },
+  "MonkeyKing.R.parts[0]:duration-total": {
+   "verdict": "false-positive",
+   "note": "The base is the total over the duration, not a per-second value.",
+   "evidence": "bin TotalDamageTT 2.75 AD + PercentHPDamageTT 8-16% over the 2 s spin (DamagePerSecondTotal 1.375 AD is a different value)"
+  },
+  "Nasus.E.parts[1]:duration-total": {
+   "verdict": "false-positive",
+   "note": "The base is the total over the duration, not a per-second value.",
+   "evidence": "bin TotalDotDamage 50..170 + 0.6 AP over 5 s"
+  },
+  "Nilah.R.parts[0]:duration-total": {
+   "verdict": "false-positive",
+   "note": "The base is the total over the duration, not a per-second value.",
+   "evidence": "bin DamagePerTickCalcTooltip 60..140 + 0.4 bonus AD = wiki 4 ticks x (15-35 + 10% bonus AD) over 1 s"
+  },
+  "Nocturne.E.parts[0]:duration-total": {
+   "verdict": "false-positive",
+   "note": "The base is the total over the duration, not a per-second value.",
+   "evidence": "bin TotalDamage 80..260 + 1 AP over the 2 s tether"
+  },
+  "Ornn.W.parts[0]:duration-total": {
+   "verdict": "false-positive",
+   "note": "The base is the total over the duration, not a per-second value.",
+   "evidence": "bin MaxPercentHPPerTickTooltip 12-16% of max health over 0.75 s (5 ticks of 2.4-3.2%)"
+  },
+  "Pantheon.E.parts[0]:duration-total": {
+   "verdict": "false-positive",
+   "note": "The base is the total over the duration, not a per-second value.",
+   "evidence": "bin DamageCalc 1.0 AD over the 1.5 s channel"
+  },
+  "Rell.R.parts[0]:duration-total": {
+   "verdict": "false-positive",
+   "note": "The base is the total over the duration, not a per-second value.",
+   "evidence": "bin TotalDamage 150..350 + 1.1 AP over 2 s (DamagePerSecond 75..175 is a different value)"
+  },
+  "Rumble.Q.parts[0]:duration-total": {
+   "verdict": "false-positive",
+   "note": "The base is the total over the duration, not a per-second value.",
+   "evidence": "bin FlatDamage / EmpoweredDamage are totals over the 3 s of Flamespitter"
+  },
+  "Soraka.Q.parts[1]:duration-total": {
+   "verdict": "false-positive",
+   "note": "The base is the total over the duration, not a per-second value.",
+   "evidence": "bin TotalHot 60..120 + 0.3 AP over 2.5 s"
+  },
+  "Teemo.R.parts[0]:duration-total": {
+   "verdict": "false-positive",
+   "note": "The base is the total over the duration, not a per-second value.",
+   "evidence": "bin TotalDamage 200..450 + 0.5 AP over 4 s"
+  },
+  "Velkoz.R.parts[0]:duration-total": {
+   "verdict": "false-positive",
+   "note": "The base is the total over the duration, not a per-second value.",
+   "evidence": "bin TotalDamage 450..950 + 1.25 AP \"a total of ... over 2.5 seconds\""
+  },
+  "Viktor.R.parts[1]:duration-total": {
+   "verdict": "false-positive",
+   "note": "The base is the total over the duration, not a per-second value.",
+   "evidence": "six ticks x SubsequentBurstDamage (65..145 + 0.35 AP) over 6.5 s = wiki total"
+  },
+  "Renekton.R.parts[0]:duration-total": {
+   "verdict": "fixed",
+   "note": "REAL ERROR. The Dominus aura number is damage PER SECOND (two ticks of 30/75/120 per second for 15 s); it was carried as the 15 s total, 15 times too small (R was 6% of his offense).",
+   "before": "damage:magic 60/150/240 + 0.1 ap + 0.1 bonusAd [dur15,share0.6] (not perSecond)",
+   "after": "damage:magic 60/150/240 + 0.1 ap + 0.1 bonusAd [/s,dur15,share0.6]",
+   "evidence": "bin TotalDamagePerSecond, TickRate 0.5; wiki \"Magic Damage Per Tick 30 to 120 (+5% bonus AD)(+5% AP)\", \"Total Magic Damage 30x30 to 120x30\""
+  },
+  "Renekton.R:per-second-wording": {
+   "verdict": "fixed",
+   "note": "Same error as Renekton.R.parts[0]:duration-total.",
+   "before": "no perSecond part",
+   "after": "aura part is perSecond",
+   "evidence": "tooltip: \"he deals {totaldamagepersecond} magic damage ... per second\""
+  },
+  "Bard.Q:per-second-wording": {
+   "verdict": "false-positive",
+   "note": "Tooltip wording only.",
+   "evidence": "regex hit on \"a second enemy\"; no per-second amount"
+  },
+  "Hwei.Q:per-second-wording": {
+   "verdict": "false-positive",
+   "note": "Tooltip wording only.",
+   "evidence": "the per-second lava damage belongs to Molten Fissure (QE); the kit models Devastating Fire (QQ) only (noted as approximate)"
+  },
+  "Irelia.E:per-second-wording": {
+   "verdict": "false-positive",
+   "note": "Tooltip wording only.",
+   "evidence": "\"for up to {buffduration} seconds\" / \"for {stunduration} seconds\": durations, no per-second amount"
+  },
+  "Jax.R:per-second-wording": {
+   "verdict": "false-positive",
+   "note": "Tooltip wording only.",
+   "evidence": "\"within {passivefallofftime} seconds\" (third-attack window); the passive damage is the on-hit passive, divided by three"
+  },
+  "Locke.W:per-second-wording": {
+   "verdict": "false-positive",
+   "note": "Tooltip wording only.",
+   "evidence": "the per-second amount is his own health COST (2% current health per second), not modelled; heals are per cast"
+  },
+  "MissFortune.E:per-second-wording": {
+   "verdict": "false-positive",
+   "note": "Tooltip wording only.",
+   "evidence": "the part is the 2 s total (bin TotalDamage 90..210 + 1.2 AP = 2 x TotalDamagePerSecond)"
+  },
+  "MonkeyKing.R:per-second-wording": {
+   "verdict": "false-positive",
+   "note": "Tooltip wording only.",
+   "evidence": "the part is the 2 s total (see MonkeyKing.R.parts[0]:duration-total)"
+  },
+  "Shyvana.E:per-second-wording": {
+   "verdict": "false-positive",
+   "note": "Tooltip wording only.",
+   "evidence": "the per-second trail belongs to Dragon Form (15-20 + 5% AP), which is not modelled (human form only, noted)"
+  },
+  "Urgot.W:per-second-wording": {
+   "verdict": "false-positive",
+   "note": "Tooltip wording only.",
+   "evidence": "\"3 times a second\" is the fire rate: the part is the 12-shot total of a 4 s cast"
+  },
+  "Viego.Q:per-second-wording": {
+   "verdict": "false-positive",
+   "note": "Tooltip wording only.",
+   "evidence": "no per-second amount (regex hit on \"a second time\")"
+  },
+  "Viktor.R:per-second-wording": {
+   "verdict": "false-positive",
+   "note": "Tooltip wording only.",
+   "evidence": "the part is the six-tick total over 6.5 s"
+  },
+  "Zilean.Q:per-second-wording": {
+   "verdict": "false-positive",
+   "note": "Tooltip wording only.",
+   "evidence": "\"after {fuseduration} seconds\": a delay, no per-second amount"
+  },
+  "Janna.R:ally-part-multiplied": {
+   "verdict": "false-positive",
+   "note": "Multiplying by the allies affected is correct here.",
+   "evidence": "Monsoon heals every nearby ally: area is right (second pass added hitShare 0.7 for the channel)"
+  },
+  "Kindred.R:ally-part-multiplied": {
+   "verdict": "false-positive",
+   "note": "Multiplying by the allies affected is correct here.",
+   "evidence": "everyone in the zone is healed"
+  },
+  "Lux.W:ally-part-multiplied": {
+   "verdict": "false-positive",
+   "note": "Multiplying by the allies affected is correct here.",
+   "evidence": "the wand shields every ally it passes through, twice"
+  },
+  "Milio.R:ally-part-multiplied": {
+   "verdict": "false-positive",
+   "note": "Multiplying by the allies affected is correct here.",
+   "evidence": "heals all nearby allies"
+  },
+  "Milio.W:ally-part-multiplied": {
+   "verdict": "false-positive",
+   "note": "Multiplying by the allies affected is correct here.",
+   "evidence": "the hearth heals allies near the followed champion"
+  },
+  "Nami.W:ally-part-multiplied": {
+   "verdict": "false-positive",
+   "note": "Multiplying by the allies affected is correct here.",
+   "evidence": "bounces ally-enemy-ally (up to 3 targets): about two allies healed or two enemies hit"
+  },
+  "Renata.E:ally-part-multiplied": {
+   "verdict": "false-positive",
+   "note": "Multiplying by the allies affected is correct here.",
+   "evidence": "shields every ally the missiles pass through"
+  },
+  "Senna.Q:ally-part-multiplied": {
+   "verdict": "false-positive",
+   "note": "Multiplying by the allies affected is correct here.",
+   "evidence": "heals every ally in the line"
+  },
+  "Senna.R:ally-part-multiplied": {
+   "verdict": "false-positive",
+   "note": "Multiplying by the allies affected is correct here.",
+   "evidence": "New after removing maxTargets 5: the global beam shields every ally; the engine counts the scenario's allies either way"
+  },
+  "Seraphine.W:ally-part-multiplied": {
+   "verdict": "false-positive",
+   "note": "Multiplying by the allies affected is correct here.",
+   "evidence": "shields / heals all nearby allies"
+  },
+  "Sona.W:ally-part-multiplied": {
+   "verdict": "false-positive",
+   "note": "Multiplying by the allies affected is correct here.",
+   "evidence": "heals herself and one ally, and the aura shields all nearby allies: two recipients is the right count"
+  },
+  "Taric.Q:ally-part-multiplied": {
+   "verdict": "false-positive",
+   "note": "Multiplying by the allies affected is correct here.",
+   "evidence": "heals all nearby allies (and around his Bastion partner)"
+  },
+  "Thresh.W:ally-part-multiplied": {
+   "verdict": "false-positive",
+   "note": "Multiplying by the allies affected is correct here.",
+   "evidence": "shields Thresh and the first ally to touch the lantern: two recipients"
+  },
+  "Yuumi.R:ally-part-multiplied": {
+   "verdict": "false-positive",
+   "note": "Multiplying by the allies affected is correct here.",
+   "evidence": "the waves heal every ally they hit"
+  },
+  "Annie.E:ally-part-multiplied": {
+   "verdict": "fixed",
+   "note": "REAL ERROR (targeting). The heal / shield goes on ONE ally but the ability was flagged as an area ability, so the engine doubled it.",
+   "before": "area ability, shield x2 allies",
+   "after": "maxTargets 1",
+   "evidence": "wiki Molten Shield: \"grants an ally champion\" a shield"
+  },
+  "Ivern.E:ally-part-multiplied": {
+   "verdict": "fixed",
+   "note": "REAL ERROR (targeting). The heal / shield goes on ONE ally but the ability was flagged as an area ability, so the engine doubled it.",
+   "before": "area ability, shield x2 allies (E was 2291 of his 3224 offense)",
+   "after": "maxTargets 1",
+   "evidence": "wiki Triggerseed: shield on \"an ally champion or Daisy\""
+  },
+  "Karma.E:ally-part-multiplied": {
+   "verdict": "fixed",
+   "note": "REAL ERROR (targeting). The heal / shield goes on ONE ally but the ability was flagged as an area ability, so the engine doubled it.",
+   "before": "area ability, shield x2 allies",
+   "after": "targeting single",
+   "evidence": "wiki Inspire (without Mantra): one allied champion"
+  },
+  "Lulu.R:ally-part-multiplied": {
+   "verdict": "fixed",
+   "note": "REAL ERROR (targeting). The heal / shield goes on ONE ally but the ability was flagged as an area ability, so the engine doubled it.",
+   "before": "area ability, bonus health x2 allies (R was 47% of her offense)",
+   "after": "targeting single",
+   "evidence": "wiki Wild Growth: \"herself or the target allied champion\"; the area is the knock-up"
+  },
+  "Orianna.E:ally-part-multiplied": {
+   "verdict": "fixed",
+   "note": "REAL ERROR (targeting). The heal / shield goes on ONE ally but the ability was flagged as an area ability, so the engine doubled it.",
+   "before": "area ability, shield x2 allies",
+   "after": "maxTargets 1",
+   "evidence": "wiki Command: Protect: the ball attaches to one allied champion"
+  },
+  "Kayle.R:ally-part-multiplied": {
+   "verdict": "fixed",
+   "note": "The flagged part was the first pass's \"equivalent shield\" for the invulnerability (20% of Kayle's own max health, doubled as an area ability). Replaced by utilityShare 0.20; the area damage stays.",
+   "before": "shield 0.2 maxHealth [ally] on an area ability",
+   "after": "no shield part; utilityShare 0.2",
+   "evidence": "overrides/Kayle.ts, src/utility.ts"
+  },
+  "Taric.R:ally-part-multiplied": {
+   "verdict": "fixed",
+   "note": "The flagged part was the first pass's \"equivalent shield\" for the invulnerability (20% of Taric's max health per ally). Replaced by utilityShare 0.30.",
+   "before": "shield 0.2 maxHealth [ally]",
+   "after": "no part; utilityShare 0.3",
+   "evidence": "overrides/Taric.ts, src/utility.ts"
+  },
+  "AurelionSol.R:global-without-maxTargets": {
+   "verdict": "false-positive",
+   "note": "Minimap-range ability that deals area damage: the engine's area rule (targets hit) is the right one.",
+   "evidence": "area impact (Falling Star): treated as area damage is right"
+  },
+  "Briar.R:global-without-maxTargets": {
+   "verdict": "false-positive",
+   "note": "Minimap-range ability that deals area damage: the engine's area rule (targets hit) is the right one.",
+   "evidence": "\"deals damage to everything nearby\" on landing: area"
+  },
+  "Draven.R:global-without-maxTargets": {
+   "verdict": "false-positive",
+   "note": "Minimap-range ability that deals area damage: the engine's area rule (targets hit) is the right one.",
+   "evidence": "the axes pierce everything in the line: area"
+  },
+  "Ezreal.R:global-without-maxTargets": {
+   "verdict": "false-positive",
+   "note": "Minimap-range ability that deals area damage: the engine's area rule (targets hit) is the right one.",
+   "evidence": "pierces everything in the line: area"
+  },
+  "Leblanc.R:global-without-maxTargets": {
+   "verdict": "false-positive",
+   "note": "Minimap-range ability that deals area damage: the engine's area rule (targets hit) is the right one.",
+   "evidence": "counted as a mimicked Distortion, which is an area ability (the minimap flag comes from the spell wrapper)"
+  },
+  "Lillia.E:global-without-maxTargets": {
+   "verdict": "false-positive",
+   "note": "Minimap-range ability that deals area damage: the engine's area rule (targets hit) is the right one.",
+   "evidence": "the seed bursts in a small area where it lands / hits"
+  },
+  "Nunu.W:global-without-maxTargets": {
+   "verdict": "false-positive",
+   "note": "Minimap-range ability that deals area damage: the engine's area rule (targets hit) is the right one.",
+   "evidence": "the snowball explodes in an area"
+  },
+  "Pantheon.R:global-without-maxTargets": {
+   "verdict": "false-positive",
+   "note": "Minimap-range ability that deals area damage: the engine's area rule (targets hit) is the right one.",
+   "evidence": "area landing"
+  },
+  "Quinn.R:global-without-maxTargets": {
+   "verdict": "false-positive",
+   "note": "Minimap-range ability that deals area damage: the engine's area rule (targets hit) is the right one.",
+   "evidence": "Skystrike hits enemies around her"
+  },
+  "Rell.E:global-without-maxTargets": {
+   "verdict": "false-positive",
+   "note": "Minimap-range ability that deals area damage: the engine's area rule (targets hit) is the right one.",
+   "evidence": "\"explodes in an area\" on her next attack"
+  },
+  "Senna.R:global-without-maxTargets": {
+   "verdict": "false-positive",
+   "note": "Minimap-range ability that deals area damage: the engine's area rule (targets hit) is the right one.",
+   "evidence": "New: maxTargets 5 removed in the second pass on purpose — the damage is a narrow line, so the area rule (1.5 targets) fits better than \"everyone\" (3 targets, 44% of her offense)"
+  },
+  "Swain.W:global-without-maxTargets": {
+   "verdict": "false-positive",
+   "note": "Minimap-range ability that deals area damage: the engine's area rule (targets hit) is the right one.",
+   "evidence": "area detonation"
+  },
+  "Xerath.R:global-without-maxTargets": {
+   "verdict": "false-positive",
+   "note": "Minimap-range ability that deals area damage: the engine's area rule (targets hit) is the right one.",
+   "evidence": "each shot is a small area"
+  },
+  "Ziggs.R:global-without-maxTargets": {
+   "verdict": "false-positive",
+   "note": "Minimap-range ability that deals area damage: the engine's area rule (targets hit) is the right one.",
+   "evidence": "large area"
+  },
+  "Kaisa.W:global-without-maxTargets": {
+   "verdict": "fixed",
+   "note": "REAL ERROR (targeting). Void Seeker stops at the first enemy hit; as a \"global\" ability without maxTargets it was multiplied by 1.5 targets.",
+   "before": "global, no maxTargets",
+   "after": "maxTargets 1",
+   "evidence": "wiki Void Seeker: \"to the first enemy hit\""
+  },
+  "Briar.R:first-hit-area": {
+   "verdict": "false-positive",
+   "note": "The projectile stops at the first enemy but the damage is an area.",
+   "evidence": "the gem marks the first champion, but the landing damages \"everything nearby\""
+  },
+  "Corki.R:first-hit-area": {
+   "verdict": "false-positive",
+   "note": "The projectile stops at the first enemy but the damage is an area.",
+   "evidence": "\"explodes on the first enemy hit, dealing damage to surrounding enemies\""
+  },
+  "Fizz.R:first-hit-area": {
+   "verdict": "false-positive",
+   "note": "The projectile stops at the first enemy but the damage is an area.",
+   "evidence": "the fish attaches to the first champion; the eruption is an area"
+  },
+  "Gragas.E:first-hit-area": {
+   "verdict": "false-positive",
+   "note": "The projectile stops at the first enemy but the damage is an area.",
+   "evidence": "collides with the first enemy and damages nearby enemies"
+  },
+  "Graves.R:first-hit-area": {
+   "verdict": "false-positive",
+   "note": "The projectile stops at the first enemy but the damage is an area.",
+   "evidence": "first enemy hit takes the shot, then a cone explosion hits others"
+  },
+  "Irelia.R:first-hit-area": {
+   "verdict": "false-positive",
+   "note": "The projectile stops at the first enemy but the damage is an area.",
+   "evidence": "the barrage and the blade cage are area effects around the first champion hit"
+  },
+  "Karma.Q:first-hit-area": {
+   "verdict": "false-positive",
+   "note": "The projectile stops at the first enemy but the damage is an area.",
+   "evidence": "\"to the first target hit and surrounding enemies\""
+  },
+  "Kayle.Q:first-hit-area": {
+   "verdict": "false-positive",
+   "note": "The projectile stops at the first enemy but the damage is an area.",
+   "evidence": "stops on the first enemy and damages the enemies behind it"
+  },
+  "Khazix.W:first-hit-area": {
+   "verdict": "false-positive",
+   "note": "The projectile stops at the first enemy but the damage is an area.",
+   "evidence": "\"to the first enemy hit in a small area\" (three spikes when evolved): small area kept"
+  },
+  "Lissandra.Q:first-hit-area": {
+   "verdict": "false-positive",
+   "note": "The projectile stops at the first enemy but the damage is an area.",
+   "evidence": "shatters on the first enemy and passes through to those behind"
+  },
+  "Lucian.W:first-hit-area": {
+   "verdict": "false-positive",
+   "note": "The projectile stops at the first enemy but the damage is an area.",
+   "evidence": "explodes on the first enemy hit (cross-shaped area)"
+  },
+  "Milio.Q:first-hit-area": {
+   "verdict": "false-positive",
+   "note": "The projectile stops at the first enemy but the damage is an area.",
+   "evidence": "knocks back the first enemy, then explodes on those around"
+  },
+  "Pantheon.Q:first-hit-area": {
+   "verdict": "false-positive",
+   "note": "The projectile stops at the first enemy but the damage is an area.",
+   "evidence": "tap is a short area thrust; the hurl deals full damage to the first enemy and 50% to those behind"
+  },
+  "Poppy.R:first-hit-area": {
+   "verdict": "false-positive",
+   "note": "The projectile stops at the first enemy but the damage is an area.",
+   "evidence": "shockwave: area"
+  },
+  "Renata.Q:first-hit-area": {
+   "verdict": "false-positive",
+   "note": "The projectile stops at the first enemy but the damage is an area.",
+   "evidence": "roots the first enemy; the recast throw damages enemies it lands on"
+  },
+  "Sejuani.R:first-hit-area": {
+   "verdict": "false-positive",
+   "note": "The projectile stops at the first enemy but the damage is an area.",
+   "evidence": "the bola stuns the first champion; the storm damages everyone around"
+  },
+  "Swain.E:first-hit-area": {
+   "verdict": "false-positive",
+   "note": "The projectile stops at the first enemy but the damage is an area.",
+   "evidence": "detonates on the first enemy hit in an area"
+  },
+  "Varus.R:first-hit-area": {
+   "verdict": "false-positive",
+   "note": "The projectile stops at the first enemy but the damage is an area.",
+   "evidence": "roots the first champion and spreads to nearby champions"
+  },
+  "Zac.Q:first-hit-area": {
+   "verdict": "false-positive",
+   "note": "The projectile stops at the first enemy but the damage is an area.",
+   "evidence": "first enemy, then a second enemy slammed into the first (both damaged)"
+  },
+  "Zilean.Q:first-hit-area": {
+   "verdict": "false-positive",
+   "note": "The projectile stops at the first enemy but the damage is an area.",
+   "evidence": "the bomb sticks to the first unit and explodes in an area"
+  },
+  "Zoe.Q:first-hit-area": {
+   "verdict": "false-positive",
+   "note": "The projectile stops at the first enemy but the damage is an area.",
+   "evidence": "\"to the first enemy hit and surrounding enemies\""
+  },
+  "Samira.Q:first-hit-area": {
+   "verdict": "accepted-approximation",
+   "note": "Flair is a single shot at range but an area slash in melee; left as an area ability (overstates the ranged version by the targets-hit factor).",
+   "evidence": "wiki Flair"
+  },
+  "Zed.Q:first-hit-area": {
+   "verdict": "accepted-approximation",
+   "note": "Full damage to the first enemy each shuriken passes through, reduced damage to the others: left as an area ability.",
+   "evidence": "wiki Razor Shuriken"
+  },
+  "AurelionSol.Q:first-hit-area": {
+   "verdict": "fixed",
+   "note": "REAL ERROR (targeting). Single-target damage on an ability flagged as area: the engine multiplied it by the targets hit (1.5 in every preset).",
+   "before": "area / global, no maxTargets",
+   "after": "maxTargets 1",
+   "evidence": "wiki Breath of Light: full damage only to the first enemy hit (50% to those around)"
+  },
+  "Evelynn.Q:first-hit-area": {
+   "verdict": "fixed",
+   "note": "REAL ERROR (targeting). Single-target damage on an ability flagged as area: the engine multiplied it by the targets hit (1.5 in every preset).",
+   "before": "area / global, no maxTargets",
+   "after": "maxTargets 1",
+   "evidence": "wiki Hate Spike: the part is the single-target total (4 spikes + 3 bonus hits on the marked unit)"
+  },
+  "Heimerdinger.W:first-hit-area": {
+   "verdict": "fixed",
+   "note": "REAL ERROR (targeting). Single-target damage on an ability flagged as area: the engine multiplied it by the targets hit (1.5 in every preset).",
+   "before": "area / global, no maxTargets",
+   "after": "maxTargets 1",
+   "evidence": "wiki Hextech Micro-Rockets: the part is the five-rocket total on ONE target"
+  },
+  "Jhin.R:first-hit-area": {
+   "verdict": "fixed",
+   "note": "REAL ERROR (targeting). Single-target damage on an ability flagged as area: the engine multiplied it by the targets hit (1.5 in every preset).",
+   "before": "area / global, no maxTargets",
+   "after": "maxTargets 1",
+   "evidence": "wiki Curtain Call: each shot stops at the first champion hit"
+  },
+  "Kaisa.W:first-hit-area": {
+   "verdict": "fixed",
+   "note": "REAL ERROR (targeting). Single-target damage on an ability flagged as area: the engine multiplied it by the targets hit (1.5 in every preset).",
+   "before": "area / global, no maxTargets",
+   "after": "maxTargets 1",
+   "evidence": "wiki Void Seeker: first enemy hit"
+  },
+  "Kalista.Q:first-hit-area": {
+   "verdict": "fixed",
+   "note": "REAL ERROR (targeting). Single-target damage on an ability flagged as area: the engine multiplied it by the targets hit (1.5 in every preset).",
+   "before": "area / global, no maxTargets",
+   "after": "maxTargets 1",
+   "evidence": "wiki Pierce: first target hit (passes on only if it kills)"
+  },
+  "Lucian.R:first-hit-area": {
+   "verdict": "fixed",
+   "note": "REAL ERROR (targeting). Single-target damage on an ability flagged as area: the engine multiplied it by the targets hit (1.5 in every preset).",
+   "before": "area / global, no maxTargets",
+   "after": "maxTargets 1",
+   "evidence": "wiki The Culling: each shot damages the first enemy hit"
+  },
+  "Senna.W:first-hit-area": {
+   "verdict": "fixed",
+   "note": "REAL ERROR (targeting). Single-target damage on an ability flagged as area: the engine multiplied it by the targets hit (1.5 in every preset).",
+   "before": "area / global, no maxTargets",
+   "after": "maxTargets 1",
+   "evidence": "wiki Last Embrace: damage only to the first enemy hit (the root is the area)"
+  },
+  "Urgot.R:first-hit-area": {
+   "verdict": "fixed",
+   "note": "REAL ERROR (targeting). Single-target damage on an ability flagged as area: the engine multiplied it by the targets hit (1.5 in every preset).",
+   "before": "area / global, no maxTargets",
+   "after": "maxTargets 1",
+   "evidence": "wiki Fear Beyond Death: impales the first champion hit"
+  },
+  "Alistar.E:attack-bonus-area": {
+   "verdict": "false-positive",
+   "note": "The attack-related wording is not the modelled part, or the empowered attack itself splashes.",
+   "evidence": "Trample is an area pulse; only the 5-stack bonus is on an attack"
+  },
+  "Belveth.R:attack-bonus-area": {
+   "verdict": "false-positive",
+   "note": "The attack-related wording is not the modelled part, or the empowered attack itself splashes.",
+   "evidence": "the explosion is an area; the on-hit passive is modelled separately"
+  },
+  "Chogath.E:attack-bonus-area": {
+   "verdict": "false-positive",
+   "note": "The attack-related wording is not the modelled part, or the empowered attack itself splashes.",
+   "evidence": "Vorpal Spikes are fired in a line through the target"
+  },
+  "Gragas.W:attack-bonus-area": {
+   "verdict": "false-positive",
+   "note": "The attack-related wording is not the modelled part, or the empowered attack itself splashes.",
+   "evidence": "the empowered attack splashes \"to the target and surrounding enemies\""
+  },
+  "Heimerdinger.R:attack-bonus-area": {
+   "verdict": "false-positive",
+   "note": "The attack-related wording is not the modelled part, or the empowered attack itself splashes.",
+   "evidence": "counted as the upgraded rocket barrage (area)"
+  },
+  "Jax.R:attack-bonus-area": {
+   "verdict": "false-positive",
+   "note": "The attack-related wording is not the modelled part, or the empowered attack itself splashes.",
+   "evidence": "the active is an area swing; the third-attack passive is modelled separately"
+  },
+  "Kennen.W:attack-bonus-area": {
+   "verdict": "false-positive",
+   "note": "The attack-related wording is not the modelled part, or the empowered attack itself splashes.",
+   "evidence": "the active hits all marked enemies nearby"
+  },
+  "Locke.E:attack-bonus-area": {
+   "verdict": "false-positive",
+   "note": "The attack-related wording is not the modelled part, or the empowered attack itself splashes.",
+   "evidence": "both hits are area damage (arrival and dash path)"
+  },
+  "Malphite.W:attack-bonus-area": {
+   "verdict": "false-positive",
+   "note": "The attack-related wording is not the modelled part, or the empowered attack itself splashes.",
+   "evidence": "the empowered attack sends aftershocks in a cone"
+  },
+  "Nautilus.W:attack-bonus-area": {
+   "verdict": "false-positive",
+   "note": "The attack-related wording is not the modelled part, or the empowered attack itself splashes.",
+   "evidence": "the on-attack damage splashes to all surrounding enemies"
+  },
+  "RekSai.Q:attack-bonus-area": {
+   "verdict": "false-positive",
+   "note": "The attack-related wording is not the modelled part, or the empowered attack itself splashes.",
+   "evidence": "the three attacks deal their bonus \"to nearby enemies\""
+  },
+  "Rell.E:attack-bonus-area": {
+   "verdict": "false-positive",
+   "note": "The attack-related wording is not the modelled part, or the empowered attack itself splashes.",
+   "evidence": "\"explodes in an area\""
+  },
+  "Shyvana.Q:attack-bonus-area": {
+   "verdict": "false-positive",
+   "note": "The attack-related wording is not the modelled part, or the empowered attack itself splashes.",
+   "evidence": "\"strikes the target and the surrounding area\""
+  },
+  "Skarner.Q:attack-bonus-area": {
+   "verdict": "false-positive",
+   "note": "The attack-related wording is not the modelled part, or the empowered attack itself splashes.",
+   "evidence": "bonus damage \"to surrounding enemies\""
+  },
+  "Sona.Q:attack-bonus-area": {
+   "verdict": "false-positive",
+   "note": "The attack-related wording is not the modelled part, or the empowered attack itself splashes.",
+   "evidence": "hits the nearest two enemies"
+  },
+  "Thresh.E:attack-bonus-area": {
+   "verdict": "false-positive",
+   "note": "The attack-related wording is not the modelled part, or the empowered attack itself splashes.",
+   "evidence": "Flay is an area swipe; the attack passive is not in the part"
+  },
+  "Udyr.R:attack-bonus-area": {
+   "verdict": "false-positive",
+   "note": "The attack-related wording is not the modelled part, or the empowered attack itself splashes.",
+   "evidence": "storm around him; the two empowered attacks hit enemies in the storm"
+  },
+  "Vi.E:attack-bonus-area": {
+   "verdict": "false-positive",
+   "note": "The attack-related wording is not the modelled part, or the empowered attack itself splashes.",
+   "evidence": "\"to the target and enemies behind them\""
+  },
+  "Viego.Q:attack-bonus-area": {
+   "verdict": "false-positive",
+   "note": "The attack-related wording is not the modelled part, or the empowered attack itself splashes.",
+   "evidence": "the active is a line stab; the attack passive is the on-hit passive"
+  },
+  "Zac.Q:attack-bonus-area": {
+   "verdict": "false-positive",
+   "note": "The attack-related wording is not the modelled part, or the empowered attack itself splashes.",
+   "evidence": "see Zac.Q:first-hit-area"
+  },
+  "Shaco.W:attack-bonus-area": {
+   "verdict": "accepted-approximation",
+   "note": "Jack in the Box shoots single enemies but several boxes / targets are usual; left as an area ability (first-pass judgment).",
+   "evidence": "wiki Jack in the Box"
+  },
+  "Briar.W:attack-bonus-area": {
+   "verdict": "fixed",
+   "note": "REAL ERROR (targeting). Bonus damage on the champion's own attacks, flagged as an area ability and therefore multiplied by the targets hit.",
+   "before": "area, no maxTargets",
+   "after": "maxTargets 1",
+   "evidence": "wiki Snack Attack: one empowered attack (bite)"
+  },
+  "DrMundo.E:attack-bonus-area": {
+   "verdict": "fixed",
+   "note": "REAL ERROR (targeting). Bonus damage on the champion's own attacks, flagged as an area ability and therefore multiplied by the targets hit.",
+   "before": "area, no maxTargets",
+   "after": "maxTargets 1",
+   "evidence": "wiki Blunt Force Trauma: one empowered attack"
+  },
+  "Evelynn.Q:attack-bonus-area": {
+   "verdict": "fixed",
+   "note": "REAL ERROR (targeting). Bonus damage on the champion's own attacks, flagged as an area ability and therefore multiplied by the targets hit.",
+   "before": "area, no maxTargets",
+   "after": "maxTargets 1",
+   "evidence": "see Evelynn.Q:first-hit-area"
+  },
+  "Kayle.E:attack-bonus-area": {
+   "verdict": "fixed",
+   "note": "REAL ERROR (targeting). Bonus damage on the champion's own attacks, flagged as an area ability and therefore multiplied by the targets hit.",
+   "before": "area, no maxTargets",
+   "after": "maxTargets 1",
+   "evidence": "wiki Starfire Spellblade: one empowered attack (the splash only exists from level 16)"
+  },
+  "Kindred.W:attack-bonus-area": {
+   "verdict": "fixed",
+   "note": "REAL ERROR (targeting). Bonus damage on the champion's own attacks, flagged as an area ability and therefore multiplied by the targets hit.",
+   "before": "area, no maxTargets",
+   "after": "maxTargets 1",
+   "evidence": "wiki Wolf's Frenzy: Wolf bites the last enemy Lamb attacked"
+  },
+  "Shen.Q:attack-bonus-area": {
+   "verdict": "fixed",
+   "note": "REAL ERROR (targeting). Bonus damage on the champion's own attacks, flagged as an area ability and therefore multiplied by the targets hit.",
+   "before": "area, no maxTargets",
+   "after": "maxTargets 1",
+   "evidence": "wiki Twilight Assault: bonus damage on Shen's next three attacks (Q was 1355 of his 2115 offense)"
+  },
+  "TwistedFate.W:attack-bonus-area": {
+   "verdict": "fixed",
+   "note": "REAL ERROR (targeting). Bonus damage on the champion's own attacks, flagged as an area ability and therefore multiplied by the targets hit.",
+   "before": "area, no maxTargets",
+   "after": "maxTargets 1",
+   "evidence": "wiki Pick a Card: one empowered attack (only the red card splashes)"
+  },
+  "Udyr.Q:attack-bonus-area": {
+   "verdict": "fixed",
+   "note": "REAL ERROR (targeting). Bonus damage on the champion's own attacks, flagged as an area ability and therefore multiplied by the targets hit.",
+   "before": "area, no maxTargets",
+   "after": "maxTargets 1",
+   "evidence": "wiki Wilding Claw: two empowered attacks on one target"
+  },
+  "Janna.W.parts[0]:ratio-on-moveSpeed": {
+   "verdict": "fixed",
+   "note": "REAL ERROR (unit). Tailwind adds 30% of her BONUS move speed; the generator mapped moveSpeed:bonus onto total move speed (0.3 x ~335 = +100 damage per cast, more than the rank-1 base damage).",
+   "before": "damage:magic 55/85/115/145/175 + 0.5 ap + 0.3 moveSpeed",
+   "after": "damage:magic 74/105/136/167/198 + 0.5 ap (flat 19-23 for a typical 64-77 bonus move speed); generator no longer maps bonus move / attack speed onto the total stats",
+   "evidence": "wiki Zephyr \"(+30% bonus movement speed)\"; wiki Tailwind"
+  },
+  "Quinn.R:ultimate-short-cooldown": {
+   "verdict": "fixed",
+   "note": "REAL ERROR (cooldown semantics). With the 3 s cooldown the engine fired Skystrike 4.3 times per 10 s fight (24% of her offense, ultimate-haste fit 0.84, and the ultimate casts used up the cast budget so Q and E counted as zero).",
+   "before": "cooldown 3/3/3",
+   "after": "cooldown 30/30/30 (modelling value: once per engagement), ignores haste",
+   "evidence": "wiki Behind Enemy Lines: 2 s channel to enter, 3 s cooldown after leaving"
+  },
+  "Belveth.Q:basic-very-short-cooldown": {
+   "verdict": "fixed",
+   "note": "REAL ERROR (cooldown semantics). The 4-1 s Cooldown field is the lockout between dashes; each of the four directions has its own 16-12 s cooldown. The engine cast it 11 times per fight at rank 5.",
+   "before": "cooldown 4/3.25/2.5/1.75/1, no charges",
+   "after": "charges 4 @ 16/15/14/13/12 s, lockout 4-1 s",
+   "evidence": "wiki Void Surge: \"can be cast only within a cardinal direction that is off cooldown\"; bin PerSideCooldown"
+  },
+  "Warwick.W:recharge-below-lockout": {
+   "verdict": "fixed",
+   "note": "REAL ERROR (charges). mMaxAmmo 2 with a 3 s recharge under an 80-40 s cooldown is an internal recast mechanism, not a charge system; the ammo flag also made the cooldown ignore haste. Generator rule added (a recharge shorter than the cooldown is not a charge system); the same rule removed a wrong cooldownIgnoresHaste from LeBlanc R.",
+   "before": "charges 2 @ 3 s, cooldownIgnoresHaste",
+   "after": "no charges; cooldown 80-40 s affected by haste",
+   "evidence": "wiki Blood Hunt: cooldown 80 to 40, no charges; bin WarwickW mMaxAmmo [2..], mAmmoRechargeTime [3..]"
+  },
+  "Anivia.R.parts[1]:damage-high": {
+   "verdict": "false-positive",
+   "note": "Toggle: 7 s of storm (70% of a 10 s fight) at the blended tick rate; per second it is 150 + 31% AP. damage calculator round (2026-12-05): the storm is now split into its two real states (forming / fully formed, weights 25/75); the flag is on the fully formed one, 3x the per-second damage.",
+   "evidence": "wiki Glacial Storm: 30/45/60 (+12.5% AP) per second, x3 once fully formed (after 1.5 s); recomputed in second-review.json"
+  },
+  "Jhin.R.parts[1]:damage-high": {
+   "verdict": "false-positive",
+   "note": "Same four-shot total on a half-health target (before hitShare 0.7). Second pass: the ability now has maxTargets 1 (first champion hit), it was multiplied by 1.5 targets before. damage calculator round (2026-12-05): the four-shot total is now split into per-shot values with the minimum and maximum (x4 at full missing health); the flag is the three normal shots at their maximum, a game number.",
+   "evidence": "wiki Curtain Call"
+  },
+  "Jhin.R.parts[3]:damage-high": {
+   "verdict": "false-positive",
+   "note": "damage calculator round (2026-12-05): fourth shot at its maximum (double damage x4 at full missing health), the game number.",
+   "evidence": "wiki Curtain Call: Maximum Fourth Shot Damage = (64*2)*4 to (192*2)*4 (+ 25*2*4% AD)"
+  },
+  "Rumble.Q.parts[1]:duration-total": {
+   "verdict": "false-positive",
+   "note": "The base is the total over the duration, not a per-second value. damage calculator round (2026-12-05): the Danger Zone alternative (variantOf heat) is a total over the same 3 s.",
+   "evidence": "bin FlatDamage / EmpoweredDamage are totals over the 3 s of Flamespitter"
+  },
+  "Ekko.R.parts[2]:heal-high": {
+   "verdict": "false-positive",
+   "note": "damage calculator round (2026-12-05): the maximum heal alternative (x4 of the minimum, after a lot of damage taken in the last 4 s) is the game number; the fight model weights it 1/3.",
+   "evidence": "wiki Chronobreak: Maximum Heal 400 to 800 (+ 240% AP)"
+  },
+  "Evelynn.R.parts[1]:damage-high": {
+   "verdict": "false-positive",
+   "note": "damage calculator round (2026-12-05): the damage against a target below 30% health (x2.4) is the game number; the fight model weights it 50%.",
+   "evidence": "wiki Last Caress: Empowered Damage 125*2.4 to 375*2.4 (+ 75*2.4% AP)"
+  },
+  "Jinx.R.parts[0]:damage-low": {
+   "verdict": "false-positive",
+   "note": "damage calculator round (2026-12-05): point-blank Super Mega Death Rocket deals 10% of its flat damage (the game floor); its missing-health part comes on top.",
+   "evidence": "wiki Super Mega Death Rocket!: Minimum Physical Damage (200 to 500)*0.1"
+  },
+  "Mel.W.parts[1]:damage-low": {
+   "verdict": "false-positive",
+   "note": "damage calculator round (2026-12-05): a subsequent reflected bolt deals 5-25 (+5% AP): the game number, small on purpose.",
+   "evidence": "wiki Rebuttal: Subsequent Bolt Reduced Damage 5 to 25 (+ 5% AP)"
+  },
+  "Talon.passive.parts[0]:damage-high": {
+   "verdict": "false-positive",
+   "note": "damage calculator round (2026-12-05): one Blade's End bleed at level 16 with the AD build (the game number); it procs after three ability hits, which the fight model counts as hitShare 1/3.",
+   "evidence": "bin TalonPassive BleedDamage"
+  }
+ },
+ "noLongerRaised": {
+  "Aatrox.Q.parts[0]:coeff-ad": {
+   "verdict": "false-positive",
+   "note": "Total of the three casts: (60-90% AD) x (1 + 1.25 + 1.5) x 1.375 (half on the sweetspot, x1.75) = 3.09-4.64 AD, counted at hitShare 0.75.",
+   "evidence": "wiki The Darkin Blade: 10-70 (+60-90% AD), +25% per recast, sweetspot x1.75; bin QDamage / QEdgeDamage",
+   "why": "damage calculator round (2026-12-05): the part now holds the per-hit amount with hits (or, for a passive, the game number with its proc rate in hitShare), so the multi-hit total that raised this flag is no longer one number"
+  },
+  "Aatrox.Q.parts[0]:damage-high": {
+   "verdict": "false-positive",
+   "note": "Same three-cast total (1587 before hitShare 0.75 at level 16); per cast of the 14-6 s cooldown, not per swing.",
+   "evidence": "wiki \"Maximum Non-Minion Sweetspot Damage\" = x3.75 x1.75 of the first cast",
+   "why": "damage calculator round (2026-12-05): the part now holds the per-hit amount with hits (or, for a passive, the game number with its proc rate in hitShare), so the multi-hit total that raised this flag is no longer one number"
+  },
+  "Garen.E.parts[0]:coeff-ad": {
+   "verdict": "false-positive",
+   "note": "7 spins x 1.25 (nearest-enemy bonus) x (40-52% AD) = 3.5-4.55 AD.",
+   "evidence": "wiki Judgment: 4-16 (+40-52% AD) per spin, 7 spins, +25% to the nearest enemy; bin NumTicks 7",
+   "why": "damage calculator round (2026-12-05): the part now holds the per-hit amount with hits (or, for a passive, the game number with its proc rate in hitShare), so the multi-hit total that raised this flag is no longer one number"
+  },
+  "Jayce.W.parts[1]:coeff-ad": {
+   "verdict": "false-positive",
+   "note": "Three Hyper Charge attacks at 70-110% AD each = 2.1-3.3 AD.",
+   "evidence": "wiki Hyper Charge; bin JayceHyperCharge",
+   "why": "damage calculator round (2026-12-05): the part now holds the per-hit amount with hits (or, for a passive, the game number with its proc rate in hitShare), so the multi-hit total that raised this flag is no longer one number"
+  },
+  "Jhin.R.parts[0]:coeff-ad": {
+   "verdict": "false-positive",
+   "note": "Four shots, the fourth x2, at the midpoint of the missing-health scaling (x2.5): 5 x 2.5 x 25% AD = 3.125 AD; hitShare 0.7.",
+   "evidence": "wiki Curtain Call: 64/128/192 (+25% AD) per shot, x1-x4 by missing health, fourth shot crits for 200%; recomputed in second-review.json",
+   "why": "damage calculator round (2026-12-05): the part now holds the per-hit amount with hits (or, for a passive, the game number with its proc rate in hitShare), so the multi-hit total that raised this flag is no longer one number"
+  },
+  "Lucian.R.parts[0]:coeff-ad": {
+   "verdict": "false-positive",
+   "note": "22 shots x 25% AD = 5.5 AD (hitShare 0.6).",
+   "evidence": "wiki The Culling; bin TotalDamage = 330..990 + 5.5 AD + 3.3 AP, NumShots 22",
+   "why": "damage calculator round (2026-12-05): the part now holds the per-hit amount with hits (or, for a passive, the game number with its proc rate in hitShare), so the multi-hit total that raised this flag is no longer one number"
+  },
+  "Lucian.R.parts[0]:coeff-ap": {
+   "verdict": "false-positive",
+   "note": "22 shots x 15% AP = 3.3 AP (hitShare 0.6).",
+   "evidence": "bin TotalDamage",
+   "why": "damage calculator round (2026-12-05): the part now holds the per-hit amount with hits (or, for a passive, the game number with its proc rate in hitShare), so the multi-hit total that raised this flag is no longer one number"
+  },
+  "Malzahar.W.parts[0]:coeff-bonusAd": {
+   "verdict": "false-positive",
+   "note": "Ten Voidling attacks x 40% bonus AD = 4.0 (hitShare 0.5). Malzahar has no bonus AD in practice.",
+   "evidence": "wiki pet box Voidling: (+40% bonus AD)(+20% AP) per attack",
+   "why": "damage calculator round (2026-12-05): the part now holds the per-hit amount with hits (or, for a passive, the game number with its proc rate in hitShare), so the multi-hit total that raised this flag is no longer one number"
+  },
+  "MissFortune.R.parts[0]:coeff-ad": {
+   "verdict": "false-positive",
+   "note": "14/16/18 waves x 60% AD = 8.4/9.6/10.8 AD (hitShare 0.5).",
+   "evidence": "bin TotalPhysicalDamage = 280..720 + 8.4..10.8 AD + 3.5..4.5 AP; BaseWaves 14/16/18, TADRatio 0.6",
+   "why": "damage calculator round (2026-12-05): the part now holds the per-hit amount with hits (or, for a passive, the game number with its proc rate in hitShare), so the multi-hit total that raised this flag is no longer one number"
+  },
+  "MissFortune.R.parts[0]:coeff-ap": {
+   "verdict": "false-positive",
+   "note": "14/16/18 waves x 25% AP = 3.5/4/4.5 AP.",
+   "evidence": "bin TotalPhysicalDamage",
+   "why": "damage calculator round (2026-12-05): the part now holds the per-hit amount with hits (or, for a passive, the game number with its proc rate in hitShare), so the multi-hit total that raised this flag is no longer one number"
+  },
+  "MonkeyKing.R.parts[0]:coeff-ad": {
+   "verdict": "false-positive",
+   "note": "First spin (275% AD) plus half of the second cast: 4.125 AD (hitShare 0.8).",
+   "evidence": "wiki Cyclone: 8-16% max health (+275% AD) per cast, two casts",
+   "why": "damage calculator round (2026-12-05): the part now holds the per-hit amount with hits (or, for a passive, the game number with its proc rate in hitShare), so the multi-hit total that raised this flag is no longer one number"
+  },
+  "Urgot.W.parts[0]:coeff-ad": {
+   "verdict": "false-positive",
+   "note": "12 shots (3 per second for 4 s) x 20-34% AD = 2.4-4.08 AD (hitShare 0.8).",
+   "evidence": "bin DamagePerShot = 12 + 0.2-0.34 AD, WAttacksPerSecond 3, Duration 4",
+   "why": "damage calculator round (2026-12-05): the part now holds the per-hit amount with hits (or, for a passive, the game number with its proc rate in hitShare), so the multi-hit total that raised this flag is no longer one number"
+  },
+  "KogMaw.passive.parts[0]:fight-total-high": {
+   "verdict": "false-positive",
+   "note": "Bio-Arcane Barrage: 3-6% (+1% per 100 AP) of max health on-hit, counted on half of the attacks (8 s of every 17 s).",
+   "evidence": "bin KogMawBioArcaneBarrage TotalHealthDamage",
+   "why": "damage calculator round (2026-12-05): the part now holds the per-hit amount with hits (or, for a passive, the game number with its proc rate in hitShare), so the multi-hit total that raised this flag is no longer one number"
+  }
+ }
+}

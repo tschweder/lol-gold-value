@@ -1,0 +1,31 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Conflagration|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Brand
+|skill        = E
+|icon         = Conflagration.png
+|blurbicon    = Conflagration.png
+|blurb        = {{sbc|Active:}} {{ci|Brand}} sets the target enemy aflame, which creates a blast that deals {{as|magic damage}} to them and nearby enemies.
+|blurb2       = {{sbc|{{ai|Blaze|Brand|Ablaze}} Bonus:}} The blast spreads twice as far on an ''Ablaze'' target.
+|description  = {{sbc|Active:}} '''Brand''' sets the target enemy aflame, which creates a blast that deals {{as|magic damage}} to them and causes the flame to spread from the target to nearby enemies, dealing them the same damage.
+|leveling     = {{st|Magic Damage|{{ap|55 to 155}} {{as|(+ 60% AP)}}}}
+|description2 = {{sbc|{{ai|Blaze|Brand|Ablaze}} Bonus:}} ''Conflagration's'' spread range is doubled.
+|target range = {{tip|cr|icononly=true}} 675
+|effect radius= {{dv|{{tip|cr|icononly=true}} {{tt|300|Secondary target spread radius}}|{{tt|600|Secondary target spread radius if primary target was Ablaze}}}}
+|speed        = 900
+|cooldown     = {{ap|13 to 9}}
+|cost         = 90
+|cast time    = {{fd|0.25}}
+|costtype     = mana
+|targeting    = Unit
+|affects      = Enemies
+|damagetype   = Magic
+|spellshield  = True
+|spelleffects = aoe
+|projectile   = False
+|callforhelp  = True
+|grounded     = 
+|knockdown    = 
+|notes        = 
+* The flame spreads to enemies near the primary target at the time of cast.
+** Enemies that move out of range after the fact will still be hit, as the flame is spread as homing missiles to each of its targets.
+{{Unit-targeted cancel conditions}}
+}}

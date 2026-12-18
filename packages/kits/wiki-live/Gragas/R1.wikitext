@@ -1,0 +1,26 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Explosive Cask|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Gragas
+|skill        = R
+|icon         = Explosive Cask.png
+|blurb        = {{sbc|Active:}} {{ci|Gragas}} hurls a cask to the target location that explodes upon impact, dealing {{as|magic damage}} to nearby enemies and {{tip|airborne|knocking them back}}.
+|description  = {{sbc|Active:}} '''Gragas''' hurls a cask that travels to the target location over {{fd|0.5}} seconds, exploding on impact to deal {{as|magic damage}} to all enemies within the area and {{tip|airborne|knock them back}} 900 units, though not through terrain, from the epicenter of the explosion, as well as granting {{tip|sight}} of the area for 1 second.
+|leveling     = {{st|Magic Damage|{{ap|200 to 400}} {{as|(+ 80% AP)}}}}
+|cooldown     = {{ap|100 to 70}}
+|cost         = 100
+|costtype     = Mana
+|cast time = {{fd|0.25}}
+|target range = 1000
+|effect radius= 400
+|targeting    = Location
+|affects      = Enemies
+|damagetype   = Magic
+|spellshield  = True
+|spelleffects = Area of effect
+|projectile   = true
+|grounded     = 
+|knockdown    =
+|parry        = 
+|outofrange   = walk to location
+|notes        =
+{{Effect at cast time end}}
+}}

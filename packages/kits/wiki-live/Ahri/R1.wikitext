@@ -1,0 +1,47 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Spirit Rush|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Ahri
+|skill        = R
+|icon         = Spirit Rush.png
+|description  = {{sbc|Active:}} '''Ahri''' {{tip|dashes}} to the target location and then fires essence bolts to up to 3 nearby {{tip|sight|visible}} enemies, each dealing {{as|magic damage}}. <br/><br/>''Spirit Rush'' can be recast twice more within 15 seconds of the activation at no additional cost, with a 1-second {{tt|static cooldown|Unaffected by ability haste}} between casts. Consuming a champion's essence with ''{{ai|Essence Theft|Ahri}}'' while ''Spirit Rush'' is active extends the recast duration by and up to 10 seconds, and grants an additional recast, storing up to 3 recasts at a time.
+|description2 = {{sbc|Recast:}} '''Ahri''' mimics the first cast's effects.
+|leveling     = {{st|Magic Damage|{{ap|75 to 175}} {{as|(+ 35% AP)}}}}
+|description3 = ''Spirit Rush's recast duration will persist even after using all recasts. {{ai|Fox-Fire|Ahri}} can be cast during the dash.''
+|target range = {{tt|500|Maximum dash distance}}<!--has a minimum dash range, needs to be measured-->
+|cast time    = none
+|effect radius= {{tip|cr|icononly = true}} {{tt|600|Bolt search radius around Ahri's destination}}
+|speed        = {{dv|{{tt|1200 + {{as|100% movement speed|movement speed}}|Dash speed}}|{{tt|1400|Energy bolt missile speed}}}}
+|cooldown     = {{tt|{{ap|140 to 100}}|Starts after first cast, and refreshes upon gaining recasts}}
+|cdstart      = on-cast
+|cost         = 100
+|costtype     = mana
+|targeting    = Location
+|affects      = Enemies
+|damagetype   = Magic
+|spellshield  = True
+|spelleffects = aoe
+|projectile   = True
+|grounded     = True
+|knockdown    = True
+|outofrange   = cast at max
+|notes        = 
+{{always quickcast}}
+* Each cast counts as an ability activation for the purposes of on-cast effects such as {{tip|Spellblade}} and triggering {{ais|Force Pulse|Kassadin}} passive.
+* There exists a slight delay before a champion gains vision of the fog of war once inside it. Because of this, if '''Ahri''' dashes into it, it is possible that ''Spirit Rush'' will not target any enemy in range.
+* The bolts do not fire if '''Ahri''' dies while {{tip|dash|dashing}}.
+** The bolts will fire if the dash is {{tip|interrupt|interrupted}} by other means, including by entering {{tip|resurrection}}.
+|damage       = true
+|damageextra  = 
+* This ability's damage is calculated dynamically each frame based on the caster's current stats.
+|damagedetails=
+{{Infobox damage
+|dtitle      = Ahri - Spirit Rush: Bolt
+|dtype       = m
+|dtags       = ability,area
+|dproperties = 
+|dnotes      = 
+}}
+
+<!-- Blurb -->
+|blurb        = {{sbc|Active:}} {{ci|Ahri}} {{tip|dash|dashes}} forward and fires essence bolts to nearby enemies, dealing {{as|magic damage}}.
+|blurb2       = '''Ahri''' can cast this ability up to three times in quick succession. During this time, additional casts are gained whenever a {{tip|champion|champion's}} essence is consumed via ''{{ai|Essence Theft|Ahri|Essence Theft}}''.
+}}

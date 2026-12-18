@@ -1,0 +1,4176 @@
+{
+ "meta": {
+  "patch": "16.23.1",
+  "kitsGeneratedAt": "2026-12-05T03:53:03.804Z",
+  "method": "see the header of scripts/second-review.ts",
+  "statLine": "level 11, archetype loadout of scripts/plausibility.ts; ultimate rank 2, basic rank 5; target 2500 HP at half health; amounts are per cast on one target, pre-mitigation, hitShare applied",
+  "counts": {
+   "recomputed": 108,
+   "ultimates": 71,
+   "basics": 37,
+   "agree": 71,
+   "assumption": 6,
+   "fixed": 28,
+   "replaced": 3
+  }
+ },
+ "entries": [
+  {
+   "id": "Aatrox.R",
+   "name": "World Ender",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "Bonus Attack Damage 20 to 40% AD, 10 s",
+   "derivation": "AD steroid: +20/30/40% AD on about one AD-ratio of attacks and abilities per second (attacks 0.5/s at 65% uptime + Q 4.6 AD x 0.75 per ~8 s + W) for 10 s",
+   "mine": "damage:physical 0.2/0.3/0.4 ad [/s,dur10]",
+   "firstPass": {
+    "parts": "damage:physical 0.2/0.3/0.4 ad [/s,dur10]",
+    "cooldown": "120/100/80",
+    "targeting": "aoe",
+    "cost": "0/0/0"
+   },
+   "now": {
+    "parts": "damage:physical 0.2/0.3/0.4 ad [/s,dur10]",
+    "cooldown": "120/100/80",
+    "targeting": "aoe",
+    "cost": "0/0/0"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 518.5,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 518.5,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 518.5,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [],
+   "note": "equivalent part kept (see REVIEW.md)"
+  },
+  {
+   "id": "Ahri.R",
+   "name": "Spirit Rush",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "Magic Damage 75 to 175 (+35% AP) per bolt; three casts, up to 3 enemies per cast",
+   "derivation": "one bolt per cast on a given enemy, three casts: 3 x (75/125/175 + 0.35 AP); 80% landed",
+   "mine": "damage:magic 225/375/525 + 1.05 ap [share0.8]",
+   "firstPass": {
+    "parts": "damage:magic 225/375/525 + 1.05 ap [share0.8]",
+    "cooldown": "140/120/100",
+    "targeting": "aoe",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:magic 75/125/175 + 0.35 ap [share0.8]",
+    "cooldown": "140/120/100",
+    "targeting": "aoe",
+    "cost": "100/100/100",
+    "utilityShare": 0.1
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 446.7,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 446.7,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 446.7,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ]
+  },
+  {
+   "id": "Akshan.R",
+   "name": "Comeuppance",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "Minimum Physical Damage per Bullet 25 to 45 (+15% AD), x1-x3 by missing health; 5/6/7 bullets",
+   "derivation": "5/6/7 bullets x 2 (target at half health: +2% per 1% missing) x (25/35/45 + 0.15 AD); 80% landed",
+   "mine": "damage:physical 250/420/630 + 1.5/1.8/2.1 ad [share0.8]",
+   "firstPass": {
+    "parts": "damage:physical 175/294/441 + 1.05/1.26/1.47 ad [share0.8] || damage:physical 75/126/189 + 0.45/0.54/0.63 ad [crit,share0.8]",
+    "cooldown": "100/85/70",
+    "targeting": "single",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:physical 17.5/24.5/31.5 + 0.105 ad [share0.8] || damage:physical 52.5/73.5/94.5 + 0.315 ad [share0.8] || damage:physical 7.5/10.5/13.5 + 0.045 ad [crit,share0.8] || damage:physical 22.5/31.5/40.5 + 0.135 ad [crit,share0.8]",
+    "cooldown": "100/85/70",
+    "targeting": "single",
+    "cost": "100/100/100"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 566.4,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 566.4,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 566.4,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ],
+   "note": "the kit splits the same total 70/30 into a part that can crit"
+  },
+  {
+   "id": "Alistar.R",
+   "name": "Unbreakable Will",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "Damage Reduction 55 to 75% for 7 s",
+   "derivation": "no damage number: 0.55/0.65/0.75 x 7 s x 8% of max health taken per second",
+   "mine": "shield 0.308/0.364/0.42 maxHealth [self]",
+   "firstPass": {
+    "parts": "shield 0.308/0.364/0.42 maxHealth [self]",
+    "cooldown": "120/100/80",
+    "targeting": "single",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "shield 0.308/0.364/0.42 maxHealth [self]",
+    "cooldown": "120/100/80",
+    "targeting": "single",
+    "cost": "100/100/100",
+    "utilityShare": 0.1
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 0,
+     "healShield": 936
+    },
+    "mine": {
+     "damage": 0,
+     "healShield": 936
+    },
+    "now": {
+     "damage": 0,
+     "healShield": 936
+    }
+   },
+   "changedSinceFirstPass": [],
+   "note": "equivalent shield kept: damage reduction does scale with his health pool (see REVIEW.md)"
+  },
+  {
+   "id": "Anivia.R",
+   "name": "Glacial Storm",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "Magic Damage per Tick 15 to 30 (+6.25% AP) every 0.5 s; x3 once fully formed (after 1.5 s)",
+   "derivation": "per second 30/45/60 + 0.125 AP; a 7 s storm is small for 1.5 s and full for 5.5 s: (1.5 + 5.5 x 3)/7 = 2.57, taken as 2.5",
+   "mine": "damage:magic 75/112.5/150 + 0.3125 ap [/s]",
+   "firstPass": {
+    "parts": "damage:magic 75/112.5/150 + 0.3125 ap [/s]",
+    "cooldown": "4/3/2",
+    "targeting": "aoe",
+    "cost": "60/60/60"
+   },
+   "now": {
+    "parts": "damage:magic 30/45/60 + 0.125 ap [/s] || damage:magic 90/135/180 + 0.375 ap [/s]",
+    "cooldown": "4/3/2",
+    "targeting": "aoe",
+    "cost": "60/60/60"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 1169.5,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 1169.5,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 1169.5,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ]
+  },
+  {
+   "id": "Brand.R",
+   "name": "Pyroclasm",
+   "isUltimate": true,
+   "verdict": "assumption",
+   "wiki": "Magic Damage 100 to 250 (+30% AP) per hit, up to 5 hits; Total Single-Target Damage = 3 hits",
+   "derivation": "five bounces between two enemies = 2.5 hits each (3 on a lone target)",
+   "mine": "damage:magic 250/437.5/625 + 0.75 ap",
+   "firstPass": {
+    "parts": "damage:magic 200/350/500 + 0.6 ap",
+    "cooldown": "100/90/80",
+    "targeting": "aoe",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:magic 100/175/250 + 0.3 ap",
+    "cooldown": "100/90/80",
+    "targeting": "aoe",
+    "cost": "100/100/100"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 454.8,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 568.5,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 454.8,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ],
+   "note": "first pass: 2 hits per enemy; kept (bounce range is short, enemies spread out)"
+  },
+  {
+   "id": "Camille.R",
+   "name": "The Hextech Ultimatum",
+   "isUltimate": true,
+   "verdict": "fixed",
+   "wiki": "Zone Duration 2.5 to 4 s; Bonus Magic Damage 4 to 8% of target's current health per attack",
+   "derivation": "about 1.2 attacks per second in the zone: 3 / 4 / 5 attacks x 4 / 6 / 8%",
+   "mine": "damage:magic 0.12/0.24/0.4 targetCurrentHealth",
+   "firstPass": {
+    "parts": "damage:magic 0.12/0.18/0.24 targetCurrentHealth",
+    "cooldown": "140/115/90",
+    "targeting": "aoe",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:magic 0.04/0.06/0.08 targetCurrentHealth",
+    "cooldown": "140/115/90",
+    "targeting": "aoe (max 1)",
+    "cost": "100/100/100",
+    "utilityShare": 0.2
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 225,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 300,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 300,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts",
+    "targeting"
+   ],
+   "note": "first pass counted 3 attacks at every rank",
+   "also": "maxTargets 1 added (one trapped champion)"
+  },
+  {
+   "id": "Corki.R",
+   "name": "Missile Barrage",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "Physical Damage 100 to 280 (+90% bonus AD); every third missile deals 100% more",
+   "derivation": "(1 + 1 + 2)/3 = 1.333 x (100/190/280 + 0.9 bonus AD)",
+   "mine": "damage:physical 133.3333/253.3333/373.3333 + 1.2 bonusAd",
+   "firstPass": {
+    "parts": "damage:physical 133.3333/253.3333/373.3333 + 1.2 bonusAd",
+    "cooldown": "2/2/2",
+    "targeting": "aoe",
+    "cost": "35/35/35"
+   },
+   "now": {
+    "parts": "damage:physical 100/190/280 + 0.9 bonusAd || damage:physical 200/380/560 + 1.8 bonusAd",
+    "cooldown": "2/2/2",
+    "targeting": "aoe",
+    "cost": "35/35/35"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 351.3,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 351.3,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 351.3,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ]
+  },
+  {
+   "id": "Darius.R",
+   "name": "Noxian Guillotine",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "True Damage 125 to 375 (+75% bonus AD), +20% per Hemorrhage stack up to +100%",
+   "derivation": "used as a finisher at about 4 stacks: x1.8",
+   "mine": "damage:true 225/450/675 + 1.35 bonusAd",
+   "firstPass": {
+    "parts": "damage:true 225/450/675 + 1.35 bonusAd",
+    "cooldown": "120/100/80",
+    "targeting": "single",
+    "cost": "100/100/0"
+   },
+   "now": {
+    "parts": "damage:true 125/250/375 + 0.75 bonusAd || damage:true 250/500/750 + 1.5 bonusAd",
+    "cooldown": "120/100/80",
+    "targeting": "single",
+    "cost": "100/100/0"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 543.1,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 543.1,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 543.1,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ]
+  },
+  {
+   "id": "Diana.R",
+   "name": "Moonfall",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "Magic Damage 200 to 400 (+60% AP), more per extra champion pulled",
+   "derivation": "base explosion only",
+   "mine": "damage:magic 200/300/400 + 0.6 ap",
+   "firstPass": {
+    "parts": "damage:magic 200/300/400 + 0.6 ap",
+    "cooldown": "100/90/80",
+    "targeting": "aoe",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:magic 200/300/400 + 0.6 ap",
+    "cooldown": "100/90/80",
+    "targeting": "aoe",
+    "cost": "100/100/100",
+    "utilityShare": 0.1
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 376.2,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 376.2,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 376.2,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": []
+  },
+  {
+   "id": "Draven.R",
+   "name": "Whirling Death",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "Physical Damage 200 to 400 (+110 to 150% bonus AD) per pass, two passes",
+   "derivation": "1.5 hits (the return pass often misses); 80% landed",
+   "mine": "damage:physical 300/450/600 + 1.65/1.95/2.25 bonusAd [share0.8]",
+   "firstPass": {
+    "parts": "damage:physical 300/450/600 + 1.65/1.95/2.25 bonusAd [share0.8]",
+    "cooldown": "100/90/80",
+    "targeting": "global",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:physical 200/300/400 + 1.1/1.3/1.5 bonusAd [share0.8] || damage:physical 100/150/200 + 0.55/0.65/0.75 bonusAd [share0.8]",
+    "cooldown": "100/90/80",
+    "targeting": "global",
+    "cost": "100/100/100"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 487.4,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 487.4,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 487.4,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ]
+  },
+  {
+   "id": "Ekko.R",
+   "name": "Chronobreak",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "Magic Damage 200 to 500 (+175% AP); Minimum Heal 100 to 200 (+60% AP), up to x4 by health lost",
+   "derivation": "heal at twice the minimum (about a third of his health lost in the last 4 s)",
+   "mine": "damage:magic 200/350/500 + 1.75 ap || heal 200/300/400 + 1.2 ap [self]",
+   "firstPass": {
+    "parts": "damage:magic 200/350/500 + 1.75 ap || heal 200/300/400 + 1.2 ap [self]",
+    "cooldown": "110/80/50",
+    "targeting": "aoe",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:magic 200/350/500 + 1.75 ap || heal 100/150/200 + 0.6 ap [self] || heal 400/600/800 + 2.4 ap [self]",
+    "cooldown": "110/80/50",
+    "targeting": "aoe",
+    "cost": "100/100/100"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 683.4,
+     "healShield": 528.6
+    },
+    "mine": {
+     "damage": 683.4,
+     "healShield": 528.6
+    },
+    "now": {
+     "damage": 683.4,
+     "healShield": 528.6
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ]
+  },
+  {
+   "id": "Fiora.R",
+   "name": "Grand Challenge",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "four Vitals (passive: 3% (+4% per 100 bonus AD) of max health true damage each); Heal per Second 80 to 130 (+70% bonus AD) for 5 s",
+   "derivation": "4 vitals x 3% (+0.04% per bonus AD), 75% hit; heal zone on half of the casts",
+   "mine": "damage:true 0.12(+0.0016/bonusAd) targetMaxHealth [share0.75] || heal 80/105/130 + 0.7 bonusAd [/s,dur5,share0.5,self]",
+   "firstPass": {
+    "parts": "damage:true 0.12(+0.0016/bonusAd) targetMaxHealth [share0.75] || heal 80/105/130 + 0.7 bonusAd [/s,dur5,share0.5,self]",
+    "cooldown": "110/90/70",
+    "targeting": "single",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:true 0.03(+0.0004/bonusAd) targetMaxHealth [share0.75] || heal 80/105/130 + 0.7 bonusAd [/s,dur5,share0.5,self]",
+    "cooldown": "110/90/70",
+    "targeting": "single",
+    "cost": "100/100/100"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 431.8,
+     "healShield": 383.2
+    },
+    "mine": {
+     "damage": 431.8,
+     "healShield": 383.2
+    },
+    "now": {
+     "damage": 431.8,
+     "healShield": 383.2
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ],
+   "note": "overlaps slightly with the per-second vital passive (Duelist's Dance shows no new vital on the challenged target)"
+  },
+  {
+   "id": "Gangplank.R",
+   "name": "Cannon Barrage",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "Magic Damage Per Wave 40 to 100 (+10% AP), 12 waves over 8 s",
+   "derivation": "12 waves, 40% of them on a given champion",
+   "mine": "damage:magic 480/840/1200 + 1.2 ap [share0.4]",
+   "firstPass": {
+    "parts": "damage:magic 480/840/1200 + 1.2 ap [share0.4]",
+    "cooldown": "160/140/120",
+    "targeting": "global (max 5)",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:magic 40/70/100 + 0.1 ap [share0.4]",
+    "cooldown": "160/140/120",
+    "targeting": "global (max 5)",
+    "cost": "100/100/100"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 336,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 336,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 336,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ]
+  },
+  {
+   "id": "Gwen.R",
+   "name": "Needlework",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "Magic Damage per Needle 30 to 70 (+10% AP) + A Thousand Cuts 1% (+0.6% per 100 AP) of max health; 1 + 3 + 5 needles",
+   "derivation": "9 needles; 75% landed",
+   "mine": "damage:magic 270/450/630 + 0.9 ap [share0.75] || damage:magic 0.09(+0.00054/ap) targetMaxHealth [share0.75]",
+   "firstPass": {
+    "parts": "damage:magic 30/50/70 + 0.1 ap [share0.75] || damage:magic 90/150/210 + 0.3 ap [share0.75] || damage:magic 150/250/350 + 0.5 ap [share0.75] || damage:magic 0.09(+0.0005/ap) targetMaxHealth [share0.75]",
+    "cooldown": "120/100/80",
+    "targeting": "aoe",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:magic 30/50/70 + 0.1 ap [share0.75] || damage:magic 30/50/70 + 0.1 ap [share0.75] || damage:magic 30/50/70 + 0.1 ap [share0.75] || damage:magic 0.01(+0.0001/ap) targetMaxHealth [share0.75]",
+    "cooldown": "120/100/80",
+    "targeting": "aoe",
+    "cost": "100/100/100"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 506.3,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 506.3,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 506.3,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ]
+  },
+  {
+   "id": "Heimerdinger.R",
+   "name": "UPGRADE!!!",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "UPGRADE!!! has no numbers of its own; upgraded rockets: bin WUltTotalDamage 503 to 892 (+183% AP)",
+   "derivation": "upgraded rocket barrage, half of the maximum landed",
+   "mine": "damage:magic 503/697.5/892 + 1.83 ap [share0.5]",
+   "firstPass": {
+    "parts": "damage:magic 503/697.5/892 + 1.83 ap [share0.5]",
+    "cooldown": "100/85/70",
+    "targeting": "aoe",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:magic 503/697.5/892 + 1.83 ap [share0.5]",
+    "cooldown": "100/85/70",
+    "targeting": "aoe",
+    "cost": "100/100/100"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 508.5,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 508.5,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 508.5,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": []
+  },
+  {
+   "id": "Irelia.R",
+   "name": "Vanguard's Edge",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "Magic Damage 125 to 275 (+100% AP); bin ZoneDamage = the same for the blade wall",
+   "derivation": "barrage + wall on half of the casts",
+   "mine": "damage:magic 125/200/275 + 1 ap || damage:magic 125/200/275 + 1 ap [share0.5]",
+   "firstPass": {
+    "parts": "damage:magic 125/200/275 + 1 ap || damage:magic 125/200/275 + 1 ap [share0.5]",
+    "cooldown": "125/105/85",
+    "targeting": "aoe",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:magic 125/200/275 + 1 ap || damage:magic 125/200/275 + 1 ap [share0.5]",
+    "cooldown": "125/105/85",
+    "targeting": "aoe",
+    "cost": "100/100/100",
+    "utilityShare": 0.1
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 490.5,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 490.5,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 490.5,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": []
+  },
+  {
+   "id": "Ivern.R",
+   "name": "Daisy!",
+   "isUltimate": true,
+   "verdict": "fixed",
+   "wiki": "pet box Daisy: 70 to 130 attack damage (+15% AP), physical, attack speed 0.975-1.2; shockwave (bin) 90/140/190 (+50% AP) every third attack",
+   "derivation": "six attacks and two shockwaves in a 10 s fight",
+   "mine": "damage:physical 420/600/780 + 0.9 ap || damage:magic 180/280/380 + 1 ap",
+   "firstPass": {
+    "parts": "damage:magic 360/560/760 + 2 ap",
+    "cooldown": "140/130/120",
+    "targeting": "aoe",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:magic 90/140/190 + 0.5 ap || damage:physical 70/100/130 + 0.15 ap",
+    "cooldown": "140/130/120",
+    "targeting": "aoe (max 1)",
+    "cost": "100/100/100",
+    "utilityShare": 0.1
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 750.5,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 1061,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 1061,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts",
+    "targeting"
+   ],
+   "note": "first pass: four SHOCKWAVES and no attacks (the heuristic part it multiplied was the shockwave, not the attack)",
+   "also": "maxTargets 1 added (her attacks are single target)"
+  },
+  {
+   "id": "Jax.R",
+   "name": "Grandmaster-at-Arms",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "Magic Damage 100 to 250 (+100% AP) active",
+   "derivation": "active swing; the third-attack passive is the on-hit passive",
+   "mine": "damage:magic 100/175/250 + 1 ap",
+   "firstPass": {
+    "parts": "damage:magic 100/175/250 + 1 ap",
+    "cooldown": "110/100/90",
+    "targeting": "aoe",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:magic 100/175/250 + 1 ap",
+    "cooldown": "110/100/90",
+    "targeting": "aoe",
+    "cost": "100/100/100"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 302,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 302,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 302,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": []
+  },
+  {
+   "id": "Jhin.R",
+   "name": "Curtain Call",
+   "isUltimate": true,
+   "verdict": "fixed",
+   "wiki": "Minimum Physical Damage per Bullet 64 to 192 (+25% AD), x1-x4 by missing health; fourth shot crits (x2)",
+   "derivation": "(3 + 2) shots x 2.5 (half health) x (64/128/192 + 0.25 AD); 70% landed",
+   "mine": "damage:physical 800/1600/2400 + 3.125 ad [share0.7]",
+   "firstPass": {
+    "parts": "damage:physical 800/1600/2400 + 3.125 ad [share0.7]",
+    "cooldown": "120/105/90",
+    "targeting": "aoe",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:physical 64/128/192 + 0.25 ad [share0.7] || damage:physical 256/512/768 + 1 ad [share0.7] || damage:physical 128/256/384 + 0.5 ad [share0.7] || damage:physical 512/1024/1536 + 2 ad [share0.7]",
+    "cooldown": "120/105/90",
+    "targeting": "aoe (max 1)",
+    "cost": "100/100/100"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 1516.5,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 1516.5,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 1516.5,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts",
+    "targeting"
+   ],
+   "note": "numbers agree; the targeting did not",
+   "also": "maxTargets 1 added: each shot stops at the first champion (was multiplied by 1.5 targets)"
+  },
+  {
+   "id": "Jinx.R",
+   "name": "Super Mega Death Rocket!",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "Maximum Physical Damage 200 to 500 (+120% bonus AD) (+25 to 35% missing health); 10-100% of the flat part by distance",
+   "derivation": "flat part at mid distance (55%), missing-health part in full",
+   "mine": "damage:physical 110/192.5/275 + 0.66 bonusAd || damage:physical 0.25/0.3/0.35 targetMissingHealth",
+   "firstPass": {
+    "parts": "damage:physical 110/192.5/275 + 0.66 bonusAd || damage:physical 0.25/0.3/0.35 targetMissingHealth",
+    "cooldown": "85/65/45",
+    "targeting": "global (max 1)",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:physical 20/35/50 + 0.12 bonusAd || damage:physical 200/350/500 + 1.2 bonusAd || damage:physical 0.25/0.3/0.35 targetMissingHealth",
+    "cooldown": "85/65/45",
+    "targeting": "global (max 1)",
+    "cost": "100/100/100"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 621.4,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 621.4,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 621.4,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ]
+  },
+  {
+   "id": "Karma.R",
+   "name": "Mantra",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "Mantra Q: Bonus Magic Damage 40 to 220 (+30% AP); field detonation 40 to 310 (+50% AP)",
+   "derivation": "Mantra + Inner Flame; detonation on 60%",
+   "mine": "damage:magic 40/100/160/220 + 0.3 ap || damage:magic 40/130/220/310 + 0.5 ap [share0.6]",
+   "firstPass": {
+    "parts": "damage:magic 40/100/160/220 + 0.3 ap || damage:magic 40/130/220/310 + 0.5 ap [share0.6]",
+    "cooldown": "40/38/36/34",
+    "targeting": "single",
+    "cost": "0/0/0/0"
+   },
+   "now": {
+    "parts": "damage:magic 40/100/160/220 + 0.3 ap || damage:magic 40/130/220/310 + 0.5 ap [share0.6]",
+    "cooldown": "40/38/36/34",
+    "targeting": "single",
+    "cost": "0/0/0/0"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 282.8,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 282.8,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 282.8,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": []
+  },
+  {
+   "id": "Kassadin.R",
+   "name": "Riftwalk",
+   "isUltimate": true,
+   "verdict": "fixed",
+   "wiki": "Magic Damage 80 to 110 (+50% AP)(+2% max mana); per stack +35 to 55 (+7% AP)(+1% max mana); cost 40 x 2^stacks, 4 stacks, 15 s",
+   "derivation": "chain cast on cooldown in a 10 s fight: 3 / 4 / 6 casts -> average stacks 1 / 1.5 / 2.33 and average cost 93.3 / 150 / 313.3",
+   "mine": "damage:magic 115/162.5/238.33 + 0.57/0.605/0.6633 ap + 0.03/0.035/0.0433 maxMana",
+   "firstPass": {
+    "parts": "damage:magic 115/140/165 + 0.57 ap + 0.03 maxMana",
+    "cooldown": "5/3.5/2",
+    "targeting": "aoe",
+    "cost": "40/40/40"
+   },
+   "now": {
+    "parts": "damage:magic 115/162.5/238.3315 + 0.57/0.605/0.6633 ap + 0.03/0.035/0.0433 maxMana",
+    "cooldown": "5/3.5/2",
+    "targeting": "aoe",
+    "cost": "93.33/150/313.33"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 283.5,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 318.5,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 318.5,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts",
+    "cost"
+   ],
+   "note": "first pass: one stack at every rank and a flat 40 mana per cast",
+   "also": "cost 40 -> 93.33/150/313.33"
+  },
+  {
+   "id": "Katarina.R",
+   "name": "Death Lotus",
+   "isUltimate": true,
+   "verdict": "fixed",
+   "wiki": "Magic 25 to 50 (+19% AP) per dagger; Physical Damage Per Dagger 16% (+50% per 100% bonus attack speed) bonus AD; 15 daggers",
+   "derivation": "15 daggers, 60% channelled; physical part at zero bonus attack speed",
+   "mine": "damage:magic 375/562.5/750 + 2.85 ap [share0.6] || damage:physical 2.4 bonusAd [share0.6]",
+   "firstPass": {
+    "parts": "damage:magic 375/562.5/750 + 2.85 ap [share0.6]",
+    "cooldown": "75/60/45",
+    "targeting": "aoe",
+    "cost": "0/0/0"
+   },
+   "now": {
+    "parts": "damage:magic 25/37.5/50 + 0.19 ap [share0.6] || damage:physical 0.16 bonusAd [share0.6]",
+    "cooldown": "75/60/45",
+    "targeting": "aoe",
+    "cost": "0/0/0"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 663.3,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 663.3,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 663.3,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ],
+   "note": "first pass dropped the physical part entirely"
+  },
+  {
+   "id": "Kayle.R",
+   "name": "Divine Judgment",
+   "isUltimate": true,
+   "verdict": "replaced",
+   "wiki": "Magic Damage 200 to 400 (+100% bonus AD)(+70% AP); invulnerability 2.5 s",
+   "derivation": "area damage as stated; the invulnerability has no number",
+   "mine": "damage:magic 200/300/400 + 0.7 ap + 1 bonusAd",
+   "firstPass": {
+    "parts": "damage:magic 200/300/400 + 0.7 ap + 1 bonusAd || shield 0.2 maxHealth [ally]",
+    "cooldown": "140/110/80",
+    "targeting": "aoe",
+    "cost": "100/50/0"
+   },
+   "now": {
+    "parts": "damage:magic 200/300/400 + 0.7 ap + 1 bonusAd",
+    "cooldown": "140/110/80",
+    "targeting": "aoe",
+    "cost": "100/50/0",
+    "utilityShare": 0.2
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 381.6,
+     "healShield": 295.5
+    },
+    "mine": {
+     "damage": 381.6,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 381.6,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ],
+   "note": "first pass added a shield of 20% of Kayle's own max health on an ally (doubled as an area ability); now utilityShare 0.2"
+  },
+  {
+   "id": "Kayn.R",
+   "name": "Umbral Trespass",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "Physical Damage 150 to 350 (+150% bonus AD)",
+   "derivation": "base form",
+   "mine": "damage:physical 150/250/350 + 1.5 bonusAd",
+   "firstPass": {
+    "parts": "damage:physical 150/250/350 + 1.5 bonusAd",
+    "cooldown": "120/100/80",
+    "targeting": "aoe",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:physical 150/250/350 + 1.5 bonusAd",
+    "cooldown": "120/100/80",
+    "targeting": "aoe",
+    "cost": "100/100/100"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 353.4,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 353.4,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 353.4,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": []
+  },
+  {
+   "id": "Kennen.R",
+   "name": "Slicing Maelstrom",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "Magic Damage Per Bolt 40 to 120 (+25% AP); Total Single-Target Damage x7.5",
+   "derivation": "7.5 x one bolt; 60% landed",
+   "mine": "damage:magic 300/600/900 + 1.875 ap [share0.6]",
+   "firstPass": {
+    "parts": "damage:magic 300/600/900 + 1.875 ap [share0.6]",
+    "cooldown": "120/120/120",
+    "targeting": "aoe",
+    "cost": "0/0/0"
+   },
+   "now": {
+    "parts": "damage:magic 300/600/900 + 1.875 ap [share0.6]",
+    "cooldown": "120/120/120",
+    "targeting": "aoe",
+    "cost": "0/0/0",
+    "utilityShare": 0.1
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 556.5,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 556.5,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 556.5,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": []
+  },
+  {
+   "id": "Khazix.R",
+   "name": "Void Assault",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "stealth, recast once; Unseen Threat (bin passive) 22-141 by level (+50% bonus AD)",
+   "derivation": "two Unseen Threat procs at levels 6 / 11 / 16: 2 x (57/92/127 + 0.5 bonus AD)",
+   "mine": "damage:magic 114/184/254 + 1 bonusAd",
+   "firstPass": {
+    "parts": "damage:magic 114/184/254 + 1 bonusAd",
+    "cooldown": "100/85/70",
+    "targeting": "single",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:magic 57/92/127 + 0.5 bonusAd",
+    "cooldown": "100/85/70",
+    "targeting": "single",
+    "cost": "100/100/100"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 292.9,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 292.9,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 292.9,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ]
+  },
+  {
+   "id": "Kled.R",
+   "name": "Chaaaaaaaarge!!!",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "Minimum Magic Damage 4 to 8% (+3% per 100 bonus AD) of max health, x3 at full charge; bin MaximumShield 200 to 400 (+300% bonus AD)",
+   "derivation": "two thirds of the maximum damage, half of the maximum shield",
+   "mine": "shield 100/150/200 + 1.5 bonusAd [self] || damage:magic 0.08/0.12/0.16(+0.0006/bonusAd) targetMaxHealth",
+   "firstPass": {
+    "parts": "shield 100/150/200 + 1.5 bonusAd [self] || damage:magic 0.08/0.12/0.16(+0.0006/bonusAd) targetMaxHealth",
+    "cooldown": "140/125/110",
+    "targeting": "single",
+    "cost": "0/0/0"
+   },
+   "now": {
+    "parts": "shield 200/300/400 + 3 bonusAd [share0.5,self] || damage:magic 0.04/0.06/0.08(+0.0003/bonusAd) targetMaxHealth || damage:magic 0.12/0.18/0.24(+0.0009/bonusAd) targetMaxHealth",
+    "cooldown": "140/125/110",
+    "targeting": "single",
+    "cost": "0/0/0",
+    "utilityShare": 0.2
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 403.4,
+     "healShield": 253.4
+    },
+    "mine": {
+     "damage": 403.4,
+     "healShield": 253.4
+    },
+    "now": {
+     "damage": 403.4,
+     "healShield": 253.4
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ]
+  },
+  {
+   "id": "Leblanc.R",
+   "name": "Mimic",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "Mimic Distortion: Magic Damage 150 to 480 (+90% AP); Mimic Q total 210 to 690 (+120% AP)",
+   "derivation": "mimicked Distortion (a mimicked Q with the mark consumed 80% of the time is 182/390/598 + 1.04 AP: within 20%)",
+   "mine": "damage:magic 150/315/480 + 0.9 ap",
+   "firstPass": {
+    "parts": "damage:magic 150/315/480 + 0.9 ap",
+    "cooldown": "45/35/25",
+    "targeting": "global",
+    "cost": "0/0/0"
+   },
+   "now": {
+    "parts": "damage:magic 150/315/480 + 0.9 ap",
+    "cooldown": "45/35/25",
+    "targeting": "global",
+    "cost": "0/0/0"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 486.5,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 486.5,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 486.5,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "ignoresHaste"
+   ],
+   "also": "cooldownIgnoresHaste removed (it came from an internal 5 s ammo flag; the wiki lists a plain 45-25 s cooldown)"
+  },
+  {
+   "id": "Lulu.R",
+   "name": "Wild Growth",
+   "isUltimate": true,
+   "verdict": "fixed",
+   "wiki": "Bonus Health 275 to 575 (+55% AP) on herself or ONE ally",
+   "derivation": "bonus health counted as a heal on one ally",
+   "mine": "heal 275/425/575 + 0.55 ap [ally]",
+   "firstPass": {
+    "parts": "heal 275/425/575 + 0.55 ap [ally]",
+    "cooldown": "120/100/80",
+    "targeting": "aoe",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "heal 275/425/575 + 0.55 ap [ally]",
+    "cooldown": "120/100/80",
+    "targeting": "single",
+    "cost": "100/100/100",
+    "utilityShare": 0.1
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 0,
+     "healShield": 477.4
+    },
+    "mine": {
+     "damage": 0,
+     "healShield": 477.4
+    },
+    "now": {
+     "damage": 0,
+     "healShield": 477.4
+    }
+   },
+   "changedSinceFirstPass": [
+    "targeting"
+   ],
+   "note": "numbers agree; the targeting did not",
+   "also": "targeting aoe -> single (the heal was doubled)"
+  },
+  {
+   "id": "MasterYi.R",
+   "name": "Highlander",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "Bonus Attack Speed 25 to 65% for 7 s",
+   "derivation": "extra attacks per second = 0.25/0.45/0.65 x 0.679 base attack speed, each 100% AD",
+   "mine": "damage:physical 0.17/0.306/0.442 ad [/s,dur7,crit]",
+   "firstPass": {
+    "parts": "damage:physical 0.17/0.306/0.442 ad [/s,dur7,crit]",
+    "cooldown": "85/85/85",
+    "targeting": "single",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:physical 0.17/0.306/0.442 ad [/s,dur7,crit]",
+    "cooldown": "85/85/85",
+    "targeting": "single",
+    "cost": "100/100/100"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 333.9,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 333.9,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 333.9,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [],
+   "note": "equivalent part kept"
+  },
+  {
+   "id": "Mel.R",
+   "name": "Golden Eclipse",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "Magic Damage 125 to 275 (+30% AP) + 4 to 10 (+4% AP) per Overwhelm stack",
+   "derivation": "five stacks",
+   "mine": "damage:magic 145/235/325 + 0.5 ap",
+   "firstPass": {
+    "parts": "damage:magic 145/235/325 + 0.5 ap",
+    "cooldown": "120/90/60",
+    "targeting": "aoe",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:magic 145/235/325 + 0.5 ap",
+    "cooldown": "120/90/60",
+    "targeting": "aoe",
+    "cost": "100/100/100"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 322.3,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 322.3,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 322.3,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [],
+   "note": "five stacks is conservative (every missile of her Q adds one)"
+  },
+  {
+   "id": "MonkeyKing.R",
+   "name": "Cyclone",
+   "isUltimate": true,
+   "verdict": "assumption",
+   "wiki": "Total Physical Damage 8 to 16% of max health (+275% AD) per cast, two casts",
+   "derivation": "both casts, 70% of the ticks: 2 x (2.75 AD + 8/12/16%) at 0.7",
+   "mine": "damage:physical 5.5 ad + 0.16/0.24/0.32 targetMaxHealth [share0.7]",
+   "firstPass": {
+    "parts": "damage:physical 4.125 ad + 0.12/0.18/0.24 targetMaxHealth [dur2,share0.8]",
+    "cooldown": "130/110/90",
+    "targeting": "aoe",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:physical 2.75 ad + 0.08/0.12/0.16 targetMaxHealth [dur2,share0.8]",
+    "cooldown": "130/110/90",
+    "targeting": "aoe",
+    "cost": "100/100/100",
+    "utilityShare": 0.2
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 906.7,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 1057.8,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 906.7,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ],
+   "note": "first pass: first cast + half of the second at 80% (1.2 casts instead of 1.4)"
+  },
+  {
+   "id": "Olaf.R",
+   "name": "Ragnarok",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "Bonus Attack Damage 10 to 30 (+25% AD)",
+   "derivation": "bonus AD x about one AD-ratio of hits per second, kept up for 6 s",
+   "mine": "damage:physical 10/20/30 + 0.25 ad [/s,dur6]",
+   "firstPass": {
+    "parts": "damage:physical 10/20/30 + 0.25 ad [/s,dur6]",
+    "cooldown": "100/90/80",
+    "targeting": "single",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:physical 10/20/30 + 0.25 ad [/s,dur6]",
+    "cooldown": "100/90/80",
+    "targeting": "single",
+    "cost": "100/100/100",
+    "utilityShare": 0.1
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 387.3,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 387.3,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 387.3,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [],
+   "note": "equivalent part kept; crowd-control immunity added as utilityShare 0.1"
+  },
+  {
+   "id": "Poppy.R",
+   "name": "Keeper's Verdict",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "Physical Damage 100 to 200 (+45% bonus AD) tap; 200 to 400 (+90% bonus AD) charged",
+   "derivation": "half tap, half charged",
+   "mine": "damage:physical 150/225/300 + 0.675 bonusAd",
+   "firstPass": {
+    "parts": "damage:physical 150/225/300 + 0.675 bonusAd",
+    "cooldown": "140/120/100",
+    "targeting": "aoe",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:physical 200/300/400 + 0.9 bonusAd || damage:physical 100/150/200 + 0.45 bonusAd",
+    "cooldown": "140/120/100",
+    "targeting": "aoe",
+    "cost": "100/100/100",
+    "utilityShare": 0.2
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 231.1,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 231.1,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 231.1,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ]
+  },
+  {
+   "id": "Renekton.R",
+   "name": "Dominus",
+   "isUltimate": true,
+   "verdict": "fixed",
+   "wiki": "Magic Damage Per Tick 30 to 120 (+5% bonus AD)(+5% AP) every 0.5 s for 15 s; Bonus Health 300 to 700",
+   "derivation": "per second 60/150/240 + 0.1 AP + 0.1 bonus AD for 15 s, 60% uptime on a target; bonus health as a heal",
+   "mine": "damage:magic 60/150/240 + 0.1 ap + 0.1 bonusAd [/s,dur15,share0.6] || heal 300/500/700 [self]",
+   "firstPass": {
+    "parts": "damage:magic 60/150/240 + 0.1 ap + 0.1 bonusAd [dur15,share0.6] || heal 300/500/700 [self]",
+    "cooldown": "120/100/80",
+    "targeting": "aoe",
+    "cost": "0/0/0"
+   },
+   "now": {
+    "parts": "damage:magic 60/150/240 + 0.1 ap + 0.1 bonusAd [/s,dur15,share0.6] || heal 300/500/700 [self]",
+    "cooldown": "120/100/80",
+    "targeting": "aoe",
+    "cost": "0/0/0"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 94.1,
+     "healShield": 500
+    },
+    "mine": {
+     "damage": 1412,
+     "healShield": 500
+    },
+    "now": {
+     "damage": 1412,
+     "healShield": 500
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ],
+   "note": "first pass carried the per-second number as the 15 s total (15x too small)"
+  },
+  {
+   "id": "Rengar.R",
+   "name": "Thrill of the Hunt",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "camouflage, true sight, leap; Armor Reduction 15 to 25",
+   "derivation": "no damage / heal / shield number of its own",
+   "mine": "(no part)",
+   "firstPass": {
+    "parts": "(no part)",
+    "cooldown": "100/90/80",
+    "targeting": "aoe",
+    "cost": "0/0/0"
+   },
+   "now": {
+    "parts": "(no part)",
+    "cooldown": "100/90/80",
+    "targeting": "aoe",
+    "cost": "0/0/0",
+    "utilityShare": 0.2
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 0,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 0,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 0,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [],
+   "note": "now utilityShare 0.2"
+  },
+  {
+   "id": "Samira.R",
+   "name": "Inferno Trigger",
+   "isUltimate": true,
+   "verdict": "fixed",
+   "wiki": "Physical Damage Per Shot 20 to 60 (+30% AD), 10 shots; static cooldown 5, cost \"6 Style\"",
+   "derivation": "10 shots, 70% landed; gated by Style, not by the cooldown",
+   "mine": "damage:physical 200/400/600 + 3 ad [crit,share0.7]",
+   "firstPass": {
+    "parts": "damage:physical 200/400/600 + 3 ad [crit,share0.7]",
+    "cooldown": "5/5/5",
+    "targeting": "aoe",
+    "cost": "0/0/0"
+   },
+   "now": {
+    "parts": "damage:physical 20/40/60 + 0.3 ad [crit,share0.7]",
+    "cooldown": "15/15/15",
+    "targeting": "aoe",
+    "cost": "0/0/0"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 626.4,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 626.4,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 626.4,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts",
+    "cooldown"
+   ],
+   "note": "the part agrees; the cooldown semantics did not",
+   "also": "cooldown 5 -> 15 (modelling value): the engine fired three full ultimates per fight"
+  },
+  {
+   "id": "Sejuani.R",
+   "name": "Glacial Prison",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "Magic Damage 125 to 175 (+40% AP) close; Increased Damage 200 to 400 (+80% AP) at range",
+   "derivation": "half close, half at range",
+   "mine": "damage:magic 162.5/225/287.5 + 0.6 ap",
+   "firstPass": {
+    "parts": "damage:magic 162.5/225/287.5 + 0.6 ap",
+    "cooldown": "120/105/90",
+    "targeting": "aoe",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:magic 125/150/175 + 0.4 ap || damage:magic 200/300/400 + 0.8 ap",
+    "cooldown": "120/105/90",
+    "targeting": "aoe",
+    "cost": "100/100/100",
+    "utilityShare": 0.2
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 234.5,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 234.5,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 234.5,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ]
+  },
+  {
+   "id": "Sett.R",
+   "name": "The Show Stopper",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "Physical Damage 200 to 400 (+120% bonus AD) (+40 to 60% of the primary target's bonus health)",
+   "derivation": "40% of the target's max health assumed to be bonus health",
+   "mine": "damage:physical 200/300/400 + 1.2 bonusAd || damage:physical 0.16/0.2/0.24 targetMaxHealth",
+   "firstPass": {
+    "parts": "damage:physical 200/300/400 + 1.2 bonusAd || damage:physical 0.16/0.2/0.24 targetMaxHealth",
+    "cooldown": "120/100/80",
+    "targeting": "aoe",
+    "cost": "0/0/0"
+   },
+   "now": {
+    "parts": "damage:physical 200/300/400 + 1.2 bonusAd || damage:physical 0.16/0.2/0.24 targetMaxHealth",
+    "cooldown": "120/100/80",
+    "targeting": "aoe",
+    "cost": "0/0/0",
+    "utilityShare": 0.1
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 882.7,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 882.7,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 882.7,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": []
+  },
+  {
+   "id": "Syndra.R",
+   "name": "Unleashed Power",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "Magic Damage per Sphere 80 to 160 (+20% AP); 3 to 7 spheres",
+   "derivation": "five spheres",
+   "mine": "damage:magic 400/600/800 + 1 ap",
+   "firstPass": {
+    "parts": "damage:magic 400/600/800 + 1 ap",
+    "cooldown": "120/100/80",
+    "targeting": "single",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:magic 80/120/160 + 0.2 ap",
+    "cooldown": "120/100/80",
+    "targeting": "single",
+    "cost": "100/100/100"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 774.6,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 774.6,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 774.6,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ]
+  },
+  {
+   "id": "TahmKench.R",
+   "name": "Devour",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "Magic Damage 100 to 400 (+15% (+7% per 100 AP) of max health); Shield Strength 650 to 950 (+100% AP)",
+   "derivation": "half of the casts on an enemy, half on an ally",
+   "mine": "damage:magic 100/250/400 + 0.15(+0.0007/ap) targetMaxHealth [share0.5] || shield 650/800/950 + 1 ap [share0.5,ally]",
+   "firstPass": {
+    "parts": "damage:magic 100/250/400 + 0.15(+0.0007/ap) targetMaxHealth [share0.5] || shield 650/800/950 + 1 ap [share0.5,ally]",
+    "cooldown": "120/100/80",
+    "targeting": "single",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:magic 100/250/400 + 0.15(+0.0007/ap) targetMaxHealth [share0.5] || shield 650/800/950 + 1 ap [share0.5,ally]",
+    "cooldown": "120/100/80",
+    "targeting": "single",
+    "cost": "100/100/100",
+    "utilityShare": 0.1
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 326.4,
+     "healShield": 407.9
+    },
+    "mine": {
+     "damage": 326.4,
+     "healShield": 407.9
+    },
+    "now": {
+     "damage": 326.4,
+     "healShield": 407.9
+    }
+   },
+   "changedSinceFirstPass": []
+  },
+  {
+   "id": "Taric.R",
+   "name": "Cosmic Radiance",
+   "isUltimate": true,
+   "verdict": "replaced",
+   "wiki": "invulnerability 2.5 s for nearby allies; no number",
+   "derivation": "no damage / heal / shield number",
+   "mine": "(no part)",
+   "firstPass": {
+    "parts": "shield 0.2 maxHealth [ally]",
+    "cooldown": "180/150/120",
+    "targeting": "aoe",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "(no part)",
+    "cooldown": "180/150/120",
+    "targeting": "aoe",
+    "cost": "100/100/100",
+    "utilityShare": 0.3
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 0,
+     "healShield": 359.9
+    },
+    "mine": {
+     "damage": 0,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 0,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ],
+   "note": "first pass: shield of 20% of Taric's max health per ally; now utilityShare 0.3"
+  },
+  {
+   "id": "Trundle.R",
+   "name": "Subjugate",
+   "isUltimate": true,
+   "verdict": "fixed",
+   "wiki": "Total Magic Damage 20 to 30% (+2% per 100 AP) of max health; heals for the damage dealt",
+   "derivation": "heal = post-mitigation damage: 60% of it for a target with about 65 magic resist",
+   "mine": "damage:magic 0.2/0.25/0.3(+0.0002/ap) targetMaxHealth || heal 0.12/0.15/0.18(+0.00012/ap) targetMaxHealth [self]",
+   "firstPass": {
+    "parts": "damage:magic 0.2/0.25/0.3(+0.0002/ap) targetMaxHealth || heal 0.2/0.25/0.3(+0.0002/ap) targetMaxHealth [self]",
+    "cooldown": "120/100/80",
+    "targeting": "single",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:magic 0.2/0.25/0.3(+0.0002/ap) targetMaxHealth || heal 0.12/0.15/0.18(+0.0001/ap) targetMaxHealth [self]",
+    "cooldown": "120/100/80",
+    "targeting": "single (max 1)",
+    "cost": "100/100/100",
+    "utilityShare": 0.1
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 625,
+     "healShield": 625
+    },
+    "mine": {
+     "damage": 625,
+     "healShield": 375
+    },
+    "now": {
+     "damage": 625,
+     "healShield": 375
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts",
+    "targeting"
+   ],
+   "note": "first pass healed for the pre-mitigation amount",
+   "also": "maxTargets 1 added"
+  },
+  {
+   "id": "Tryndamere.R",
+   "name": "Undying Rage",
+   "isUltimate": true,
+   "verdict": "replaced",
+   "wiki": "cannot die for 5 s; Fury 50/75/100",
+   "derivation": "no damage / heal / shield number",
+   "mine": "(no part)",
+   "firstPass": {
+    "parts": "shield 0.4 maxHealth [self]",
+    "cooldown": "120/100/80",
+    "targeting": "single",
+    "cost": "0/0/0"
+   },
+   "now": {
+    "parts": "(no part)",
+    "cooldown": "120/100/80",
+    "targeting": "single",
+    "cost": "0/0/0",
+    "utilityShare": 0.3
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 0,
+     "healShield": 962.3
+    },
+    "mine": {
+     "damage": 0,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 0,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ],
+   "note": "first pass: shield of 40% of his max health (5 s x 8% per second), which made the ultimate worth more the more health he has; now utilityShare 0.3"
+  },
+  {
+   "id": "Twitch.R",
+   "name": "Spray and Pray",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "Bonus Attack Damage 30 to 60 for 6 s",
+   "derivation": "bonus AD x about one attack per second",
+   "mine": "damage:physical 30/45/60 [/s,dur6,crit]",
+   "firstPass": {
+    "parts": "damage:physical 30/45/60 [/s,dur6,crit]",
+    "cooldown": "90/90/90",
+    "targeting": "aoe",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:physical 30/45/60 [/s,dur6,crit]",
+    "cooldown": "90/90/90",
+    "targeting": "aoe",
+    "cost": "100/100/100"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 270,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 270,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 270,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [],
+   "note": "equivalent part kept"
+  },
+  {
+   "id": "Udyr.R",
+   "name": "Wingborne Storm",
+   "isUltimate": true,
+   "verdict": "fixed",
+   "wiki": "Magic Damage per Tick 10 to 50 (+17.5% AP) every 0.5 s for 4 s; next two attacks deal 10-40 by level (+35% AP)",
+   "derivation": "storm 20-100 + 0.35 AP per second for 4 s at 75%, plus two empowered attacks (bin PulseDamage at levels 1/4/7/10/13/16)",
+   "mine": "damage:magic 20/36/52/68/84/100 + 0.35 ap [/s,dur4,share0.75] || damage:magic 20/30.5882/41.1765/51.7647/62.3529/72.9412 + 0.7 ap [share0.9]",
+   "firstPass": {
+    "parts": "damage:magic 20/36/52/68/84/100 + 0.35 ap [/s,dur4,share0.75]",
+    "cooldown": "6/6/6/6/6/6",
+    "targeting": "aoe",
+    "cost": "40/40/40/40/40/40"
+   },
+   "now": {
+    "parts": "damage:magic 20/36/52/68/84/100 + 0.35 ap [/s,dur4,share0.75] || damage:magic 10/15.2941/20.5882/25.8824/31.1765/36.4706 + 0.35 ap [share0.9]",
+    "cooldown": "6/6/6/6/6/6",
+    "targeting": "aoe",
+    "cost": "40/40/40/40/40/40"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 300,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 365.6,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 365.6,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ],
+   "note": "first pass had the storm only"
+  },
+  {
+   "id": "Varus.R",
+   "name": "Chain of Corruption",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "Magic Damage 150 to 350 (+100% AP); applies 3 Blight stacks",
+   "derivation": "tendril + a 3-stack Blight detonation on 60% of the casts",
+   "mine": "damage:magic 150/250/350 + 1 ap || damage:magic 0.09/0.12/0.135(+0.00045/ap) targetMaxHealth [share0.6]",
+   "firstPass": {
+    "parts": "damage:magic 150/250/350 + 1 ap || damage:magic 0.09/0.12/0.135(+0.0004/ap) targetMaxHealth [share0.6]",
+    "cooldown": "100/80/60",
+    "targeting": "aoe",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:magic 150/250/350 + 1 ap || damage:magic 0.09/0.12/0.135(+0.0004/ap) targetMaxHealth [share0.6]",
+    "cooldown": "100/80/60",
+    "targeting": "aoe",
+    "cost": "100/100/100",
+    "utilityShare": 0.2
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 430,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 430,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 430,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": []
+  },
+  {
+   "id": "Vayne.R",
+   "name": "Final Hour",
+   "isUltimate": true,
+   "verdict": "fixed",
+   "wiki": "Bonus Attack Damage 35 to 65; Effect Duration 8 to 12 s",
+   "derivation": "bonus AD x about one attack per second; 8 s at rank 1, the whole 10 s fight at ranks 2-3",
+   "mine": "damage:physical 28/50/65 [/s,dur10,crit]",
+   "firstPass": {
+    "parts": "damage:physical 35/50/65 [/s,dur10,crit]",
+    "cooldown": "100/85/70",
+    "targeting": "single",
+    "cost": "80/80/80"
+   },
+   "now": {
+    "parts": "damage:physical 28/50/65 [/s,dur10,crit]",
+    "cooldown": "100/85/70",
+    "targeting": "single",
+    "cost": "80/80/80"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 500,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 500,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 500,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ],
+   "note": "first pass used 10 s at every rank; equivalent part otherwise kept"
+  },
+  {
+   "id": "Viktor.R",
+   "name": "Arcane Storm",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "Magic Damage 100 to 250 (+60% AP); per tick 65 to 145 (+35% AP), 6 ticks",
+   "derivation": "six ticks, 60% landed",
+   "mine": "damage:magic 100/175/250 + 0.6 ap || damage:magic 390/630/870 + 2.1 ap [dur6.5,share0.6]",
+   "firstPass": {
+    "parts": "damage:magic 100/175/250 + 0.6 ap || damage:magic 390/630/870 + 2.1 ap [dur6.5,share0.6]",
+    "cooldown": "120/100/80",
+    "targeting": "aoe",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:magic 100/175/250 + 0.6 ap || damage:magic 65/105/145 + 0.35 ap [dur6.5,share0.6]",
+    "cooldown": "120/100/80",
+    "targeting": "aoe",
+    "cost": "100/100/100"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 877.8,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 877.8,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 877.8,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ]
+  },
+  {
+   "id": "Warwick.R",
+   "name": "Infinite Duress",
+   "isUltimate": true,
+   "verdict": "fixed",
+   "wiki": "Total Magic Damage 175 to 525 (+167% bonus AD); heals for 100% of the post-mitigation damage",
+   "derivation": "heal = 60% of the pre-mitigation amount",
+   "mine": "damage:magic 175/350/525 + 1.67 bonusAd || heal 105/210/315 + 1.002 bonusAd [self]",
+   "firstPass": {
+    "parts": "damage:magic 175/350/525 + 1.67 bonusAd || heal 175/350/525 + 1.67 bonusAd [self]",
+    "cooldown": "110/90/70",
+    "targeting": "single",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:magic 175/350/525 + 1.67 bonusAd || heal 105/210/315 + 1.002 bonusAd [self]",
+    "cooldown": "110/90/70",
+    "targeting": "single (max 1)",
+    "cost": "100/100/100",
+    "utilityShare": 0.1
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 465.1,
+     "healShield": 465.1
+    },
+    "mine": {
+     "damage": 465.1,
+     "healShield": 279.1
+    },
+    "now": {
+     "damage": 465.1,
+     "healShield": 279.1
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts",
+    "targeting"
+   ],
+   "note": "first pass healed for the pre-mitigation amount",
+   "also": "maxTargets 1 added"
+  },
+  {
+   "id": "Xerath.R",
+   "name": "Rite of the Arcane",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "Magic Damage 170 to 270 (+45% AP) per shot; 4/5/6 shots",
+   "derivation": "all shots, 60% landed",
+   "mine": "damage:magic 680/1100/1620 + 1.8/2.25/2.7 ap [share0.6]",
+   "firstPass": {
+    "parts": "damage:magic 680/1100/1620 + 1.8/2.25/2.7 ap [share0.6]",
+    "cooldown": "130/115/100",
+    "targeting": "global",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:magic 170/220/270 + 0.45 ap [share0.6]",
+    "cooldown": "130/115/100",
+    "targeting": "global",
+    "cost": "100/100/100"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 895.7,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 895.7,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 895.7,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ]
+  },
+  {
+   "id": "Yorick.R",
+   "name": "Eulogy of the Isles",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "pet box Maiden: 50 to 100 magic damage (+30% bonus AD), attack speed 1.0; mark 2/2.5/3% of max health per Yorick hit",
+   "derivation": "six Maiden attacks, five marked hits by Yorick",
+   "mine": "damage:magic 300/450/600 + 1.8 bonusAd || damage:magic 0.1/0.125/0.15 targetMaxHealth",
+   "firstPass": {
+    "parts": "damage:magic 300/450/600 + 1.8 bonusAd || damage:magic 0.1/0.125/0.15 targetMaxHealth",
+    "cooldown": "160/130/100",
+    "targeting": "single",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:magic 50/75/100 + 0.3 bonusAd || damage:magic 0.02/0.025/0.03 targetMaxHealth",
+    "cooldown": "160/130/100",
+    "targeting": "single",
+    "cost": "100/100/100"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 886.6,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 886.6,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 886.6,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ]
+  },
+  {
+   "id": "Yunara.R",
+   "name": "Transcend One's Self",
+   "isUltimate": true,
+   "verdict": "fixed",
+   "wiki": "Arc of Ruin Base Damage 160 to 480 (bin +120% bonus AD +75% AP); \"the upgraded version of Arc of Judgment during Transcendent State\", same 10 s cooldown, 80% refund on entering",
+   "derivation": "the W slot already counts its casts; the ultimate adds the one cast gained from the refund; 70% landed",
+   "mine": "damage:magic 160/320/480 + 1.2 bonusAd + 0.75 ap [share0.7]",
+   "firstPass": {
+    "parts": "damage:magic 320/640/960 + 2.4 bonusAd + 1.5 ap [share0.7]",
+    "cooldown": "100/90/80",
+    "targeting": "single",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:magic 160/320/480 + 1.2 bonusAd + 0.75 ap [share0.7]",
+    "cooldown": "100/90/80",
+    "targeting": "single",
+    "cost": "100/100/100"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 585.2,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 292.6,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 292.6,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ],
+   "note": "first pass added two Arc of Ruin casts on top of the regular W casts"
+  },
+  {
+   "id": "Yuumi.R",
+   "name": "Final Chapter",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "Heal per Hit 30 to 70 (+12% AP) x5; Magic Damage per Hit 75 to 175 (+25% AP), later waves reduced (bin TotalSingleTargetDamage = 2 hits)",
+   "derivation": "five heals at 80%, two hits worth of damage at 70%",
+   "mine": "damage:magic 150/250/350 + 0.5 ap [share0.7] || heal 150/250/350 + 0.6 ap [share0.8,ally]",
+   "firstPass": {
+    "parts": "damage:magic 150/250/350 + 0.5 ap [share0.7] || heal 150/250/350 + 0.6 ap [share0.8,ally]",
+    "cooldown": "120/110/100",
+    "targeting": "aoe",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:magic 75/125/175 + 0.25 ap [share0.7] || heal 30/50/70 + 0.12 ap [share0.8,ally]",
+    "cooldown": "120/110/100",
+    "targeting": "aoe",
+    "cost": "100/100/100"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 208.3,
+     "healShield": 245.7
+    },
+    "mine": {
+     "damage": 208.3,
+     "healShield": 245.7
+    },
+    "now": {
+     "damage": 208.3,
+     "healShield": 245.7
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ]
+  },
+  {
+   "id": "Zaahen.R",
+   "name": "Grim Deliverance",
+   "isUltimate": true,
+   "verdict": "fixed",
+   "wiki": "Physical Damage 250 to 550 (+200% bonus AD); heals for 33% of the damage dealt to champions",
+   "derivation": "heal = 0.33 x post-mitigation (60% of the pre-mitigation amount) = 0.2",
+   "mine": "damage:physical 250/400/550 + 2 bonusAd || heal 50/80/110 + 0.4 bonusAd [self]",
+   "firstPass": {
+    "parts": "damage:physical 250/400/550 + 2 bonusAd || heal 82.5/132/181.5 + 0.66 bonusAd [self]",
+    "cooldown": "110/95/80",
+    "targeting": "aoe",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:physical 250/400/550 + 2 bonusAd || heal 50/80/110 + 0.4 bonusAd [self]",
+    "cooldown": "110/95/80",
+    "targeting": "aoe",
+    "cost": "100/100/100"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 537.9,
+     "healShield": 177.5
+    },
+    "mine": {
+     "damage": 537.9,
+     "healShield": 107.6
+    },
+    "now": {
+     "damage": 537.9,
+     "healShield": 107.6
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ],
+   "note": "first pass healed for 33% of the pre-mitigation amount"
+  },
+  {
+   "id": "Zac.R",
+   "name": "Let's Bounce!",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "Magic Damage Per Hit 120 to 260 (+40% AP), 4 bounces, 50% after the first on the same enemy",
+   "derivation": "1 + 3 x 0.5 = 2.5 hits; 70% landed",
+   "mine": "damage:magic 300/475/650 + 1 ap [share0.7]",
+   "firstPass": {
+    "parts": "damage:magic 300/475/650 + 1 ap [share0.7]",
+    "cooldown": "120/105/90",
+    "targeting": "aoe",
+    "cost": "0/0/0"
+   },
+   "now": {
+    "parts": "damage:magic 120/190/260 + 0.4 ap [share0.7] || damage:magic 60/95/130 + 0.2 ap [share0.7]",
+    "cooldown": "120/105/90",
+    "targeting": "aoe",
+    "cost": "0/0/0",
+    "utilityShare": 0.1
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 343.6,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 343.6,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 343.6,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ]
+  },
+  {
+   "id": "Zed.R",
+   "name": "Death Mark",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "Physical Damage 100% AD (+25/40/55% of damage stored)",
+   "derivation": "mark = 25/40/55% of a combo of 520 + 220% bonus AD + 300% AD",
+   "mine": "damage:physical 1 ad || damage:physical 130/208/286 + 0.55/0.88/1.21 bonusAd + 0.75/1.2/1.65 ad",
+   "firstPass": {
+    "parts": "damage:physical 1 ad || damage:physical 130/208/286 + 0.55/0.88/1.21 bonusAd + 0.75/1.2/1.65 ad",
+    "cooldown": "120/110/100",
+    "targeting": "single",
+    "cost": "0/0/0"
+   },
+   "now": {
+    "parts": "damage:physical 1 ad || damage:physical 130/208/286 + 0.55/0.88/1.21 bonusAd + 0.75/1.2/1.65 ad",
+    "cooldown": "120/110/100",
+    "targeting": "single",
+    "cost": "0/0/0"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 747.5,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 747.5,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 747.5,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [],
+   "note": "the assumed combo does not grow with rank (overstated at level 6, about right at 11)"
+  },
+  {
+   "id": "Ziggs.R",
+   "name": "Mega Inferno Bomb",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "Epicenter Magic Damage 300 to 700 (+100% AP); 65% outside the epicenter",
+   "derivation": "half epicenter, half outside: x0.825",
+   "mine": "damage:magic 247.5/412.5/577.5 + 0.825 ap",
+   "firstPass": {
+    "parts": "damage:magic 247.5/412.5/577.5 + 0.825 ap",
+    "cooldown": "120/95/70",
+    "targeting": "global",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:magic 300/500/700 + 1 ap || damage:magic 195/325/455 + 0.65 ap",
+    "cooldown": "120/95/70",
+    "targeting": "global",
+    "cost": "100/100/100"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 556.6,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 556.6,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 556.6,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ]
+  },
+  {
+   "id": "Annie.R",
+   "name": "Summon: Tibbers",
+   "isUltimate": true,
+   "verdict": "fixed",
+   "wiki": "Initial Magic Damage 150 to 400 (+75% AP); pet box Tibbers: 30 to 70 (+10% AP) per attack (0.625 attack speed, 1.736 for five attacks when enraged), aura 2.5-5 (+1% AP) every 0.25 s",
+   "derivation": "burst + aura 10/15/20 + 0.04 AP per second (10 s at 60%) + five Tibbers attacks spread over 1.5 targets (3.5 per enemy)",
+   "mine": "damage:magic 150/275/400 + 0.75 ap || damage:magic 10/15/20 + 0.04 ap [/s,dur10,share0.6] || damage:magic 105/175/245 + 0.35 ap",
+   "firstPass": {
+    "parts": "damage:magic 150/275/400 + 0.75 ap || damage:magic 10/15/20 + 0.04 ap [/s,dur10,share0.6]",
+    "cooldown": "130/115/100",
+    "targeting": "aoe",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:magic 150/275/400 + 0.75 ap || damage:magic 10/15/20 + 0.04 ap [/s,dur10,share0.6] || damage:magic 30/50/70 + 0.1 ap",
+    "cooldown": "130/115/100",
+    "targeting": "aoe",
+    "cost": "100/100/100"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 537.9,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 774,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 774,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ],
+   "note": "first pass left Tibbers' attacks out (they are worth more than the aura)"
+  },
+  {
+   "id": "Aphelios.R",
+   "name": "Moonlight Vigil",
+   "isUltimate": true,
+   "verdict": "fixed",
+   "wiki": "bin MaxDamage 125 to 225 (+20% bonus AD)(+100% AP) around the first champion hit, then an attack on everyone hit",
+   "derivation": "explosion + one follow-up attack (100% AD)",
+   "mine": "damage:physical 125/175/225 + 0.2 bonusAd + 1 ap || damage:physical 1 ad [crit]",
+   "firstPass": {
+    "parts": "damage:physical 125/175/225 + 0.2 bonusAd + 1 ap",
+    "cooldown": "120/110/100",
+    "targeting": "single",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:physical 125/175/225 + 0.2 bonusAd + 1 ap || damage:physical 1 ad [crit]",
+    "cooldown": "120/110/100",
+    "targeting": "aoe",
+    "cost": "100/100/100"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 191.3,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 348.2,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 348.2,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts",
+    "targeting"
+   ],
+   "note": "first pass: explosion only",
+   "also": "targeting single -> aoe"
+  },
+  {
+   "id": "Belveth.R",
+   "name": "Endless Banquet",
+   "isUltimate": true,
+   "verdict": "assumption",
+   "wiki": "True Damage 150 to 250 (+150% AP) (+20% of missing health); needs a Void Coral (takedown)",
+   "derivation": "explosion in half of the fights",
+   "mine": "damage:true 150/200/250 + 1.5 ap + 0.2 targetMissingHealth [share0.5]",
+   "firstPass": {
+    "parts": "damage:true 150/200/250 + 1.5 ap + 0.2 targetMissingHealth",
+    "cooldown": "60/60/60",
+    "targeting": "aoe",
+    "cost": "0/0/0"
+   },
+   "now": {
+    "parts": "damage:true 150/200/250 + 1.5 ap + 0.2 targetMissingHealth [share0.5]",
+    "cooldown": "60/60/60",
+    "targeting": "aoe",
+    "cost": "0/0/0"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 450,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 225,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 225,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ],
+   "note": "first pass counted it in every fight (41% of her offense); changed to 0.5 as a judgment call"
+  },
+  {
+   "id": "Urgot.R",
+   "name": "Fear Beyond Death",
+   "isUltimate": true,
+   "verdict": "fixed",
+   "wiki": "Physical Damage 100 to 350 (+50% bonus AD); executes below 25% health",
+   "derivation": "impact + the execute as the health left (12.5% of max on average) on half of the casts",
+   "mine": "damage:physical 100/225/350 + 0.5 bonusAd || damage:true 0.125 targetMaxHealth [share0.5]",
+   "firstPass": {
+    "parts": "damage:physical 100/225/350 + 0.5 bonusAd",
+    "cooldown": "100/85/70",
+    "targeting": "aoe",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:physical 100/225/350 + 0.5 bonusAd || damage:true 0.125 targetMaxHealth [share0.5]",
+    "cooldown": "100/85/70",
+    "targeting": "aoe (max 1)",
+    "cost": "100/100/100"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 259.5,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 415.7,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 415.7,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts",
+    "targeting"
+   ],
+   "note": "first pass: impact only (9% of his offense), on 1.5 targets",
+   "also": "maxTargets 1 added"
+  },
+  {
+   "id": "Nilah.R",
+   "name": "Apotheosis",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "Physical Damage per Tick 15 to 35 (+10% bonus AD) x4; burst (bin) 125 to 325 (+100% bonus AD)",
+   "derivation": "four ticks + burst",
+   "mine": "damage:physical 60/100/140 + 0.4 bonusAd [dur1] || damage:physical 125/225/325 + 1 bonusAd",
+   "firstPass": {
+    "parts": "damage:physical 60/100/140 + 0.4 bonusAd [dur1] || damage:physical 125/225/325 + 1 bonusAd",
+    "cooldown": "110/95/80",
+    "targeting": "aoe",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:physical 60/100/140 + 0.4 bonusAd [dur1] || damage:physical 125/225/325 + 1 bonusAd",
+    "cooldown": "110/95/80",
+    "targeting": "aoe",
+    "cost": "100/100/100",
+    "utilityShare": 0.1
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 421.5,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 421.5,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 421.5,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": []
+  },
+  {
+   "id": "RekSai.R",
+   "name": "Void Rush",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "Physical Damage 150 to 350 (+100% bonus AD) (+15 to 25% of max health)",
+   "derivation": "as stated",
+   "mine": "damage:physical 150/250/350 + 1 bonusAd + 0.15/0.2/0.25 targetMaxHealth",
+   "firstPass": {
+    "parts": "damage:physical 150/250/350 + 1 bonusAd + 0.15/0.2/0.25 targetMaxHealth",
+    "cooldown": "120/100/80",
+    "targeting": "single",
+    "cost": "0/0/0"
+   },
+   "now": {
+    "parts": "damage:physical 150/250/350 + 1 bonusAd + 0.15/0.2/0.25 targetMaxHealth",
+    "cooldown": "120/100/80",
+    "targeting": "single",
+    "cost": "0/0/0"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 818.9,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 818.9,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 818.9,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": []
+  },
+  {
+   "id": "Galio.R",
+   "name": "Hero's Entrance",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "Magic Damage 150 to 350 (+70% AP) (+100% bonus magic resistance)",
+   "derivation": "as stated",
+   "mine": "damage:magic 150/250/350 + 0.7 ap + 1 bonusMr",
+   "firstPass": {
+    "parts": "damage:magic 150/250/350 + 0.7 ap + 1 bonusMr",
+    "cooldown": "180/160/140",
+    "targeting": "global (max 5)",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:magic 150/250/350 + 0.7 ap + 1 bonusMr",
+    "cooldown": "180/160/140",
+    "targeting": "global (max 5)",
+    "cost": "100/100/100",
+    "utilityShare": 0.2
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 324.6,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 324.6,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 324.6,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": []
+  },
+  {
+   "id": "KSante.R",
+   "name": "All Out",
+   "isUltimate": true,
+   "verdict": "agree",
+   "wiki": "Physical Damage 80 to 150; Strike 80 to 150 (+5% of his bonus health)",
+   "derivation": "as stated",
+   "mine": "damage:physical 80/115/150 || damage:physical 80/115/150 + 0.05 bonusHealth",
+   "firstPass": {
+    "parts": "damage:physical 80/115/150 || damage:physical 80/115/150 + 0.05 bonusHealth",
+    "cooldown": "120/100/80",
+    "targeting": "single",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "damage:physical 80/115/150 || damage:physical 80/115/150 + 0.05 bonusHealth",
+    "cooldown": "120/100/80",
+    "targeting": "single",
+    "cost": "100/100/100",
+    "utilityShare": 0.2
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 271.7,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 271.7,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 271.7,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": []
+  },
+  {
+   "id": "Janna.R",
+   "name": "Monsoon",
+   "isUltimate": true,
+   "verdict": "assumption",
+   "wiki": "bin TotalHeal 300 to 600 (+150% AP) over a 3 s channel",
+   "derivation": "70% of the channel completed",
+   "mine": "heal 300/450/600 + 1.5 ap [dur3,share0.7,ally]",
+   "firstPass": {
+    "parts": "heal 300/450/600 + 1.5 ap [dur3,ally]",
+    "cooldown": "130/115/100",
+    "targeting": "aoe",
+    "cost": "100/100/100"
+   },
+   "now": {
+    "parts": "heal 300/450/600 + 1.5 ap [dur3,share0.7,ally]",
+    "cooldown": "130/115/100",
+    "targeting": "aoe",
+    "cost": "100/100/100",
+    "utilityShare": 0.1
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 0,
+     "healShield": 592.9
+    },
+    "mine": {
+     "damage": 0,
+     "healShield": 415
+    },
+    "now": {
+     "damage": 0,
+     "healShield": 415
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ],
+   "note": "first pass counted the full channel on every ally (55% of her offense); every other channelled ultimate carries a landing share"
+  },
+  {
+   "id": "KogMaw.R",
+   "name": "Living Artillery",
+   "isUltimate": true,
+   "verdict": "fixed",
+   "wiki": "Minimum Magic Damage 100 to 180 (+75% bonus AD)(+35-45% AP), x1.5 at 60% missing health, x2 below 40%; cost 40 to 400 by stacks (8 s)",
+   "derivation": "target at half health: x1.4-1.5; 60% landed; cost averaged over a chain cast on cooldown",
+   "mine": "damage:magic 150.4167/210.4167/270.4167 + 0.525/0.6/0.675 ap + 1.125 bonusAd [share0.6]",
+   "firstPass": {
+    "parts": "damage:magic 150.4167/210.4167/270.4167 + 0.525/0.6/0.675 ap + 1.125 bonusAd [share0.6]",
+    "cooldown": "2/1.5/1",
+    "targeting": "aoe",
+    "cost": "40/40/40"
+   },
+   "now": {
+    "parts": "damage:magic 100.8333/140.8333/180.8333 + 0.35/0.4/0.45 ap + 0.75 bonusAd [share0.6] || damage:magic 200/280/360 + 0.7/0.8/0.9 ap + 1.5 bonusAd [share0.6]",
+    "cooldown": "2/1.5/1",
+    "targeting": "aoe",
+    "cost": "140/180/236"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 181.4,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 181.4,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 181.4,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts",
+    "cost"
+   ],
+   "note": "the part agrees; the flat 40 mana cost did not",
+   "also": "cost 40 -> 140/180/236"
+  },
+  {
+   "id": "Aatrox.Q",
+   "name": "The Darkin Blade",
+   "isUltimate": false,
+   "verdict": "agree",
+   "wiki": "First Cast 10 to 70 (+60 to 90% AD); +25% per recast; sweetspot x1.75",
+   "derivation": "(1 + 1.25 + 1.5) x 1.375 (half sweetspot) = 5.156 x the first cast; 75% landed",
+   "mine": "damage:physical 51.5625/128.9063/206.25/283.5938/360.9375 + 3.0938/3.4805/3.8672/4.2539/4.6406 ad [share0.75]",
+   "firstPass": {
+    "parts": "damage:physical 51.5625/128.9063/206.25/283.5938/360.9375 + 3.0938/3.4805/3.8672/4.2539/4.6406 ad [share0.75]",
+    "cooldown": "14/12/10/8/6",
+    "targeting": "aoe",
+    "cost": "0/0/0/0/0"
+   },
+   "now": {
+    "parts": "damage:physical 10/25/40/55/70 + 0.6/0.675/0.75/0.825/0.9 ad [share0.75] || damage:physical 17.5/43.75/70/96.25/122.5 + 1.05/1.1813/1.3125/1.4438/1.575 ad [share0.75] || damage:physical 12.5/31.25/50/68.75/87.5 + 0.75/0.8438/0.9375/1.0313/1.125 ad [share0.75] || damage:physical 21.875/54.6875/87.5/120.3125/153.125 + 1.3125/1.4766/1.6406/1.8047/1.9688 ad [share0.75] || damage:physical 15/37.5/60/82.5/105 + 0.9/1.0125/1.125/1.2375/1.35 ad [share0.75] || damage:physical 26.25/65.625/105/144.375/183.75 + 1.575/1.7719/1.9688/2.1656/2.3625 ad [share0.75]",
+    "cooldown": "14/12/10/8/6",
+    "targeting": "aoe",
+    "cost": "0/0/0/0/0"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 872.2,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 872.2,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 872.2,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ]
+  },
+  {
+   "id": "Ahri.W",
+   "name": "Fox-Fire",
+   "isUltimate": false,
+   "verdict": "agree",
+   "wiki": "Primary 40 to 120 (+40% AP), subsequent 40%: Total Single-Target x1.8",
+   "derivation": "x1.8",
+   "mine": "damage:magic 72/108/144/180/216 + 0.72 ap",
+   "firstPass": {
+    "parts": "damage:magic 72/108/144/180/216 + 0.72 ap",
+    "cooldown": "9/8/7/6/5",
+    "targeting": "aoe",
+    "cost": "30/30/30/30/30"
+   },
+   "now": {
+    "parts": "damage:magic 40/60/80/100/120 + 0.4 ap || damage:magic 16/24/32/40/48 + 0.16 ap",
+    "cooldown": "9/8/7/6/5",
+    "targeting": "aoe",
+    "cost": "30/30/30/30/30"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 341.7,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 341.7,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 341.7,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ]
+  },
+  {
+   "id": "Anivia.E",
+   "name": "Frostbite",
+   "isUltimate": false,
+   "verdict": "agree",
+   "wiki": "Magic Damage 55 to 155 (+55% AP), doubled on Chilled targets",
+   "derivation": "75% of casts on Chilled targets: x1.75",
+   "mine": "damage:magic 96.25/140/183.75/227.5/271.25 + 0.9625 ap",
+   "firstPass": {
+    "parts": "damage:magic 96.25/140/183.75/227.5/271.25 + 0.9625 ap",
+    "cooldown": "4/4/4/4/4",
+    "targeting": "single",
+    "cost": "50/50/50/50/50"
+   },
+   "now": {
+    "parts": "damage:magic 55/80/105/130/155 + 0.55 ap || damage:magic 110/160/210/260/310 + 1.1 ap",
+    "cooldown": "4/4/4/4/4",
+    "targeting": "single",
+    "cost": "50/50/50/50/50"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 439.3,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 439.3,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 439.3,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ]
+  },
+  {
+   "id": "Ashe.Q",
+   "name": "Ranger's Focus",
+   "isUltimate": false,
+   "verdict": "agree",
+   "wiki": "Total Damage Per Flurry 110 to 130% AD",
+   "derivation": "bonus over a normal attack 10-30% AD x 6 attacks",
+   "mine": "damage:physical 0.6/0.9/1.2/1.5/1.8 ad [crit]",
+   "firstPass": {
+    "parts": "damage:physical 0.6/0.9/1.2/1.5/1.8 ad [crit]",
+    "cooldown": "10/10/10/10/10",
+    "targeting": "single",
+    "cost": "30/30/30/30/30"
+   },
+   "now": {
+    "parts": "damage:physical 0.1/0.15/0.2/0.25/0.3 ad [crit]",
+    "cooldown": "10/10/10/10/10",
+    "targeting": "single",
+    "cost": "30/30/30/30/30"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 300.5,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 300.5,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 300.5,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ],
+   "note": "the attack-speed bonus (20-60%) is not valued"
+  },
+  {
+   "id": "Darius.Q",
+   "name": "Decimate",
+   "isUltimate": false,
+   "verdict": "agree",
+   "wiki": "Blade 50 to 170 (+100 to 140% AD); handle 35%",
+   "derivation": "80% blade: 0.8 + 0.2 x 0.35 = 0.87",
+   "mine": "damage:physical 43.5/69.6/95.7/121.8/147.9 + 0.87/0.957/1.044/1.131/1.218 ad",
+   "firstPass": {
+    "parts": "damage:physical 43.5/69.6/95.7/121.8/147.9 + 0.87/0.957/1.044/1.131/1.218 ad",
+    "cooldown": "9/7.75/6.5/5.25/4",
+    "targeting": "aoe",
+    "cost": "25/30/35/40/45"
+   },
+   "now": {
+    "parts": "damage:physical 50/80/110/140/170 + 1/1.1/1.2/1.3/1.4 ad || damage:physical 17.5/28/38.5/49/59.5 + 0.35/0.385/0.42/0.455/0.49 ad",
+    "cooldown": "9/7.75/6.5/5.25/4",
+    "targeting": "aoe",
+    "cost": "25/30/35/40/45"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 363.3,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 363.3,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 363.3,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ]
+  },
+  {
+   "id": "Evelynn.Q",
+   "name": "Hate Spike",
+   "isUltimate": false,
+   "verdict": "fixed",
+   "wiki": "Total Magic Damage 25x4+15x3 to 45x4+55x3 (+175% AP)",
+   "derivation": "four spikes + three bonus hits on the marked unit; 80% landed",
+   "mine": "damage:magic 145/195/245/295/345 + 1.75 ap [share0.8]",
+   "firstPass": {
+    "parts": "damage:magic 145/195/245/295/345 + 1.75 ap [share0.8]",
+    "cooldown": "4/4/4/4/4",
+    "targeting": "aoe",
+    "cost": "40/45/50/55/60"
+   },
+   "now": {
+    "parts": "damage:magic 145/195/245/295/345 + 1.75 ap [share0.8]",
+    "cooldown": "4/4/4/4/4",
+    "targeting": "aoe (max 1)",
+    "cost": "40/45/50/55/60"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 542.7,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 542.7,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 542.7,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "targeting"
+   ],
+   "note": "numbers agree; the targeting did not",
+   "also": "maxTargets 1 added (single-target total was multiplied by 1.5)"
+  },
+  {
+   "id": "Fiora.E",
+   "name": "Bladework",
+   "isUltimate": false,
+   "verdict": "agree",
+   "wiki": "second attack: Critical damage 160 to 200%",
+   "derivation": "bonus over a normal attack",
+   "mine": "damage:physical 0.6/0.7/0.8/0.9/1 ad",
+   "firstPass": {
+    "parts": "damage:physical 0.6/0.7/0.8/0.9/1 ad",
+    "cooldown": "11/10/9/8/7",
+    "targeting": "single",
+    "cost": "40/40/40/40/40"
+   },
+   "now": {
+    "parts": "damage:physical 0.6/0.7/0.8/0.9/1 ad",
+    "cooldown": "11/10/9/8/7",
+    "targeting": "single",
+    "cost": "40/40/40/40/40"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 163.9,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 163.9,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 163.9,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": []
+  },
+  {
+   "id": "Garen.E",
+   "name": "Judgment",
+   "isUltimate": false,
+   "verdict": "agree",
+   "wiki": "Per Spin 4 to 16 (+40 to 52% AD), 7 spins, +25% to the nearest enemy",
+   "derivation": "7 x 1.25; 75% landed",
+   "mine": "damage:physical 35/61.25/87.5/113.75/140 + 3.5/3.7625/4.025/4.2875/4.55 ad [crit,share0.75]",
+   "firstPass": {
+    "parts": "damage:physical 35/61.25/87.5/113.75/140 + 3.5/3.7625/4.025/4.2875/4.55 ad [crit,share0.75]",
+    "cooldown": "9/8.25/7.5/6.75/6",
+    "targeting": "aoe",
+    "cost": "0/0/0/0/0"
+   },
+   "now": {
+    "parts": "damage:physical 5/8.75/12.5/16.25/20 + 0.5/0.5375/0.575/0.6125/0.65 ad [crit,share0.75]",
+    "cooldown": "9/8.25/7.5/6.75/6",
+    "targeting": "aoe",
+    "cost": "0/0/0/0/0"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 710.5,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 710.5,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 710.5,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ]
+  },
+  {
+   "id": "Garen.Q",
+   "name": "Decisive Strike",
+   "isUltimate": false,
+   "verdict": "agree",
+   "wiki": "Bonus Physical Damage 30 to 150 (+50% AD)",
+   "derivation": "as stated",
+   "mine": "damage:physical 30/60/90/120/150 + 0.5 ad",
+   "firstPass": {
+    "parts": "damage:physical 30/60/90/120/150 + 0.5 ad",
+    "cooldown": "8/8/8/8/8",
+    "targeting": "single",
+    "cost": "0/0/0/0/0"
+   },
+   "now": {
+    "parts": "damage:physical 30/60/90/120/150 + 0.5 ad",
+    "cooldown": "8/8/8/8/8",
+    "targeting": "single",
+    "cost": "0/0/0/0/0"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 238.7,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 238.7,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 238.7,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": []
+  },
+  {
+   "id": "Kaisa.Q",
+   "name": "Icathian Rain",
+   "isUltimate": false,
+   "verdict": "fixed",
+   "wiki": "Per Missile 40 to 100 (+55% bonus AD)(+20% AP); Total Single-Target x(1 + 0.25 x 5)",
+   "derivation": "x2.25 on one target",
+   "mine": "damage:physical 90/123.75/157.5/191.25/225 + 1.2375 bonusAd + 0.45 ap",
+   "firstPass": {
+    "parts": "damage:physical 90/123.75/157.5/191.25/225 + 1.2375 bonusAd + 0.45 ap",
+    "cooldown": "10/9/8/7/6",
+    "targeting": "aoe",
+    "cost": "55/55/55/55/55"
+   },
+   "now": {
+    "parts": "damage:physical 40/55/70/85/100 + 0.55 bonusAd + 0.2 ap || damage:physical 10/13.75/17.5/21.25/25 + 0.1375 bonusAd + 0.05 ap",
+    "cooldown": "10/9/8/7/6",
+    "targeting": "aoe (max 1)",
+    "cost": "55/55/55/55/55"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 326,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 326,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 326,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts",
+    "targeting"
+   ],
+   "note": "numbers agree; the targeting did not",
+   "also": "maxTargets 1 added (the six missiles are split between targets; x1.5 exceeded what six missiles can do)"
+  },
+  {
+   "id": "Kalista.E",
+   "name": "Rend",
+   "isUltimate": false,
+   "verdict": "agree",
+   "wiki": "First spear 5 to 45 (+70% AD)(+65% AP); per additional spear 7 to 35 (+20 to 50% AD)(+50% AP)",
+   "derivation": "five spears; 80%",
+   "mine": "damage:physical 33/71/109/147/185 + 1.5/1.8/2.1/2.4/2.7 ad + 2.65 ap [share0.8]",
+   "firstPass": {
+    "parts": "damage:physical 33/71/109/147/185 + 1.5/1.8/2.1/2.4/2.7 ad + 2.65 ap [share0.8]",
+    "cooldown": "10/9.5/9/8.5/8",
+    "targeting": "aoe",
+    "cost": "30/30/30/30/30"
+   },
+   "now": {
+    "parts": "damage:physical 33/71/109/147/185 + 1.5/1.8/2.1/2.4/2.7 ad + 2.65 ap [share0.8]",
+    "cooldown": "10/9.5/9/8.5/8",
+    "targeting": "aoe",
+    "cost": "30/30/30/30/30"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 537.5,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 537.5,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 537.5,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": []
+  },
+  {
+   "id": "MasterYi.Q",
+   "name": "Alpha Strike",
+   "isUltimate": false,
+   "verdict": "agree",
+   "wiki": "Primary 20 to 100 (+60% AD); Maximum Single-Target x(1 + 0.25 x 3)",
+   "derivation": "x1.75",
+   "mine": "damage:physical 35/70/105/140/175 + 1.05 ad [crit]",
+   "firstPass": {
+    "parts": "damage:physical 35/70/105/140/175 + 1.05 ad [crit]",
+    "cooldown": "20/19.5/19/18.5/18",
+    "targeting": "aoe",
+    "cost": "50/55/60/65/70"
+   },
+   "now": {
+    "parts": "damage:physical 35/70/105/140/175 + 1.05 ad [crit]",
+    "cooldown": "20/19.5/19/18.5/18",
+    "targeting": "aoe",
+    "cost": "50/55/60/65/70"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 338.7,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 338.7,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 338.7,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": []
+  },
+  {
+   "id": "Nasus.Q",
+   "name": "Siphoning Strike",
+   "isUltimate": false,
+   "verdict": "agree",
+   "wiki": "Bonus Physical Damage 30 to 110 (+100% of stacks)",
+   "derivation": "stacks 0/40/90/150/220 by rank",
+   "mine": "damage:physical 30/90/160/240/330",
+   "firstPass": {
+    "parts": "damage:physical 30/90/160/240/330",
+    "cooldown": "7.5/6.5/5.5/4.5/3.5",
+    "targeting": "single",
+    "cost": "20/20/20/20/20"
+   },
+   "now": {
+    "parts": "damage:physical 30/90/160/240/330",
+    "cooldown": "7.5/6.5/5.5/4.5/3.5",
+    "targeting": "single",
+    "cost": "20/20/20/20/20"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 330,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 330,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 330,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [],
+   "note": "stack count is game state (judgment)"
+  },
+  {
+   "id": "Riven.Q",
+   "name": "Broken Wings",
+   "isUltimate": false,
+   "verdict": "agree",
+   "wiki": "Physical Damage 45 to 165 (+60 to 80% bonus AD) x3",
+   "derivation": "three strikes; 85%",
+   "mine": "damage:physical 135/225/315/405/495 + 1.8/1.95/2.1/2.25/2.4 bonusAd [share0.85]",
+   "firstPass": {
+    "parts": "damage:physical 135/225/315/405/495 + 1.8/1.95/2.1/2.25/2.4 bonusAd [share0.85]",
+    "cooldown": "13/13/13/13/13",
+    "targeting": "aoe",
+    "cost": "0/0/0/0/0"
+   },
+   "now": {
+    "parts": "damage:physical 45/75/105/135/165 + 0.6/0.65/0.7/0.75/0.8 bonusAd [share0.85]",
+    "cooldown": "13/13/13/13/13",
+    "targeting": "aoe",
+    "cost": "0/0/0/0/0"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 561.4,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 561.4,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 561.4,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ]
+  },
+  {
+   "id": "Sett.W",
+   "name": "Haymaker",
+   "isUltimate": false,
+   "verdict": "fixed",
+   "wiki": "Damage 80 to 160 (+25% (+25% per 100 bonus AD) of expended Grit); max Grit 50% of max health",
+   "derivation": "half Grit expended (25% of max health): 6.25% of max health x (1 + bonus AD / 100); 70% landed; shield at half of the expended Grit",
+   "mine": "damage:true 80/100/120/140/160 + 0.0625(+0.000625/bonusAd) maxHealth [share0.7] || shield 0.125 maxHealth [self]",
+   "firstPass": {
+    "parts": "damage:true 80/100/120/140/160 + 0.0625 maxHealth [share0.7] || shield 0.125 maxHealth [self]",
+    "cooldown": "18/16.5/15/13.5/12",
+    "targeting": "aoe",
+    "cost": "0/0/0/0/0"
+   },
+   "now": {
+    "parts": "damage:true 80/100/120/140/160 + 0.0625(+0.0006/bonusAd) maxHealth [share0.7] || shield 0.125 maxHealth [self]",
+    "cooldown": "18/16.5/15/13.5/12",
+    "targeting": "aoe",
+    "cost": "0/0/0/0/0"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 218.4,
+     "healShield": 304
+    },
+    "mine": {
+     "damage": 291.8,
+     "healShield": 304
+    },
+    "now": {
+     "damage": 291.8,
+     "healShield": 304
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ],
+   "note": "first pass dropped the bonus-AD scaling of the Grit conversion (x2 at 100 bonus AD)"
+  },
+  {
+   "id": "Shen.Q",
+   "name": "Twilight Assault",
+   "isUltimate": false,
+   "verdict": "fixed",
+   "wiki": "per attack 10-40 by level + 2 to 4% (+1.5% per 100 AP) of max health; enhanced 5 to 7% (+2% per 100 AP); three attacks",
+   "derivation": "three attacks, half of the casts enhanced",
+   "mine": "damage:magic 30/48/66/84/102 + 0.105/0.12/0.135/0.15/0.165(+0.000525/ap) targetMaxHealth",
+   "firstPass": {
+    "parts": "damage:magic 30/48/66/84/102 + 0.03/0.0375/0.045/0.0525/0.06(+0.0002/ap) targetMaxHealth + 0.075/0.0825/0.09/0.0975/0.105(+0.0003/ap) targetMaxHealth",
+    "cooldown": "8/7.25/6.5/5.75/5",
+    "targeting": "aoe",
+    "cost": "140/130/120/110/100"
+   },
+   "now": {
+    "parts": "damage:magic 10/16/22/28/34 + 0.01/0.0125/0.015/0.0175/0.02(+0.0001/ap) targetMaxHealth + 0.025/0.0275/0.03/0.0325/0.035(+0.0001/ap) targetMaxHealth",
+    "cooldown": "8/7.25/6.5/5.75/5",
+    "targeting": "aoe (max 1)",
+    "cost": "140/130/120/110/100"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 534.3,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 535.3,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 535.3,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts",
+    "targeting"
+   ],
+   "note": "numbers agree; the targeting did not",
+   "also": "maxTargets 1 added (bonus on his own attacks was multiplied by 1.5 targets: 1355 of his 2115 offense)"
+  },
+  {
+   "id": "Sivir.Q",
+   "name": "Boomerang Blade",
+   "isUltimate": false,
+   "verdict": "agree",
+   "wiki": "Physical Damage 60 to 160 (+70% bonus AD)(+60% AP) per pass, two passes",
+   "derivation": "both passes; 75%",
+   "mine": "damage:physical 120/170/220/270/320 + 1.4 bonusAd + 1.2 ap [share0.75]",
+   "firstPass": {
+    "parts": "damage:physical 72/102/132/162/192 + 0.84 bonusAd + 0.72 ap [share0.75] || damage:physical 48/68/88/108/128 + 0.56 bonusAd + 0.48 ap [crit,share0.75]",
+    "cooldown": "10/9.5/9/8.5/8",
+    "targeting": "aoe",
+    "cost": "55/60/65/70/75"
+   },
+   "now": {
+    "parts": "damage:physical 36/51/66/81/96 + 0.42 bonusAd + 0.36 ap [share0.75] || damage:physical 24/34/44/54/64 + 0.28 bonusAd + 0.24 ap [crit,share0.75]",
+    "cooldown": "10/9.5/9/8.5/8",
+    "targeting": "aoe",
+    "cost": "55/60/65/70/75"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 325.7,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 325.7,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 325.7,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ],
+   "note": "the kit splits the same total 60/40 into a part that can crit"
+  },
+  {
+   "id": "Talon.Q",
+   "name": "Noxian Diplomacy",
+   "isUltimate": false,
+   "verdict": "agree",
+   "wiki": "Physical Damage 65 to 145 (+100% bonus AD); x1.5 in melee",
+   "derivation": "half of the casts in melee: x1.25",
+   "mine": "damage:physical 81.25/106.25/131.25/156.25/181.25 + 1.25 bonusAd",
+   "firstPass": {
+    "parts": "damage:physical 81.25/106.25/131.25/156.25/181.25 + 1.25 bonusAd",
+    "cooldown": "8/7.5/7/6.5/6",
+    "targeting": "single",
+    "cost": "40/40/40/40/40"
+   },
+   "now": {
+    "parts": "damage:physical 65/85/105/125/145 + 1 bonusAd || damage:physical 97.5/127.5/157.5/187.5/217.5 + 1.5 bonusAd",
+    "cooldown": "8/7.5/7/6.5/6",
+    "targeting": "single",
+    "cost": "40/40/40/40/40"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 317.3,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 317.3,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 317.3,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ]
+  },
+  {
+   "id": "Tristana.E",
+   "name": "Explosive Charge",
+   "isUltimate": false,
+   "verdict": "agree",
+   "wiki": "Minimum 60 to 160 (+80% bonus AD)(+50% AP); +25% per stack up to x2",
+   "derivation": "30% minimum, 70% maximum: x1.7",
+   "mine": "damage:physical 102/144.5/187/229.5/272 + 1.36 bonusAd + 0.85 ap",
+   "firstPass": {
+    "parts": "damage:physical 61.2/86.7/112.2/137.7/163.2 + 0.816 bonusAd + 0.51 ap || damage:physical 40.8/57.8/74.8/91.8/108.8 + 0.544 bonusAd + 0.34 ap [crit]",
+    "cooldown": "16/15.5/15/14.5/14",
+    "targeting": "aoe",
+    "cost": "50/55/60/65/70"
+   },
+   "now": {
+    "parts": "damage:physical 36/51/66/81/96 + 0.48 bonusAd + 0.3 ap || damage:physical 72/102/132/162/192 + 0.96 bonusAd + 0.6 ap || damage:physical 24/34/44/54/64 + 0.32 bonusAd + 0.2 ap [crit] || damage:physical 48/68/88/108/128 + 0.64 bonusAd + 0.4 ap [crit]",
+    "cooldown": "16/15.5/15/14.5/14",
+    "targeting": "aoe",
+    "cost": "50/55/60/65/70"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 383,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 383,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 383,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ],
+   "note": "the kit splits the same total 60/40 into a part that can crit"
+  },
+  {
+   "id": "TwistedFate.W",
+   "name": "Pick a Card",
+   "isUltimate": false,
+   "verdict": "fixed",
+   "wiki": "Blue 40 to 120 (+100% AD)(+100% AP); Red 30 to 90 (+100% AD)(+70% AP); Gold 15 to 45 (+100% AD)(+50% AP)",
+   "derivation": "25% blue, 25% red, 50% gold, bonus over the attack",
+   "mine": "damage:magic 25/37.5/50/62.5/75 + 0.675 ap",
+   "firstPass": {
+    "parts": "damage:magic 25/37.5/50/62.5/75 + 0.675 ap",
+    "cooldown": "6/6/6/6/6",
+    "targeting": "aoe",
+    "cost": "50/55/60/65/70"
+   },
+   "now": {
+    "parts": "damage:magic 40/60/80/100/120 + 0 ad + 1 ap || damage:magic 30/45/60/75/90 + 0 ad + 0.7 ap || damage:magic 15/22.5/30/37.5/45 + 0 ad + 0.5 ap",
+    "cooldown": "6/6/6/6/6",
+    "targeting": "aoe (max 1)",
+    "cost": "50/55/60/65/70"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 192.9,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 192.9,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 192.9,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts",
+    "targeting"
+   ],
+   "note": "numbers agree; the targeting did not",
+   "also": "maxTargets 1 added"
+  },
+  {
+   "id": "Vi.E",
+   "name": "Relentless Force",
+   "isUltimate": false,
+   "verdict": "agree",
+   "wiki": "Physical Damage 10 to 110 (+110% AD)(+100% AP)",
+   "derivation": "bonus over the attack it empowers",
+   "mine": "damage:physical 10/35/60/85/110 + 0.1 ad + 1 ap",
+   "firstPass": {
+    "parts": "damage:physical 10/35/60/85/110 + 0.1 ad + 1 ap",
+    "cooldown": "1/1/1/1/1",
+    "targeting": "aoe",
+    "cost": "26/32/38/44/50"
+   },
+   "now": {
+    "parts": "damage:physical 10/35/60/85/110 + 0.1 ad + 1 ap",
+    "cooldown": "1/1/1/1/1",
+    "targeting": "aoe",
+    "cost": "26/32/38/44/50"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 126.4,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 126.4,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 126.4,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": []
+  },
+  {
+   "id": "Volibear.Q",
+   "name": "Thundering Smash",
+   "isUltimate": false,
+   "verdict": "agree",
+   "wiki": "Bonus Physical Damage 10 to 50 (+160% bonus AD)",
+   "derivation": "as stated",
+   "mine": "damage:physical 10/20/30/40/50 + 1.6 bonusAd",
+   "firstPass": {
+    "parts": "damage:physical 10/20/30/40/50 + 1.6 bonusAd",
+    "cooldown": "12/11.5/11/10.5/10",
+    "targeting": "single",
+    "cost": "50/50/50/50/50"
+   },
+   "now": {
+    "parts": "damage:physical 10/20/30/40/50 + 1.6 bonusAd",
+    "cooldown": "12/11.5/11/10.5/10",
+    "targeting": "single",
+    "cost": "50/50/50/50/50"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 160.3,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 160.3,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 160.3,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": []
+  },
+  {
+   "id": "Xayah.E",
+   "name": "Bladecaller",
+   "isUltimate": false,
+   "verdict": "agree",
+   "wiki": "Per Feather 50 to 110 (+40% bonus AD)",
+   "derivation": "four feathers; 70%",
+   "mine": "damage:physical 200/260/320/380/440 + 1.6 bonusAd [share0.7]",
+   "firstPass": {
+    "parts": "damage:physical 100/130/160/190/220 + 0.8 bonusAd [share0.7] || damage:physical 100/130/160/190/220 + 0.8 bonusAd [crit,share0.7]",
+    "cooldown": "12/11/10/9/8",
+    "targeting": "aoe",
+    "cost": "20/20/20/20/20"
+   },
+   "now": {
+    "parts": "damage:physical 25/32.5/40/47.5/55 + 0.2 bonusAd [share0.7] || damage:physical 25/32.5/40/47.5/55 + 0.2 bonusAd [crit,share0.7]",
+    "cooldown": "12/11/10/9/8",
+    "targeting": "aoe",
+    "cost": "20/20/20/20/20"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 399.4,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 399.4,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 399.4,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ],
+   "note": "the kit splits the same total 50/50 into a part that can crit; the 5% falloff per feather is ignored"
+  },
+  {
+   "id": "Yasuo.E",
+   "name": "Sweeping Blade",
+   "isUltimate": false,
+   "verdict": "agree",
+   "wiki": "Magic Damage 70 to 130 (+20% bonus AD)(+60% AP), +25% per stack",
+   "derivation": "one stack: x1.25",
+   "mine": "damage:magic 87.5/106.25/125/143.75/162.5 + 0.25 bonusAd + 0.75 ap",
+   "firstPass": {
+    "parts": "damage:magic 87.5/106.25/125/143.75/162.5 + 0.25 bonusAd + 0.75 ap",
+    "cooldown": "10/9/8/7/6",
+    "targeting": "single",
+    "cost": "0/0/0/0/0"
+   },
+   "now": {
+    "parts": "damage:magic 87.5/106.25/125/143.75/162.5 + 0.25 bonusAd + 0.75 ap",
+    "cooldown": "10/9/8/7/6",
+    "targeting": "single",
+    "cost": "0/0/0/0/0"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 179.7,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 179.7,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 179.7,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": []
+  },
+  {
+   "id": "Twitch.E",
+   "name": "Contaminate",
+   "isUltimate": false,
+   "verdict": "agree",
+   "wiki": "Base 20 to 60; per stack 15 to 35 (+35% bonus AD) and 35% AP magic",
+   "derivation": "five stacks",
+   "mine": "damage:physical 95/130/165/200/235 + 1.75 bonusAd || damage:magic 1.75 ap",
+   "firstPass": {
+    "parts": "damage:physical 95/130/165/200/235 + 1.75 bonusAd || damage:magic 1.75 ap",
+    "cooldown": "12/11/10/9/8",
+    "targeting": "aoe",
+    "cost": "50/60/70/80/90"
+   },
+   "now": {
+    "parts": "damage:physical 95/130/165/200/235 + 1.75 bonusAd || damage:magic 1.75 ap",
+    "cooldown": "12/11/10/9/8",
+    "targeting": "aoe",
+    "cost": "50/60/70/80/90"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 377.9,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 377.9,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 377.9,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": []
+  },
+  {
+   "id": "Gwen.Q",
+   "name": "Snip Snip!",
+   "isUltimate": false,
+   "verdict": "agree",
+   "wiki": "per Snip 10 to 26 (+5% AP); Final Snip 60 to 160 (+35% AP)",
+   "derivation": "three snips + the final one",
+   "mine": "damage:magic 90/127/164/201/238 + 0.5 ap",
+   "firstPass": {
+    "parts": "damage:magic 90/127/164/201/238 + 0.5 ap",
+    "cooldown": "6.5/5.75/5/4.25/3.5",
+    "targeting": "aoe",
+    "cost": "40/40/40/40/40"
+   },
+   "now": {
+    "parts": "damage:magic 90/127/164/201/238 + 0.5 ap",
+    "cooldown": "6.5/5.75/5/4.25/3.5",
+    "targeting": "aoe",
+    "cost": "40/40/40/40/40"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 238,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 238,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 238,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": []
+  },
+  {
+   "id": "Renekton.Q",
+   "name": "Cull the Meek",
+   "isUltimate": false,
+   "verdict": "agree",
+   "wiki": "Physical Damage 60 to 180 (+100% bonus AD); Enhanced 90 to 270 (+140% bonus AD)",
+   "derivation": "40% of casts enhanced",
+   "mine": "damage:physical 72/108/144/180/216 + 1.16 bonusAd || heal 12/20/28/36/44 + 0.17 bonusAd [self]",
+   "firstPass": {
+    "parts": "damage:physical 72/108/144/180/216 + 1.16 bonusAd || heal 12/20/28/36/44 + 0.17 bonusAd [self]",
+    "cooldown": "7/7/7/7/7",
+    "targeting": "aoe",
+    "cost": "0/0/0/0/0"
+   },
+   "now": {
+    "parts": "damage:physical 60/90/120/150/180 + 1 bonusAd || damage:physical 90/135/180/225/270 + 1.4 bonusAd || heal 12/20/28/36/44 + 0.17 bonusAd [self]",
+    "cooldown": "7/7/7/7/7",
+    "targeting": "aoe",
+    "cost": "0/0/0/0/0"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 296,
+     "healShield": 55.7
+    },
+    "mine": {
+     "damage": 296,
+     "healShield": 55.7
+    },
+    "now": {
+     "damage": 296,
+     "healShield": 55.7
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ],
+   "note": "heal: Champion Healing 12 to 44 (+17% bonus AD), un-enhanced value"
+  },
+  {
+   "id": "Renekton.E",
+   "name": "Slice and Dice",
+   "isUltimate": false,
+   "verdict": "agree",
+   "wiki": "Physical Damage 40 to 160 (+90% bonus AD) per dash, two dashes",
+   "derivation": "both dashes; 85%",
+   "mine": "damage:physical 80/140/200/260/320 + 1.8 bonusAd [share0.85]",
+   "firstPass": {
+    "parts": "damage:physical 80/140/200/260/320 + 1.8 bonusAd [share0.85]",
+    "cooldown": "16/14.5/13/11.5/10",
+    "targeting": "aoe",
+    "cost": "0/0/0/0/0"
+   },
+   "now": {
+    "parts": "damage:physical 40/70/100/130/160 + 0.9 bonusAd [share0.85]",
+    "cooldown": "16/14.5/13/11.5/10",
+    "targeting": "aoe",
+    "cost": "0/0/0/0/0"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 377.5,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 377.5,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 377.5,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ]
+  },
+  {
+   "id": "Lux.W",
+   "name": "Prismatic Barrier",
+   "isUltimate": false,
+   "verdict": "agree",
+   "wiki": "Shield Strength 40 to 100 (+40% AP) per pass, two passes",
+   "derivation": "1.5 passes",
+   "mine": "shield 60/82.5/105/127.5/150 + 0.6 ap [ally]",
+   "firstPass": {
+    "parts": "shield 60/82.5/105/127.5/150 + 0.6 ap [ally]",
+    "cooldown": "12/11.5/11/10.5/10",
+    "targeting": "aoe",
+    "cost": "60/65/70/75/80"
+   },
+   "now": {
+    "parts": "shield 40/55/70/85/100 + 0.4 ap [ally]",
+    "cooldown": "12/11.5/11/10.5/10",
+    "targeting": "aoe",
+    "cost": "60/65/70/75/80"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 0,
+     "healShield": 254.8
+    },
+    "mine": {
+     "damage": 0,
+     "healShield": 254.8
+    },
+    "now": {
+     "damage": 0,
+     "healShield": 254.8
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ]
+  },
+  {
+   "id": "Chogath.E",
+   "name": "Vorpal Spikes",
+   "isUltimate": false,
+   "verdict": "agree",
+   "wiki": "Magic Damage 30 to 110 (+30% AP) (+2.5 to 3.9% of max health) x3",
+   "derivation": "three attacks",
+   "mine": "damage:magic 90/150/210/270/330 + 0.9 ap + 0.075/0.0855/0.096/0.1065/0.117 targetMaxHealth",
+   "firstPass": {
+    "parts": "damage:magic 90/150/210/270/330 + 0.9 ap + 0.075/0.0855/0.096/0.1065/0.117 targetMaxHealth",
+    "cooldown": "8/7/6/5/4",
+    "targeting": "aoe",
+    "cost": "30/30/30/30/30"
+   },
+   "now": {
+    "parts": "damage:magic 30/50/70/90/110 + 0.3 ap + 0.025/0.0285/0.032/0.0355/0.039 targetMaxHealth",
+    "cooldown": "8/7/6/5/4",
+    "targeting": "aoe",
+    "cost": "30/30/30/30/30"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 636.8,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 636.8,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 636.8,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ]
+  },
+  {
+   "id": "Taric.Q",
+   "name": "Starlight's Touch",
+   "isUltimate": false,
+   "verdict": "fixed",
+   "wiki": "bin HealingPerStack 25 (+15% AP)(+1% max health), 1-5 stacks by rank, 15 s per stack; one cast spends all stacks",
+   "derivation": "a fight starts with the stacks banked: full-stack heal on the time to recharge all stacks",
+   "mine": "heal 25/50/75/100/125 + 0.15/0.3/0.45/0.6/0.75 ap + 0.01/0.02/0.03/0.04/0.05 maxHealth [ally]",
+   "firstPass": {
+    "parts": "heal 25 + 0.15 ap + 0.01 maxHealth [ally]",
+    "cooldown": "15/15/15/15/15",
+    "targeting": "aoe",
+    "cost": "60/60/60/60/60"
+   },
+   "now": {
+    "parts": "heal 25/50/75/100/125 + 0.15/0.3/0.45/0.6/0.75 ap + 0.01/0.02/0.03/0.04/0.05 maxHealth [ally]",
+    "cooldown": "15/30/45/60/75",
+    "targeting": "aoe",
+    "cost": "60/60/60/60/60"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 0,
+     "healShield": 57.3
+    },
+    "mine": {
+     "damage": 0,
+     "healShield": 286.4
+    },
+    "now": {
+     "damage": 0,
+     "healShield": 286.4
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts",
+    "cooldown"
+   ],
+   "note": "first pass: one stack per cast on a 15 s cooldown at every rank",
+   "also": "cooldown 15 -> 15/30/45/60/75"
+  },
+  {
+   "id": "Janna.W",
+   "name": "Zephyr",
+   "isUltimate": false,
+   "verdict": "fixed",
+   "wiki": "Magic Damage 55 to 175 (+50% AP) (+30% bonus movement speed)",
+   "derivation": "typical bonus move speed 64-77 (boots + W passive): +19-23",
+   "mine": "damage:magic 74/105/136/167/198 + 0.5 ap",
+   "firstPass": {
+    "parts": "damage:magic 55/85/115/145/175 + 0.5 ap + 0.3 moveSpeed",
+    "cooldown": "8/7.5/7/6.5/6",
+    "targeting": "single",
+    "cost": "50/55/60/65/70"
+   },
+   "now": {
+    "parts": "damage:magic 74/105/136/167/198 + 0.5 ap",
+    "cooldown": "8/7.5/7/6.5/6",
+    "targeting": "single",
+    "cost": "50/55/60/65/70"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 320.1,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 245.6,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 245.6,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ],
+   "note": "first pass applied the 30% to TOTAL move speed (+100 damage); generator mapping removed"
+  },
+  {
+   "id": "Karthus.Q",
+   "name": "Lay Waste",
+   "isUltimate": false,
+   "verdict": "fixed",
+   "wiki": "Magic Damage 40 to 116 (+35% AP); Isolated Enhanced Damage x2",
+   "derivation": "half of the landed blasts hit a lone enemy (x2), half do not (x1): x1.5 on ONE target; 70% landed",
+   "mine": "damage:magic 60/88.5/117/145.5/174 + 0.525 ap [share0.7]",
+   "firstPass": {
+    "parts": "damage:magic 60/88.5/117/145.5/174 + 0.525 ap [share0.7]",
+    "cooldown": "1/1/1/1/1",
+    "targeting": "aoe",
+    "cost": "20/25/30/35/40"
+   },
+   "now": {
+    "parts": "damage:magic 40/59/78/97/116 + 0.35 ap [share0.7] || damage:magic 80/118/156/194/232 + 0.7 ap [share0.7]",
+    "cooldown": "1/1/1/1/1",
+    "targeting": "aoe (max 1)",
+    "cost": "20/25/30/35/40"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 186,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 186,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 186,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts",
+    "targeting"
+   ],
+   "note": "the part agrees with the first pass; the targeting did not: the single-target blend was multiplied by the targets hit",
+   "also": "maxTargets 1 added"
+  },
+  {
+   "id": "Jinx.Q",
+   "name": "Switcheroo!",
+   "isUltimate": false,
+   "verdict": "fixed",
+   "wiki": "Pow-Pow: Maximum Attack Speed 30 to 130% at three stacks; Fishbones: 110% AD in an area for 20 mana per attack",
+   "derivation": "minigun at full stacks as extra attacks per second: bonus % x 0.625 attack speed ratio x 100% AD, while the toggle is on",
+   "mine": "damage:physical 0.1875/0.3438/0.5/0.6563/0.8125 ad [/s,crit]",
+   "firstPass": {
+    "parts": "(no part)",
+    "cooldown": "0.9/0.9/0.9/0.9/0.9",
+    "targeting": "aoe",
+    "cost": "0/0/0/0/0"
+   },
+   "now": {
+    "parts": "damage:physical 0.1875/0.3438/0.5/0.6563/0.8125 ad [/s,crit]",
+    "cooldown": "0.9/0.9/0.9/0.9/0.9",
+    "targeting": "aoe (max 1)",
+    "cost": "0/0/0/0/0"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 0,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 949.6,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 949.6,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts",
+    "targeting"
+   ],
+   "note": "first pass: no part at all (Q contributed nothing; W carried 37% of her damage)"
+  },
+  {
+   "id": "Jinx.W",
+   "name": "Zap!",
+   "isUltimate": false,
+   "verdict": "assumption",
+   "wiki": "Physical Damage 10 to 210 (+140% AD); cooldown 8/7/6/5/4",
+   "derivation": "numbers and cooldown agree with the bin; a narrow skillshot with a long cast: 60% landed",
+   "mine": "damage:physical 10/60/110/160/210 + 1.4 ad [share0.6]",
+   "firstPass": {
+    "parts": "damage:physical 10/60/110/160/210 + 1.4 ad",
+    "cooldown": "8/7/6/5/4",
+    "targeting": "single",
+    "cost": "40/45/50/55/60"
+   },
+   "now": {
+    "parts": "damage:physical 10/60/110/160/210 + 1.4 ad [share0.6]",
+    "cooldown": "8/7/6/5/4",
+    "targeting": "single",
+    "cost": "40/45/50/55/60"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 443.8,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 266.3,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 266.3,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ],
+   "note": "first pass counted every cast as a hit; changed to 0.6 as a judgment call"
+  },
+  {
+   "id": "MasterYi.E",
+   "name": "Wuju Style",
+   "isUltimate": false,
+   "verdict": "fixed",
+   "wiki": "Bonus True Damage 20 to 40 (+35% bonus AD) on attacks for 5 s; cooldown 14",
+   "derivation": "six attacks during the 5 s, as the E's own part (attackModifier 6)",
+   "mine": "damage:true 120/150/180/210/240 + 2.1 bonusAd",
+   "firstPass": {
+    "parts": "(no part)",
+    "cooldown": "14/14/14/14/14",
+    "targeting": "single",
+    "cost": "0/0/0/0/0"
+   },
+   "now": {
+    "parts": "damage:true 20/25/30/35/40 + 0.35 bonusAd",
+    "cooldown": "14/14/14/14/14",
+    "targeting": "single (max 1)",
+    "cost": "0/0/0/0/0"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 0,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 384.8,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 384.8,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts",
+    "targeting"
+   ],
+   "note": "first pass: inside the champion passive at 40% uptime, so the E slot showed 0"
+  },
+  {
+   "id": "Teemo.R",
+   "name": "Noxious Trap",
+   "isUltimate": true,
+   "verdict": "assumption",
+   "wiki": "Magic Damage 200 to 450 (+50% AP) over 4 s; 3-5 charges, recharge 35/30/25 s",
+   "derivation": "traps are pre-placed at the rate they recharge; 75% of those are stepped on in a fight",
+   "mine": "damage:magic 200/325/450 + 0.5 ap [dur4,share0.75]",
+   "firstPass": {
+    "parts": "damage:magic 200/325/450 + 0.5 ap [dur4,share0.2]",
+    "cooldown": "0.25/0.25/0.25",
+    "targeting": "aoe",
+    "cost": "75/55/35"
+   },
+   "now": {
+    "parts": "damage:magic 200/325/450 + 0.5 ap [dur4,share0.75]",
+    "cooldown": "35/30/25",
+    "targeting": "aoe",
+    "cost": "75/55/35"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 80.9,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 303.3,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 303.3,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts",
+    "cooldown"
+   ],
+   "note": "first pass: the whole stock thrown in every fight (lockout 0.25 s) at 20% landed",
+   "also": "cooldown 0.25 -> 35/30/25 (= recharge)"
+  },
+  {
+   "id": "Urgot.W",
+   "name": "Purge",
+   "isUltimate": false,
+   "verdict": "agree",
+   "wiki": "bin DamagePerShot 12 (+20 to 34% AD), 3 shots per second for 4 s",
+   "derivation": "12 shots; 80%",
+   "mine": "damage:physical 144 + 2.4/2.82/3.24/3.66/4.08 ad [onhit,share0.8]",
+   "firstPass": {
+    "parts": "damage:physical 144 + 2.4/2.82/3.24/3.66/4.08 ad [onhit,share0.8]",
+    "cooldown": "12/9/6/4/4",
+    "targeting": "aoe",
+    "cost": "40/30/20/10/0"
+   },
+   "now": {
+    "parts": "damage:physical 12 + 0.2/0.235/0.27/0.305/0.34 ad [onhit,share0.8]",
+    "cooldown": "12/9/6/4/4",
+    "targeting": "aoe",
+    "cost": "40/30/20/10/0"
+   },
+   "amountAtLevel11": {
+    "firstPass": {
+     "damage": 660.4,
+     "healShield": 0
+    },
+    "mine": {
+     "damage": 660.4,
+     "healShield": 0
+    },
+    "now": {
+     "damage": 660.4,
+     "healShield": 0
+    }
+   },
+   "changedSinceFirstPass": [
+    "parts"
+   ]
+  }
+ ]
+}

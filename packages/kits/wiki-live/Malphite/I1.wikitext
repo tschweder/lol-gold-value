@@ -1,0 +1,17 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Granite Shield|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Malphite
+|skill        = I
+|blurb        = {{sbc|Innate:}} {{ci|Malphite}} {{tip|shields}} himself equal to a portion of {{as|his '''maximum''' health}}, which refreshes after a few seconds without taking damage.
+|icon         = false
+|description  = {{sbc|Innate - Shard of the Monolith:}} '''Malphite''' gains increased percentage [[size]] equal to {{as|8% of his '''total''' armor}}, capped at 35% increased size at {{as|{{fd|{{#expr:35/0.08}}}} armor}}.
+|icon2        = Granite Shield.png
+|description2 = {{sbc|Innate - Granite Shield:}} '''Malphite''' grants himself a {{tip|shield}} equal to {{as|10% of his '''maximum''' health}}. The shield lasts until it is broken, and replenishes to full strength after a few seconds of not taking damage.
+|static       = {{pp|8 to 6 for 3|1 to 13}}
+|targeting    = Passive
+|affects      = Self
+|spelleffects = 
+|notes        = 
+* '''Malphite's''' increased size is affected by his base armor and growth, but also reduced by {{ii|Black Cleaver}}. His increased size does not consider {{ais|Thunderclap|Malphite}} '''bonus''' armor.
+** The bonus '''will''' become a size reduction if '''Malphite''' is dropped to ''negative'' armor values.
+* ''Granite Shield'' does not refresh its cooldown from damage that is mitigated by {{tip|shield|shields}}.
+}}

@@ -1,0 +1,22 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Primordial Burst|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Veigar
+|skill        = R
+|icon         = Primordial Burst.png
+|blurb        = {{sbc|Active:}} {{ci|Veigar}} sends a primordial burst at the target enemy champion that deals {{as|magic damage}} based on {{as|their '''missing''' health}}.
+|description  = {{sbc|Active:}} '''Veigar''' sends a primordial burst at the target enemy champion that deals {{as|magic damage}}, increased by {{as|{{pp|type=target's '''missing''' health|key=%|0 to 100 for 11|key1=%|0 to 100*2/3|formula=1.5% per 1% of target's '''missing''' health. ''This is capped at 66.66% '''missing''' health.''}}|health}}.
+|leveling     = {{st|Minimum Magic Damage|{{ap|175 to 325}} {{as|(+ {{ap|65 to 75}}% AP)}}|Maximum Magic Damage|{{ap|175*2 to 325*2}} {{as|(+ {{ap|65*2 to 75*2}}% AP)}}}}
+|cooldown     = {{ap|120 to 60}}
+|cast time    = {{fd|0.25}}
+|cost         = 100
+|costtype     = mana
+|target range = {{tip|cr|icononly = true}} 650
+|targeting    = Unit
+|affects      = Enemies
+|damagetype   = Magic
+|spellshield  = True
+|spelleffects = Single target
+|projectile   = True
+|callforhelp  = True
+|notes        = 
+{{Unit-targeted cancel conditions}}
+}}

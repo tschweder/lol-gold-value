@@ -1,0 +1,66 @@
+# /etc/systemd/system/lol-gold-value-api.service — Gold Value match API (apps/api), see deploy/api.md.
+# Listens on 127.0.0.1:3300 only; nginx proxies https://lol.stragas.com/api/ to it.
+
+[Unit]
+Description=Gold Value match API (Riot API proxy and cache for lol.stragas.com)
+Documentation=file:///opt/lol-gold-value/deploy/api.md
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=lol-gold-value
+Group=lol-gold-value
+# Read by systemd (as root) before privileges are dropped: the file can stay root-only (chmod 600).
+EnvironmentFile=/etc/lol-gold-value/riot.env
+Environment=NODE_ENV=production
+WorkingDirectory=/opt/lol-gold-value/api
+ExecStart=/usr/bin/node /opt/lol-gold-value/api/src/main.ts
+Restart=on-failure
+RestartSec=5s
+# 78 = configuration error (bad env file): restarting cannot fix it, so do not loop.
+RestartPreventExitStatus=78
+# SIGTERM → graceful shutdown (stop accepting, finish in-flight requests for up to 10 s).
+KillSignal=SIGTERM
+TimeoutStopSec=20s
+
+# Files: everything read-only except the cache. StateDirectory creates /var/lib/lol-gold-value
+# (owned by the service user, mode 0750) if it is missing.
+StateDirectory=lol-gold-value
+StateDirectoryMode=0750
+ProtectSystem=strict
+ReadWritePaths=/var/lib/lol-gold-value
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+UMask=0027
+
+# Privileges
+NoNewPrivileges=yes
+CapabilityBoundingSet=
+AmbientCapabilities=
+RestrictSUIDSGID=yes
+LockPersonality=yes
+RestrictRealtime=yes
+RestrictNamespaces=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+ProtectClock=yes
+ProtectHostname=yes
+ProtectProc=invisible
+# AF_NETLINK: glibc getaddrinfo(AI_ADDRCONFIG), used by Node's DNS lookups, reads interfaces via netlink.
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX AF_NETLINK
+SystemCallArchitectures=native
+SystemCallFilter=@system-service
+SystemCallErrorNumber=EPERM
+# (No MemoryDenyWriteExecute: V8's JIT needs writable+executable memory.)
+
+# Resources
+MemoryMax=512M
+TasksMax=64
+LimitNOFILE=4096
+
+[Install]
+WantedBy=multi-user.target

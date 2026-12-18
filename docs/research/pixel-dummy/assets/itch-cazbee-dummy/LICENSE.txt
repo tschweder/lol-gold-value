@@ -1,0 +1,13 @@
+Asset:    "Dummy"
+Source:   https://caz-bee.itch.io/dummy   (free download; files dummy.png, dummy.aseprite)
+Author:   CazBee (caz-bee.itch.io)
+Licence:  Creative Commons Zero v1.0 Universal - stated in the page's "Asset license" metadata field
+          https://creativecommons.org/publicdomain/zero/1.0/
+Page text (quoted): "License: These assets can be used in free and commercial projects. You can modify the
+          assets as you need. Credit is not necessary but always appreciated."
+          (A search snippet suggested the metadata and description conflict; on the page they do not -
+          the description is a plain-language restatement consistent with CC0.)
+Contents (quoted): "Idle (1 frame) / Hurt (2 frames) / Sprite dimensions are 32x32 / Animations come in a
+          single sprite sheet / Also includes source .aseprite file". Page also states "No generative AI was used".
+Attribution: not required. Optional: "Dummy sprite by CazBee (CC0)".
+Retrieved: 2026-12-05.

@@ -1,0 +1,48 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Rite of the Arcane|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Xerath
+|skill        = R
+|icon         = Rite of the Arcane.png
+|blurb        = {{sbc|Active:}} {{ci|Xerath}} {{tip|channel|channels}} up to a period, being able to fire several arcane missiles across the surrounding area.
+|blurb2       = If ''Rite of the Arcane'' ends without using any recasts, half of the cooldown is {{sti|cdr|refunded}}.
+|blurb3       = {{sbc|Recast - Arcane Barrage:}} '''Xerath''' catapults an arcane missile to the target location that deals {{as|magic damage}} to enemies hit. Hitting enemy champions increases the damage of the following missiles, up to a cap.
+|blurb4       =  ''Rite of the Arcane's'' range is always {{tip|obscured|visible}} to both allies and enemies. After catapulting the first missile, '''Xerath''' will {{tip|sight|reveal}} himself while there are enemy {{tip|champions}} within ''Rite of the Arcane's'' range.
+|description  = {{sbc|Active:}} '''Xerath''' {{tip|channel|channels}} for up to 10 seconds, gaining the ability to recast ''Rite of the Arcane'' multiple times after {{fd|0.5}} seconds within the duration. If ''Rite of the Arcane'' ends without any of the recasts being used, half of its {{sti|cooldown}} is refunded.
+|leveling     = {{st|Number of Recasts|{{ap|4 to 6}}}}
+|description2 = {{sbc|Recast - Arcane Barrage:}} '''Xerath''' catapults an arcane missile that strikes the target location after a {{rutngt|0.6}} delay, briefly granting {{tip|sight}} of the area and dealing {{as|magic damage}} to enemies hit. Each cast has a {{tt|static cooldown|Unaffected by ability haste}} of {{rutngt|0.6}}. After catapulting the first missile, '''Xerath''' will {{tip|sight|reveal}} himself while there are enemy {{tip|champions}} within ''Rite of the Arcane's'' range.
+|leveling2    = {{st|Magic Damage|{{ap|170 to 270}} {{as|(+ 45% AP)}}|Total Magic Damage|{{ap|170*4|220*5|270*6}} {{as|(+ {{ap|45*4 to 45*6}}% AP)}}}}
+|description3 = Hitting at least one enemy champion grants a stack of ''Arcane Perfection'' during the channel, stacking up to a maximum amount. Each stack increases ''Arcane Barrage's'' damage.
+|leveling3    = {{st|Maximum Stacks|{{ap|3 to 5}}}}
+{{st|Increased Damage per Stack|{{ap|20 to 30 3}} {{as|(+ 5% AP)}}}}
+|description4 =  When there are no enemy {{tip|champions}} nearby, '''Xerath''' will {{tip|sight|reveal}} himself for a couple of seconds if a missile strikes within a distance of an enemy unit.
+|leveling4    = {{st|Impact Distance to Reveal|{{ap|175 to 225}}}}
+|target range = 5000
+|effect radius= {{tip|cr|icononly = true}} 200
+|cooldown     = {{ap|130 to 100}}
+|cdstart      = post-effect
+|static       =
+|cast time    = none
+|cost         = 100
+|costtype     = mana
+|targeting    = [[Auto-targeted|Auto]] / [[Location-targeted|Location]]
+|affects = Self, Enemies
+|damagetype   = Magic
+|spelleffects = spellaoe
+|spellshield  = True
+|projectile   = False
+|silence      = true
+|outofrange   = Target at maximum range (recast clamped)
+|notes   = 
+* Each cast counts as an ability activation for the purposes of on-cast effects such as {{tip|Spellblade}} and triggering {{ais|Force Pulse|Kassadin}} passive.
+* ''Arcane Barrage'' will not apply its increased damage per stack to the cast that granted the stack.
+** Only successive casts of the ability will benefit from the damage increase.
+* A circular indicator will be displayed at the target location to signify that the area will be blasted.
+* The circle indicating the ability's range expands rapidly from near '''Xerath''' up to the maximum range over 1 second during the channel.
+** The maximum-range indicator is visible to both allies and enemies and is color coded for friendly (blue) or hostile (red).
+* ''Rite of the Arcane'' uses a [[Champion ability|barrage system]] so that it can be recast multiple times within a given period at no additional cost.
+* '''Xerath''' will turn to face toward the direction of the target location after using a recast.
+* '''Xerath''' gains a wider field of view during ''Rite of the Arcane''.
+* '''Xerath''' can use {{ai|Dark Passage|Thresh}} while channeling.
+* The following table refers for interactions while '''Xerath''' is {{tip|channel|channeling}}:
+** {{si|Teleport}} and {{si|Recall}} are disabled for the first {{fd|1.25}} seconds and otherwise interrupt the channel if they are used.
+{{ct|channel|cast=false|attack=interrupts|move=Disabled for the first {{fd|1.25}} seconds, otherwise, interrupts.|items=interrupts,true,,false|spells=true, false, interrupts, interrupts, false}}
+}}

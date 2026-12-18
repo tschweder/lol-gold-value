@@ -1,0 +1,33 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Blaze|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Brand
+|skill        = I
+|icon         = false
+|icon2        = Blaze.png
+|blurbicon    = Blaze.png
+|blurb        = {{sbc|Innate:}} {{cis|Brand}} {{tip|abilities}} apply a {{tip|stack}} of ''Ablaze'' to enemies hit. Subsequent abilities used against a target with ''Ablaze'' are empowered. Killing an enemy afflicted with ''Ablaze'' or with an ability restores {{as|{{sti|mana}}}}.
+|blurb2      = At three stacks, {{tip|champion|champions}} and large {{tip|monsters}} become unstable and explode after a brief delay, dealing {{as|magic damage}} to nearby enemies and applying a stack of ''Ablaze''. ''Ablaze'' cannot stack more than once on enemies who have recently exploded.
+|blurb4       = {{sbc|Ablaze:}} While afflicted with ''Ablaze'', the target is continually dealt {{as|magic damage}} equal to a portion of {{as|their '''maximum''' health}}.
+|description  = {{sbc|Innate:}} '''Brand's''' {{tip|abilities}} apply a {{tip|stack}} of ''Ablaze'' to enemies hit for 4 seconds, stacking up to 3 times and refreshing the duration of all stacks with each application. Subsequent abilities used against a target with ''Ablaze'' are empowered. Killing an enemy afflicted with ''Ablaze'' or any enemy with an ability restores {{as|{{pp|20 to 40 for 5|1;6 to 15|changedisplay=true|formula=20 at level 1, then +5 every 3 levels starting at level 6 and capped at level 15}} {{sti|mana}}}}.
+|description2= {{sbc|Ablaze:}} While afflicted with ''Ablaze'', the target is dealt {{as|magic damage}} equal to{{ft|{{as|2% of their '''maximum''' health}} over 4 seconds.|{{as|{{ap|2/12|round=3}}% of their '''maximum''' health}} every {{fd|0.25}} seconds over 4 seconds.}}Each stack of ''Ablaze'' deals damage to the target individually and applies their damage ticks dependent on the time they were applied, even if the duration of all the stacks are refreshed. ''Ablaze'' deals 270% damage per tick to {{tip|monsters}}; this damage is capped at{{ft|{{pp|50/4 to (50/4)*3|1;2;3|type=''Ablaze'' stacks}} per tick against non-epic monsters and {{pp|80/4 to (80/4)*3|1;2;3|type=''Ablaze'' stacks}} per tick against epic monsters.|a total of {{pp|50*4 to 50*4*3|1;2;3|type=''Ablaze'' stacks}} against non-epic monsters and {{pp|80*4 to 80*4*3|1;2;3|type=''Ablaze'' stacks}} against epic monsters.}}
+|icon3        = Blaze 2.png
+|description3 = Upon applying 3 stacks of ''Ablaze'' to a large {{tip|monster}} or enemy {{tip|champion}}, the fire becomes unstable, causing it to form a fiery ring around the target that grants {{tip|sight}} within its radius and, after 2 seconds, consumes their stacks to explode. All enemies within the detonation are applied a stack of ''Ablaze'' and dealt {{as|magic damage}} equal to {{as|{{pplevel|6 to 12|key=%}} {{as|(+ 2% per 100 AP)}} of their '''maximum''' health}}, capped at {{pp|270 to 525|1;6;11;16}} against {{tip|monsters}}.
+|description4 = '''Brand''' cannot stack ''Ablaze'' more than once on enemies that have had a ring explode from them in the last 4 seconds.
+|description5 = ''The ring will form even if the target dies to the ability applying the third stack, and will still trigger the explosion if the target dies before it.''
+|targeting    = Passive
+|affects      = Enemies
+|damagetype   = Magic
+|spellshield  = True
+|spelleffects = Special
+|effect radius= {{tip|cr|icononly=true}} 475
+|projectile   = 
+|grounded     = 
+|knockdown    = 
+|notes        = 
+* The burn deals {{tip|persistent damage}}, and the explosion deals {{tip|area damage}}; both are additionally tagged as {{tip|indirect damage}}.
+* ''Ablaze'' is a {{tip|debuff}} that persists through {{tip|death}}.
+* ''Ablaze's'' damage cap against a {{tip|monster}} is applied after the increased monster damage.
+* The explosion is not considered a {{tip|tether}} effect and will not affect {{tip|untargetable}} targets, even if the explosion originated from them.
+* Given the behavior of the stacking mechanic, the damage over time will deal varying amounts of damage based on the time the stacks were applied:
+** At sub-optimal applied times, 2 stacks will deal a minimum of {{as|6% '''maximum''' health}} damage over 4 seconds, but will deal {{as|7% '''maximum''' health}} at optimal applied times.
+** Against small-medium units 3 stacks will deal a minimum of {{as|9% '''maximum''' health}} at sub-optimal times, but {{as|11% '''maximum''' health}} at optimal times. If these stacks are further {{tt|refreshed|By ablazing a target that's already at 3 stacks}} at optimal times they can deal up to {{as|12% '''maximum''' health}} over 4 seconds.
+}}

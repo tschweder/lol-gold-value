@@ -1,0 +1,37 @@
+{{#vardefine:manacostmin|80}}
+{{#vardefine:manacostmax|120}}
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Arcanopulse|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Xerath
+|skill        = Q
+|icon         = Arcanopulse.png
+|blurb        = {{sbc|Active:}} {{ci|Xerath}} {{tip|channel|charges}} up to a short time, increasing the {{sti|range}} of his beam.
+|blurb2       = ''Arcanopulse'' can be recast within the duration and will cancel automatically afterwards, refunding half the {{sti|mana|{{as|mana cost}}}}.
+|blurb3       = {{sbc|Recast:}} After a brief delay, '''Xerath'''  fires a beam of energy in a line in the target direction that deals {{as|magic damage}} to enemies hit.
+|description  = {{sbc|Active:}} '''Xerath''' {{tip|channel|charges}} while being {{tip|slow|slowed}} by {{pp|key=%|type=channel time|0;10;15;20;25;30;35;40|0 to 1.75|formula=10% after 0 to 0.25 seconds, then {{plus}}5% per 0.25 seconds channeled, capped at 40%}} for up to 3 seconds to increase ''Arcanopulse's'' {{sti|range}} over the first {{fd|1.5}} to {{fd|1.75}} seconds of the channel. 
+|description2 = ''Arcanopulse'' can be recast within the duration. If the charge is {{tip|interrupt|interrupted}} or completes without reactivation, ''Arcanopulse'' is cancelled and refunds {{sti|mana|{{as|half the mana cost}}}}.
+|description3 = {{sbc|Recast:}} '''Xerath''' becomes {{tip|lockout|unable to act}} for {{rutngt|0.5}} and afterwards fires a beam of energy in a line in the target direction that deals {{as|magic damage}} to enemies hit.
+|leveling2    = {{st|Mana Refunded|{{as|{{ap|{{#var:manacostmin}}/2 to {{#var:manacostmax}}/2}}|mana}}}}
+|leveling3    = {{st|Magic Damage|{{ap|70 to 230}} {{as|(+ 90% AP)}}}}
+|range        = {{dv|{{tip|er|icononly = true}} {{tt|{{pp|type=channel time|700 to 1450 for 8|0 to 1.75|formula=735 {{plus}} 107.14 per 0.25 seconds (after an intial delay of 0 to 0.25). ''This is capped at 1450 range.''}}|Forwards edge range}}}}
+|width        = {{tip|er|icononly = true}} 145
+|cooldown     = {{ap|9 to 5}}
+|cdstart      = post-effect
+|cost         = {{ap|{{#var:manacostmin}} to {{#var:manacostmax}}}}
+|costtype     = mana
+|cast time = none
+|targeting    = [[Auto-targeted|Auto]] / [[Direction-targeted|Direction]]
+|affects      = Self, Enemies
+|damagetype   = Magic
+|spelleffects = spellaoe
+|spellshield  = True
+|projectile   = False
+|silence      = true
+|notes = 
+* The onset of ''Arcanopulse's'' self-{{tip|slow}} and first range increase is at a random interval of 0 to {{fd|0.25}} seconds. The real time to maximum self-slow and range is thus {{fd|1.5}} to {{fd|1.75}} seconds.
+* The rectangle hitbox's minimum range is {{tip|er|icononly = true}} 0, right through '''Xerath's''' center.
+* ''Arcanopulse'' will not fire and deal damage if '''Xerath''' dies during the {{rutngt|0.5}} recast delay.{{bug|1}}
+* The following table refers for interactions while '''Xerath''' is {{tip|channel|channeling}}:
+{{ct|charge|attack=false|move=true|cast=false|items=false|consume=Disabled, but can still use trinkets.|spells=true, true, false, false, recasts}}
+* The following table refers for interactions while '''Xerath''' is locked out during the {{rutngt|0.5}} recast delay:
+{{ct|attack=false|move=false|cast=false|items=false,true|consume=true|spells=true,false,false,false,false|interrupts=death}}
+}}

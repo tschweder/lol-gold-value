@@ -1,0 +1,13 @@
+Asset:    "Target Dummy / Training Dummy"
+Source:   https://opengameart.org/content/target-dummy-training-dummy
+          (file: https://opengameart.org/sites/default/files/sprite_targetdummy04_0.png, saved as target-dummy.png)
+Author:   Lil Pie (https://opengameart.org/users/lil-pie)
+Posted:   2020-10-06
+Licence:  CC-BY 3.0 (Creative Commons Attribution 3.0 Unported) - page field "License(s): CC-BY 3.0"
+          https://creativecommons.org/licenses/by/3.0/
+ATTRIBUTION REQUIRED. The page's "Copyright/Attribution Notice" field says, verbatim:
+          "Target Dummy by Lil Pie, usable under Creative Commons Attribution 3.0 license."
+Use this exact string (with links to the source page and the licence) on the site, e.g. in the footer/credits,
+and note any modification ("modified: recoloured / hit frames added").
+Page text (Portuguese): "64x64 de caixa / 33x34 de sprite / obrigado por usar o target dummy e por favor, de os creditos :)"
+Retrieved: 2026-12-05.

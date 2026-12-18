@@ -1,0 +1,10 @@
+{
+  "name": "@lolgv/engine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Gold Value valuation engine: pure TypeScript, zero runtime dependencies, browser-safe (no Node APIs under src/)",
+  "main": "src/index.ts",
+  "exports": { ".": "./src/index.ts", "./node": "./node/load-data.ts" },
+  "engines": { "node": ">=24" }
+}

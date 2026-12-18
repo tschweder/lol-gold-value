@@ -1,0 +1,282 @@
+{
+ "note": "tooltip lines left out of `text` because they show live in-game counters (a @fN@ value the data cannot fill); written by src/generate.ts",
+ "lines": {
+  "8005": [
+   "Bonus Damage Dealt: @f2@"
+  ],
+  "8008": [
+   "Max Stack Uptime: @f1@s",
+   "Damage Dealt: @f2@",
+   "This rune also tracks the percent of your basic attacks against champions that are launched within 0.25 seconds of when your attack is ready after previously attacking a champion: @f3@% (@f4@ of @f5@)"
+  ],
+  "8009": [
+   "Resource Restored: @f1@"
+  ],
+  "8010": [
+   "Total Healing: @f1@"
+  ],
+  "8014": [
+   "Total bonus damage dealt: @f1@"
+  ],
+  "8017": [
+   "Total bonus damage: @f1@"
+  ],
+  "8021": [
+   "Total Healing: @f1@"
+  ],
+  "8105": [
+   "Current Relentless Hunter increase: @f3@ Move Speed",
+   "@PlayerNameF5@ (@PlayerChampF5@) or",
+   "@PlayerNameF7@ (@PlayerChampF7@) or",
+   "@PlayerNameF9@ (@PlayerChampF9@) or",
+   "@PlayerNameF11@ (@PlayerChampF11@) or",
+   "@PlayerNameF13@ (@PlayerChampF13@) or",
+   "@PlayerNameF15@ (@PlayerChampF15@) or",
+   "@PlayerNameF5@ (@PlayerChampF5@) or",
+   "@PlayerNameF7@ (@PlayerChampF7@) or",
+   "@PlayerNameF9@ (@PlayerChampF9@) or",
+   "@PlayerNameF11@ (@PlayerChampF11@) or",
+   "@PlayerNameF13@ (@PlayerChampF13@) or",
+   "@PlayerNameF15@ (@PlayerChampF15@) or",
+   "@PlayerNameF5@ (@PlayerChampF5@) or",
+   "@PlayerNameF7@ (@PlayerChampF7@) or",
+   "@PlayerNameF9@ (@PlayerChampF9@) or",
+   "@PlayerNameF11@ (@PlayerChampF11@) or",
+   "@PlayerNameF13@ (@PlayerChampF13@) or",
+   "@PlayerNameF15@ (@PlayerChampF15@) or",
+   "@PlayerNameF5@ (@PlayerChampF5@) or",
+   "@PlayerNameF7@ (@PlayerChampF7@) or",
+   "@PlayerNameF9@ (@PlayerChampF9@) or",
+   "@PlayerNameF11@ (@PlayerChampF11@) or",
+   "@PlayerNameF13@ (@PlayerChampF13@) or",
+   "@PlayerNameF15@ (@PlayerChampF15@) or",
+   "No Claimable Bounties or Unclaimed Bounties: or\nWest Altar or\nEast Altar or Unclaimed Bounties: or\nWest Altar or\nEast Altar\n\nClaimed Bounties: or\nWest Altar or\nEast Altar or Claimed Bounties: or\nWest Altar or\nEast Altar"
+  ],
+  "8106": [
+   "Current Ultimate Hunter increase: @f3@ Ultimate Haste",
+   "@PlayerNameF5@ (@PlayerChampF5@) or",
+   "@PlayerNameF7@ (@PlayerChampF7@) or",
+   "@PlayerNameF9@ (@PlayerChampF9@) or",
+   "@PlayerNameF11@ (@PlayerChampF11@) or",
+   "@PlayerNameF13@ (@PlayerChampF13@) or",
+   "@PlayerNameF15@ (@PlayerChampF15@) or",
+   "@PlayerNameF5@ (@PlayerChampF5@) or",
+   "@PlayerNameF7@ (@PlayerChampF7@) or",
+   "@PlayerNameF9@ (@PlayerChampF9@) or",
+   "@PlayerNameF11@ (@PlayerChampF11@) or",
+   "@PlayerNameF13@ (@PlayerChampF13@) or",
+   "@PlayerNameF15@ (@PlayerChampF15@) or",
+   "@PlayerNameF5@ (@PlayerChampF5@) or",
+   "@PlayerNameF7@ (@PlayerChampF7@) or",
+   "@PlayerNameF9@ (@PlayerChampF9@) or",
+   "@PlayerNameF11@ (@PlayerChampF11@) or",
+   "@PlayerNameF13@ (@PlayerChampF13@) or",
+   "@PlayerNameF15@ (@PlayerChampF15@) or",
+   "@PlayerNameF5@ (@PlayerChampF5@) or",
+   "@PlayerNameF7@ (@PlayerChampF7@) or",
+   "@PlayerNameF9@ (@PlayerChampF9@) or",
+   "@PlayerNameF11@ (@PlayerChampF11@) or",
+   "@PlayerNameF13@ (@PlayerChampF13@) or",
+   "@PlayerNameF15@ (@PlayerChampF15@) or",
+   "No Claimable Bounties or Unclaimed Bounties: or\nWest Altar or\nEast Altar or Unclaimed Bounties: or\nWest Altar or\nEast Altar\n\nClaimed Bounties: or\nWest Altar or\nEast Altar or Claimed Bounties: or\nWest Altar or\nEast Altar"
+  ],
+  "8112": [
+   "Total Damage Dealt: @f1@"
+  ],
+  "8126": [
+   "Total bonus damage dealt: @f1@"
+  ],
+  "8128": [
+   "Souls harvested: @f5@",
+   "Current damage: 30 (+ 5% AP) (+ 10% bonus AD) (+@f6@)",
+   "Total damage dealt: @f9@"
+  ],
+  "8135": [
+   "Current Bounty Available: @f15@ gold",
+   "Bonus Gold Collected: @f3@ gold",
+   "@PlayerNameF5@ (@PlayerChampF5@) or",
+   "@PlayerNameF7@ (@PlayerChampF7@) or",
+   "@PlayerNameF9@ (@PlayerChampF9@) or",
+   "@PlayerNameF11@ (@PlayerChampF11@) or",
+   "@PlayerNameF13@ (@PlayerChampF13@) or",
+   "@PlayerNameF15@ (@PlayerChampF15@) or",
+   "@PlayerNameF5@ (@PlayerChampF5@) or",
+   "@PlayerNameF7@ (@PlayerChampF7@) or",
+   "@PlayerNameF9@ (@PlayerChampF9@) or",
+   "@PlayerNameF11@ (@PlayerChampF11@) or",
+   "@PlayerNameF13@ (@PlayerChampF13@) or",
+   "@PlayerNameF15@ (@PlayerChampF15@) or",
+   "@PlayerNameF5@ (@PlayerChampF5@) or",
+   "@PlayerNameF7@ (@PlayerChampF7@) or",
+   "@PlayerNameF9@ (@PlayerChampF9@) or",
+   "@PlayerNameF11@ (@PlayerChampF11@) or",
+   "@PlayerNameF13@ (@PlayerChampF13@) or",
+   "@PlayerNameF15@ (@PlayerChampF15@) or",
+   "@PlayerNameF5@ (@PlayerChampF5@) or",
+   "@PlayerNameF7@ (@PlayerChampF7@) or",
+   "@PlayerNameF9@ (@PlayerChampF9@) or",
+   "@PlayerNameF11@ (@PlayerChampF11@) or",
+   "@PlayerNameF13@ (@PlayerChampF13@) or",
+   "@PlayerNameF15@ (@PlayerChampF15@) or",
+   "No Claimable Bounties or Unclaimed Bounties: or\nWest Altar or\nEast Altar or Unclaimed Bounties: or\nWest Altar or\nEast Altar\n\nClaimed Bounties: or\nWest Altar or\nEast Altar or Claimed Bounties: or\nWest Altar or\nEast Altar"
+  ],
+  "8137": [
+   "Wards sensed: @f1@"
+  ],
+  "8139": [
+   "Total Healing: @f1@"
+  ],
+  "8140": [
+   "Mementos Collected: @f1@ (max 18)"
+  ],
+  "8141": [
+   "Deep Wards: @f1@"
+  ],
+  "8143": [
+   "Total Damage Dealt: @f1@"
+  ],
+  "8210": [
+   "Bonus Ability Haste: +@f4*100@",
+   "Seconds Refunded: @f3@"
+  ],
+  "8214": [
+   "Aery has attacked enemies @f1@ times for a total of @f3@ damage.",
+   "Aery has helped allies @f2@ times, shielding a total of @f4@ damage."
+  ],
+  "8224": [
+   "Ultimate Cooldown Reduced: @f1@ Seconds",
+   "Bonus Ultimate Damage/Healing/Shielding To Champions: @f2@"
+  ],
+  "8226": [
+   "Total bonus mana: @f1@",
+   "Total mana restored: @f2@"
+  ],
+  "8229": [
+   "You have hit with @f3@% of comets fired, for a total of @f1@ damage to champions."
+  ],
+  "8230": [
+   "Total Activations: @f1@"
+  ],
+  "8232": [
+   "Current Bonus: +@f1@ Attack Damage or Current Bonus: +@f1@ Ability Power"
+  ],
+  "8233": [
+   "Current Bonus: +@f1@ Attack Damage or Current Bonus: +@f1@ Ability Power"
+  ],
+  "8234": [
+   "Currently Granted: @f1@ Move Speed",
+   "Extra Distance Traveled: @f2@"
+  ],
+  "8236": [
+   "Current Bonus: +@f1@ Attack Damage or Current Bonus: +@f1@ Ability Power"
+  ],
+  "8237": [
+   "Total Damage Dealt: @f1@"
+  ],
+  "8242": [
+   "Total combat time with increased resistances: @f6@s."
+  ],
+  "8275": [
+   "Times activated: @f1@"
+  ],
+  "8299": [
+   "Total bonus damage: @f1@"
+  ],
+  "8304": [
+   "Boots arrival time: @f1@:@f2@@f3@"
+  ],
+  "8313": [
+   "Items Gained: @f1@"
+  ],
+  "8316": [
+   "Different Stats: @f1@",
+   "Bonus Adaptive Force: +@f2@"
+  ],
+  "8345": [
+   "Biscuits Gained: @f1@/@f2@",
+   "Biscuit Healing: @f3@"
+  ],
+  "8351": [
+   "Duration Enemy Champs Slowed: @f1@s",
+   "Damage Reduced: @f2@"
+  ],
+  "8352": [
+   "Total health instantly restored: @f2@"
+  ],
+  "8360": [
+   "Unique Summoner Spells Used: @f4@/@f8@"
+  ],
+  "8369": [
+   "Damage Dealt: @f1@",
+   "Gold Gained: @f2@"
+  ],
+  "8401": [
+   "Total Damage Dealt: @f1@"
+  ],
+  "8410": [
+   "Time Spent Hasted: @f1@s"
+  ],
+  "8437": [
+   "Max Health gained: @f4@",
+   "Damage to Champions: @f1@",
+   "Total Healing: @f2@",
+   "Times Used: @f3@"
+  ],
+  "8439": [
+   "Total damage dealt: @f1@",
+   "Total damage mitigated: @f9@"
+  ],
+  "8444": [
+   "Total healing: @f1@"
+  ],
+  "8446": [
+   "Total bonus damage: @f1@",
+   "Total triggers: @f2@"
+  ],
+  "8451": [
+   "Total Max Health Earned: @f1@",
+   "Enemies Absorbed: @f2@"
+  ],
+  "8453": [
+   "Bonus healing: @f1@",
+   "Bonus shielding: @f2@",
+   "Total Heal and Shield power: @f4@%"
+  ],
+  "8463": [
+   "Total heal: @f1@"
+  ],
+  "8465": [
+   "Total damage blocked: @f1@."
+  ],
+  "8473": [
+   "Total Damage Reduced: @f1@"
+  ],
+  "8992": [
+   "You have dealt @f1@ damage to champions with Deathfire Touch burn."
+  ],
+  "9101": [
+   "Total healing: @f1@"
+  ],
+  "9103": [
+   "Total Life Steal Granted: @f1*100@% (@f3@ of 15)",
+   "Progress Towards Next Stack: @f2@% or"
+  ],
+  "9104": [
+   "Total Attack Speed added: @f1*100@% (@f3@ of 10)",
+   "Progress Towards Next Stack: @f2@% or"
+  ],
+  "9105": [
+   "Total Basic Ability Haste granted: @f1.1@ (@f3@ of 10)",
+   "Progress Towards Next Stack: @f2@% or"
+  ],
+  "9111": [
+   "Total health restored: @f1@",
+   "Total bonus gold granted: @f2@"
+  ],
+  "9923": [
+   "Hail of Blades attacks: @f1@",
+   "Damage Dealt: @f2@",
+   "Percentage of Hail attacks landed: @f3@%"
+  ]
+ }
+}

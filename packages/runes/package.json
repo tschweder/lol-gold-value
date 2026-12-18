@@ -1,0 +1,19 @@
+{
+  "name": "@lolgv/runes",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Rune data (trees, stat shards, values, tooltips, end-of-game stats, default pages) for Gold Value, patch 16.23.1",
+  "main": "src/types.ts",
+  "exports": { ".": "./src/types.ts" },
+  "scripts": {
+    "fetch:raw": "node scripts/fetch-raw.ts",
+    "fetch:icons": "node scripts/fetch-icons.ts",
+    "generate": "node src/generate.ts",
+    "validate": "node scripts/validate.ts",
+    "wiki:fetch": "node scripts/fetch-wiki.ts",
+    "wiki:check": "node scripts/wiki-check.ts",
+    "all": "node src/generate.ts && node scripts/validate.ts && node scripts/wiki-check.ts"
+  },
+  "engines": { "node": ">=24" }
+}

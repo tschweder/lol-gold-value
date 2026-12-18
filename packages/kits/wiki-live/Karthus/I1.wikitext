@@ -1,0 +1,20 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Death Defied|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Karthus
+|skill        = I
+|icon         = Death Defied.png
+|blurb        = {{sbc|Innate:}} Upon {{tip|death|dying}}, {{ci|Karthus}} enters an {{tip|untargetable}} {{tip|Zombie state|spirit form}} for a few seconds that allows him to continue casting spells at no cost but without being able to move.
+|blurb2       = If ''{{ai|Defile|Karthus}}'' has been learned, it will remain toggled on for ''Death Defied's'' entire duration.
+|description  = {{sbc|Innate:}} Upon taking {{tip|death|fatal damage}}, '''Karthus''' enters a '''{{tip|zombie state}}''' for 7 seconds, during which he can cast his abilities at no cost. If ''{{ai|Defile|Karthus}}'' has been learned, it will remain toggled on for ''Death Defied's'' entire duration. ''{{ai|Requiem|Karthus}}'' becomes disabled after 4 seconds of the duration have elapsed.
+|description2 = While under this state, '''Karthus''' becomes {{tip|untargetable}} and {{tip|cc-immune|immune to crowd control}} as well as prevents all incoming damage, but is also rendered unable to move, declare {{tip|basic attacks}}, use [[summoner spell]]s, and [[Active ability items|activate items]].
+|targeting    = Passive
+|affects = Self
+|notes = 
+* ''Death Defied's'' {{tip|untargetability}} does not {{tip|homing projectile destruction|destroy}} in-flight {{tip|projectiles}}.
+* '''Karthus''' cannot be {{tip|execute|executed}} by the {{bi|Aspect of the Dragon}} during ''Death Defied''.
+* At the start of ''Death Defied'', '''Karthus''' is set to {{sti|health|{{as|1 health}}}}.
+** '''Karthus''' can still regenerate his health over the duration, but he will always die at the end of it.
+* After ''Death Defied'' ends, the corpse of '''Karthus''' will retain [[unit collision]] despite being dead on the ground.
+* '''Karthus' ''' [[health bar|mana bar]] drains over the duration of ''Death Defied'' as an indicator of his time remaining in this state.
+{{Zombie state info}}
+|flavorsound  = {{sm2|Karthus_Original_Death_5.ogg}} ''"I am become death!"''
+}}

@@ -1,0 +1,11 @@
+Asset:    Kenney "Pixel UI pack" (750 assets) (License.txt in this folder is the original file from the zip)
+Source:   https://kenney.nl/assets/pixel-ui-pack ; downloaded from Kenney's OpenGameArt mirror
+          https://opengameart.org/content/pixel-ui-pack-750-assets (https://opengameart.org/sites/default/files/PixelUIpack.zip,
+          page field "License(s): CC0")
+Author:   Kenney Vleugels for Kenney (www.kenney.nl), with help by Lynn Evers
+Licence:  CC0 1.0 - "You may use these graphics in personal and commercial projects. Credit (Kenney or
+          www.kenney.nl) would be nice but is not mandatory."
+Kept:     UIpackSheet_transparent.png (16x16 tiles, 2px margin -> pitch 18), spritesheetInfo.txt, and pieces/ cropped from
+          the sheet (column,row at pitch 18): arrows yellow 18-21,23-24; bar caps/mid yellow 16-18,16 / green 19-21,16 /
+          red(orange) 22-24,16; knob 17,18; plus two 9-slice panels from 9-Slice/Ancient (48x48 / 44x44).
+Retrieved: 2026-12-05.

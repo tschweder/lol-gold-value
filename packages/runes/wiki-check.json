@@ -1,0 +1,593 @@
+{
+ "meta": {
+  "generatedAt": "2026-12-05T03:25:52.916Z",
+  "runes": 20,
+  "shards": 7,
+  "checks": 72,
+  "match": 69,
+  "explainedDifferences": 3,
+  "unexplained": 0,
+  "source": "wiki-cache/<id>.wikitext (Template:Rune data <name>, fetched 2026-12-05)"
+ },
+ "rows": [
+  {
+   "id": 8005,
+   "name": "Press the Attack",
+   "what": "damage by level",
+   "ours": "L1 40, L9 96.471, L18 160",
+   "wiki": "L1 40, L9 96.471, L18 160",
+   "ok": true
+  },
+  {
+   "id": 8005,
+   "name": "Press the Attack",
+   "what": "damage amp",
+   "ours": "0.08",
+   "wiki": "0.08",
+   "ok": true
+  },
+  {
+   "id": 8005,
+   "name": "Press the Attack",
+   "what": "cooldown",
+   "ours": "6",
+   "wiki": "6",
+   "ok": true
+  },
+  {
+   "id": 8008,
+   "name": "Lethal Tempo",
+   "what": "attack speed per stack (melee)",
+   "ours": "0.06",
+   "wiki": "0.06",
+   "ok": true
+  },
+  {
+   "id": 8008,
+   "name": "Lethal Tempo",
+   "what": "attack speed per stack (ranged)",
+   "ours": "0.048",
+   "wiki": "0.048",
+   "ok": true
+  },
+  {
+   "id": 8008,
+   "name": "Lethal Tempo",
+   "what": "damage by level (melee)",
+   "ours": "L1 9, L9 18.882, L18 30",
+   "wiki": "L1 9, L9 18.882, L18 30",
+   "ok": true
+  },
+  {
+   "id": 8008,
+   "name": "Lethal Tempo",
+   "what": "damage by level (ranged)",
+   "ours": "L1 6.003, L9 12.595, L18 20.01",
+   "wiki": "L1 6.003, L9 12.595, L18 20.01",
+   "ok": true
+  },
+  {
+   "id": 8009,
+   "name": "Presence of Mind",
+   "what": "mana restored by level (melee)",
+   "ours": "L1 6, L9 16, L18 44",
+   "wiki": "L1 6, L9 16, L18 44",
+   "ok": true
+  },
+  {
+   "id": 8009,
+   "name": "Presence of Mind",
+   "what": "mana restored by level (ranged)",
+   "ours": "L1 6, L9 16, L18 44",
+   "wiki": "L1 4.8, L9 12.8, L18 35.2",
+   "ok": false,
+   "explained": "ranged champions restore 80% (tooltip \"(80% for ranged)\" and wiki); the bin calculation RegenAmount has no ranged multiplier, so runes.json carries the melee curve only; RESEARCH.md §5"
+  },
+  {
+   "id": 8009,
+   "name": "Presence of Mind",
+   "what": "takedown restore",
+   "ours": "0.15",
+   "wiki": "0.15",
+   "ok": true
+  },
+  {
+   "id": 8009,
+   "name": "Presence of Mind",
+   "what": "cooldown",
+   "ours": "8",
+   "wiki": "8",
+   "ok": true
+  },
+  {
+   "id": 8010,
+   "name": "Conqueror",
+   "what": "adaptive force per stack by level",
+   "ours": "L1 1.8, L9 2.835, L18 4",
+   "wiki": "L1 1.8, L9 2.835, L18 4",
+   "ok": true
+  },
+  {
+   "id": 8010,
+   "name": "Conqueror",
+   "what": "max stacks",
+   "ours": "12",
+   "wiki": "12",
+   "ok": true
+  },
+  {
+   "id": 8010,
+   "name": "Conqueror",
+   "what": "heal % (melee / ranged)",
+   "ours": "0.08 / 0.05",
+   "wiki": "0.08 / 0.05",
+   "ok": true
+  },
+  {
+   "id": 8021,
+   "name": "Fleet Footwork",
+   "what": "heal by level (melee)",
+   "ours": "L1 15, L9 72.488, L18 160",
+   "wiki": "L1 15, L9 72.488, L18 160",
+   "ok": true
+  },
+  {
+   "id": 8021,
+   "name": "Fleet Footwork",
+   "what": "heal by level (ranged)",
+   "ours": "L1 9, L9 43.493, L18 96",
+   "wiki": "L1 9, L9 43.493, L18 96",
+   "ok": true
+  },
+  {
+   "id": 8021,
+   "name": "Fleet Footwork",
+   "what": "move speed (melee)",
+   "ours": "0.2",
+   "wiki": "0.2",
+   "ok": true
+  },
+  {
+   "id": 8021,
+   "name": "Fleet Footwork",
+   "what": "move speed (ranged)",
+   "ours": "0.15",
+   "wiki": "0.15",
+   "ok": true
+  },
+  {
+   "id": 8112,
+   "name": "Electrocute",
+   "what": "damage by level",
+   "ours": "L1 70, L9 150, L18 240",
+   "wiki": "L1 70, L9 150, L18 240",
+   "ok": true
+  },
+  {
+   "id": 8112,
+   "name": "Electrocute",
+   "what": "bonus AD ratio",
+   "ours": "0.1",
+   "wiki": "0.1",
+   "ok": true
+  },
+  {
+   "id": 8112,
+   "name": "Electrocute",
+   "what": "AP ratio",
+   "ours": "0.05",
+   "wiki": "0.05",
+   "ok": true
+  },
+  {
+   "id": 8112,
+   "name": "Electrocute",
+   "what": "cooldown",
+   "ours": "20",
+   "wiki": "20",
+   "ok": true
+  },
+  {
+   "id": 8126,
+   "name": "Cheap Shot",
+   "what": "damage by level",
+   "ours": "L1 10, L9 26.471, L18 45",
+   "wiki": "L1 10, L9 26.471, L18 45",
+   "ok": true
+  },
+  {
+   "id": 8126,
+   "name": "Cheap Shot",
+   "what": "cooldown",
+   "ours": "4",
+   "wiki": "4",
+   "ok": true
+  },
+  {
+   "id": 8128,
+   "name": "Dark Harvest",
+   "what": "base damage",
+   "ours": "30",
+   "wiki": "30",
+   "ok": true
+  },
+  {
+   "id": 8128,
+   "name": "Dark Harvest",
+   "what": "damage per soul",
+   "ours": "11",
+   "wiki": "11",
+   "ok": true
+  },
+  {
+   "id": 8128,
+   "name": "Dark Harvest",
+   "what": "bonus AD ratio",
+   "ours": "0.1",
+   "wiki": "0.1",
+   "ok": true
+  },
+  {
+   "id": 8128,
+   "name": "Dark Harvest",
+   "what": "AP ratio",
+   "ours": "0.05",
+   "wiki": "0.05",
+   "ok": true
+  },
+  {
+   "id": 8128,
+   "name": "Dark Harvest",
+   "what": "cooldown",
+   "ours": "35",
+   "wiki": "35",
+   "ok": true
+  },
+  {
+   "id": 8139,
+   "name": "Taste of Blood",
+   "what": "heal by level",
+   "ours": "L1 16, L9 27.294, L18 40",
+   "wiki": "L1 16, L9 27.294, L18 40",
+   "ok": true
+  },
+  {
+   "id": 8139,
+   "name": "Taste of Blood",
+   "what": "cooldown",
+   "ours": "20",
+   "wiki": "20",
+   "ok": true
+  },
+  {
+   "id": 8143,
+   "name": "Sudden Impact",
+   "what": "damage by level",
+   "ours": "L1 20, L9 48.235, L18 80",
+   "wiki": "L1 20, L9 48.235, L18 80",
+   "ok": true
+  },
+  {
+   "id": 8143,
+   "name": "Sudden Impact",
+   "what": "cooldown",
+   "ours": "10",
+   "wiki": "10",
+   "ok": true
+  },
+  {
+   "id": 8214,
+   "name": "Summon Aery",
+   "what": "damage by level",
+   "ours": "L1 10, L9 28.824, L18 50",
+   "wiki": "L1 10, L9 28.824, L18 50",
+   "ok": true
+  },
+  {
+   "id": 8214,
+   "name": "Summon Aery",
+   "what": "shield by level",
+   "ours": "L1 20, L9 57.647, L18 100",
+   "wiki": "L1 20, L9 57.647, L18 100",
+   "ok": true
+  },
+  {
+   "id": 8214,
+   "name": "Summon Aery",
+   "what": "shield duration",
+   "ours": "2.5",
+   "wiki": "2.5",
+   "ok": true
+  },
+  {
+   "id": 8229,
+   "name": "Arcane Comet",
+   "what": "damage by level",
+   "ours": "L1 15, L9 55, L18 100",
+   "wiki": "L1 15, L9 55, L18 100",
+   "ok": true
+  },
+  {
+   "id": 8229,
+   "name": "Arcane Comet",
+   "what": "cooldown by level",
+   "ours": "L1 20, L9 14.353, L18 8",
+   "wiki": "L1 20, L9 14.353, L18 8",
+   "ok": true
+  },
+  {
+   "id": 8237,
+   "name": "Scorch",
+   "what": "damage by level",
+   "ours": "L1 20, L9 29.412, L18 40",
+   "wiki": "L1 20, L9 29.412, L18 40",
+   "ok": true
+  },
+  {
+   "id": 8237,
+   "name": "Scorch",
+   "what": "cooldown",
+   "ours": "10",
+   "wiki": "10",
+   "ok": true
+  },
+  {
+   "id": 8369,
+   "name": "First Strike",
+   "what": "cooldown by level",
+   "ours": "L1 25, L9 20.294, L18 15",
+   "wiki": "L1 25, L9 20.294, L18 15",
+   "ok": true
+  },
+  {
+   "id": 8369,
+   "name": "First Strike",
+   "what": "bonus damage",
+   "ours": "0.07",
+   "wiki": "0.07",
+   "ok": true
+  },
+  {
+   "id": 8369,
+   "name": "First Strike",
+   "what": "gold share (melee)",
+   "ours": "0.5",
+   "wiki": "0.5",
+   "ok": true
+  },
+  {
+   "id": 8369,
+   "name": "First Strike",
+   "what": "gold share (ranged)",
+   "ours": "0.35",
+   "wiki": "0.35",
+   "ok": true
+  },
+  {
+   "id": 8401,
+   "name": "Shield Bash",
+   "what": "damage by level",
+   "ours": "L1 5, L9 16.765, L18 30",
+   "wiki": "L1 5, L9 16.765, L18 30",
+   "ok": true
+  },
+  {
+   "id": 8401,
+   "name": "Shield Bash",
+   "what": "bonus health %",
+   "ours": "0.025",
+   "wiki": "0.025",
+   "ok": true
+  },
+  {
+   "id": 8401,
+   "name": "Shield Bash",
+   "what": "shield amount %",
+   "ours": "0.15",
+   "wiki": "0.15",
+   "ok": true
+  },
+  {
+   "id": 8437,
+   "name": "Grasp of the Undying",
+   "what": "damage % max health (melee)",
+   "ours": "0.035",
+   "wiki": "0.035",
+   "ok": true
+  },
+  {
+   "id": 8437,
+   "name": "Grasp of the Undying",
+   "what": "damage % max health (ranged)",
+   "ours": "0.014",
+   "wiki": "0.014",
+   "ok": true
+  },
+  {
+   "id": 8437,
+   "name": "Grasp of the Undying",
+   "what": "heal % max health (melee)",
+   "ours": "0.013",
+   "wiki": "0.013",
+   "ok": true
+  },
+  {
+   "id": 8437,
+   "name": "Grasp of the Undying",
+   "what": "permanent health (melee / ranged)",
+   "ours": "5 / 2",
+   "wiki": "5 / 2",
+   "ok": true
+  },
+  {
+   "id": 8439,
+   "name": "Aftershock",
+   "what": "damage by level",
+   "ours": "L1 25, L9 69.706, L18 120",
+   "wiki": "L1 25, L9 69.706, L18 120",
+   "ok": true
+  },
+  {
+   "id": 8439,
+   "name": "Aftershock",
+   "what": "resist cap by level",
+   "ours": "L1 80, L9 112.941, L18 150",
+   "wiki": "L1 80, L9 112.941, L18 150",
+   "ok": true
+  },
+  {
+   "id": 8439,
+   "name": "Aftershock",
+   "what": "flat resists",
+   "ours": "45",
+   "wiki": "45",
+   "ok": true
+  },
+  {
+   "id": 8439,
+   "name": "Aftershock",
+   "what": "bonus health ratio",
+   "ours": "0.08",
+   "wiki": "0.08",
+   "ok": true
+  },
+  {
+   "id": 8465,
+   "name": "Guardian",
+   "what": "shield by level",
+   "ours": "L1 40, L9 91.765, L18 150",
+   "wiki": "L1 40, L9 91.765, L18 150",
+   "ok": true
+  },
+  {
+   "id": 8465,
+   "name": "Guardian",
+   "what": "damage threshold by level (tooltip calculation)",
+   "ours": "L1 40, L9 91.765, L18 150",
+   "wiki": "L1 50, L9 104.118, L18 165",
+   "ok": false,
+   "explained": "bin ThresholdCalc (what the in-game tooltip shows) is 40-150, the bin constants ThresholdMin / ThresholdMax are 50 / 165 and the wiki says 50-165: the tooltip calculation reuses the shield numbers; RESEARCH.md §5"
+  },
+  {
+   "id": 8465,
+   "name": "Guardian",
+   "what": "cooldown by level",
+   "ours": "L1 75, L9 58.529, L18 40",
+   "wiki": "L1 75, L9 58.529, L18 40",
+   "ok": true
+  },
+  {
+   "id": 8465,
+   "name": "Guardian",
+   "what": "shield duration",
+   "ours": "1.5",
+   "wiki": "2",
+   "ok": false,
+   "explained": "bin ShieldDuration 1.5 s (tooltip: \"a shield for 1.5s\") vs wiki 2 s; RESEARCH.md §5"
+  },
+  {
+   "id": 8473,
+   "name": "Bone Plating",
+   "what": "block by level",
+   "ours": "L1 30, L9 44.118, L18 60",
+   "wiki": "L1 30, L9 44.118, L18 60",
+   "ok": true
+  },
+  {
+   "id": 8473,
+   "name": "Bone Plating",
+   "what": "cooldown",
+   "ours": "55",
+   "wiki": "55",
+   "ok": true
+  },
+  {
+   "id": 9923,
+   "name": "Hail of Blades",
+   "what": "damage by level",
+   "ours": "L1 2, L9 10.471, L18 20",
+   "wiki": "L1 2, L9 10.471, L18 20",
+   "ok": true
+  },
+  {
+   "id": 9923,
+   "name": "Hail of Blades",
+   "what": "attack speed (melee)",
+   "ours": "0.9",
+   "wiki": "0.9",
+   "ok": true
+  },
+  {
+   "id": 9923,
+   "name": "Hail of Blades",
+   "what": "attack speed (ranged)",
+   "ours": "0.6",
+   "wiki": "0.6",
+   "ok": true
+  },
+  {
+   "id": 9923,
+   "name": "Hail of Blades",
+   "what": "cooldown",
+   "ours": "10",
+   "wiki": "10",
+   "ok": true
+  },
+  {
+   "id": 5008,
+   "name": "Adaptive Force",
+   "what": "shard value",
+   "ours": "9",
+   "wiki": "9",
+   "ok": true
+  },
+  {
+   "id": 5005,
+   "name": "Attack Speed",
+   "what": "shard value",
+   "ours": "10",
+   "wiki": "10",
+   "ok": true
+  },
+  {
+   "id": 5007,
+   "name": "Ability Haste",
+   "what": "shard value",
+   "ours": "8",
+   "wiki": "8",
+   "ok": true
+  },
+  {
+   "id": 5010,
+   "name": "Move Speed",
+   "what": "shard value",
+   "ours": "2.5",
+   "wiki": "2.5",
+   "ok": true
+  },
+  {
+   "id": 5001,
+   "name": "Health Scaling",
+   "what": "shard value",
+   "ours": "L1 10, L9 90, L18 180",
+   "wiki": "L1 10, L9 90, L18 180",
+   "ok": true
+  },
+  {
+   "id": 5011,
+   "name": "Health",
+   "what": "shard value",
+   "ours": "65",
+   "wiki": "65",
+   "ok": true
+  },
+  {
+   "id": 5013,
+   "name": "Tenacity and Slow Resist",
+   "what": "shard value",
+   "ours": "15",
+   "wiki": "15",
+   "ok": true
+  }
+ ]
+}

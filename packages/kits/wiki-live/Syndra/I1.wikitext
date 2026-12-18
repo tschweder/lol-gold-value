@@ -1,0 +1,28 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Transcendent|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Syndra
+|skill        = I
+|icon         = Transcendent.png
+|blurb        = {{sbc|Innate:}} {{ci|Syndra}} collects {{as|Splinters of Wrath|buzzword}} that enhance her {{tip|abilities}} based on the number of them collected, up to a maximum amount. She can collect them from dealing damage to enemy {{tip|champions}}, ranking up her abilities, and killing large {{tip|minions}}.
+|blurb2       = Collecting a {{as|Splinter of Wrath|buzzword}} from an enemy restores {{sti|{{As|mana}}}} for '''Syndra'''.
+|blurb3       = At the maximum amount of {{as|Splinters|buzzword}}, her {{sti|{{as|ability power}}}} is increased.
+|description  = {{sbc|Innate:}} '''Syndra''' collects {{as|Splinters of Wrath|buzzword}} that enhance each of her abilities based on the number of them collected, {{tip|stack|stacking}} up to 120 times. She gains {{as|Splinters of Wrath|buzzword}} from the following:
+* Dealing two instances of {{tip|champion ability|ability}} damage to an enemy champion within 4 seconds grants {{as|{{pp|1;2;3|1;11;18}} Splinters|buzzword}}. This cannot occur on the same target more than once every few seconds.
+* Ranking up an ability with any skill points beyond level 1 grants {{as|5 Splinters|buzzword}}, up to {{as|85|buzzword}}.
+* Killing a large minion grants {{as|1 Splinter|buzzword}}.
+|description2 = Collecting a {{as|Splinter of Wrath|buzzword}} from an enemy restores {{sti|mana|{{as|{{pp|16+4*x for 6; then +6*x for 4; then +15*x for 5; then +20*x for 5|formula=15 + 4 per level until level 6, then + 6 per level until level 10, then + 15 per level until level 15, then + 20 per level.}} mana}}}}. {{as|Splinters of Wrath|buzzword}} are brought to '''Syndra''' from enemies over {{fd|0.6}} seconds.
+|icon3        = Transcendent 2.png
+|description3 = At {{as|120 Splinters of Wrath|buzzword}}, '''Syndra''' achieves ''Transcendence'', increasing her {{sti|{{as|ability power}}}} by 15%.
+|description4 = '''''Syndra''' can collect {{as|Splinters of Wrath|buzzword}} from enemies even if she is at maximum stacks. These {{as|Splinters|buzzword}} do not grant any stacks, but will still restore {{as|mana}} for '''Syndra'''.''
+|targeting    = Passive
+|affects      = Self
+|ontargetcdstatic = 8
+|damagetype   = 
+|spellshield  = 
+|spelleffects = 
+|grounded     = 
+|knockdown    = 
+|notes        = 
+* '''Syndra's''' abilities gain additional visual effects when they reach their {{as|Splinter of Wrath|buzzword}} thresholds. Her spells will also gain a red colored tint outlining the VFX.
+** ''{{ai|Dark Sphere|Syndra}}'' will cause fractures to appear in the earth when it is used.
+* The {{as|ability power}} increase at maximum {{as|Splinters|buzzword}} {{tip|stacks additively}} with other ability power multipliers.
+}}

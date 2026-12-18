@@ -1,0 +1,96 @@
+/* Smite trainer: the dummy's pixel look (Silkscreen, hard 3 px edges, token colours); numbers in tabular boxes. */
+.smite { --px-font: 'Silkscreen', var(--font-mono); --px-edge: #14181a; }
+.smite__head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; margin-bottom: 18px; }
+.smite__title { font-family: var(--px-font); font-weight: 400; letter-spacing: 0.04em; color: var(--gold); }
+.smite__lede { max-width: 60ch; }
+.smite__num { font-variant-numeric: tabular-nums; }
+.smite__grid { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 20px; align-items: start; font-family: var(--px-font); }
+
+/* arena */
+.smite__arena { position: relative; display: grid; gap: 10px; padding: 14px 16px 12px; background: linear-gradient(180deg, #120f22 0 72%, #1b1630 72% 100%); box-shadow: 0 0 0 3px var(--px-edge), inset 0 0 0 3px var(--rule); user-select: none; -webkit-user-select: none; touch-action: manipulation; }
+.smite__bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 10px; font-size: 13px; text-transform: uppercase; color: var(--text); }
+.smite__name { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; }
+.smite__name img { box-shadow: 0 0 0 2px var(--px-edge); }
+.smite__lvl { color: var(--dim); font-size: 11px; }
+.smite__hpnum { color: var(--text); font-size: 15px; white-space: nowrap; }
+.smite__health { position: relative; height: 26px; background: #04100f; box-shadow: 0 0 0 3px var(--px-edge); }
+.smite__fill { position: absolute; left: 0; top: 0; bottom: 0; background: #b0465b; }
+.smite__health.is-range .smite__fill { background: var(--gold); }
+.smite__line { position: absolute; top: -6px; bottom: -6px; width: 3px; margin-left: -1px; background: var(--gold); box-shadow: 0 0 0 1px var(--px-edge); }
+.smite__linelabel { position: absolute; top: 100%; margin-top: 7px; transform: translateX(-50%); font-size: 10px; color: var(--gold); white-space: nowrap; text-transform: uppercase; }
+.smite__stage { position: relative; display: grid; place-items: center; min-height: 300px; margin-top: 14px; }
+.smite__monster { position: relative; line-height: 0; }
+.smite__strike { position: absolute; left: 50%; bottom: 18%; transform: translateX(-50%); }
+.smite__strike.is-enemy { filter: hue-rotate(150deg) saturate(1.4); }
+.smite__float { position: absolute; left: 50%; top: 0; transform: translateX(-50%); font-size: 26px; line-height: 1; color: var(--gold); text-shadow: 3px 3px 0 var(--px-edge); animation: smite-rise 700ms steps(8) forwards; }
+.smite__float.is-enemy { color: #c58cff; }
+@keyframes smite-rise { to { transform: translate(-50%, -60px); opacity: 0; } }
+.smite__start { position: absolute; inset: auto auto 12px 50%; transform: translateX(-50%); padding: 10px 18px; font-family: var(--px-font); font-size: 15px; text-transform: uppercase; color: var(--ink); background: var(--gold); box-shadow: 0 0 0 3px var(--px-edge); }
+.smite__start:focus-visible, .smite__again:focus-visible, .smite__btn:focus-visible, .smite__plaque:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
+.smite__cue { position: absolute; top: 0; left: 50%; transform: translateX(-50%); padding: 2px 8px; font-size: 12px; color: var(--ink); background: var(--gold); text-transform: uppercase; }
+.smite__kbd { display: inline-block; min-width: 20px; margin-left: 6px; padding: 0 4px; font-size: 11px; line-height: 18px; text-align: center; color: var(--gold); background: var(--px-edge); }
+.smite__kbd--big { min-width: 40px; margin: 0; font-size: 18px; line-height: 34px; }
+
+/* result */
+.smite__result { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 8px; padding: 12px; text-align: center; background: rgba(10, 8, 20, 0.84); }
+.smite__rtitle { font-size: 30px; color: var(--text); text-transform: uppercase; }
+.smite__result.is-secured .smite__rtitle { color: var(--over); }
+.smite__result.is-stolen .smite__rtitle, .smite__result.is-wasted .smite__rtitle { color: var(--under); }
+.smite__result.is-late .smite__rtitle { color: var(--gold); }
+.smite__rsub { max-width: 44ch; font-size: 11px; line-height: 1.5; color: var(--dim); text-transform: none; }
+.smite__rlines { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 18px; margin: 4px 0; }
+.smite__rlines div { display: grid; gap: 2px; }
+.smite__rlines dt { font-size: 9px; color: var(--faint); text-transform: uppercase; }
+.smite__rlines dd { font-size: 16px; color: var(--text); }
+.smite__rstreak { font-size: 11px; color: var(--dim); text-transform: uppercase; }
+.smite__again { margin-top: 4px; padding: 8px 22px; font-family: var(--px-font); font-size: 14px; text-transform: uppercase; color: var(--ink); background: var(--gold); box-shadow: 0 0 0 3px var(--px-edge); }
+
+/* HUD */
+.smite__hud { display: flex; align-items: center; gap: 14px; padding: 10px 12px; background: #08191c; box-shadow: 0 0 0 3px var(--px-edge), inset 0 0 0 3px var(--rule); }
+.smite__charges { position: relative; display: flex; align-items: center; gap: 8px; }
+.smite__charge { position: relative; width: 40px; height: 40px; display: grid; place-items: center; background: #04100f; box-shadow: 0 0 0 2px var(--px-edge); line-height: 0; }
+.smite__charge.is-used img { filter: grayscale(1) brightness(0.4); }
+.smite__sweep { position: absolute; inset: 2px; pointer-events: none; }
+.smite__cd { font-size: 12px; color: var(--text); }
+.smite__btn { flex: 1; min-height: 56px; font-family: var(--px-font); font-size: 22px; letter-spacing: 0.08em; color: var(--ink); background: #d9b25a; box-shadow: 0 0 0 3px var(--px-edge), inset 0 -4px 0 rgba(0, 0, 0, 0.25); touch-action: manipulation; }
+.smite__btn.is-range { background: var(--gold); box-shadow: 0 0 0 3px var(--px-edge), 0 0 14px var(--gold); }
+.smite__btn:disabled { background: var(--rule); color: var(--dim); }
+.smite__btn.is-shake { animation: smite-shake 280ms steps(6); }
+@keyframes smite-shake { 25% { transform: translateX(-3px); } 50% { transform: translateX(3px); } 75% { transform: translateX(-2px); } }
+.smite__time { min-width: 52px; text-align: right; font-size: 12px; color: var(--faint); }
+.smite__note { min-height: 16px; font-size: 11px; color: var(--under); text-transform: none; }
+
+/* setup + scores */
+.smite__side { display: grid; gap: 18px; }
+.smite__panel { display: grid; gap: 8px; padding: 14px; background: #0f2b31; box-shadow: 0 0 0 3px var(--px-edge), inset 0 0 0 3px var(--rule); }
+.smite__ptitle { margin-top: 6px; font-family: var(--px-font); font-size: 12px; font-weight: 400; color: var(--gold); text-transform: uppercase; letter-spacing: 0.06em; }
+.smite__ptitle:first-child { margin-top: 0; }
+.smite__muted { color: var(--faint); text-transform: none; letter-spacing: 0; font-size: 10px; }
+.smite__plaques { display: flex; flex-wrap: wrap; gap: 8px; }
+.smite__plaque { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; padding: 5px 9px; font-family: var(--px-font); font-size: 11px; text-transform: uppercase; color: var(--text); background: #04100f; box-shadow: 0 0 0 2px var(--px-edge); }
+.smite__plaque img { flex: none; }
+.smite__plaque.is-on, .smite__plaque[aria-pressed=true] { color: var(--ink); background: var(--gold); }
+.smite__time-row { display: grid; grid-template-columns: minmax(0, 1fr) 64px; align-items: center; gap: 10px; }
+.smite__time-row input { width: 100%; accent-color: var(--gold); }
+.smite__val { height: 28px; display: grid; place-items: center; font-size: 12px; color: var(--text); background: #04100f; box-shadow: inset 0 0 0 2px var(--px-edge); }
+.smite__facts { font-size: 11px; color: var(--dim); line-height: 1.5; }
+.smite__keys { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.smite__stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.smite__stats dt { font-size: 9px; color: var(--faint); text-transform: uppercase; }
+.smite__stats dd { font-size: 18px; color: var(--text); }
+
+@media (prefers-reduced-motion: reduce) { .smite__float { animation: none; } .smite__btn.is-shake { animation: none; outline: 2px solid var(--under); } }
+@media (max-width: 1023px) { .smite__grid { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 767px) {
+  .smite__head { flex-direction: column; gap: 8px; }
+  .smite__arena { padding: 12px 12px 10px; }
+  .smite__stage { min-height: 240px; }
+  .smite__hud { flex-wrap: wrap; }
+  .smite__btn { flex-basis: 100%; order: -1; min-height: 72px; font-size: 26px; }
+  .smite__rtitle { font-size: 24px; }
+  .smite__bar { font-size: 11px; }
+  .smite__hpnum { font-size: 13px; }
+  .smite__stage { min-height: 270px; }
+  .smite__rsub { display: none; }
+  .smite__rlines dd { font-size: 14px; }
+}

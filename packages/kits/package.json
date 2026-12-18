@@ -1,0 +1,27 @@
+{
+  "name": "@lolgv/kits",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Champion kit types, extractor, overrides and generated kits for Gold Value (patch 16.23.1)",
+  "main": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "generate": "node src/generate.ts",
+    "validate": "node scripts/validate.ts",
+    "review": "node scripts/review.ts",
+    "plausibility": "node scripts/plausibility.ts",
+    "second-review": "node scripts/second-review.ts",
+    "ultimates": "node scripts/ultimates-table.ts",
+    "wiki:fetch": "node scripts/fetch-wiki.ts",
+    "wiki:check": "node scripts/wiki-crosscheck.ts",
+    "all": "node src/generate.ts && node scripts/validate.ts && node scripts/plausibility.ts && node scripts/second-review.ts && node scripts/wiki-crosscheck.ts && node scripts/ultimates-table.ts && node scripts/rotation-check.ts && node scripts/tooltip-check.ts && node scripts/review.ts",
+    "rotation:check": "node scripts/rotation-check.ts",
+    "tooltip:check": "node scripts/tooltip-check.ts"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

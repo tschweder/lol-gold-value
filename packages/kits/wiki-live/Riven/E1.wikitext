@@ -1,0 +1,23 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Valor|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Riven
+|skill        = E
+|icon         = Valor.png
+|blurb        = {{sbc|Active:}} {{ci|Riven}} {{tip|dash|dashes}} in the target direction and gains a brief {{tip|shield}}.
+|description  = {{sbc|Active:}} '''Riven''' {{tip|dash|dashes}} in the target direction, though not through terrain, while granting herself a {{tip|shield}} for {{fd|1.5}} seconds.
+|leveling     = {{st|Shield Strength|{{ap|70 to 170}} {{as|(+ 110% '''bonus''' AD)}}}}
+|description2 = '''''Riven''' can cast any of her abilities during the dash. Valor will cast at max range if cast beyond that.''
+|cooldown     = {{ap|10 to 6}}
+|range        = 250
+|targeting    = Direction
+|affects      = Self
+|damagetype   = 
+|cast time = none
+|grounded     = true
+|spelleffects =
+|onhiteffects = 
+|spellshield  = 
+|knockdown = true
+|notes        = 
+{{always quickcast}}
+* {{ai|Q|Riven}} may be cast during {{ai|W|Riven}} or {{ai|R|Riven}} cast times if they're used at the end or briefly after the dash.{{bug|1}}
+}}

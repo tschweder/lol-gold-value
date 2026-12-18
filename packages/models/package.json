@@ -1,0 +1,10 @@
+{
+  "name": "@lolgv/models",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Gold Value item passive encodings: one ItemModel file per Summoner's Rift item",
+  "main": "src/index.ts",
+  "exports": { ".": "./src/index.ts" },
+  "engines": { "node": ">=24" }
+}

@@ -1,0 +1,42 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Vault Breaker|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Vi
+|skill        = Q
+|icon         = Vault Breaker.png
+|blurb        = {{sbc|Active:}} {{ci|Vi}} charges up to a few seconds to increase the {{sti|range}}, speed, and damage of her punch. ''Vault Breaker'' can be recast within the duration and cancels automatically afterwards.
+|blurb2       = {{sbc|Recast:}} '''Vi''' {{tip|dashes}} in the target direction to deal {{as|physical damage}} to enemies hit based on charge time. Non-champions hit are {{tip|airborne|pulled}} towards her.
+|blurb3       = She will stop upon hitting an enemy {{tip|champion}}, briefly {{tip|airborne|knocking them back}}.
+|description  = {{sbc|Active:}} '''Vi''' {{tip|channel|charges}} while being {{tip|slow|slowed}} by 15% for up to 4 seconds to increase ''Vault Breaker's'' {{sti|range}}, speed, and damage over the first {{fd|1.25}} seconds of the channel.
+|description2 = ''Vault Breaker'' can be recast within the duration. If the charge completes without reactivation, ''Vault Breaker'' is cancelled, {{sti|mana|{{as|50% of the mana cost}}}} is refunded, and it is placed on {{sti|cd|full cooldown}}. If the charge is {{tip|interrupt|interrupted}}, {{sti|mana|{{as|50% of the mana cost}}}} is refunded and it is placed on a {{sti|cd|3-second cooldown}}.
+|description3 = {{sbc|Recast:}} '''Vi''' {{tip|dashes}} in the target direction to deal {{as|physical damage}} to enemies within her path, increased by {{pp|type=channel time|key=%|0 to 150 for 11|0 to 1.25|round1=3|formula=15% per 0.125 seconds. ''This is capped at 1.25 seconds.''}}, and {{tip|airborne|pull}} all non-champions hit towards her.
+|leveling3    = {{st|Minimum Physical Damage|{{ap|40 to 120}} {{as|(+ 60% '''bonus''' AD)}}|Maximum Physical Damage|{{ap|40*2.5 to 120*2.5}} {{as|(+ {{ap|60*2.5}}% '''bonus''' AD)}}}}
+|description4 = She stops upon hitting an enemy {{tip|champion}}, {{tip|airborne|knocking them back}} over {{fd|0.75}} seconds.
+|description5 = ''{{ai|Relentless Force|Vi}} and {{ai|Cease and Desist|Vi}} can be cast during the dash.''
+|cooldown     = {{ap|12 to 6}}
+|cdstart      = post-effect
+|cast time = none
+|cost         = {{ap|50 to 90}}
+|costtype     = Mana
+|target range = {{pp|type=channel time|250 to 725 for 11|round1=3|0 to 1.25}}
+|speed        = {{pp|type=channel time|1450 to 1540 for 11|round1=3|0 to 1.25}}
+|collision radius= {{tip|er|icononly = true}} 55
+|targeting    = [[Auto-targeted|Auto]] / [[Direction-targeted|Direction]]
+|affects      = Enemies, Self
+|damagetype   = physical
+|spelleffects = aoe
+|grounded     = true
+|knockdown    = true
+|spellshield  = true
+|silence      = true
+|notes = 
+* ''Vault Breaker's'' dash range extends up to 50 units when going through a wall.
+* Targets will be hit as soon as they come into contact with '''Vi'''.
+* The knockback direction will be toward '''Vi's''' facing direction regardless of where she hit the target.
+* Casting {{si|Flash}} during the dash will cause enemies at the destination to be hit by ''Vault Breaker''.
+** As {{si|Flash}} updates '''Vi's''' facing direction, affected champions will be knocked back in the direction the summoner spell was cast in.
+* '''Vi''' may cast spells that change her facing direction during the dash, including certain item actives and her own {{ai|R|Vi}}, to knock champions she collides with in a different direction.{{bug|2}}
+** Items that also initiate their own {{tip|dash}} ''immediately'' without delay can only redirect targets struck at ''Vault Breaker's'' maximum range. These items include:
+*** {{ii|Hextech Rocketbelt}}
+* Stuck targets (including those that block ''Vault Breaker'' with a {{tip|spell shield}}) are briefly immune to being affected again by ''Vault Breaker'' from this player, for about {{fd|1.25}} seconds.
+* The following table refers for interactions while '''Vi''' is {{tip|channel|channeling}}:
+{{ct|charge|attack=false|move=true|cast=false|items=false|consume=Disabled, but can still use trinkets.|spells=true, true, false, false, recasts|interrupts=death, ground, root, silence}}
+}}

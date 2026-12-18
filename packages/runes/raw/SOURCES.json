@@ -1,0 +1,13 @@
+{
+ "fetched": "2026-12-05",
+ "base": "https://raw.communitydragon.org/16.23",
+ "contentBuild": "16.23.8418428+branch.releases-16-23.content.release",
+ "files": [
+  "plugins/rcp-be-lol-game-data/global/default/v1/perks.json",
+  "plugins/rcp-be-lol-game-data/global/default/v1/perkstyles.json",
+  "plugins/rcp-be-lol-game-data/global/default/v1/champion-rune-recommendations.json",
+  "plugins/rcp-be-lol-game-data/global/default/v1/championperkstylemap.json",
+  "game/perks.cdtb.bin.json",
+  "game/gameplay.playerperks.bin.json"
+ ]
+}

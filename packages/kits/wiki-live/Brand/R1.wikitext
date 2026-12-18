@@ -1,0 +1,40 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Pyroclasm|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Brand
+|skill        = R
+|icon         = Pyroclasm.png
+|blurbicon    = Pyroclasm.png
+|blurb        = {{sbc|Active:}} {{ci|Brand}} unleashes a devastating torrent of fire that bounces to nearby enemies, dealing {{as|magic damage}} each time it bounces.
+|blurb2       = {{sbc|{{ai|Blaze|Brand|Ablaze}} Bonus:}} An ''Ablaze'' target will also be briefly {{tip|slow|slowed}} when hit.
+|description  = {{sbc|Active:}} '''Brand''' launches a fireball at the target enemy that bounces between nearby enemies and '''Brand''' up to four times, dealing {{as|magic damage}} to enemies each time and having a {{fd|0.15}}-second delay between bounces.
+|leveling     = {{st|Magic Damage|{{ap|100 to 250}} {{as|(+ 30% AP)}}|Total Single-Target Damage|{{ap|100*3 to 250*3}} {{as|(+ {{ap|30*3}}% AP)}}}}
+|description2 = ''Pyroclasm'' prioritizes ''{{ai|Blaze|Brand|Ablaze}}'' enemy champions, then other enemy champions, then any valid bounce target, then '''Brand'''.
+|description3 = {{sbc|{{ai|Blaze|Brand|Ablaze}} Bonus:}} The target is {{tip|slow|slowed}} for {{fd|0.25}} seconds. This can affect the same enemy more than once.
+|leveling3    = {{st|Slow|{{ap|30 to 60}}%}}
+|description4 = ''The target does not have to be {{tip|sight|visible}} for the fireball to bounce to them.''
+|target range = {{tip|cr|icononly=true}} 750
+|effect radius= {{tip|cr|icononly=true}} {{tt|600|Bounce range, checked when fireball arrives at a target}}
+|speed        = {{tt|750 - 3000|Acceleration 500u/s}}
+|cooldown     = {{ap|100 to 80}}
+|cast time    = {{fd|0.25}}
+|cost         = 100
+|costtype     = mana
+|targeting    = Unit
+|affects      = Enemies
+|damagetype   = Magic
+|spellshield  = special
+|spelleffects = spellaoe
+|projectile   = True
+|callforhelp  = false
+|grounded     = 
+|knockdown    = 
+|notes        = 
+* The fireball acquires a new valid, bounce target once the bounce delay finishes.
+* If the target the fireball is in flight towards becomes {{tip|untargetable}}, the fireball missile will be destroyed but a new missile will be formed at the target's location that is able to bounce for up to the remaining bounces of the previous fireball.
+** The new missile is only formed if there is a valid target to bounce to at the time of the previous missile being destroyed.
+** This does not apply if the target is '''Brand''', as the missile would not be destroyed and would bounce from him even if he is untargetable.
+* The fireball will still bounce from the target even if they were dead upon arrival.
+* The fireball may only bounce to valid targets, including '''Brand'''.
+* If the initial cast target uses {{tip|spell shield}}, ''Pyroclasm'' will not bounce. If the bounce is blocked by an enemy's ''spell shield'' it will not deal any damage, but it will keep on bouncing.
+* ''Pyroclasm's'' damage against enemy champions will not aggro nearby enemy minions.{{bug}}
+{{Unit-targeted cancel conditions}}
+}}

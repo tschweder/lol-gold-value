@@ -1,0 +1,37 @@
+{{{{{1<noinclude>|Ability data</noinclude>}}}|Scatter the Weak|{{{2|}}}|{{{3|}}}|{{{4|}}}|{{{5|}}}
+|champion     = Syndra
+|skill        = E
+|icon         = Scatter the Weak.png
+|blurb        = {{sbc|Active:}} {{ci|Syndra}} propels a wave of force in a cone in the target direction that deals {{as|magic damage}} and {{tip|airborne|knocks back}} enemies hit based on proximity.
+|blurb2      = A ''{{ai|Dark Sphere|Syndra}}'' can be knocked back further, which {{tip|airborne|knocks back}} enemies hit and briefly {{tip|stun|stuns}} and {{tip|standard sight|reveals}} them, dealing the same damage if they were not hit already.
+|blurb4      = {{sbc|{{ai|Transcendent|Syndra}} Bonus:}} ''Scatter the Weak's'' scatter angle is increased and it briefly {{tip|slow|slows}} enemies hit.
+|description  = {{sbc|Active:}} '''Syndra''' propels a wave of force in a cone in the target direction that deals {{as|magic damage}} to enemies hit and {{tip|airborne|knocks them back}} for 400 units and up to 800 units away from '''Syndra''' based on proximity, though not through terrain.
+|leveling     = {{st|Magic Damage|{{ap|60 to 200}} {{as|(+ 60% AP)}}}}
+|description2 = ''{{ai|Dark Sphere|Syndra|Dark Spheres}}'' can be knocked back for 950 units and up to 1200 units away from '''Syndra''' based on proximity, {{tip|airborne|knocking back}} enemies they hit over 70 units, though not through terrain. Targets hit are also {{tip|stun|stunned}} for {{fd|1.25}} seconds, during which they are also {{tip|standard sight|revealed}}, and dealt ''Scatter the Weak's'' damage if they were not damaged by the initial cast.
+|icon3        = Scatter the Weak 2.png
+|description3 = {{sbc|{{ai|Transcendent|Syndra}} Bonus:}} Collecting {{as|80 Splinters of Wrath|buzzword}} enhances ''Scatter the Weak'' to have an increased scatter angle and {{tip|slow}} enemies hit by 70% for {{fd|1.25}} seconds starting after the {{tip|airborne|knock back}} ends or if the target was hit by a pushed ''Dark Sphere'', after the {{tip|stun}} has ended.
+|cooldown     = {{ap|17 to 15}}
+|cost         = 60
+|costtype     = Mana
+|range = {{dv|{{tip|cr|icononly = true}} 700|{{tt|800|Dark Spheres}}|{{tt|1300|Maximum push range of 1200 with 100 bonus hit range of Spheres from Syndra's location at the time they are hit}}}}
+|cast time    = {{fd|0.25}}
+|angle        = {{dv|56{{degree}}|{{tt|84{{degree}}|Transcendent bonus}}}}
+|speed        = {{dv|{{tt|2500|Visible cone missiles. 2 more waves of invisible cone missiles are spawned at 1600 and 1100 speed which hit only spheres spawned into the area late}}|{{tt|2000|Pushed spheres missile speed}}}}
+|width        = {{dv|{{tip|er|icononly = true}} {{tt|120|Individual missiles making up the cone}}|{{tt|200|Pushed spheres missile width}}}}
+|targeting    = Direction
+|affects      = Enemies
+|damagetype   = magic
+|projectile   = special
+|spelleffects = Aoe
+|onhiteffects = 
+|spellshield  = True
+|notes        = 
+* ''Scatter the Weak'' is blocked by the portion of {{ai|Wind Wall|Yasuo}} it collides with. ''Spheres'' thrown will stop upon colliding with the wall.
+* ''Spheres'' spawned at close range of the ability are more likely to be hit.
+* Enemies and spheres will be knocked into the direction directly away from '''Syndra''', and the knock back has no dispersion.
+* ''Scatter the Weak'' will knock back ''Spheres'' even farther if they are inside terrain, up until they reach open space. If the terrain they're inside in cannot be surpassed, the ''Spheres'' will be knocked in the opposite direction.
+* ''Scatter the Weak'' will delay the expiration of a ''Sphere'' until after it finishes being knocked back.
+{{Effect at cast time end}}
+* Once ''Scatter the Weak'' has been learned, an arrow directly in front of every {{ai|Dark Sphere|Syndra}} will appear to signify the direction the ''sphere'' will be knocked towards, each one corresponding to '''Syndra's''' position. This is only visible to '''Syndra'''.
+[[File:Dark_Sphere_directional_arrows.png|center|250px]]
+}}
